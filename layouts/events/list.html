@@ -1,0 +1,119 @@
+{{ define "main" }}
+{{- /* AI events in Europe (/events/).
+       Data: data/events/events.yaml, facts and a link only, checked by ci/check_events.py.
+       The same data goes to /events/events.json (list.eventsjson.json) for AI agents.
+       Past events and closed calls are hidden in the browser by static/js/events.js, so the
+       page stays right between builds; without JavaScript every entry shows with its dates.
+       No Event structured data on purpose: Google's event results are for single-event pages. */ -}}
+{{ $data := hugo.Data.events.events }}
+{{ $countries := partial "events-countries.html" . }}
+{{ $today := now.Format "2006-01-02" }}
+{{ $dated := slice }}{{ $groups := slice }}{{ $cfps := slice }}
+{{ range $data.items }}
+  {{ if eq .kind "group" }}{{ $groups = $groups | append . }}{{ else }}{{ $dated = $dated | append . }}{{ end }}
+  {{ if .cfp }}{{ $cfps = $cfps | append . }}{{ end }}
+{{ end }}
+{{ $dated = sort $dated "start" }}
+{{ $groups = sort $groups "city" }}
+{{ $cfps = sort $cfps "cfp.closes" }}
+{{ $upcoming := 0 }}{{ range $dated }}{{ if ge ((time.AsTime .end).Format "2006-01-02") $today }}{{ $upcoming = add $upcoming 1 }}{{ end }}{{ end }}
+{{ $open := 0 }}{{ range $cfps }}{{ if or (not .cfp.closes) (ge ((time.AsTime .cfp.closes).Format "2006-01-02") $today) }}{{ $open = add $open 1 }}{{ end }}{{ end }}
+{{ $codes := slice }}{{ range $data.items }}{{ with .country }}{{ if not (in $codes .) }}{{ $codes = $codes | append . }}{{ end }}{{ end }}{{ end }}
+{{ $topics := slice }}{{ range $data.items }}{{ range .topics }}{{ if not (in $topics .) }}{{ $topics = $topics | append . }}{{ end }}{{ end }}{{ end }}
+{{ $topicLabels := dict "ai" "AI" "agents" "Agents" "llm" "LLMs" "mlops" "MLOps" "data" "Data" "python" "Python" "pytorch" "PyTorch" "cloud" "Cloud" "cloud-native" "Cloud native" "platform-engineering" "Platform engineering" "devops" "DevOps" "open-source" "Open source" "low-code" "Low code" "coding" "Coding" "security" "Security" "research" "Research" }}
+{{ $countryOpts := slice }}{{ range $codes }}{{ $countryOpts = $countryOpts | append (dict "code" . "name" (index $countries . | default .)) }}{{ end }}
+{{ $countryOpts = sort $countryOpts "name" }}
+{{ $topicOpts := slice }}{{ range $topics }}{{ $topicOpts = $topicOpts | append (dict "code" . "name" (index $topicLabels . | default .)) }}{{ end }}
+{{ $topicOpts = sort $topicOpts "name" }}
+<section class="sl-hero">
+  <div class="bz-container">
+    <nav class="sl-breadcrumb" aria-label="breadcrumb">
+      <a href="{{ "/" | relURL }}" class="sl-breadcrumb-home">AI Solutions Wiki</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <span aria-current="page">{{ .Title }}</span>
+    </nav>
+    <div class="sl-hero-grid">
+      <div class="sl-hero-inner">
+        <h1 class="sl-h1">{{ .Title }}</h1>
+        {{ with .Description }}<p class="sl-desc">{{ . }}</p>{{ end }}
+        <div class="tg-stats">
+          <span class="tg-stat is-active"><b>{{ $upcoming }}</b> Conferences and events</span>
+          <span class="tg-stat is-active"><b>{{ $open }}</b> Open calls for speakers</span>
+          <span class="tg-stat"><b>{{ len $groups }}</b> Local groups</span>
+          <span class="tg-stat"><b>{{ len $codes }}</b> Countries</span>
+        </div>
+        <p class="ev-hero-note">Facts and a link only, each entry checked one by one. Built {{ now.Format "2 January 2006" }}. <a href="#how-this-list-is-made">How this list is made</a> · <a href="{{ "events/events.json" | relURL }}">events.json for AI agents</a></p>
+      </div>
+      <div class="sl-hero-aside">{{ partial "wiki-sections.html" . }}</div>
+    </div>
+  </div>
+</section>
+
+<div class="bz-container ev-page" id="ev-app" data-pagefind-body>
+  <form class="ev-filters" hidden data-pagefind-ignore role="search" aria-label="Filter the list">
+    <label class="ev-f ev-f--q"><span>Search</span><input type="search" name="q" placeholder="City, name or topic" autocomplete="off"></label>
+    <label class="ev-f"><span>Show</span>
+      <select name="kind">
+        <option value="">Everything</option>
+        <option value="cfp">Open calls for speakers</option>
+        <option value="dated">Conferences and events</option>
+        <option value="group">Local groups</option>
+      </select>
+    </label>
+    <label class="ev-f"><span>Country</span>
+      <select name="country"><option value="">All countries</option>{{ range $countryOpts }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}</select>
+    </label>
+    <label class="ev-f"><span>Topic</span>
+      <select name="topic"><option value="">All topics</option>{{ range $topicOpts }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}</select>
+    </label>
+    <div class="ev-checks">
+      <label class="ev-check"><input type="checkbox" name="free"> Free only</label>
+      <label class="ev-check"><input type="checkbox" name="community"> Community-run only</label>
+      <label class="ev-check"><input type="checkbox" name="online"> Can join online</label>
+      <label class="ev-check"><input type="checkbox" name="linda"> Linda's groups</label>
+      <label class="ev-check"><input type="checkbox" name="past"> Show past events and closed calls</label>
+    </div>
+    <output class="ev-count" aria-live="polite"></output>
+  </form>
+
+  <section class="ev-sec" data-ev-sec="cfp" aria-labelledby="open-calls">
+    <h2 id="open-calls">Open calls for speakers</h2>
+    <p class="ev-sec-note">Sorted by deadline. The link opens the call on the organiser's own page.</p>
+    <ol class="ev-list">
+      {{ range $cfps }}{{ partial "events-row.html" (dict "e" . "mode" "cfp" "countries" $countries) }}{{ end }}
+    </ol>
+    <p class="ev-empty" hidden>No open call matches these filters.</p>
+  </section>
+
+  <section class="ev-sec" data-ev-sec="dated" aria-labelledby="conferences">
+    <h2 id="conferences">Conferences and community days</h2>
+    <p class="ev-sec-note">Sorted by date. Times are local to the event.</p>
+    <ol class="ev-list">
+      {{ range $dated }}{{ partial "events-row.html" (dict "e" . "mode" "dated" "countries" $countries) }}{{ end }}
+    </ol>
+    <p class="ev-empty" hidden>No event matches these filters.</p>
+  </section>
+
+  <section class="ev-sec" data-ev-sec="group" aria-labelledby="local-groups">
+    <h2 id="local-groups">Local groups</h2>
+    <p class="ev-sec-note">Groups that meet regularly. Their own page shows the next date.</p>
+    <ol class="ev-list">
+      {{ range $groups }}{{ partial "events-row.html" (dict "e" . "mode" "group" "countries" $countries) }}{{ end }}
+    </ol>
+    <p class="ev-empty" hidden>No group matches these filters.</p>
+  </section>
+
+  {{ with $data.directories }}
+  <section class="ev-sec ev-sec--dirs" aria-labelledby="directories">
+    <h2 id="directories">Where to look for more</h2>
+    <p class="ev-sec-note">Directories run by others. Links only; this list is not affiliated with them.</p>
+    <ul class="ev-dirs">
+      {{ range . }}<li><a href="{{ .url }}" rel="noopener external">{{ .name }}</a></li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  <div class="article-body ev-about">{{ .Content }}</div>
+</div>
+{{ partial "asset-js.html" "events.js" }}
+{{ end }}

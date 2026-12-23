@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+  # Daily rebuild, so the AI events list and /events/events.json say which events
+  # are past and which calls are closed. It fetches nothing; it builds what is on main.
+  schedule:
+    - cron: "23 1 * * *"
   workflow_dispatch:
 
 # No permissions by default; each job requests only what it needs.
@@ -36,6 +40,14 @@ jobs:
           submodules: recursive
           fetch-depth: 0
           persist-credentials: false
+
+      - name: Events data gate
+        env:
+          TZ: Europe/Vienna
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pyyaml
+          python3 ci/check_events.py --self-test
+          python3 ci/check_events.py
 
       - name: Setup Pages
         id: pages

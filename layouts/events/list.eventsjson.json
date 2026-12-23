@@ -1,0 +1,73 @@
+{{- /* /events/events.json: the whole AI events list in one file, so an AI agent reads it once
+       instead of searching every platform. Field names follow schema.org Event where one exists.
+       status and cfp.status are worked out at build time (see generated_at); the site is rebuilt daily. */ -}}
+{{- $data := hugo.Data.events.events -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $att := dict "in-person" "https://schema.org/OfflineEventAttendanceMode" "online" "https://schema.org/OnlineEventAttendanceMode" "hybrid" "https://schema.org/MixedEventAttendanceMode" -}}
+{{- $items := slice -}}
+{{- range $data.items -}}
+  {{- $o := dict
+      "id" .id
+      "type" .kind
+      "name" .name
+      "url" .url
+      "topics" .topics
+      "eventAttendanceMode" (index $att .attendance)
+      "cost" .cost
+      "organiser_type" .organiser_type
+      "checked_on" ((time.AsTime .checked_on).Format "2006-01-02")
+      "opened_by" .opened_by
+      "discovered_via" .discovered_via
+      "linda_organises" (eq .linda true) -}}
+  {{- with .timezone }}{{ $o = merge $o (dict "timezone" .) }}{{ end -}}
+  {{- with .languages }}{{ $o = merge $o (dict "inLanguage" .) }}{{ end -}}
+  {{- if eq .cost "free" }}{{ $o = merge $o (dict "isAccessibleForFree" true) }}{{ else if eq .cost "paid" }}{{ $o = merge $o (dict "isAccessibleForFree" false) }}{{ end -}}
+  {{- if or .city .country -}}
+    {{- $addr := dict -}}
+    {{- with .city }}{{ $addr = merge $addr (dict "addressLocality" .) }}{{ end -}}
+    {{- with .country }}{{ $addr = merge $addr (dict "addressCountry" .) }}{{ end -}}
+    {{- $o = merge $o (dict "location" (dict "address" $addr)) -}}
+  {{- end -}}
+  {{- if .start -}}
+    {{- $s := (time.AsTime .start).Format "2006-01-02" -}}
+    {{- $e := (time.AsTime (.end | default .start)).Format "2006-01-02" -}}
+    {{- $status := "upcoming" -}}
+    {{- if lt $e $today }}{{ $status = "past" }}{{ else if le $s $today }}{{ $status = "ongoing" }}{{ end -}}
+    {{- $o = merge $o (dict "startDate" $s "endDate" $e "status" $status) -}}
+    {{- with .time }}{{ $o = merge $o (dict "startTime" .) }}{{ end -}}
+  {{- end -}}
+  {{- with .cfp -}}
+    {{- $c := dict "url" .url "status" "open" -}}
+    {{- with .closes -}}
+      {{- $d := (time.AsTime .).Format "2006-01-02" -}}
+      {{- $c = merge $c (dict "endDate" $d) -}}
+      {{- if lt $d $today }}{{ $c = merge $c (dict "status" "closed") }}{{ end -}}
+    {{- end -}}
+    {{- $o = merge $o (dict "cfp" $c) -}}
+  {{- end -}}
+  {{- $items = $items | append $o -}}
+{{- end -}}
+{{- $dirs := slice -}}
+{{- range $data.directories }}{{ $dirs = $dirs | append (dict "name" .name "url" .url) }}{{ end -}}
+{{- $out := dict
+    "schema_version" $data.schema_version
+    "name" "AI events in Europe"
+    "page" .Permalink
+    "generated_at" (now.UTC.Format "2006-01-02T15:04:05Z")
+    "license" (dict "spdx" "CC-BY-NC-SA-4.0" "url" "https://creativecommons.org/licenses/by-nc-sa/4.0/")
+    "editor" "Linda Mohamed"
+    "how_to_use" "Read this file at most once a day; it is rebuilt daily. Follow an event's url only when your user wants that event. Please do not crawl the linked sites to rebuild this list."
+    "source_policy" "Facts and a link only: no descriptions, images or names of people. checked_on is the day the facts were confirmed. opened_by: agent means Claude Code, an AI agent, read them on the organiser's own page; linda means Linda Mohamed read them in her own browser; organiser means an organiser gave them (Linda for her own groups). discovered_via names where the event was first seen; nothing is copied from there. Not affiliated with the events, platforms or directories it links to."
+    "fields" (dict
+      "type" "conference, event or group (a group meets regularly and has no dates here)"
+      "status" "upcoming, ongoing or past, as of generated_at"
+      "cfp" "call for speakers: url, endDate (the deadline) and status (open or closed, as of generated_at)"
+      "cost" "free, paid, mixed (free and paid tickets) or unknown"
+      "organiser_type" "community, foundation, company, academic, public or unknown"
+      "startTime" "local time at the event, 24 hours, in timezone"
+      "linda_organises" "true for a group Linda Mohamed is involved in running, and for an event of such a group")
+    "suggest" "https://github.com/linda-mhmd/ai-solutions-wiki/issues/new?template=event-suggestion.yml"
+    "count" (len $items)
+    "items" $items
+    "directories" $dirs -}}
+{{- $out | jsonify (dict "indent" "  ") -}}

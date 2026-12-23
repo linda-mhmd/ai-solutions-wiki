@@ -1,0 +1,101 @@
+name: Suggest an AI event
+description: Suggest a European AI conference, community day, local group or open call for speakers for the list at ai-solutions.wiki/events/. Facts and a public link only.
+title: "[EVENT] "
+labels: ["event-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an event. The list holds facts and a link to the organiser's own page, nothing more: no descriptions, no images, no names of people.
+
+        **This issue is public.** Please do not write names of speakers, hosts or attendees, email addresses or phone numbers here.
+
+        Every suggestion is checked on the event's own page before it goes on the list. How the list is made: https://ai-solutions.wiki/events/#how-this-list-is-made
+  - type: input
+    id: url
+    attributes:
+      label: Link to the event's own page
+      description: The organiser's page for this event or group, which anyone can open without an account. Not a list on another site.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name of the event or group
+      description: As the organiser writes it.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Conference
+        - Community day, workshop or single event
+        - Local group that meets regularly
+        - Call for speakers only
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates
+      description: Start and end, with the time and time zone if you know them. Leave empty for a group.
+      placeholder: "2027-03-06 to 2027-03-07, 9:00 am Europe/Vienna"
+  - type: input
+    id: place
+    attributes:
+      label: City and country, or online
+      placeholder: "Vienna, Austria"
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost for attendees
+      options:
+        - Free
+        - Paid
+        - Free and paid tickets
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: organiser_type
+    attributes:
+      label: Who runs it?
+      options:
+        - A community or volunteers
+        - A foundation or non-profit
+        - A company
+        - A university or research group
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: cfp
+    attributes:
+      label: Call for speakers (optional)
+      description: Link to the call and its closing date, if there is one.
+      placeholder: "https://sessionize.com/... closes 2027-01-31"
+  - type: dropdown
+    id: organiser
+    attributes:
+      label: Are you one of the organisers?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Please confirm
+      options:
+        - label: The link is a public page that anyone can open without an account.
+          required: true
+        - label: I have not written any names of people, email addresses or phone numbers in this issue.
+          required: true
+        - label: I understand this issue is public on GitHub, and the list shows facts and a link only.
+          required: true

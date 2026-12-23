@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "WebFetch(domain:meetup.com)",
+      "WebFetch(domain:*.meetup.com)",
+      "WebFetch(domain:meetu.ps)",
+      "WebFetch(domain:eventbrite.com)",
+      "WebFetch(domain:*.eventbrite.com)",
+      "WebFetch(domain:eventbrite.*)",
+      "WebFetch(domain:*.eventbrite.*)",
+      "WebFetch(domain:eventbrite.co.uk)",
+      "WebFetch(domain:*.eventbrite.co.uk)",
+      "WebFetch(domain:linkedin.com)",
+      "WebFetch(domain:*.linkedin.com)",
+      "WebFetch(domain:lnkd.in)",
+      "Bash(curl *meetup.com*)",
+      "Bash(wget *meetup.com*)",
+      "Bash(curl *eventbrite.*)",
+      "Bash(wget *eventbrite.*)",
+      "Bash(curl *linkedin.com*)",
+      "Bash(wget *linkedin.com*)"
+    ]
+  }
+}

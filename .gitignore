@@ -26,6 +26,9 @@ node_modules/
 # runs, so it has to be in the repository the runner checks out.
 .claude/*
 !.claude/skills/
+# Shared project settings: deny rules that keep AI agents off meetup.com,
+# eventbrite and linkedin.com while they work on the AI events list.
+!.claude/settings.json
 CLAUDE.md
 
 # Scripts with sensitive operations

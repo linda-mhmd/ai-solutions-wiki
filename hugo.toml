@@ -87,6 +87,11 @@ buildFuture = true
     baseName = "llms"
     isPlainText = true
     notAlternative = true
+  # The AI events list as one file for AI agents and scripts: /events/events.json.
+  [outputFormats.EventsJSON]
+    mediaType = "application/json"
+    baseName = "events"
+    isPlainText = true
 
 [menu]
   [[menu.main]]

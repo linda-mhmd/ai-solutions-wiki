@@ -12,11 +12,11 @@ faqs:
     answer: "Historical culture, economics, and mission. Early tech communities were hobbyist-driven. Even now, many events exist to educate and connect, not profit. Volunteers care about the community and accept that professional production isn't worth the ticket price increase."
   - question: "Should I attend meetups if I'm a beginner?"
     answer: "Yes. Most meetups welcome beginners. You'll learn, meet people, and discover opportunities. Don't worry about not knowing enough - everyone started somewhere. Just show up."
-last_updated: 2026-07-30
+last_updated: 2026-12-23
 ---
 
 {{< quickanswer >}}
-Tech meetups are regular local gatherings - typically free, often monthly - where developers learn and connect. Conferences are larger, multi-day events with talks, workshops, and networking. Both are often volunteer-run because tech culture values community contribution. Meetup.com dominates discovery, but alternatives like Luma, Eventbrite, and guild-specific platforms exist.
+Tech meetups are regular local gatherings, typically free and often monthly, where developers learn and connect. Conferences are larger, multi-day events with talks, workshops, and networking. Both are often volunteer-run because tech culture values community contribution. Meetup.com dominates discovery, but alternatives like Luma, Eventbrite, and community directories exist. For AI events in Europe, see the [AI events list](/events/).
 {{< /quickanswer >}}
 
 ## Meetups
@@ -83,7 +83,6 @@ Local, regular gatherings of developers around a topic:
 - **Luma**: Growing alternative, better UX
 - **Eventbrite**: Mix of free and paid events
 - **LinkedIn Events**: Corporate-leaning
-- **Guild (formerly Guild.xyz)**: Web3 focus
 - **Discord servers**: Many communities announce events there
 - **Company websites**: Major tech companies host events
 
@@ -212,7 +211,7 @@ Larger events, typically:
 
 Most conferences have a CFP (Call for Proposals):
 
-1. Watch for CFP announcements (Twitter, mailing lists, cfpland.com)
+1. Watch for CFP announcements (the organiser's site, mailing lists, Sessionize, open lists such as [Confs.tech](https://confs.tech/), and the [open calls on our AI events list](/events/#open-calls))
 2. Write a compelling proposal (title, abstract, outline)
 3. Submit before deadline
 4. Wait for selection (competitive, rejections are normal)
@@ -224,6 +223,32 @@ Most conferences have a CFP (Call for Proposals):
 - Explain what attendees will learn
 - Show why you're qualified to speak on this
 - Submit to many conferences (rejection is common)
+
+## Find AI events and calls for speakers
+
+These steps work for any topic. For AI in Europe, the [AI events list](/events/) collects conferences, local groups and open calls for speakers in one place, with a link to each organiser's own page.
+
+### Small local events
+
+1. Start with the directories of the communities you already use. [AWS User Groups](https://builder.aws.com/community/user-groups) and [Google Developer Groups](https://gdg.community.dev/) list their groups by place. [AI Tinkerers](https://aitinkerers.org/) has one page per city, and the [Agentic AI Foundation](https://aaif.io/events) lists its city chapters, each on its own Luma calendar.
+2. Open the group's own page and look at its past and upcoming events, so you know whether it still meets.
+
+### Free, community-run conferences
+
+1. On the [AI events list](/events/), tick "Free only" and "Community-run only".
+2. Look for community networks with chapters in many cities. [Global AI](https://globalai.community/) describes itself as "Free events, talks, and workshops run by AI developers, for AI developers" [3]. [Kubernetes Community Days](https://www.cncf.io/kcds/) are regional, community-organised events [4].
+3. Read the organiser's page for the price. "Free" sometimes means free with registration, and places can run out.
+
+### Speaking opportunities on Sessionize
+
+1. Many of the open calls on the [AI events list](/events/#open-calls) are on Sessionize. Sessionize's own speaker guide says you can "discover events accepting submissions through Sessionize's Discover events feature" and that submitting a session "is completely free" [1].
+2. Sessionize offers free licences to "community-driven conferences, where enthusiasts and volunteers come together to create free events" [2]. More about the platform: [Sessionize](/glossary/sessionize/).
+3. The [open calls on the AI events list](/events/#open-calls) are sorted by deadline, and each one links to the call itself.
+4. Local groups take talks too. Some publish their own call for speakers, for example on Sessionize; others ask on their group page.
+
+### Before you go
+
+Dates, places and prices change. Check the organiser's own page before you book a trip.
 
 ## Why tech runs on volunteers
 
@@ -279,9 +304,8 @@ Many events struggle when key organizers leave. Some communities are experimenti
 - RSVP/attendance tracking
 
 **Cons**:
-- Expensive for organizers ($16-34/month per group)
+- Organizers pay a subscription
 - Interface is dated
-- Owned by private equity (concerns about direction)
 - Ads and upsells
 
 ### Luma
@@ -380,7 +404,16 @@ Showing up - even occasionally - provides:
 
 You don't have to attend every event. But zero attendance means missing a real part of the industry.
 
+## Sources
+
+1. Sessionize. "Getting started for speakers." [https://sessionize.com/playbook/getting-started-speakers](https://sessionize.com/playbook/getting-started-speakers) (read 23 December 2026)
+2. Sessionize. "Getting started with Sessionize." [https://sessionize.com/playbook/getting-started](https://sessionize.com/playbook/getting-started) (read 23 December 2026)
+3. Global AI Community. [https://globalai.community/](https://globalai.community/) (read 23 December 2026)
+4. CNCF. "Kubernetes Community Days." [https://www.cncf.io/kcds/](https://www.cncf.io/kcds/) (read 23 December 2026)
+
 ## Further reading
+
+- [AI events in Europe](/events/): Conferences, local groups and open calls for speakers, with links to the organisers
 
 - [Developer community programs](/basics/developer-community-programs/): Formal recognition programs
 - [What is open source?](/basics/what-is-open-source/): The community many events serve

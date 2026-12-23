@@ -9,6 +9,13 @@ About: https://ai-solutions.wiki/about/
 Consulting & Workshops: https://lindamohamed.com
 AI Workshops: https://ai-workshops.online
 Freelancer Automation: https://freelancer-automation.com
+{{- with $.Site.GetPage "/events" }}
+
+## AI events in Europe
+
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+- [events.json]({{ .Permalink }}events.json): the whole list in one JSON file, rebuilt daily, with the date each entry was checked. Read it once a day instead of searching event platforms. Please do not crawl the linked sites to rebuild the list.
+{{- end }}
 {{ range $priority }}
 {{- $section := $.Site.GetPage . }}
 {{- if $section }}

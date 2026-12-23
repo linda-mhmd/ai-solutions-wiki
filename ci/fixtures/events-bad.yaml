@@ -1,0 +1,125 @@
+# Planted cases for `ci/check_events.py --self-test`.
+#
+# base_item and base_directory are clean: together they must pass with no error.
+# Each case changes the base in one way and must trip exactly the rule it names
+# (`expect`), run on its own. Every rule of the gate needs at least one case here,
+# so a rule that is removed or goes soft fails the self-test and the pull request.
+#
+# A case is one of:
+#   item: {...}        fields to set on a copy of base_item (drop: [...] removes fields)
+#   item_raw: ...      the whole entry, as is
+#   items: [...]       the whole items list
+#   directory: {...}   fields to set on a copy of base_directory (drop: [...] removes fields)
+#   directory_raw: ... the whole directory entry, as is
+#   top: {...}         top-level keys to set
+#   raw_file: ...      the whole file, as is
+
+base_item: &base
+  id: planted-event
+  name: "Planted Event"
+  kind: event
+  topics: [ai]
+  city: "Vienna"
+  country: AT
+  attendance: in-person
+  start: 2027-03-10
+  end: 2027-03-10
+  timezone: Europe/Vienna
+  cost: free
+  organiser_type: community
+  url: https://example.org/event
+  checked_on: 2026-12-01
+  opened_by: agent
+  discovered_via: confs.tech
+
+base_directory:
+  id: planted-directory
+  name: "Planted directory"
+  url: https://example.org/
+  checked_on: 2026-12-01
+
+cases:
+  # File shape
+  - {expect: top-key, top: {notes: "a free-text note"}}
+  - {expect: schema-version, top: {schema_version: 2}}
+  - {expect: shape, item_raw: "an entry that is only a string"}
+  - {expect: shape, why: "the whole file is a list", raw_file: [a, b]}
+  - {expect: shape, why: "items is not a list", top: {items: "not a list"}}
+
+  # Fields
+  - {expect: unknown-field, why: "a description field", item: {description: "copied text from the event page"}}
+  - {expect: unknown-field, why: "a speakers field", item: {speakers: ["A Person"]}}
+  - {expect: required, drop: [url]}
+  - {expect: id-format, item: {id: Not_Kebab}}
+  - {expect: id-duplicate, items: [*base, *base]}
+  - {expect: name-length, why: "a description pasted into the name", item: {name: "This name is far too long because someone pasted the description of the event into the name field to get around the rule on free text"}}
+  - {expect: name-length, why: "a two-line name", item: {name: "Line one\nline two"}}
+
+  # Allowed values
+  - {expect: enum-kind, item: {kind: meetup}}
+  - {expect: enum-attendance, item: {attendance: remote}}
+  - {expect: enum-cost, item: {cost: cheap}}
+  - {expect: enum-organiser_type, item: {organiser_type: startup}}
+  - {expect: enum-opened_by, item: {opened_by: robot}}
+  - {expect: enum-discovered_via, item: {discovered_via: google}}
+  - {expect: topics, item: {topics: [ai, blockchain]}}
+  - {expect: topics, why: "empty topics", item: {topics: []}}
+  - {expect: languages, item: {languages: [xx]}}
+
+  # Place
+  - {expect: city-required, drop: [city]}
+  - {expect: country-required, drop: [country]}
+  - {expect: city-format, why: "copied text in the city", item: {city: "Vienna at the office of a company with its address and the names of the hosts"}}
+  - {expect: city-format, why: "a street number", item: {city: "Vienna 1010"}}
+  - {expect: country-code, item: {country: XX}}
+  - {expect: country-code, why: "a country outside Europe", item: {country: US}}
+
+  # Time
+  - {expect: time-format, item: {time: "5pm"}}
+  - {expect: timezone, item: {timezone: Europe/Atlantis}}
+  - {expect: timezone, why: "not a European zone", item: {timezone: America/New_York}}
+  - {expect: dated-required, drop: [timezone]}
+  - {expect: date-format, item: {start: "next spring"}}
+  - {expect: end-before-start, item: {start: 2027-03-10, end: 2027-03-09}}
+  - {expect: too-long, item: {end: 2027-06-30}}
+  - {expect: too-far, item: {start: 2099-01-01, end: 2099-01-02}}
+  - {expect: group-dates, item: {kind: group}}
+  - {expect: checked-format, item: {checked_on: "yesterday"}}
+  - {expect: checked-future, item: {checked_on: 2027-01-01}}
+
+  # Links
+  - {expect: url-https, item: {url: "http://example.org/event"}}
+  - {expect: aggregator, why: "Luma discover", item: {url: "https://luma.com/discover"}}
+  - {expect: aggregator, why: "Luma category page", item: {url: "https://luma.com/ai"}}
+  - {expect: aggregator, why: "Luma city page", item: {url: "https://lu.ma/vienna"}}
+  - {expect: aggregator, why: "Meetup search with a locale", item: {url: "https://www.meetup.com/de-DE/find/?keywords=ai", opened_by: linda}}
+  - {expect: aggregator, why: "Eventbrite search on another TLD", item: {url: "https://www.eventbrite.de/d/germany--berlin/ai/", opened_by: linda}}
+  - {expect: aggregator, why: "Sessionize app", item: {url: "https://sessionize.com/app/speaker/events"}}
+  - {expect: aggregator, why: "a conference list", item: {url: "https://confs.tech/?topics=data"}}
+  - {expect: aggregator, why: "another conference list", item: {url: "https://developers.events/"}}
+  - {expect: human-only-host, why: "Meetup group", item: {url: "https://www.meetup.com/some-group/"}}
+  - {expect: human-only-host, why: "Meetup short link", item: {url: "https://meetu.ps/e/abc"}}
+  - {expect: human-only-host, why: "Eventbrite event on another TLD", item: {url: "https://www.eventbrite.co.uk/e/some-event-123"}}
+  - {expect: human-only-host, why: "LinkedIn event", item: {url: "https://www.linkedin.com/events/12345/"}}
+  - {expect: human-only-host, why: "LinkedIn short link", item: {url: "https://lnkd.in/abc"}}
+
+  # Calls for speakers
+  - {expect: cfp-shape, item: {cfp: "https://example.org/cfp"}}
+  - {expect: cfp-unknown-field, item: {cfp: {url: "https://example.org/cfp", closes: 2027-01-31, notes: "free text"}}}
+  - {expect: cfp-url-required, item: {cfp: {closes: 2027-01-31}}}
+  - {expect: cfp-closes-required, item: {cfp: {url: "https://example.org/cfp"}}}
+  - {expect: cfp-closes-format, item: {cfp: {url: "https://example.org/cfp", closes: soon}}}
+  - {expect: cfp-human-only-host, item: {cfp: {url: "https://www.meetup.com/some-group/events/1/", closes: 2027-01-31}}}
+  - {expect: url-https, why: "a call link without https", item: {cfp: {url: "http://example.org/cfp", closes: 2027-01-31}}}
+  - {expect: aggregator, why: "a call link to a list", item: {cfp: {url: "https://confs.tech/cfp", closes: 2027-01-31}}}
+
+  # Linda's groups
+  - {expect: linda-true, item: {linda: "yes please"}}
+
+  # Directories
+  - {expect: directory-shape, directory_raw: "a directory that is only a string"}
+  - {expect: directory-unknown-field, why: "a description", directory: {what: "a line of our own words"}}
+  - {expect: directory-required, drop: [checked_on], directory: {}}
+  - {expect: directory-url, directory: {url: "http://example.org/"}}
+  - {expect: directory-human-only-host, directory: {url: "https://www.meetup.com/find/"}}
+  - {expect: directory-checked, directory: {checked_on: 2027-05-01}}

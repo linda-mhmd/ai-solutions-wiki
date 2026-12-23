@@ -1,0 +1,21 @@
+{{- /* Where the entries of the current list were first seen, counted from the data at build time,
+       so the page never says more or less than the data. Used in content/events/_index.md. */ -}}
+{{- $labels := dict
+  "developers.events" "Developers.events"
+  "confs.tech" "Confs.tech"
+  "ai-tinkerers" "the AI Tinkerers directory"
+  "aaif" "the Agentic AI Foundation chapters"
+  "cncf" "the CNCF community groups"
+  "sessionize" "Sessionize"
+  "linda" "Linda's own groups and research"
+  "organiser" "organisers"
+  "submission" "suggestions through the form" -}}
+{{- $items := hugo.Data.events.events.items -}}
+{{- $counts := dict -}}
+{{- range $items -}}{{- $counts = merge $counts (dict .discovered_via (add (index $counts .discovered_via | default 0) 1)) -}}{{- end -}}
+{{- $rows := slice -}}
+{{- range $k, $n := $counts -}}{{- $rows = $rows | append (dict "label" (index $labels $k | default $k) "n" $n) -}}{{- end -}}
+{{- $rows = sort $rows "n" "desc" -}}
+{{- $parts := slice -}}
+{{- range $rows -}}{{- $parts = $parts | append (printf "%s %d" .label .n) -}}{{- end -}}
+Where the {{ len $items }} entries on the list today were first seen: {{ delimit $parts ", " }}.

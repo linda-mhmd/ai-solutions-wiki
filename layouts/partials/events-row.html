@@ -1,0 +1,52 @@
+{{- /* One entry of the AI events list. Input: dict "e" (the entry from data/events/events.yaml),
+       "mode" ("dated", "cfp" or "group") and "countries" (ISO code to name).
+       Facts and a link only: no description, no image, no person's name.
+       The data-* attributes feed the filters in static/js/events.js. */ -}}
+{{- $e := .e -}}
+{{- $mode := .mode -}}
+{{- $country := index .countries ($e.country | default "") | default $e.country -}}
+{{- $attLabels := dict "in-person" "In person" "online" "Online" "hybrid" "In person and online" -}}
+{{- $costLabels := dict "free" "Free" "paid" "Paid" "mixed" "Free and paid tickets" -}}
+{{- $orgLabels := dict "community" "Community-run" "foundation" "Foundation" "company" "Company" "academic" "University" "public" "Public body" -}}
+{{- /* "Linda's group" also marks an event of such a group. */ -}}
+{{- $topicLabels := dict "ai" "AI" "agents" "Agents" "llm" "LLMs" "mlops" "MLOps" "data" "Data" "python" "Python" "pytorch" "PyTorch" "cloud" "Cloud" "cloud-native" "Cloud native" "platform-engineering" "Platform engineering" "devops" "DevOps" "open-source" "Open source" "low-code" "Low code" "coding" "Coding" "security" "Security" "research" "Research" -}}
+{{- $end := "" -}}{{- with $e.end -}}{{- $end = (time.AsTime .).Format "2006-01-02" -}}{{- end -}}
+{{- $closes := "" -}}{{- with $e.cfp -}}{{- with .closes -}}{{- $closes = (time.AsTime .).Format "2006-01-02" -}}{{- end -}}{{- end -}}
+{{- $topics := slice -}}{{- range $e.topics -}}{{- $topics = $topics | append (index $topicLabels . | default .) -}}{{- end -}}
+{{- $place := slice -}}{{- with $e.city -}}{{- $place = $place | append . -}}{{- end -}}{{- with $country -}}{{- $place = $place | append . -}}{{- end -}}
+{{- $text := lower (printf "%s %s %s %s" $e.name (delimit $place " ") (delimit $topics " ") (cond (eq $e.linda true) "linda" "")) -}}
+<li class="ev-row{{ if $e.linda }} ev-row--linda{{ end }}" data-ev data-id="{{ $e.id }}" data-mode="{{ $mode }}" data-att="{{ $e.attendance }}" data-country="{{ $e.country }}" data-topics="{{ delimit $e.topics " " }}" data-cost="{{ $e.cost }}" data-org="{{ $e.organiser_type }}"{{ with $end }} data-end="{{ . }}"{{ end }}{{ with $closes }} data-closes="{{ . }}"{{ end }}{{ if $e.linda }} data-linda="1"{{ end }} data-text="{{ $text }}">
+  <div class="ev-when">
+    {{- if eq $mode "cfp" -}}
+      {{- with $closes -}}<span class="ev-when-label">Closes</span> {{ (time.AsTime .).Format "2 January 2006" }}{{- else -}}<span class="ev-when-label">Open</span>{{- end -}}
+    {{- else if eq $mode "group" -}}
+      <span class="ev-when-label">Local group</span>
+    {{- else -}}
+      {{- partial "events-dates.html" $e -}}
+      {{- with $e.time }}<span class="ev-time">{{ (time.AsTime (printf "2000-01-01T%s:00" .)).Format "3:04 pm" }} ({{ $e.timezone }})</span>{{ end -}}
+    {{- end -}}
+  </div>
+  <div class="ev-main">
+    {{- if eq $mode "cfp" }}
+    <a class="ev-name" href="{{ $e.cfp.url }}" rel="noopener external">{{ $e.name }}</a>
+    <div class="ev-meta">
+      {{- if ne $e.kind "group" }}<span>{{ partial "events-dates.html" $e }}</span>{{ end -}}
+      {{- with $place }}<span>{{ delimit . ", " }}</span>{{ end -}}
+      <a class="ev-event-link" href="{{ $e.url }}" rel="noopener external">{{ if eq $e.kind "group" }}Group page{{ else }}Event page{{ end }}</a>
+    </div>
+    {{- else }}
+    <a class="ev-name" href="{{ $e.url }}" rel="noopener external">{{ $e.name }}</a>
+    <div class="ev-meta">
+      {{- with $place }}<span>{{ delimit . ", " }}</span>{{ end -}}
+      {{- with index $attLabels $e.attendance }}<span>{{ . }}</span>{{ end -}}
+      {{- with index $costLabels $e.cost }}<span>{{ . }}</span>{{ end -}}
+      {{- with index $orgLabels $e.organiser_type }}<span>{{ . }}</span>{{ end -}}
+    </div>
+    {{- end }}
+    <div class="ev-topics">{{ range $topics }}<span class="ev-topic">{{ . }}</span>{{ end }}<span class="ev-checked">Checked {{ (time.AsTime $e.checked_on).Format "2 Jan 2006" }}</span></div>
+  </div>
+  <div class="ev-tags">
+    {{- if $e.linda }}<span class="ev-badge ev-badge--linda" title="A group Linda Mohamed is involved in running">Linda's group</span>{{ end -}}
+    {{- if and $e.cfp (ne $mode "cfp") }}<a class="ev-badge ev-badge--cfp" href="{{ $e.cfp.url }}" rel="noopener external">Call for speakers{{ with $closes }} until {{ (time.AsTime .).Format "2 Jan 2006" }}{{ end }}</a>{{ end -}}
+  </div>
+</li>

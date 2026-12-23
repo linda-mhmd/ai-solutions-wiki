@@ -1,0 +1,795 @@
+# AI events in Europe: facts and a link only.
+#
+# Rendered at /events/ and /events/events.json. How the list is made is
+# explained on the page itself (content/events/_index.md).
+#
+# Rules, checked by ci/check_events.py on every pull request:
+#   - Facts only: name, kind, dates, place, cost, organiser type, topics, link.
+#     No descriptions, no images, no names of people.
+#   - Every fact is read on the event's own page, or given by the organiser.
+#     A discovery source (discovered_via) is where we first saw the event;
+#     nothing is copied from it.
+#   - opened_by says who read the event's own page:
+#       agent      Claude Code, an AI agent, opened the event's own page
+#       linda      Linda Mohamed opened it in her own browser
+#       organiser  the organiser sent or gave the facts (a submission, or one of Linda's groups)
+#     We do not open Meetup, Eventbrite or LinkedIn pages with an AI agent (checked below).
+#   - linda: true marks a group Linda Mohamed is involved in running, or an
+#     event of such a group.
+#   - Times are local to the event, 24 hours here, shown as am and pm on the page.
+schema_version: 1
+
+items:
+  # Linda's groups
+  - id: platform-engineering-vienna
+    name: "Platform Engineering Vienna"
+    kind: group
+    topics: [platform-engineering, cloud-native, devops]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/platform-engineering-vienna/
+    checked_on: 2026-12-23
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-user-group-vienna
+    name: "AWS User Group Vienna"
+    kind: group
+    topics: [cloud, ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/amazon-web-services-aws-vienna/
+    checked_on: 2026-12-23
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-womens-user-group-vienna
+    name: "AWS Women's User Group Vienna"
+    kind: group
+    topics: [cloud, ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/aws-womens-user-group-vienna/
+    checked_on: 2026-12-23
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-user-group-linz
+    name: "AWS User Group Linz"
+    kind: group
+    topics: [cloud, ai]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/aws-user-group-linz/
+    checked_on: 2026-12-23
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: claude-community-vienna
+    name: "Claude Community Vienna"
+    kind: group
+    topics: [ai, llm, agents]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://claudecommunity.at/
+    cfp:
+      url: https://sessionize.com/claude-community-vienna/
+      closes: 2027-10-20
+    languages: [en, de]
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: linda
+    linda: true
+
+  - id: claude-meetup-vienna-2027-01
+    name: "Claude Meetup Vienna"
+    kind: event
+    topics: [ai, llm, agents]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-01-21
+    end: 2027-01-21
+    time: "17:00"
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://claudecommunity.at/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: linda
+    linda: true
+
+  # Conferences and community days, by start date
+  - id: power-platform-agent-bootcamp-copenhagen-2027
+    name: "Copenhagen Power Platform Bootcamp 2027"
+    kind: event
+    topics: [ai, agents, low-code]
+    city: "Kongens Lyngby (Copenhagen)"
+    country: DK
+    attendance: in-person
+    start: 2027-02-19
+    end: 2027-02-20
+    timezone: Europe/Copenhagen
+    cost: free
+    organiser_type: community
+    url: https://www.powerplatformbootcamp.com/2027/location-detail/?id=fe7be890-a9b8-f111-aad2-000d3ae9a84f&city=Copenhagen
+    cfp:
+      url: https://sessionize.com/GPPB-2027-Copenhagen-Denmark
+      closes: 2027-01-15
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: pydata-venice-day-2027
+    name: "PyData Venice Day"
+    kind: event
+    topics: [ai, data, python]
+    city: "Venice (Mestre)"
+    country: IT
+    attendance: in-person
+    start: 2027-02-27
+    end: 2027-02-27
+    timezone: Europe/Rome
+    cost: free
+    organiser_type: community
+    url: https://venice.pydata.org/pydata-venice-day-27/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: global-ai-bootcamp-valencia-2027
+    name: "Global AI Bootcamp - Valencia"
+    kind: event
+    topics: [ai]
+    city: "Valencia"
+    country: ES
+    attendance: in-person
+    start: 2027-03-06
+    end: 2027-03-06
+    time: "09:00"
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/4gqz0wm2
+    cfp:
+      url: https://sessionize.com/global-ai-bootcamp-2027-valencia/
+      closes: 2027-01-31
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: cloud-native-ai-inference-day-europe-2027
+    name: "Cloud Native AI + Inference Day"
+    kind: event
+    topics: [ai, cloud-native]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-03-15
+    end: 2027-03-15
+    timezone: Europe/Madrid
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: dutch-ai-conference-2027
+    name: "Dutch AI Conference 2027"
+    kind: conference
+    topics: [ai]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-03-16
+    end: 2027-03-18
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://aiconference.nl
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: salon-data-ia-lyon-2027
+    name: "Salon de la Data et de l'IA, édition Lyonnaise"
+    kind: conference
+    topics: [ai, data]
+    city: "Lyon"
+    country: FR
+    attendance: hybrid
+    start: 2027-04-01
+    end: 2027-04-01
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: unknown
+    url: https://salondata.fr
+    cfp:
+      url: https://sessionize.com/salon-data-lyon-2027/
+      closes: 2027-01-10
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: open-source-ai-workshops-fribourg-2027
+    name: "Open Source AI Workshops 2027"
+    kind: event
+    topics: [ai, open-source]
+    city: "Fribourg"
+    country: CH
+    attendance: in-person
+    start: 2027-04-06
+    end: 2027-04-06
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: community
+    url: https://pretalx.com/open-source-ai-workshops-2027/
+    cfp:
+      url: https://pretalx.com/open-source-ai-workshops-2027/cfp
+      closes: 2027-01-14
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: open-source-ai-workshops-zurich-2027
+    name: "Open Source AI Workshops 2027"
+    kind: event
+    topics: [ai, open-source]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-04-07
+    end: 2027-04-07
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: community
+    url: https://pretalx.com/open-source-ai-workshops-2027/
+    cfp:
+      url: https://pretalx.com/open-source-ai-workshops-2027/cfp
+      closes: 2027-01-14
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: pytorch-conference-europe-2027
+    name: "PyTorch Conference Europe 2027"
+    kind: conference
+    topics: [ai, pytorch, open-source]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-04-08
+    end: 2027-04-09
+    timezone: Europe/Amsterdam
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/pytorch-conference-europe/
+    cfp:
+      url: https://events.linuxfoundation.org/pytorch-conference-europe/program/cfp/
+      closes: 2027-01-10
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: cityai-london-2027
+    name: "CityAI London 2027"
+    kind: conference
+    topics: [ai, coding]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-04-21
+    end: 2027-04-23
+    timezone: Europe/London
+    cost: paid
+    organiser_type: unknown
+    url: https://london.cityaiconf.org
+    cfp:
+      url: https://sessionize.com/cityai2027
+      closes: 2027-01-15
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-coding-summit-amsterdam-2027
+    name: "AI Coding Summit Amsterdam"
+    kind: conference
+    topics: [ai, coding]
+    city: "Amsterdam"
+    country: NL
+    attendance: hybrid
+    start: 2027-05-20
+    end: 2027-05-24
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://aicodingsummit.com/amsterdam/
+    cfp:
+      url: https://gitnation.com/events/ai-coding-summit-amsterdam-2027/cfp
+      closes: 2027-03-01
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: makeit-ai-2027
+    name: "MakeIT AI 2027"
+    kind: conference
+    topics: [ai, coding, open-source]
+    city: "Portorož"
+    country: SI
+    attendance: in-person
+    start: 2027-05-24
+    end: 2027-05-26
+    timezone: Europe/Ljubljana
+    cost: unknown
+    organiser_type: community
+    url: https://makeit.si/
+    cfp:
+      url: https://sessionize.com/makeit-ai-jcon-2027/
+      closes: 2027-01-22
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-native-devcon-london-2027
+    name: "AI Native DevCon London"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-06-07
+    end: 2027-06-09
+    timezone: Europe/London
+    cost: mixed
+    organiser_type: company
+    url: https://tessl.io/devcon
+    cfp:
+      url: https://sessionize.com/ai-native-devcon-ldn-2027/
+      closes: 2027-04-30
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: techready-nantes-2027
+    name: "TechReady 2027"
+    kind: conference
+    topics: [ai, cloud, agents, llm]
+    city: "Nantes"
+    country: FR
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: unknown
+    url: https://techready.live/
+    languages: [fr, en]
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-in-production-newcastle-2027
+    name: "AI in Production 2027"
+    kind: conference
+    topics: [ai, mlops, llm, python]
+    city: "Newcastle upon Tyne"
+    country: GB
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-11
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://ai-in-production.jumpingrivers.com/
+    cfp:
+      url: https://ai-in-production.jumpingrivers.com/
+      closes: 2027-01-29
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: couts-caches-ia-paris-2027
+    name: "Les coûts cachés de l'IA et le prix de la dépendance"
+    kind: event
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    time: "16:00"
+    timezone: Europe/Paris
+    cost: free
+    organiser_type: unknown
+    url: https://groupement-numerique.fr/road-to-geneva
+    cfp:
+      url: https://groupement-numerique.fr/road-to-geneva
+      closes: 2027-01-31
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: containerdays-ai-context-warsaw-2027
+    name: "ContainerDays & AI Context Warsaw 2027"
+    kind: conference
+    topics: [ai, llm, cloud-native]
+    city: "Warsaw"
+    country: PL
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: Europe/Warsaw
+    cost: unknown
+    organiser_type: unknown
+    url: https://www.containerdays.co/e/warsaw
+    cfp:
+      url: https://sessionize.com/containerdays-ai-context-warsaw-2027
+      closes: 2027-02-15
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-conf-milano-2027
+    name: "AI Conf 2027"
+    kind: conference
+    topics: [ai]
+    city: "Milan"
+    country: IT
+    attendance: in-person
+    start: 2027-06-24
+    end: 2027-06-24
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: company
+    url: https://www.aiconf.it/
+    cfp:
+      url: https://sessionize.com/ai-conf-2027/
+      closes: 2027-01-31
+    languages: [it, en]
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: normandie-ai-rouen-2027
+    name: "Normandie.ai 2027"
+    kind: conference
+    topics: [ai]
+    city: "Rouen"
+    country: FR
+    attendance: hybrid
+    start: 2027-07-02
+    end: 2027-07-02
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: community
+    url: https://normandie.ai/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: devbcn-barcelona-2027
+    name: "DevBcn 2027 - Barcelona Developers Conference"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-07-06
+    end: 2027-07-07
+    timezone: Europe/Madrid
+    cost: unknown
+    organiser_type: unknown
+    url: https://www.devbcn.com/
+    cfp:
+      url: https://www.devbcn.com/2027/cfp
+      closes: 2027-03-01
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: agentic-life-sciences-day-basel-2027
+    name: "Agentic Life Sciences Day"
+    kind: conference
+    topics: [ai, agents]
+    city: "Basel"
+    country: CH
+    attendance: in-person
+    start: 2027-09-09
+    end: 2027-09-09
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: company
+    url: https://www.agenticlifesciencesday.com/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: dotai-paris-2027
+    name: "dotAI 2027"
+    kind: conference
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-10-21
+    end: 2027-10-21
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: unknown
+    url: https://www.dotai.io/
+    cfp:
+      url: https://www.dotai.io/cfp2027
+      closes: 2027-05-03
+    languages: [en]
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: agentic-engineering-days-zurich-2027
+    name: "Agentic Engineering Days Zurich 2027"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-11-17
+    end: 2027-11-18
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: company
+    url: https://www.agenticdays.com/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: developers.events
+
+  # Local groups, by city. Listed only where the group's own page shows an
+  # event in the last twelve months or an upcoming one.
+  - id: aaif-community-amsterdam
+    name: "AAIF Community Amsterdam"
+    kind: group
+    topics: [ai, agents]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    timezone: Europe/Amsterdam
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-amsterdam
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-amsterdam
+    name: "AI Tinkerers Amsterdam"
+    kind: group
+    topics: [ai]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    timezone: Europe/Amsterdam
+    cost: unknown
+    organiser_type: community
+    url: https://amsterdam.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-berlin
+    name: "AI Tinkerers Berlin"
+    kind: group
+    topics: [ai]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://berlin.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-gothenburg
+    name: "AI Tinkerers Gothenburg"
+    kind: group
+    topics: [ai]
+    city: "Gothenburg"
+    country: SE
+    attendance: in-person
+    timezone: Europe/Stockholm
+    cost: unknown
+    organiser_type: community
+    url: https://gothenburg.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-karlsruhe
+    name: "AI Tinkerers Karlsruhe"
+    kind: group
+    topics: [ai]
+    city: "Karlsruhe"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://karlsruhe.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aaif-community-london
+    name: "AAIF Community London"
+    kind: group
+    topics: [ai, agents]
+    city: "London"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-london
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-london
+    name: "AI Tinkerers London"
+    kind: group
+    topics: [ai]
+    city: "London"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://london.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aaif-community-munich
+    name: "AAIF Community Munich"
+    kind: group
+    topics: [ai, agents]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-munich
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-munich
+    name: "AI Tinkerers Munich"
+    kind: group
+    topics: [ai]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://munich.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-paris
+    name: "AI Tinkerers Paris"
+    kind: group
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: community
+    url: https://paris.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-vienna
+    name: "AI Tinkerers Vienna"
+    kind: group
+    topics: [ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://vienna.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-zurich
+    name: "AI Tinkerers Zürich"
+    kind: group
+    topics: [ai]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: community
+    url: https://zurich.aitinkerers.org/
+    checked_on: 2026-12-23
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+# Where to look for more: directories run by others. Name and link only.
+directories:
+  - id: aws-user-groups
+    name: "AWS User Groups"
+    url: https://builder.aws.com/community/user-groups
+    checked_on: 2026-12-23
+  - id: google-developer-groups
+    name: "Google Developer Groups"
+    url: https://gdg.community.dev/
+    checked_on: 2026-12-23
+  - id: ai-tinkerers
+    name: "AI Tinkerers"
+    url: https://aitinkerers.org/
+    checked_on: 2026-12-23
+  - id: aaif
+    name: "Agentic AI Foundation events and chapters"
+    url: https://aaif.io/events
+    checked_on: 2026-12-23
+  - id: cncf-community-groups
+    name: "CNCF community groups"
+    url: https://ocgroups.dev/cncf
+    checked_on: 2026-12-23
+  - id: kubernetes-community-days
+    name: "Kubernetes Community Days"
+    url: https://www.cncf.io/kcds/
+    checked_on: 2026-12-23
+  - id: claude-community
+    name: "Claude Community"
+    url: https://claude.com/community
+    checked_on: 2026-12-23
+  - id: pydata
+    name: "PyData"
+    url: https://pydata.org/
+    checked_on: 2026-12-23
+  - id: confs-tech
+    name: "Confs.tech"
+    url: https://confs.tech/
+    checked_on: 2026-12-23
+  - id: developers-events
+    name: "Developers.events"
+    url: https://developers.events/
+    checked_on: 2026-12-23
