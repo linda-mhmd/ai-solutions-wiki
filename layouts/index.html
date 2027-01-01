@@ -19,21 +19,371 @@
       <div class="idx-hero-search">
         <div id="hero-search"></div>
       </div>
-      <div class="idx-hero-paths">
+      <div class="idx-hero-paths idx-hero-pills">
         <a href="{{ "/basics/" | relURL }}" class="idx-hero-path-link">New to this? Start at Zero →</a>
-        <span class="idx-hero-path-sep">·</span>
         <a href="{{ "/for/" | relURL }}" class="idx-hero-path-link">Find your path →</a>
-        <span class="idx-hero-path-sep">·</span>
         <a href="{{ "/glossary/" | relURL }}" class="idx-hero-path-link">Look up a term →</a>
+        {{- with site.GetPage "/events" }}
+        <a href="{{ .RelPermalink }}" class="idx-hero-path-link">Meet people: AI events →</a>
+        {{- end }}
       </div>
     </div>
   </div>
 </section>
 
-<!-- FRONT DOOR: under the hero, the two things a returning reader wants:
-     their own reading list (or entry points on a first visit), and what moved. -->
+<!-- SHARED START PAGE PIECES: section heads, date tiles, number tiles, chips.
+     Used by the sections below; each section keeps its own styles after this. -->
 <style>
-  .idx-door { padding: 40px 0 8px; }
+  .idx-sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+  .idx-sec-head .bz-section-label { margin: 0; }
+  .idx-h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; color: var(--text-primary); margin: 6px 0 8px; }
+  .idx-sub { color: var(--text-secondary); font-size: 1.02rem; line-height: 1.65; max-width: 74ch; margin: 0; }
+  .idx-sub a, .idx-foot a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .idx-all { color: var(--accent); font-weight: 600; font-size: 0.92rem; text-decoration: none; white-space: nowrap; }
+  .idx-all:hover, .idx-sub a:hover, .idx-foot a:hover { text-decoration: underline; }
+  .idx-foot { margin: 18px 0 0; color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6; }
+  .idx-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  /* A calendar tile: day large, month below, an optional word above. */
+  .idx-day { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 58px; height: 62px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border-strong); line-height: 1; }
+  .idx-day b { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary); }
+  .idx-day span { font: 700 0.64rem/1 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-top: 5px; }
+  .idx-day small { font: 700 0.54rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 4px; }
+
+  /* Number tiles: each one a count from the data, linking to where it comes from. */
+  .idx-stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .idx-stats a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 16px 15px; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--bg); text-decoration: none; transition: border-color .15s, background .15s; }
+  .idx-stats a:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, var(--bg)); text-decoration: none; }
+  .idx-stats b { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; color: var(--accent); letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .idx-stats span { color: var(--text-secondary); font-size: 0.88rem; line-height: 1.35; }
+  @media (max-width: 640px) { .idx-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  .idx-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .idx-chip { font: 700 0.6rem/1 var(--font-mono); letter-spacing: 0.07em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; border: 1px solid var(--border-strong); color: var(--text-secondary); background: var(--bg); }
+
+  /* How far away a date is. A static page cannot know today's date, so the
+     script at the end of the events section fills these in the browser;
+     without JavaScript they stay hidden and the printed date is enough. */
+  .idx-when { display: inline-flex; align-items: center; font: 700 0.64rem/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+  .idx-when[hidden] { display: none; }
+  .idx-when.is-soon { color: #a24a00; }
+  [data-theme="dark"] .idx-when.is-soon { color: #f5a524; }
+</style>
+
+<!-- THE TURN OF THE YEAR: up to a few pages set in content/_index.md under
+     `feature`, shown as large cards until the date in `feature.until`. A path
+     that does not exist is skipped, and with none the section is left out. The
+     site is rebuilt every day, so the cards go away on their own. -->
+{{ $feat := slice }}{{ $featLinks := slice }}
+{{ with .Params.feature }}{{ if and .until (lt now (time.AsTime .until)) }}
+  {{ range .pages }}{{ $k := .kicker }}{{ with site.GetPage .path }}{{ $feat = $feat | append (dict "p" . "k" $k) }}{{ $featLinks = $featLinks | append .RelPermalink }}{{ end }}{{ end }}
+{{ end }}{{ end }}
+{{ with $feat }}
+<style>
+  .idx-feat { padding: 40px 0 0; }
+  .idx-feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; }
+  .idx-feat-card { display: flex; flex-direction: column; gap: 12px; padding: 26px 26px 24px; border-radius: 16px; text-decoration: none; color: #f4f1ea; background: radial-gradient(120% 140% at 100% 0%, rgba(91, 155, 213, 0.36) 0%, rgba(91, 155, 213, 0) 55%), #0e1621; border: 1px solid #0e1621; transition: transform .15s, box-shadow .15s; }
+  .idx-feat-card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.25); text-decoration: none; }
+  [data-theme="dark"] .idx-feat-card { color: var(--text-primary); background: radial-gradient(120% 140% at 100% 0%, rgba(91, 155, 213, 0.2) 0%, rgba(91, 155, 213, 0) 55%), var(--surface); border-color: var(--border-strong); }
+  .idx-feat-kicker { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: #f4f1ea; color: #0e1621; font: 700 0.7rem/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; padding: 7px 12px 7px 10px; border-radius: 999px; }
+  .idx-feat-kicker i { width: 8px; height: 8px; border-radius: 50%; background: #004B87; }
+  .idx-feat-title { font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.015em; }
+  .idx-feat-desc { color: rgba(244, 241, 234, 0.8); font-size: 0.98rem; line-height: 1.6; }
+  [data-theme="dark"] .idx-feat-desc { color: var(--text-secondary); }
+  .idx-feat-foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 6px; }
+  .idx-feat-meta { font: 600 0.72rem/1.4 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; color: rgba(244, 241, 234, 0.62); }
+  [data-theme="dark"] .idx-feat-meta { color: var(--text-muted); }
+  .idx-feat-cta { display: inline-flex; padding: 9px 16px; border-radius: 999px; background: #f4f1ea; color: #0e1621; font-weight: 700; font-size: 0.9rem; }
+</style>
+<section class="idx-feat" aria-labelledby="idx-feat-h2">
+  <div class="bz-container">
+    <h2 class="bz-section-label" id="idx-feat-h2">{{ $.Params.feature.label }}</h2>
+    <div class="idx-feat-grid">
+      {{ range . }}
+      <a class="idx-feat-card" href="{{ .p.RelPermalink }}">
+        <span class="idx-feat-kicker"><i aria-hidden="true"></i>{{ .k }}</span>
+        <span class="idx-feat-title">{{ .p.Title }}</span>
+        <span class="idx-feat-desc">{{ .p.Description }}</span>
+        <span class="idx-feat-foot">
+          <span class="idx-feat-meta">{{ .p.Date.Format "2 January 2006" }} · {{ .p.ReadingTime }} min read</span>
+          <span class="idx-feat-cta">Read it &rarr;</span>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- NEW IN AI: the five newest news entries as cards, the newest one large.
+     Pages already shown as a feature card above are left out here. -->
+{{ $news := where .Site.RegularPages "Section" "news" }}
+{{ with $featLinks }}{{ $news = where $news "RelPermalink" "not in" . }}{{ end }}
+{{ with $news }}
+<style>
+  .idx-news { padding: 44px 0 0; }
+  .idx-news-grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  .idx-news-card { display: flex; flex-direction: row; gap: 14px; align-items: flex-start; min-width: 0; padding: 16px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg); text-decoration: none; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .idx-news-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1); text-decoration: none; }
+  .idx-news-card.is-lead { grid-row: span 2; flex-direction: column; gap: 16px; padding: 22px; background: color-mix(in srgb, var(--accent) 7%, var(--bg)); }
+  .idx-news-card.is-lead .idx-day { width: 70px; height: 74px; }
+  .idx-news-card.is-lead .idx-day b { font-size: 1.8rem; }
+  .idx-news-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .idx-news-title { color: var(--text-primary); font-weight: 700; font-size: 1rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .idx-news-card:hover .idx-news-title { color: var(--accent); }
+  .idx-news-card.is-lead .idx-news-title { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.25; -webkit-line-clamp: 4; }
+  .idx-news-desc { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .idx-news-card.is-lead .idx-news-desc { font-size: 1rem; -webkit-line-clamp: 6; }
+  .idx-news-meta { font: 600 0.68rem/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-secondary); margin-top: 2px; }
+  .idx-news-card.is-lead .idx-news-body { flex: 1; gap: 10px; }
+  .idx-news-card.is-lead .idx-news-meta { margin-top: auto; padding-top: 6px; }
+  @media (max-width: 980px) { .idx-news-grid { grid-template-columns: 1fr 1fr; } .idx-news-card.is-lead { grid-row: auto; grid-column: 1 / -1; } }
+  @media (min-width: 601px) and (max-width: 980px) { .idx-news-card:not(.is-lead) { flex-direction: column; gap: 10px; } }
+  @media (max-width: 600px) { .idx-news-grid { grid-template-columns: 1fr; } .idx-news-card:not(.is-lead) .idx-news-desc { display: none; } }
+</style>
+<section class="idx-news" aria-labelledby="idx-news-h2">
+  <div class="bz-container">
+    <div class="idx-sec-head">
+      <div>
+        <p class="bz-section-label">New in AI</p>
+        <h2 class="idx-h2" id="idx-news-h2">The latest news, checked against primary sources</h2>
+      </div>
+      <a class="idx-all" href="{{ "/news/" | relURL }}">All news &rarr;</a>
+    </div>
+    <div class="idx-news-grid">
+      {{ range $i, $p := first 5 .ByDate.Reverse }}
+      <a class="idx-news-card{{ if eq $i 0 }} is-lead{{ end }}" href="{{ .RelPermalink }}">
+        <span class="idx-day" aria-hidden="true"><b>{{ .Date.Format "2" }}</b><span>{{ .Date.Format "Jan" }}</span></span>
+        <span class="idx-news-body">
+          <span class="idx-news-title">{{ .Title }}</span>
+          {{ with .Description }}<span class="idx-news-desc">{{ . }}</span>{{ end }}
+          <span class="idx-news-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time> · {{ .ReadingTime }} min read</span>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- MEET PEOPLE: the AI events list (/events/) on the start page, so a visitor
+     finds it without knowing it exists. Built from data/events/events.yaml at
+     every build (daily, 1:23 am UTC), so the two lists are at most a day old.
+     Facts and a link only, as on the events page. -->
+{{ with hugo.Data.events.events }}
+{{ $countries := partial "events-countries.html" $ }}
+{{ $today := now.Format "2006-01-02" }}
+{{ $next := slice }}{{ $closing := slice }}{{ $codes := slice }}
+{{ $upcoming := 0 }}{{ $open := 0 }}{{ $groups := 0 }}
+{{ $byRegion := dict }}{{ $onlineOnly := 0 }}
+{{ range .items }}
+  {{ $e := . }}
+  {{ with $e.country }}{{ if not (in $codes .) }}{{ $codes = $codes | append . }}{{ end }}{{ end }}
+  {{ if eq $e.kind "group" }}{{ $groups = add $groups 1 }}
+  {{ else if ge ((time.AsTime $e.end).Format "2006-01-02") $today }}
+    {{ $upcoming = add $upcoming 1 }}{{ $next = $next | append $e }}
+    {{ with $e.country }}{{ with index hugo.Data.events.countries . }}{{ $byRegion = merge $byRegion (dict .region (add (index $byRegion .region | default 0) 1)) }}{{ end }}{{ else }}{{ $onlineOnly = add $onlineOnly 1 }}{{ end }}
+  {{ end }}
+  {{ with $e.cfp }}
+    {{ $closes := "" }}{{ with .closes }}{{ $closes = (time.AsTime .).Format "2006-01-02" }}{{ end }}
+    {{ if or .open_all_year (not $closes) (ge $closes $today) }}{{ $open = add $open 1 }}{{ end }}
+    {{ if and (not .open_all_year) $closes (ge $closes $today) }}{{ $closing = $closing | append $e }}{{ end }}
+  {{ end }}
+{{ end }}
+{{/* Regions by number of events ahead, largest first; events with no host
+     country (all of them online) come last. */}}
+{{ $regRows := slice }}
+{{ range $name, $n := $byRegion }}{{ $regRows = $regRows | append (dict "name" $name "n" $n "region" $name) }}{{ end }}
+{{ $regRows = sort $regRows "n" "desc" }}
+{{ if $onlineOnly }}{{ $regRows = $regRows | append (dict "name" "Online only" "n" $onlineOnly "region" "") }}{{ end }}
+<style>
+  .idx-ev { padding: 48px 0 8px; }
+  .idx-ev .idx-stats { margin: 22px 0 0; }
+  .idx-count-note { margin: 10px 0 0; color: var(--text-secondary); font-size: 0.84rem; }
+  .idx-count-note a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .idx-count-note a:hover { text-decoration: underline; }
+
+  .idx-reg { margin: 22px 0 30px; --idx-tint: var(--bg); }
+  [data-theme="dark"] .idx-reg { --idx-tint: #808080; }
+  .idx-reg .hd-block-title { margin-bottom: 10px; }
+  .idx-reg-bar { display: flex; height: 14px; border-radius: 999px; overflow: hidden; gap: 2px; background: var(--border); }
+  .idx-reg-seg { min-width: 4px; }
+  .idx-reg-key { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.88rem; color: var(--text-secondary); }
+  .idx-reg-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .idx-reg-key a { color: var(--text-primary); text-decoration: none; font-weight: 600; }
+  .idx-reg-key a:hover { color: var(--accent); text-decoration: underline; }
+  .idx-reg-key b { font-variant-numeric: tabular-nums; color: var(--text-secondary); font-weight: 600; }
+  .idx-reg-sw { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+  .idx-reg-0 { background: var(--accent); }
+  .idx-reg-1 { background: color-mix(in srgb, var(--accent) 74%, var(--idx-tint)); }
+  .idx-reg-2 { background: color-mix(in srgb, var(--accent) 54%, var(--idx-tint)); }
+  .idx-reg-3 { background: color-mix(in srgb, var(--accent) 40%, var(--idx-tint)); }
+  .idx-reg-4 { background: color-mix(in srgb, var(--accent) 29%, var(--idx-tint)); }
+  .idx-reg-5 { background: color-mix(in srgb, var(--accent) 20%, var(--idx-tint)); }
+  .idx-reg-6 { background: color-mix(in srgb, var(--accent) 13%, var(--idx-tint)); }
+  .idx-reg-online { background: repeating-linear-gradient(135deg, var(--text-muted) 0 3px, transparent 3px 6px); }
+
+  /* Calls closing soon: a calendar tile with the closing day, then the event. */
+  .idx-cfp { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .idx-cfp-card { display: flex; gap: 14px; align-items: center; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg); text-decoration: none; transition: border-color .15s, transform .15s; }
+  .idx-cfp-card:hover { border-color: var(--accent); transform: translateX(2px); text-decoration: none; }
+  .idx-cfp .idx-day { border-color: color-mix(in srgb, var(--accent) 45%, var(--border-strong)); }
+  .idx-cfp-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .idx-cfp-name { color: var(--text-primary); font-weight: 700; font-size: 0.98rem; line-height: 1.3; }
+  .idx-cfp-card:hover .idx-cfp-name { color: var(--accent); }
+  .idx-cfp-sub { color: var(--text-secondary); font-size: 0.84rem; line-height: 1.4; }
+  .idx-cfp li.is-over { opacity: 0.55; }
+
+  /* Next events as a timeline: date, a dot on a line, the event. */
+  .idx-tl { list-style: none; margin: 4px 0 0; padding: 0; }
+  .idx-tl-row { display: grid; grid-template-columns: 50px 22px minmax(0, 1fr); gap: 0 10px; padding-bottom: 18px; }
+  .idx-tl-row:last-child { padding-bottom: 0; }
+  .idx-tl-date { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; line-height: 1; padding-top: 2px; }
+  .idx-tl-date b { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary); }
+  .idx-tl-date span { font: 700 0.64rem/1 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .idx-tl-date small { font: 600 0.58rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary); }
+  .idx-tl-dot { position: relative; }
+  .idx-tl-dot::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 5px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); box-sizing: border-box; }
+  .idx-tl-dot::after { content: ""; position: absolute; left: 50%; top: 10px; bottom: -28px; width: 2px; margin-left: -1px; background: var(--border-strong); }
+  .idx-tl-row:last-child .idx-tl-dot::after { display: none; }
+  .idx-tl-row.is-next .idx-tl-dot::before { width: 16px; height: 16px; margin-left: -8px; top: 3px; background: var(--accent); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 18%, transparent); }
+  .idx-tl-body { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .idx-tl-row.is-next .idx-tl-body { padding: 12px 14px 13px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 7%, var(--bg)); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border)); }
+  .idx-tl-flag { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 5px 9px; border-radius: 999px; background: var(--accent); color: var(--bg); font: 700 0.62rem/1 var(--font-mono); letter-spacing: 0.07em; text-transform: uppercase; }
+  .idx-tl-flag[hidden] { display: none; }
+  .idx-tl-flag .idx-when { color: inherit; font-size: inherit; opacity: 0.85; }
+  .idx-tl-name { color: var(--text-primary); font-weight: 700; font-size: 1rem; line-height: 1.3; text-decoration: none; }
+  .idx-tl-name:hover { color: var(--accent); text-decoration: underline; }
+  .idx-tl-row.is-next .idx-tl-name { font-size: 1.18rem; }
+  .idx-tl-sub { color: var(--text-secondary); font-size: 0.84rem; line-height: 1.4; }
+  @media (prefers-reduced-motion: reduce) {
+    .idx-feat-card, .idx-news-card, .idx-cfp-card, .idx-aud-tile img { transition: none; }
+    .idx-feat-card:hover, .idx-news-card:hover, .idx-cfp-card:hover, .idx-aud-tile:hover img { transform: none; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .idx-tl-row.is-next .idx-tl-dot::before { animation: idx-pulse 2.4s ease-out infinite; }
+    @keyframes idx-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 45%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+  }
+</style>
+<section class="idx-ev" aria-labelledby="idx-ev-h2">
+  <div class="bz-container">
+    <div class="idx-sec-head">
+      <div>
+        <p class="bz-section-label">Meet people</p>
+        <h2 class="idx-h2" id="idx-ev-h2">AI events and calls for speakers, worldwide</h2>
+        <p class="idx-sub">Each entry checked one by one. Facts and a link only. AI agents can read the whole list at once as <a href="{{ "events/events.json" | relURL }}">events.json</a>.</p>
+      </div>
+      <a class="idx-all" href="{{ "events/" | relURL }}">The full list &rarr;</a>
+    </div>
+    <ul class="idx-stats">
+      <li><a href="{{ "events/?kind=dated#conferences" | relURL }}"><b>{{ $upcoming }}</b><span>conferences and events ahead</span></a></li>
+      <li><a href="{{ "events/?kind=cfp#open-calls" | relURL }}"><b>{{ $open }}</b><span>open calls for speakers</span></a></li>
+      <li><a href="{{ "events/?kind=group#local-groups" | relURL }}"><b>{{ $groups }}</b><span>local groups</span></a></li>
+      <li><a href="{{ "events/" | relURL }}"><b>{{ len $codes }}</b><span>countries</span></a></li>
+    </ul>
+    <p class="idx-count-note">Counted from the list on the <a href="{{ "events/" | relURL }}">events page</a> when this page was built, on {{ now.Format "2 January 2006" }}.</p>
+    {{ with $regRows }}
+    <div class="idx-reg">
+      <p class="hd-block-title" id="idx-reg-t">Where the {{ $upcoming }} events ahead take place</p>
+      <div class="idx-reg-bar" aria-hidden="true">
+        {{ range $i, $r := . }}<span class="idx-reg-seg {{ if $r.region }}idx-reg-{{ $i }}{{ else }}idx-reg-online{{ end }}" style="flex-grow: {{ $r.n }}" title="{{ $r.name }}: {{ $r.n }}"></span>{{ end }}
+      </div>
+      <ul class="idx-reg-key" aria-labelledby="idx-reg-t">
+        {{ range $i, $r := . }}
+        <li><span class="idx-reg-sw {{ if $r.region }}idx-reg-{{ $i }}{{ else }}idx-reg-online{{ end }}" aria-hidden="true"></span>{{ if $r.region }}<a href="{{ printf "events/?kind=dated&region=%s#conferences" (urlquery $r.region) | relURL }}">{{ $r.name }}</a>{{ else }}{{ $r.name }}{{ end }} <b>{{ $r.n }}</b></li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+    <div class="idx-door-cols">
+      <div class="hd-block">
+        <div class="hd-block-head"><p class="hd-block-title">Calls for speakers closing soon</p><a href="{{ "events/?kind=cfp#open-calls" | relURL }}">All open calls &rarr;</a></div>
+        <ol class="idx-cfp">
+          {{ range first 5 (sort $closing "cfp.closes") }}
+          {{ $c := time.AsTime .cfp.closes }}
+          {{ $place := slice }}{{ with .city }}{{ $place = $place | append . }}{{ end }}{{ with .country }}{{ with index $countries . }}{{ $place = $place | append . }}{{ end }}{{ end }}
+          {{ $bits := slice }}{{ if ne .kind "group" }}{{ $bits = $bits | append (partial "events-dates.html" .) }}{{ end }}{{ $bits = $bits | append (uniq $place) }}{{ if eq .attendance "online" }}{{ $bits = $bits | append "online" }}{{ end }}
+          <li>
+            <a class="idx-cfp-card" href="{{ .cfp.url }}" rel="noopener external">
+              <span class="idx-day" aria-hidden="true"><small>Closes</small><b>{{ $c.Format "2" }}</b><span>{{ $c.Format "Jan" }}</span></span>
+              <span class="idx-cfp-body">
+                <span class="idx-cfp-name">{{ .name }}</span>
+                <span class="idx-cfp-sub"><span class="idx-vh">The call closes on {{ $c.Format "2 January 2006" }}. </span>{{ delimit $bits ", " }}</span>
+                <span class="idx-when" data-when="closes" data-date="{{ $c.Format "2006-01-02" }}" hidden></span>
+              </span>
+            </a>
+          </li>
+          {{ else }}
+          <li class="hd-empty">No call with a closing date is open right now. Calls that run all year are on the <a href="{{ "events/?kind=cfp#open-calls" | relURL }}">events page</a>.</li>
+          {{ end }}
+        </ol>
+      </div>
+      <div class="hd-block">
+        <div class="hd-block-head"><p class="hd-block-title">Next conferences and events</p><a href="{{ "events/?kind=dated#conferences" | relURL }}">All events &rarr;</a></div>
+        <ol class="idx-tl">
+          {{ range $i, $e := first 6 (sort $next "start") }}
+          {{ $s := time.AsTime .start }}
+          {{ $place := slice }}{{ with .city }}{{ $place = $place | append . }}{{ end }}{{ with .country }}{{ with index $countries . }}{{ $place = $place | append . }}{{ end }}{{ end }}
+          {{ $bits := uniq $place }}{{ if eq .attendance "online" }}{{ $bits = $bits | append "online" }}{{ end }}
+          <li class="idx-tl-row{{ if eq $i 0 }} is-next{{ end }}">
+            <span class="idx-tl-date" aria-hidden="true"><b>{{ $s.Format "2" }}</b><span>{{ $s.Format "Jan" }}</span><small>{{ $s.Format "Mon" }}</small></span>
+            <span class="idx-tl-dot" aria-hidden="true"></span>
+            <div class="idx-tl-body">
+              {{ $when := printf `<span class="idx-when" data-when="event" data-date="%s" data-end="%s" hidden></span>` ($s.Format "2006-01-02") ((time.AsTime (.end | default .start)).Format "2006-01-02") }}
+              {{ if eq $i 0 }}<span class="idx-tl-flag"><span data-flag-text>{{ if lt ($s.Format "2006-01-02") $today }}On now{{ else }}Next up{{ end }}</span>{{ $when | safeHTML }}</span>{{ else }}{{ $when | safeHTML }}{{ end }}
+              <a class="idx-tl-name" href="{{ .url }}" rel="noopener external">{{ .name }}</a>
+              <span class="idx-tl-sub">{{ partial "events-dates.html" . }}{{ with $bits }} · {{ delimit . ", " }}{{ end }}</span>
+              {{ if or (eq .cost "free") (eq .organiser_type "community") (eq .attendance "hybrid") }}
+              <span class="idx-chips">{{ if eq .cost "free" }}<span class="idx-chip">Free</span>{{ end }}{{ if eq .organiser_type "community" }}<span class="idx-chip">Community-run</span>{{ end }}{{ if eq .attendance "hybrid" }}<span class="idx-chip">Also online</span>{{ end }}</span>
+              {{ end }}
+            </div>
+          </li>
+          {{ end }}
+        </ol>
+      </div>
+    </div>
+    <p class="idx-foot">The <a href="{{ "events/" | relURL }}">full list</a> filters by region, country and topic, and can show only free events, community-run events or events you can join online. Know an event that is missing? Use the <a href="https://github.com/linda-mhmd/ai-solutions-wiki/issues/new?template=event-suggestion.yml" rel="noopener">suggestion form on GitHub</a>.</p>
+  </div>
+</section>
+<script>
+  /* Fills the .idx-when labels: "in 3 days", "closes tomorrow", "on now".
+     Dates are read as calendar days in the reader's own time zone. */
+  (function () {
+    var els = document.querySelectorAll('[data-when]');
+    if (!els.length) return;
+    var t = new Date(); t.setHours(0, 0, 0, 0);
+    function days(s) { var p = s.split('-'); return Math.round((new Date(+p[0], +p[1] - 1, +p[2]) - t) / 864e5); }
+    function inDays(n) { return n === 0 ? 'today' : n === 1 ? 'tomorrow' : n < 14 ? 'in ' + n + ' days' : n < 60 ? 'in ' + Math.round(n / 7) + ' weeks' : 'in ' + Math.round(n / 30.4) + ' months'; }
+    Array.prototype.forEach.call(els, function (el) {
+      var n = days(el.getAttribute('data-date')), label;
+      if (el.getAttribute('data-when') === 'closes') {
+        if (n < 0) { label = 'closed'; var li = el.closest('li'); if (li) li.classList.add('is-over'); }
+        else { label = 'closes ' + inDays(n); if (n <= 7) el.classList.add('is-soon'); }
+      } else {
+        var m = days(el.getAttribute('data-end') || el.getAttribute('data-date'));
+        var flag = el.parentNode.classList.contains('idx-tl-flag') ? el.parentNode : null;
+        if (flag) {
+          /* The first row's flag: "Next up · in 7 days", "Next up · today",
+             "On now" while it runs, and no flag once it is over. */
+          if (m < 0) { flag.hidden = true; return; }
+          flag.querySelector('[data-flag-text]').textContent = n > 0 || n === 0 ? 'Next up' : 'On now';
+          if (n < 0) { el.hidden = true; return; }
+          label = '· ' + inDays(n);
+        } else if (n > 0) label = inDays(n);
+        else if (m >= 0) label = n === 0 ? 'today' : 'on now';
+        else return;
+      }
+      el.textContent = label;
+      el.hidden = false;
+    });
+  })();
+</script>
+{{ end }}
+
+<!-- FRONT DOOR: the two things a returning reader wants: their own reading
+     list (or entry points on a first visit), and what changed on this site. -->
+<style>
+  .idx-door { padding: 44px 0 8px; }
 
   .idx-door-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: start; }
   @media (max-width: 940px) { .idx-door-cols { grid-template-columns: 1fr; gap: 34px; } }
@@ -47,14 +397,15 @@
   .hd-block-note { color: var(--text-muted); font-size: 0.87rem; line-height: 1.5; margin: 0 0 8px; }
 
   .hd-list { display: flex; flex-direction: column; }
-  .hd-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; padding: 9px 10px; margin: 0 -10px; border-radius: 8px; text-decoration: none; border-bottom: 1px solid var(--border); transition: background .12s; }
+  .hd-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; padding: 9px 0; text-decoration: none; border-bottom: 1px solid var(--border); }
   .hd-row:last-child { border-bottom: none; }
-  .hd-row:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); text-decoration: none; }
+  .hd-row:hover { text-decoration: none; }
   .hd-row-title { color: var(--text-primary); font-weight: 600; font-size: 0.96rem; line-height: 1.35; }
   .hd-row:hover .hd-row-title { color: var(--accent); }
   .hd-row-meta { font: 600 0.72rem/1 var(--font-mono); color: var(--text-muted); white-space: nowrap; text-transform: uppercase; letter-spacing: 0.05em; }
   .hd-meta-accent { color: var(--accent); }
-  .hd-row-sec { grid-column: 1; color: var(--text-muted); font-size: 0.78rem; text-transform: capitalize; }
+  .hd-row-sec { grid-column: 1; display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.78rem; text-transform: capitalize; }
+  .hd-row-sec svg { width: 13px; height: 13px; flex: none; color: var(--accent); }
   .hd-empty { color: var(--text-muted); font-size: 0.9rem; margin: 4px 0 0; }
   .hd-priv { color: var(--text-muted); font-size: 0.82rem; line-height: 1.5; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--border); }
 </style>
@@ -106,41 +457,65 @@
               {{ end }}
             </div>
           </div>
-          <p class="hd-priv">Come back and this column becomes your own reading list - what you were part-way through, and which of those pages changed since. Built in your browser, never sent anywhere.</p>
+          <p class="hd-priv">Come back and this column becomes your own reading list: what you were part-way through, and which of those pages changed since. Built in your browser, never sent anywhere.</p>
         </div>
       </div>
 
-      {{/* RIGHT: what moved, for everyone. Two different questions kept apart:
-           what happened in AI, and what changed on this site. */}}
+      {{/* RIGHT: what changed on this site, for everyone. What happened in AI
+           has its own cards above. */}}
       <div>
-        {{ $news := where .Site.RegularPages "Section" "news" }}
-        {{ if $news }}
-        <div class="hd-block">
-          <div class="hd-block-head"><p class="hd-block-title">New in AI</p><a href="{{ "/news/" | relURL }}">All news &rarr;</a></div>
-          <div class="hd-list">
-            {{ range first 5 ($news.ByDate.Reverse) }}
-            <a class="hd-row" href="{{ .RelPermalink }}">
-              <span class="hd-row-title">{{ .Title }}</span>
-              <span class="hd-row-meta">{{ .Date.Format "2 Jan" }}</span>
-            </a>
-            {{ end }}
-          </div>
-        </div>
-        {{ end }}
         <div class="hd-block">
           <div class="hd-block-head"><p class="hd-block-title">Changed on this site</p><a href="{{ "/browse/" | relURL }}">Browse all &rarr;</a></div>
           <div class="hd-list">
-            {{ range first 8 (.Site.RegularPages.ByLastmod.Reverse) }}
+            {{ range first 9 (.Site.RegularPages.ByLastmod.Reverse) }}
             <a class="hd-row" href="{{ .RelPermalink }}">
               <span class="hd-row-title">{{ .Title }}</span>
               <span class="hd-row-meta">{{ .Lastmod.Format "2 Jan" }}</span>
-              <span class="hd-row-sec">{{ .Section | humanize }}</span>
+              <span class="hd-row-sec">{{ partial "section-icon.html" .Section }}{{ .Section | humanize }}</span>
             </a>
             {{ end }}
           </div>
         </div>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- FIND YOUR PATH: the reading paths by role (/for/) as picture tiles. The
+     pictures are the ones on /for/, cut down to small WebP files in
+     static/img/for-thumbs/. A path whose page is missing is skipped. -->
+{{ $aud := slice "product-managers" "founders" "engineers" "vibe-coders" "students-switchers" "consultants" "finance-business" "marketers" "hr-teams" "gardener" }}
+<style>
+  .idx-aud { padding: 48px 0 8px; }
+  .idx-aud-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 900px) { .idx-aud-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+  .idx-aud-tile { position: relative; display: block; aspect-ratio: 3 / 2; border-radius: 14px; overflow: hidden; background: #111; text-decoration: none; isolation: isolate; }
+  @media (max-width: 900px) { .idx-aud-tile { aspect-ratio: 16 / 9; } }
+  .idx-aud-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+  .idx-aud-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 55%, rgba(0, 0, 0, 0) 100%); }
+  .idx-aud-tile span { position: absolute; z-index: 1; left: 12px; right: 12px; bottom: 10px; color: #fff; font-weight: 700; font-size: 0.95rem; line-height: 1.25; }
+  .idx-aud-tile:hover { text-decoration: none; }
+  .idx-aud-tile:hover img { transform: scale(1.05); }
+  .idx-aud-tile:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+</style>
+<section class="idx-aud" aria-labelledby="idx-aud-h2">
+  <div class="bz-container">
+    <div class="idx-sec-head">
+      <div>
+        <p class="bz-section-label">Find your path</p>
+        <h2 class="idx-h2" id="idx-aud-h2">Reading paths by role</h2>
+        <p class="idx-sub">Pick the role that fits, and get a reading path built for that situation.</p>
+      </div>
+      <a class="idx-all" href="{{ "/for/" | relURL }}">All paths &rarr;</a>
+    </div>
+    <div class="idx-aud-grid">
+      {{ range $aud }}{{ $slug := . }}{{ with site.GetPage (printf "/for/%s" $slug) }}
+      <a class="idx-aud-tile" href="{{ .RelPermalink }}">
+        <img src="{{ printf "img/for-thumbs/%s.webp" $slug | relURL }}" alt="" width="480" height="320" loading="lazy" decoding="async">
+        <span>{{ strings.TrimPrefix "For " .Title }}</span>
+      </a>
+      {{ end }}{{ end }}
     </div>
   </div>
 </section>
@@ -330,7 +705,13 @@
     <div class="idx-browse-intro">
       <p class="bz-section-label">Browse</p>
       <h2 class="idx-browse-h2">Jump to any section</h2>
-      <p class="idx-browse-sub">All {{ $cAll }} pages, grouped: {{ $cGuides }} guides, {{ $cTools }} tool pages, {{ $cCompare }} comparisons, {{ $cGlossary }} glossary entries, and the rest. Open a group to see its sections - the same navigator you get on every page. For how the pieces fit together, see <a href="{{ "/layers/" | relURL }}">the five layers</a>.</p>
+      <p class="idx-browse-sub">All {{ $cAll }} pages, grouped. Open a group to see its sections, the same navigator you get on every page. For how the pieces fit together, see <a href="{{ "/layers/" | relURL }}">the five layers</a>.</p>
+      <ul class="idx-stats idx-browse-stats">
+        <li><a href="{{ "/guides/" | relURL }}"><b>{{ $cGuides }}</b><span>guides</span></a></li>
+        <li><a href="{{ "/tools/" | relURL }}"><b>{{ $cTools }}</b><span>tool pages</span></a></li>
+        <li><a href="{{ "/comparisons/" | relURL }}"><b>{{ $cCompare }}</b><span>comparisons</span></a></li>
+        <li><a href="{{ "/glossary/" | relURL }}"><b>{{ $cGlossary }}</b><span>glossary entries</span></a></li>
+      </ul>
     </div>
     {{ partial "wiki-sections.html" . }}
   </div>

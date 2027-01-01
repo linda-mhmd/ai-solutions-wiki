@@ -28,6 +28,7 @@
     {{- with .country }}{{ $addr = merge $addr (dict "addressCountry" .) }}{{ end -}}
     {{- $o = merge $o (dict "location" (dict "address" $addr)) -}}
   {{- end -}}
+  {{- with .country }}{{ with index hugo.Data.events.countries . }}{{ $o = merge $o (dict "region" .region) }}{{ end }}{{ end -}}
   {{- if .start -}}
     {{- $s := (time.AsTime .start).Format "2006-01-02" -}}
     {{- $e := (time.AsTime (.end | default .start)).Format "2006-01-02" -}}
@@ -37,12 +38,14 @@
     {{- with .time }}{{ $o = merge $o (dict "startTime" .) }}{{ end -}}
   {{- end -}}
   {{- with .cfp -}}
+    {{- $allYear := .open_all_year -}}
     {{- $c := dict "url" .url "status" "open" -}}
     {{- with .closes -}}
       {{- $d := (time.AsTime .).Format "2006-01-02" -}}
       {{- $c = merge $c (dict "endDate" $d) -}}
-      {{- if lt $d $today }}{{ $c = merge $c (dict "status" "closed") }}{{ end -}}
+      {{- if and (lt $d $today) (not $allYear) }}{{ $c = merge $c (dict "status" "closed") }}{{ end -}}
     {{- end -}}
+    {{- if .open_all_year }}{{ $c = merge $c (dict "openAllYear" true) }}{{ end -}}
     {{- $o = merge $o (dict "cfp" $c) -}}
   {{- end -}}
   {{- $items = $items | append $o -}}
@@ -51,7 +54,7 @@
 {{- range $data.directories }}{{ $dirs = $dirs | append (dict "name" .name "url" .url) }}{{ end -}}
 {{- $out := dict
     "schema_version" $data.schema_version
-    "name" "AI events in Europe"
+    "name" "AI events worldwide"
     "page" .Permalink
     "generated_at" (now.UTC.Format "2006-01-02T15:04:05Z")
     "license" (dict "spdx" "CC-BY-NC-SA-4.0" "url" "https://creativecommons.org/licenses/by-nc-sa/4.0/")
@@ -60,8 +63,9 @@
     "source_policy" "Facts and a link only: no descriptions, images or names of people. checked_on is the day the facts were confirmed. opened_by: agent means Claude Code, an AI agent, read them on the organiser's own page; linda means Linda Mohamed read them in her own browser; organiser means an organiser gave them (Linda for her own groups). discovered_via names where the event was first seen; nothing is copied from there. Not affiliated with the events, platforms or directories it links to."
     "fields" (dict
       "type" "conference, event or group (a group meets regularly and has no dates here)"
+      "region" "Europe, North America, Latin America, Asia-Pacific, Middle East or Africa, from the country (left out when an entry has no country, as most online-only entries)"
       "status" "upcoming, ongoing or past, as of generated_at"
-      "cfp" "call for speakers: url, endDate (the deadline) and status (open or closed, as of generated_at)"
+      "cfp" "call for speakers: url, endDate (the deadline, as the call's own page states it), status (open or closed, as of generated_at) and openAllYear (true when a group's organiser keeps the call open all year; such a call stays open, endDate is then the date the current call runs to, and is missing when the page gives none)"
       "cost" "free, paid, mixed (free and paid tickets) or unknown"
       "organiser_type" "community, foundation, company, academic, public or unknown"
       "startTime" "local time at the event, 24 hours, in timezone"

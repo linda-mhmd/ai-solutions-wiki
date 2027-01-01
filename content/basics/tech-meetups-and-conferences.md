@@ -12,11 +12,11 @@ faqs:
     answer: "Historical culture, economics, and mission. Early tech communities were hobbyist-driven. Even now, many events exist to educate and connect, not profit. Volunteers care about the community and accept that professional production isn't worth the ticket price increase."
   - question: "Should I attend meetups if I'm a beginner?"
     answer: "Yes. Most meetups welcome beginners. You'll learn, meet people, and discover opportunities. Don't worry about not knowing enough - everyone started somewhere. Just show up."
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 {{< quickanswer >}}
-Tech meetups are regular local gatherings, typically free and often monthly, where developers learn and connect. Conferences are larger, multi-day events with talks, workshops, and networking. Both are often volunteer-run because tech culture values community contribution. Meetup.com dominates discovery, but alternatives like Luma, Eventbrite, and community directories exist. For AI events in Europe, see the [AI events list](/events/).
+Tech meetups are regular local gatherings, typically free and often monthly, where developers learn and connect. Conferences are larger, multi-day events with talks, workshops, and networking. Both are often volunteer-run because tech culture values community contribution. Meetup.com dominates discovery, but alternatives like Luma, Eventbrite, and community directories exist. For AI events and calls for speakers worldwide, see the [AI events list](/events/).
 {{< /quickanswer >}}
 
 ## Meetups
@@ -226,7 +226,7 @@ Most conferences have a CFP (Call for Proposals):
 
 ## Find AI events and calls for speakers
 
-These steps work for any topic. For AI in Europe, the [AI events list](/events/) collects conferences, local groups and open calls for speakers in one place, with a link to each organiser's own page.
+These steps work for any topic. For AI, the [AI events list](/events/) collects conferences, local groups and open calls for speakers from around the world in one place, with a link to each organiser's own page.
 
 ### Small local events
 
@@ -413,7 +413,7 @@ You don't have to attend every event. But zero attendance means missing a real p
 
 ## Further reading
 
-- [AI events in Europe](/events/): Conferences, local groups and open calls for speakers, with links to the organisers
+- [AI events worldwide](/events/): Conferences, local groups and open calls for speakers, with links to the organisers
 
 - [Developer community programs](/basics/developer-community-programs/): Formal recognition programs
 - [What is open source?](/basics/what-is-open-source/): The community many events serve

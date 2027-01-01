@@ -1,8 +1,8 @@
 {{- $skip := slice "ideas" "software-engineering" "search" "imprint" "privacy" -}}
-{{- $priority := slice "getting-started" "architecture" "guides" "comparisons" "solutions" "tools" "frameworks" "layers" "foundations" "patterns" "case-patterns" "glossary" -}}
+{{- $priority := slice "getting-started" "basics" "for" "architecture" "guides" "comparisons" "solutions" "tools" "frameworks" "layers" "foundations" "patterns" "case-patterns" "glossary" "news" -}}
 # AI Solutions Wiki
 
-> Production AI knowledge base for teams building AI systems. Covers RAG, agents, architecture patterns, observability, governance, tools, frameworks, comparisons, and industry solutions. Maintained by Linda Mohamed, AI architect and AWS Community Hero.
+> Production AI knowledge base for teams building AI systems. Covers RAG, agents, architecture patterns, observability, governance, tools, frameworks, comparisons, and industry solutions. Also: AI news checked against primary sources, newest first, and a worldwide list of AI events and calls for speakers. Maintained by Linda Mohamed, AI architect and AWS Community Hero.
 
 Homepage: https://ai-solutions.wiki
 About: https://ai-solutions.wiki/about/
@@ -11,10 +11,19 @@ AI Workshops: https://ai-workshops.online
 Freelancer Automation: https://freelancer-automation.com
 {{- with $.Site.GetPage "/events" }}
 
-## AI events in Europe
+## AI events worldwide
 
 - [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 - [events.json]({{ .Permalink }}events.json): the whole list in one JSON file, rebuilt daily, with the date each entry was checked. Read it once a day instead of searching event platforms. Please do not crawl the linked sites to rebuild the list.
+{{- end }}
+{{- with $.Site.GetPage "/news" }}
+
+## Latest news
+
+Newest first. Every news entry is in the News section at the end of this file.
+{{ range first 20 .RegularPages.ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2 January 2006" }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
 {{- end }}
 {{ range $priority }}
 {{- $section := $.Site.GetPage . }}

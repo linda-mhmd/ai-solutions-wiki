@@ -72,13 +72,15 @@ cases:
   - {expect: city-format, why: "copied text in the city", item: {city: "Vienna at the office of a company with its address and the names of the hosts"}}
   - {expect: city-format, why: "a street number", item: {city: "Vienna 1010"}}
   - {expect: country-code, item: {country: XX}}
-  - {expect: country-code, why: "a country outside Europe", item: {country: US}}
+  - {expect: country-code, why: "UK is not the ISO code; the United Kingdom is GB", item: {country: UK}}
 
   # Time
   - {expect: time-format, item: {time: "5pm"}}
   - {expect: timezone, item: {timezone: Europe/Atlantis}}
-  - {expect: timezone, why: "not a European zone", item: {timezone: America/New_York}}
+  - {expect: timezone, why: "a zone without a place", item: {timezone: Etc/GMT-1}}
   - {expect: dated-required, drop: [timezone]}
+  - {expect: dated-required, why: "a hybrid event has a place, so it needs a time zone", drop: [timezone], item: {attendance: hybrid}}
+  - {expect: dated-required, why: "an online event still needs its dates", drop: [start], item: {attendance: online}}
   - {expect: date-format, item: {start: "next spring"}}
   - {expect: end-before-start, item: {start: 2027-03-10, end: 2027-03-09}}
   - {expect: too-long, item: {end: 2027-06-30}}
@@ -108,7 +110,10 @@ cases:
   - {expect: cfp-unknown-field, item: {cfp: {url: "https://example.org/cfp", closes: 2027-01-31, notes: "free text"}}}
   - {expect: cfp-url-required, item: {cfp: {closes: 2027-01-31}}}
   - {expect: cfp-closes-required, item: {cfp: {url: "https://example.org/cfp"}}}
+  - {expect: cfp-closes-required, why: "a group's call without a date is not open all year by itself", drop: [start, end], item: {kind: group, cfp: {url: "https://example.org/cfp"}}}
   - {expect: cfp-closes-format, item: {cfp: {url: "https://example.org/cfp", closes: soon}}}
+  - {expect: cfp-open-all-year-type, why: "open all year is true or left out", drop: [start, end], item: {kind: group, cfp: {url: "https://example.org/cfp", closes: 2027-12-31, open_all_year: "yes"}}}
+  - {expect: cfp-open-all-year-group, why: "a conference has one deadline", item: {cfp: {url: "https://example.org/cfp", closes: 2027-12-31, open_all_year: true}}}
   - {expect: cfp-human-only-host, item: {cfp: {url: "https://www.meetup.com/some-group/events/1/", closes: 2027-01-31}}}
   - {expect: url-https, why: "a call link without https", item: {cfp: {url: "http://example.org/cfp", closes: 2027-01-31}}}
   - {expect: aggregator, why: "a call link to a list", item: {cfp: {url: "https://confs.tech/cfp", closes: 2027-01-31}}}

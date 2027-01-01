@@ -1,5 +1,5 @@
 name: Suggest an AI event
-description: Suggest a European AI conference, community day, local group or open call for speakers for the list at ai-solutions.wiki/events/. Facts and a public link only.
+description: Suggest an AI conference, community day, local group or open call for speakers, anywhere in the world, for the list at ai-solutions.wiki/events/. Facts and a public link only.
 title: "[EVENT] "
 labels: ["event-suggestion"]
 body:

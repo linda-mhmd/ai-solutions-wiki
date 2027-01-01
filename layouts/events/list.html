@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- /* AI events in Europe (/events/).
+{{- /* AI events worldwide (/events/).
        Data: data/events/events.yaml, facts and a link only, checked by ci/check_events.py.
        The same data goes to /events/events.json (list.eventsjson.json) for AI agents.
        Past events and closed calls are hidden in the browser by static/js/events.js, so the
@@ -15,14 +15,22 @@
 {{ end }}
 {{ $dated = sort $dated "start" }}
 {{ $groups = sort $groups "city" }}
-{{ $cfps = sort $cfps "cfp.closes" }}
+{{ $cfpOnce := slice }}{{ $cfpAllYear := slice }}
+{{ range $cfps }}{{ if .cfp.open_all_year }}{{ $cfpAllYear = $cfpAllYear | append . }}{{ else }}{{ $cfpOnce = $cfpOnce | append . }}{{ end }}{{ end }}
+{{ $cfps = slice }}
+{{ range sort $cfpOnce "cfp.closes" }}{{ $cfps = $cfps | append . }}{{ end }}
+{{ range sort $cfpAllYear "cfp.closes" }}{{ $cfps = $cfps | append . }}{{ end }}
 {{ $upcoming := 0 }}{{ range $dated }}{{ if ge ((time.AsTime .end).Format "2006-01-02") $today }}{{ $upcoming = add $upcoming 1 }}{{ end }}{{ end }}
-{{ $open := 0 }}{{ range $cfps }}{{ if or (not .cfp.closes) (ge ((time.AsTime .cfp.closes).Format "2006-01-02") $today) }}{{ $open = add $open 1 }}{{ end }}{{ end }}
+{{ $open := 0 }}{{ range $cfps }}{{ if or .cfp.open_all_year (not .cfp.closes) (ge ((time.AsTime .cfp.closes).Format "2006-01-02") $today) }}{{ $open = add $open 1 }}{{ end }}{{ end }}
 {{ $codes := slice }}{{ range $data.items }}{{ with .country }}{{ if not (in $codes .) }}{{ $codes = $codes | append . }}{{ end }}{{ end }}{{ end }}
 {{ $topics := slice }}{{ range $data.items }}{{ range .topics }}{{ if not (in $topics .) }}{{ $topics = $topics | append . }}{{ end }}{{ end }}{{ end }}
-{{ $topicLabels := dict "ai" "AI" "agents" "Agents" "llm" "LLMs" "mlops" "MLOps" "data" "Data" "python" "Python" "pytorch" "PyTorch" "cloud" "Cloud" "cloud-native" "Cloud native" "platform-engineering" "Platform engineering" "devops" "DevOps" "open-source" "Open source" "low-code" "Low code" "coding" "Coding" "security" "Security" "research" "Research" }}
+{{ $topicLabels := dict "ai" "AI" "agents" "Agents" "llm" "LLMs" "mlops" "MLOps" "data" "Data" "python" "Python" "pytorch" "PyTorch" "cloud" "Cloud" "cloud-native" "Cloud native" "platform-engineering" "Platform engineering" "devops" "DevOps" "open-source" "Open source" "low-code" "Low code" "coding" "Coding" "security" "Security" "research" "Research" "women-in-tech" "Women in tech" }}
 {{ $countryOpts := slice }}{{ range $codes }}{{ $countryOpts = $countryOpts | append (dict "code" . "name" (index $countries . | default .)) }}{{ end }}
 {{ $countryOpts = sort $countryOpts "name" }}
+{{- /* Regions come from data/events/countries.yaml; only regions with an entry are offered. */}}
+{{ $regionOrder := slice "Europe" "North America" "Latin America" "Asia-Pacific" "Middle East" "Africa" }}
+{{ $usedRegions := slice }}{{ range $codes }}{{ with index hugo.Data.events.countries . }}{{ if not (in $usedRegions .region) }}{{ $usedRegions = $usedRegions | append .region }}{{ end }}{{ end }}{{ end }}
+{{ $regions := slice }}{{ range $regionOrder }}{{ if in $usedRegions . }}{{ $regions = $regions | append . }}{{ end }}{{ end }}
 {{ $topicOpts := slice }}{{ range $topics }}{{ $topicOpts = $topicOpts | append (dict "code" . "name" (index $topicLabels . | default .)) }}{{ end }}
 {{ $topicOpts = sort $topicOpts "name" }}
 <section class="sl-hero">
@@ -36,11 +44,13 @@
       <div class="sl-hero-inner">
         <h1 class="sl-h1">{{ .Title }}</h1>
         {{ with .Description }}<p class="sl-desc">{{ . }}</p>{{ end }}
-        <div class="tg-stats">
-          <span class="tg-stat is-active"><b>{{ $upcoming }}</b> Conferences and events</span>
-          <span class="tg-stat is-active"><b>{{ $open }}</b> Open calls for speakers</span>
-          <span class="tg-stat"><b>{{ len $groups }}</b> Local groups</span>
-          <span class="tg-stat"><b>{{ len $codes }}</b> Countries</span>
+        {{- /* The counts are filters: events.js shows only that kind (a second click shows everything)
+               and "Countries" opens the country filter. Without JavaScript they jump to the section. */}}
+        <div class="tg-stats ev-stats" role="group" aria-label="Show only">
+          <a class="tg-stat" href="?kind=dated#conferences" data-ev-kind="dated"><b>{{ $upcoming }}</b> Conferences and events</a>
+          <a class="tg-stat" href="?kind=cfp#open-calls" data-ev-kind="cfp"><b>{{ $open }}</b> Open calls for speakers</a>
+          <a class="tg-stat" href="?kind=group#local-groups" data-ev-kind="group"><b>{{ len $groups }}</b> Local groups</a>
+          <a class="tg-stat" href="#ev-app" data-ev-country><b>{{ len $codes }}</b> Countries</a>
         </div>
         <p class="ev-hero-note">Facts and a link only, each entry checked one by one. Built {{ now.Format "2 January 2006" }}. <a href="#how-this-list-is-made">How this list is made</a> · <a href="{{ "events/events.json" | relURL }}">events.json for AI agents</a></p>
       </div>
@@ -49,7 +59,11 @@
   </div>
 </section>
 
+{{- /* The body uses the hero's own grid (main column + 270px aside), so the list lines up with the
+       header's left and right edges like every other page (see --site-max and --site-gutter). */ -}}
 <div class="bz-container ev-page" id="ev-app" data-pagefind-body>
+ <div class="ev-layout">
+ <div class="ev-main-col">
   <form class="ev-filters" hidden data-pagefind-ignore role="search" aria-label="Filter the list">
     <label class="ev-f ev-f--q"><span>Search</span><input type="search" name="q" placeholder="City, name or topic" autocomplete="off"></label>
     <label class="ev-f"><span>Show</span>
@@ -60,8 +74,13 @@
         <option value="group">Local groups</option>
       </select>
     </label>
+    <label class="ev-f"><span>Region</span>
+      <select name="region"><option value="">All regions</option>{{ range $regions }}<option value="{{ . }}">{{ . }}</option>{{ end }}</select>
+    </label>
     <label class="ev-f"><span>Country</span>
-      <select name="country"><option value="">All countries</option>{{ range $countryOpts }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}</select>
+      <select name="country"><option value="">All countries</option>
+        {{- range $regions }}{{ $r := . }}<optgroup label="{{ $r }}">{{ range $countryOpts }}{{ if eq (index hugo.Data.events.countries .code).region $r }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}{{ end }}</optgroup>{{ end -}}
+      </select>
     </label>
     <label class="ev-f"><span>Topic</span>
       <select name="topic"><option value="">All topics</option>{{ range $topicOpts }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}</select>
@@ -78,7 +97,7 @@
 
   <section class="ev-sec" data-ev-sec="cfp" aria-labelledby="open-calls">
     <h2 id="open-calls">Open calls for speakers</h2>
-    <p class="ev-sec-note">Sorted by deadline. The link opens the call on the organiser's own page.</p>
+    <p class="ev-sec-note">Sorted by deadline; calls of local groups that are open all year come last. The link opens the call on the organiser's own page.</p>
     <ol class="ev-list">
       {{ range $cfps }}{{ partial "events-row.html" (dict "e" . "mode" "cfp" "countries" $countries) }}{{ end }}
     </ol>
@@ -114,6 +133,23 @@
   {{ end }}
 
   <div class="article-body ev-about">{{ .Content }}</div>
+ </div>
+ <aside class="toc-sidebar ev-aside" data-pagefind-ignore aria-label="On this page">
+  <div class="toc-inner">
+    <div class="toc-header">
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+      <span>On this page</span>
+    </div>
+    <nav><ul>
+      <li><a href="#open-calls">Open calls for speakers</a></li>
+      <li><a href="#conferences">Conferences and community days</a></li>
+      <li><a href="#local-groups">Local groups</a></li>
+      {{ with $data.directories }}<li><a href="#directories">Where to look for more</a></li>{{ end }}
+    </ul></nav>
+    {{ .TableOfContents }}
+  </div>
+ </aside>
+ </div>
 </div>
 {{ partial "asset-js.html" "events.js" }}
 {{ end }}

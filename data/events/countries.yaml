@@ -1,0 +1,245 @@
+# ISO 3166-1 alpha-2 codes for data/events/events.yaml, with the English name and the region
+# used by the region filter. Read by ci/check_events.py (valid codes) and by the events layouts.
+# Built once from ICU region names; edit by hand.
+AD: {name: "Andorra", region: "Europe"}
+AE: {name: "United Arab Emirates", region: "Middle East"}
+AF: {name: "Afghanistan", region: "Asia-Pacific"}
+AG: {name: "Antigua & Barbuda", region: "Latin America"}
+AI: {name: "Anguilla", region: "Latin America"}
+AL: {name: "Albania", region: "Europe"}
+AM: {name: "Armenia", region: "Europe"}
+AO: {name: "Angola", region: "Africa"}
+AR: {name: "Argentina", region: "Latin America"}
+AS: {name: "American Samoa", region: "Asia-Pacific"}
+AT: {name: "Austria", region: "Europe"}
+AU: {name: "Australia", region: "Asia-Pacific"}
+AW: {name: "Aruba", region: "Latin America"}
+AX: {name: "Åland Islands", region: "Europe"}
+AZ: {name: "Azerbaijan", region: "Europe"}
+BA: {name: "Bosnia & Herzegovina", region: "Europe"}
+BB: {name: "Barbados", region: "Latin America"}
+BD: {name: "Bangladesh", region: "Asia-Pacific"}
+BE: {name: "Belgium", region: "Europe"}
+BF: {name: "Burkina Faso", region: "Africa"}
+BG: {name: "Bulgaria", region: "Europe"}
+BH: {name: "Bahrain", region: "Middle East"}
+BI: {name: "Burundi", region: "Africa"}
+BJ: {name: "Benin", region: "Africa"}
+BL: {name: "St. Barthélemy", region: "Latin America"}
+BM: {name: "Bermuda", region: "North America"}
+BN: {name: "Brunei", region: "Asia-Pacific"}
+BO: {name: "Bolivia", region: "Latin America"}
+BQ: {name: "Caribbean Netherlands", region: "Latin America"}
+BR: {name: "Brazil", region: "Latin America"}
+BS: {name: "Bahamas", region: "Latin America"}
+BT: {name: "Bhutan", region: "Asia-Pacific"}
+BW: {name: "Botswana", region: "Africa"}
+BY: {name: "Belarus", region: "Europe"}
+BZ: {name: "Belize", region: "Latin America"}
+CA: {name: "Canada", region: "North America"}
+CC: {name: "Cocos (Keeling) Islands", region: "Asia-Pacific"}
+CD: {name: "DR Congo", region: "Africa"}
+CF: {name: "Central African Republic", region: "Africa"}
+CG: {name: "Republic of the Congo", region: "Africa"}
+CH: {name: "Switzerland", region: "Europe"}
+CI: {name: "Côte d'Ivoire", region: "Africa"}
+CK: {name: "Cook Islands", region: "Asia-Pacific"}
+CL: {name: "Chile", region: "Latin America"}
+CM: {name: "Cameroon", region: "Africa"}
+CN: {name: "China", region: "Asia-Pacific"}
+CO: {name: "Colombia", region: "Latin America"}
+CR: {name: "Costa Rica", region: "Latin America"}
+CU: {name: "Cuba", region: "Latin America"}
+CV: {name: "Cape Verde", region: "Africa"}
+CW: {name: "Curaçao", region: "Latin America"}
+CX: {name: "Christmas Island", region: "Asia-Pacific"}
+CY: {name: "Cyprus", region: "Europe"}
+CZ: {name: "Czechia", region: "Europe"}
+DE: {name: "Germany", region: "Europe"}
+DJ: {name: "Djibouti", region: "Africa"}
+DK: {name: "Denmark", region: "Europe"}
+DM: {name: "Dominica", region: "Latin America"}
+DO: {name: "Dominican Republic", region: "Latin America"}
+DZ: {name: "Algeria", region: "Africa"}
+EC: {name: "Ecuador", region: "Latin America"}
+EE: {name: "Estonia", region: "Europe"}
+EG: {name: "Egypt", region: "Africa"}
+EH: {name: "Western Sahara", region: "Africa"}
+ER: {name: "Eritrea", region: "Africa"}
+ES: {name: "Spain", region: "Europe"}
+ET: {name: "Ethiopia", region: "Africa"}
+FI: {name: "Finland", region: "Europe"}
+FJ: {name: "Fiji", region: "Asia-Pacific"}
+FK: {name: "Falkland Islands", region: "Latin America"}
+FM: {name: "Micronesia", region: "Asia-Pacific"}
+FO: {name: "Faroe Islands", region: "Europe"}
+FR: {name: "France", region: "Europe"}
+GA: {name: "Gabon", region: "Africa"}
+GB: {name: "United Kingdom", region: "Europe"}
+GD: {name: "Grenada", region: "Latin America"}
+GE: {name: "Georgia", region: "Europe"}
+GF: {name: "French Guiana", region: "Latin America"}
+GG: {name: "Guernsey", region: "Europe"}
+GH: {name: "Ghana", region: "Africa"}
+GI: {name: "Gibraltar", region: "Europe"}
+GL: {name: "Greenland", region: "North America"}
+GM: {name: "Gambia", region: "Africa"}
+GN: {name: "Guinea", region: "Africa"}
+GP: {name: "Guadeloupe", region: "Latin America"}
+GQ: {name: "Equatorial Guinea", region: "Africa"}
+GR: {name: "Greece", region: "Europe"}
+GT: {name: "Guatemala", region: "Latin America"}
+GU: {name: "Guam", region: "Asia-Pacific"}
+GW: {name: "Guinea-Bissau", region: "Africa"}
+GY: {name: "Guyana", region: "Latin America"}
+HK: {name: "Hong Kong", region: "Asia-Pacific"}
+HN: {name: "Honduras", region: "Latin America"}
+HR: {name: "Croatia", region: "Europe"}
+HT: {name: "Haiti", region: "Latin America"}
+HU: {name: "Hungary", region: "Europe"}
+ID: {name: "Indonesia", region: "Asia-Pacific"}
+IE: {name: "Ireland", region: "Europe"}
+IL: {name: "Israel", region: "Middle East"}
+IM: {name: "Isle of Man", region: "Europe"}
+IN: {name: "India", region: "Asia-Pacific"}
+IQ: {name: "Iraq", region: "Middle East"}
+IR: {name: "Iran", region: "Middle East"}
+IS: {name: "Iceland", region: "Europe"}
+IT: {name: "Italy", region: "Europe"}
+JE: {name: "Jersey", region: "Europe"}
+JM: {name: "Jamaica", region: "Latin America"}
+JO: {name: "Jordan", region: "Middle East"}
+JP: {name: "Japan", region: "Asia-Pacific"}
+KE: {name: "Kenya", region: "Africa"}
+KG: {name: "Kyrgyzstan", region: "Asia-Pacific"}
+KH: {name: "Cambodia", region: "Asia-Pacific"}
+KI: {name: "Kiribati", region: "Asia-Pacific"}
+KM: {name: "Comoros", region: "Africa"}
+KN: {name: "St. Kitts & Nevis", region: "Latin America"}
+KP: {name: "North Korea", region: "Asia-Pacific"}
+KR: {name: "South Korea", region: "Asia-Pacific"}
+KW: {name: "Kuwait", region: "Middle East"}
+KY: {name: "Cayman Islands", region: "Latin America"}
+KZ: {name: "Kazakhstan", region: "Asia-Pacific"}
+LA: {name: "Laos", region: "Asia-Pacific"}
+LB: {name: "Lebanon", region: "Middle East"}
+LC: {name: "St. Lucia", region: "Latin America"}
+LI: {name: "Liechtenstein", region: "Europe"}
+LK: {name: "Sri Lanka", region: "Asia-Pacific"}
+LR: {name: "Liberia", region: "Africa"}
+LS: {name: "Lesotho", region: "Africa"}
+LT: {name: "Lithuania", region: "Europe"}
+LU: {name: "Luxembourg", region: "Europe"}
+LV: {name: "Latvia", region: "Europe"}
+LY: {name: "Libya", region: "Africa"}
+MA: {name: "Morocco", region: "Africa"}
+MC: {name: "Monaco", region: "Europe"}
+MD: {name: "Moldova", region: "Europe"}
+ME: {name: "Montenegro", region: "Europe"}
+MF: {name: "St. Martin", region: "Latin America"}
+MG: {name: "Madagascar", region: "Africa"}
+MH: {name: "Marshall Islands", region: "Asia-Pacific"}
+MK: {name: "North Macedonia", region: "Europe"}
+ML: {name: "Mali", region: "Africa"}
+MM: {name: "Myanmar", region: "Asia-Pacific"}
+MN: {name: "Mongolia", region: "Asia-Pacific"}
+MO: {name: "Macao", region: "Asia-Pacific"}
+MP: {name: "Northern Mariana Islands", region: "Asia-Pacific"}
+MQ: {name: "Martinique", region: "Latin America"}
+MR: {name: "Mauritania", region: "Africa"}
+MS: {name: "Montserrat", region: "Latin America"}
+MT: {name: "Malta", region: "Europe"}
+MU: {name: "Mauritius", region: "Africa"}
+MV: {name: "Maldives", region: "Asia-Pacific"}
+MW: {name: "Malawi", region: "Africa"}
+MX: {name: "Mexico", region: "Latin America"}
+MY: {name: "Malaysia", region: "Asia-Pacific"}
+MZ: {name: "Mozambique", region: "Africa"}
+NA: {name: "Namibia", region: "Africa"}
+NC: {name: "New Caledonia", region: "Asia-Pacific"}
+NE: {name: "Niger", region: "Africa"}
+NF: {name: "Norfolk Island", region: "Asia-Pacific"}
+NG: {name: "Nigeria", region: "Africa"}
+NI: {name: "Nicaragua", region: "Latin America"}
+NL: {name: "Netherlands", region: "Europe"}
+NO: {name: "Norway", region: "Europe"}
+NP: {name: "Nepal", region: "Asia-Pacific"}
+NR: {name: "Nauru", region: "Asia-Pacific"}
+NU: {name: "Niue", region: "Asia-Pacific"}
+NZ: {name: "New Zealand", region: "Asia-Pacific"}
+OM: {name: "Oman", region: "Middle East"}
+PA: {name: "Panama", region: "Latin America"}
+PE: {name: "Peru", region: "Latin America"}
+PF: {name: "French Polynesia", region: "Asia-Pacific"}
+PG: {name: "Papua New Guinea", region: "Asia-Pacific"}
+PH: {name: "Philippines", region: "Asia-Pacific"}
+PK: {name: "Pakistan", region: "Asia-Pacific"}
+PL: {name: "Poland", region: "Europe"}
+PM: {name: "St. Pierre & Miquelon", region: "North America"}
+PR: {name: "Puerto Rico", region: "Latin America"}
+PS: {name: "Palestine", region: "Middle East"}
+PT: {name: "Portugal", region: "Europe"}
+PW: {name: "Palau", region: "Asia-Pacific"}
+PY: {name: "Paraguay", region: "Latin America"}
+QA: {name: "Qatar", region: "Middle East"}
+RE: {name: "Réunion", region: "Africa"}
+RO: {name: "Romania", region: "Europe"}
+RS: {name: "Serbia", region: "Europe"}
+RU: {name: "Russia", region: "Europe"}
+RW: {name: "Rwanda", region: "Africa"}
+SA: {name: "Saudi Arabia", region: "Middle East"}
+SB: {name: "Solomon Islands", region: "Asia-Pacific"}
+SC: {name: "Seychelles", region: "Africa"}
+SD: {name: "Sudan", region: "Africa"}
+SE: {name: "Sweden", region: "Europe"}
+SG: {name: "Singapore", region: "Asia-Pacific"}
+SH: {name: "St. Helena", region: "Africa"}
+SI: {name: "Slovenia", region: "Europe"}
+SJ: {name: "Svalbard & Jan Mayen", region: "Europe"}
+SK: {name: "Slovakia", region: "Europe"}
+SL: {name: "Sierra Leone", region: "Africa"}
+SM: {name: "San Marino", region: "Europe"}
+SN: {name: "Senegal", region: "Africa"}
+SO: {name: "Somalia", region: "Africa"}
+SR: {name: "Suriname", region: "Latin America"}
+SS: {name: "South Sudan", region: "Africa"}
+ST: {name: "São Tomé & Príncipe", region: "Africa"}
+SV: {name: "El Salvador", region: "Latin America"}
+SX: {name: "Sint Maarten", region: "Latin America"}
+SY: {name: "Syria", region: "Middle East"}
+SZ: {name: "Eswatini", region: "Africa"}
+TC: {name: "Turks & Caicos Islands", region: "Latin America"}
+TD: {name: "Chad", region: "Africa"}
+TG: {name: "Togo", region: "Africa"}
+TH: {name: "Thailand", region: "Asia-Pacific"}
+TJ: {name: "Tajikistan", region: "Asia-Pacific"}
+TK: {name: "Tokelau", region: "Asia-Pacific"}
+TL: {name: "Timor-Leste", region: "Asia-Pacific"}
+TM: {name: "Turkmenistan", region: "Asia-Pacific"}
+TN: {name: "Tunisia", region: "Africa"}
+TO: {name: "Tonga", region: "Asia-Pacific"}
+TR: {name: "Türkiye", region: "Europe"}
+TT: {name: "Trinidad & Tobago", region: "Latin America"}
+TV: {name: "Tuvalu", region: "Asia-Pacific"}
+TW: {name: "Taiwan", region: "Asia-Pacific"}
+TZ: {name: "Tanzania", region: "Africa"}
+UA: {name: "Ukraine", region: "Europe"}
+UG: {name: "Uganda", region: "Africa"}
+US: {name: "United States", region: "North America"}
+UY: {name: "Uruguay", region: "Latin America"}
+UZ: {name: "Uzbekistan", region: "Asia-Pacific"}
+VA: {name: "Vatican City", region: "Europe"}
+VC: {name: "St. Vincent & Grenadines", region: "Latin America"}
+VE: {name: "Venezuela", region: "Latin America"}
+VG: {name: "British Virgin Islands", region: "Latin America"}
+VI: {name: "U.S. Virgin Islands", region: "Latin America"}
+VN: {name: "Vietnam", region: "Asia-Pacific"}
+VU: {name: "Vanuatu", region: "Asia-Pacific"}
+WF: {name: "Wallis & Futuna", region: "Asia-Pacific"}
+WS: {name: "Samoa", region: "Asia-Pacific"}
+XK: {name: "Kosovo", region: "Europe"}
+YE: {name: "Yemen", region: "Middle East"}
+YT: {name: "Mayotte", region: "Africa"}
+ZA: {name: "South Africa", region: "Africa"}
+ZM: {name: "Zambia", region: "Africa"}
+ZW: {name: "Zimbabwe", region: "Africa"}

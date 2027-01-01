@@ -7,6 +7,16 @@
 
 {{ $desc := or .Description .Summary .Site.Params.description }}
 {{ with $desc }}<meta name="description" content="{{ . }}">{{ end }}
+{{- /* Robots: every search engine may show full snippets and large image
+       previews. Only the live domain says so: PR previews add their own
+       noindex, and local builds say nothing. The library lives only in the
+       reader's browser, so it has no content of its own; /search/ is closed
+       in robots.txt, where a noindex tag would never be read. */}}
+{{ if eq (urls.Parse .Site.BaseURL).Host "ai-solutions.wiki" }}
+{{- if eq .Section "search" }}
+{{- else if eq .Section "my-library" }}<meta name="robots" content="noindex, follow">
+{{- else }}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{{ end }}
+{{ end }}
 
 {{ $authorName := .Site.Params.authorName | default "Linda Mohamed" }}
 <meta name="author" content="{{ $authorName }}">

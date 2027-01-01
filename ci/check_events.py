@@ -5,11 +5,12 @@ The list holds facts and a link only. This script makes sure it stays that way:
 
   * only the allowed fields exist, so no description, image, speaker or
     contact field can slip in (a field it does not know is an error);
-  * names and cities are short, countries are European ISO codes, time zones
-    are real IANA names;
+  * names and cities are short, countries are ISO codes listed in
+    data/events/countries.yaml, time zones are real IANA names of a place;
   * dates are real dates, an event does not end before it starts, does not run
     for months, does not start years ahead, and a page was not "checked" in the
-    future; every call for speakers has a deadline;
+    future; every call for speakers has a deadline, except a group's call that its
+    organiser keeps open all year;
   * every link is https and points to the event's own page, not to a list or
     search page on an aggregator (matched by host and path, so an organiser's
     own page on luma.com or sessionize.com passes, luma.com/discover does not);
@@ -54,6 +55,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DEFAULT_FILE = os.path.join(ROOT, "data", "events", "events.yaml")
 FIXTURE = os.path.join(HERE, "fixtures", "events-bad.yaml")
+COUNTRIES_FILE = os.path.join(ROOT, "data", "events", "countries.yaml")
 
 # Every rule the gate enforces. err() refuses an id that is not here, and the
 # self-test refuses a rule here that has no planted case.
@@ -77,10 +79,10 @@ RULES = {
     "city-required": "an in-person or hybrid entry has no city",
     "country-required": "an in-person or hybrid entry has no country",
     "city-format": "city is longer than 60 characters or not a place name",
-    "country-code": "country is not a European ISO 3166-1 alpha-2 code we know",
+    "country-code": "country is not an ISO 3166-1 alpha-2 code listed in data/events/countries.yaml",
     "time-format": "time is not HH:MM",
-    "timezone": "timezone is not a real European IANA time zone",
-    "dated-required": "a conference or event has no start, end or timezone",
+    "timezone": "timezone is not a real IANA time zone of a place",
+    "dated-required": "a conference or event has no start or end, or an in-person or hybrid one has no timezone",
     "date-format": "start or end is not a date",
     "end-before-start": "the event ends before it starts",
     "too-long": "the event runs longer than 31 days",
@@ -96,6 +98,8 @@ RULES = {
     "cfp-url-required": "cfp has no url",
     "cfp-closes-required": "cfp has no deadline",
     "cfp-closes-format": "cfp closes is not a date",
+    "cfp-open-all-year-type": "cfp open_all_year is not true",
+    "cfp-open-all-year-group": "a call open all year on an entry that is not a group",
     "cfp-human-only-host": "a call on Meetup, Eventbrite or LinkedIn marked as opened by an AI agent",
     "linda-true": "linda is something other than true",
     "directory-shape": "a directory is not a mapping",
@@ -115,7 +119,7 @@ ITEM_FIELDS = {
 REQUIRED = ["id", "name", "kind", "topics", "attendance", "cost",
             "organiser_type", "url", "checked_on", "opened_by", "discovered_via"]
 DATED_KINDS = {"conference", "event"}
-CFP_FIELDS = {"url", "closes"}
+CFP_FIELDS = {"url", "closes", "open_all_year"}
 DIRECTORY_FIELDS = ["id", "name", "url", "checked_on"]
 
 ENUMS = {
@@ -128,24 +132,28 @@ ENUMS = {
     # Where an entry was first seen. Nothing is copied from these sources:
     # every fact is read on the event's own page, or given by the organiser.
     "discovered_via": {"linda", "organiser", "submission", "confs.tech",
-                       "developers.events", "sessionize", "ai-tinkerers",
-                       "aaif", "cncf"},
+                       "developers.events", "sessionize", "pretalx", "papercall",
+                       "web-search", "ai-tinkerers", "aaif", "cncf", "gdg",
+                       "global-ai", "aws-community", "dou"},
 }
 TOPICS = {"ai", "agents", "llm", "mlops", "data", "python", "pytorch",
           "cloud", "cloud-native", "platform-engineering", "devops",
-          "open-source", "low-code", "coding", "security", "research"}
+          "open-source", "low-code", "coding", "security", "research",
+          "women-in-tech"}
 LANGUAGES = {"en", "de", "fr", "es", "it", "nl", "pl", "pt", "sl", "hr",
-             "da", "sv", "fi", "cs", "hu", "ro", "el", "sk", "no", "tr"}
-# Keep in step with layouts/partials/events-countries.html.
-COUNTRIES = {"AT", "BE", "BG", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI",
-             "FR", "GB", "GR", "HR", "HU", "IE", "IS", "IT", "LT", "LU", "LV",
-             "MT", "NL", "NO", "PL", "PT", "RO", "RS", "SE", "SI", "SK", "TR",
-             "UA"}
+             "da", "sv", "fi", "cs", "hu", "ro", "el", "sk", "no", "tr",
+             "bg", "et", "lt", "lv", "sr", "uk", "ru", "ca", "eu", "gl", "is",
+             "ar", "he", "fa", "hi", "bn", "ta", "te", "ur", "zh", "ja", "ko",
+             "id", "ms", "th", "vi", "tl", "sw", "am", "yo", "ha", "af"}
+# ISO codes with a name and a region, shared with the layouts (the region filter).
+with open(COUNTRIES_FILE, encoding="utf-8") as _fh:
+    COUNTRIES = {str(k) for k in (yaml.safe_load(_fh) or {})}
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CITY_RE = re.compile(r"^[^\W\d_](?:[^\W\d_]|[ .'()-])*$")
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
-TZ_PREFIX = re.compile(r"^(Europe|Atlantic)/[A-Za-z_]+$")
+# A zone of a place (Area/Location), not Etc/GMT+1 or UTC.
+TZ_PREFIX = re.compile(r"^(Africa|America|Asia|Atlantic|Australia|Europe|Indian|Pacific)/[A-Za-z0-9_+-]+(/[A-Za-z0-9_+-]+)?$")
 URL_RE = re.compile(r"^https://([a-z0-9.-]+)(/[^\s]*)?$", re.I)
 
 # Hosts we do not open with an AI agent (their terms or robots.txt shut out
@@ -177,6 +185,12 @@ LUMA_LIST_SLUGS = {
     "madrid", "manchester", "milan", "munich", "oslo", "paris", "prague",
     "rome", "sofia", "stockholm", "tallinn", "vienna", "vilnius", "warsaw",
     "zagreb", "zurich",
+    "nyc", "sf", "la", "seattle", "austin", "boston", "chicago", "denver", "miami",
+    "toronto", "vancouver", "montreal", "mexico-city", "sao-paulo", "buenos-aires",
+    "bogota", "santiago", "lima", "tokyo", "seoul", "singapore", "hong-kong", "taipei",
+    "bangalore", "bengaluru", "mumbai", "delhi", "jakarta", "manila", "bangkok",
+    "sydney", "melbourne", "auckland", "dubai", "abu-dhabi", "riyadh", "tel-aviv",
+    "cairo", "lagos", "nairobi", "cape-town", "johannesburg", "accra",
 }
 
 STALE_DAYS = 90
@@ -285,7 +299,7 @@ def check_item(item, i, today, r):
     if city and not (isinstance(city, str) and len(city) <= 60 and CITY_RE.match(city)):
         r.err("city-format", f"{where}: city must be a place name of at most 60 characters")
     if item.get("country") and item["country"] not in COUNTRIES:
-        r.err("country-code", f"{where}: country '{item['country']}' is not a European ISO code we know")
+        r.err("country-code", f"{where}: country '{item['country']}' is not an ISO code in data/events/countries.yaml")
 
     if "time" in item and not (isinstance(item["time"], str) and TIME_RE.match(item["time"])):
         r.err("time-format", f"{where}: time must be HH:MM in 24 hours, quoted (it is shown as am or pm)")
@@ -298,12 +312,15 @@ def check_item(item, i, today, r):
             except Exception:
                 ok = False
         if not ok:
-            r.err("timezone", f"{where}: timezone '{tz}' is not a European IANA time zone")
+            r.err("timezone", f"{where}: timezone '{tz}' is not a real IANA time zone of a place (Area/Location)")
 
     kind = item.get("kind")
     start, end = as_date(item.get("start")), as_date(item.get("end"))
     if kind in DATED_KINDS:
-        for key in ("start", "end", "timezone"):
+        # An online event whose page states no time zone keeps its dates without one;
+        # a place has a zone, so in-person and hybrid events need it.
+        needed = ("start", "end") if item.get("attendance") == "online" else ("start", "end", "timezone")
+        for key in needed:
             if key not in item:
                 r.err("dated-required", f"{where}: a {kind} needs '{key}'")
         if ("start" in item and start is None) or ("end" in item and end is None):
@@ -347,11 +364,25 @@ def check_item(item, i, today, r):
                 cfp_host = check_url(cfp["url"], where + " cfp", r)
                 if agent and cfp_host and human_only(cfp_host):
                     r.err("cfp-human-only-host", f"{where}: call on {cfp_host} is not opened by an AI agent")
+            # A group's call can stay open all year (its organiser says so). closes is then
+            # the date the current call on its page runs to, or left out when the page
+            # gives none; the 90-day checked_on warning keeps such a call under review.
+            all_year = cfp.get("open_all_year") is True and item.get("kind") == "group"
             if "closes" not in cfp:
-                r.err("cfp-closes-required", f"{where}: cfp needs a deadline (closes); "
-                                             "leave the call out until one is published")
+                if not all_year:
+                    r.err("cfp-closes-required", f"{where}: cfp needs a deadline (closes); "
+                                                 "leave the call out until one is published")
             elif as_date(cfp["closes"]) is None:
                 r.err("cfp-closes-format", f"{where}: cfp closes is not a date")
+            elif all_year and as_date(cfp["closes"]) < today:
+                r.warn(f"{where}: the current call ran to {as_date(cfp['closes'])}; "
+                       "read the call page for the date of the next one")
+            if "open_all_year" in cfp:
+                if cfp["open_all_year"] is not True:
+                    r.err("cfp-open-all-year-type", f"{where}: cfp open_all_year is either true or left out")
+                elif item.get("kind") != "group":
+                    r.err("cfp-open-all-year-group", f"{where}: only a group's call can be open all year; "
+                                                     "a conference has one deadline")
 
     if "linda" in item and item["linda"] is not True:
         r.err("linda-true", f"{where}: linda is either true or left out")
@@ -403,8 +434,10 @@ def check(data, today=None):
                 r.err("id-duplicate", f"items[{i}]: id '{item['id']}' is used twice")
             seen.add(item["id"])
 
+    # An outside selection is someone else's list of events (a directory, a platform's
+    # search page). A web search is our own research, not a list we lean on.
     outside = [it.get("discovered_via") for it in items if isinstance(it, dict)
-               and it.get("discovered_via") not in {"linda", "organiser", "submission"}]
+               and it.get("discovered_via") not in {"linda", "organiser", "submission", "web-search"}]
     if items:
         for s in sorted(set(outside)):
             share = outside.count(s) / len(items)

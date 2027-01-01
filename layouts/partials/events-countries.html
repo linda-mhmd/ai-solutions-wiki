@@ -1,9 +1,5 @@
-{{- /* ISO 3166-1 alpha-2 codes used in data/events/events.yaml, with their English names.
-       Returns a dict. Add a country here when the list reaches it. */ -}}
-{{- return (dict
-  "AT" "Austria" "BE" "Belgium" "BG" "Bulgaria" "CH" "Switzerland" "CY" "Cyprus" "CZ" "Czechia"
-  "DE" "Germany" "DK" "Denmark" "EE" "Estonia" "ES" "Spain" "FI" "Finland" "FR" "France"
-  "GB" "United Kingdom" "GR" "Greece" "HR" "Croatia" "HU" "Hungary" "IE" "Ireland" "IS" "Iceland"
-  "IT" "Italy" "LT" "Lithuania" "LU" "Luxembourg" "LV" "Latvia" "MT" "Malta" "NL" "Netherlands"
-  "NO" "Norway" "PL" "Poland" "PT" "Portugal" "RO" "Romania" "RS" "Serbia" "SE" "Sweden"
-  "SI" "Slovenia" "SK" "Slovakia" "TR" "Türkiye" "UA" "Ukraine") -}}
+{{- /* ISO 3166-1 alpha-2 code to English name, from data/events/countries.yaml
+       (the same file ci/check_events.py reads for valid codes). Returns a dict. */ -}}
+{{- $names := dict -}}
+{{- range $code, $c := hugo.Data.events.countries -}}{{- $names = merge $names (dict $code $c.name) -}}{{- end -}}
+{{- return $names -}}

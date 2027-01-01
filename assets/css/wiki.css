@@ -6,6 +6,7 @@
 /* ---- CSS Variables ---- */
 :root {
   --site-max: 1500px;   /* single page width: header, footer, content + sidebar pages all align to this */
+  --site-gutter: 24px;  /* side padding of every frame (header, footer, heroes, page bodies): same left and right edge everywhere */
   --primary: #004B87;
   --primary-hover: #002D55;
   --accent: #004B87;
@@ -221,7 +222,7 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-container {
   max-width: var(--site-max);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--site-gutter);
   height: var(--nav-height);
   display: flex;
   align-items: center;
@@ -884,9 +885,9 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---- Content Containers ---- */
 .content-container {
-  max-width: 1280px;
+  max-width: var(--site-max);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--site-gutter);
 }
 
 /* ---- Category Grid ---- */
@@ -1204,7 +1205,7 @@ img { max-width: 100%; height: auto; display: block; }
 .article-layout {
   max-width: var(--site-max);
   margin: 0 auto;
-  padding: 40px 24px 80px;
+  padding: 40px var(--site-gutter) 80px;
   display: grid;
   grid-template-columns: 1fr var(--sidebar-width);
   gap: 48px;
@@ -1929,9 +1930,9 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---- List Layout ---- */
 .list-layout {
-  max-width: 1280px;
+  max-width: var(--site-max);
   margin: 0 auto;
-  padding: 40px 24px 80px;
+  padding: 40px var(--site-gutter) 80px;
 }
 
 .list-header { margin-bottom: 40px; padding-bottom: 28px; border-bottom: 1px solid var(--border); }
@@ -1973,7 +1974,7 @@ img { max-width: 100%; height: auto; display: block; }
 .footer-container {
   max-width: var(--site-max);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--site-gutter);
 }
 
 .footer-grid {
@@ -2108,15 +2109,14 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 @media (max-width: 640px) {
+  :root { --site-gutter: 16px; }
   .hero { padding: 48px 20px 40px; }
   .hero-stats { gap: 20px; }
-  .content-container { padding: 0 16px; }
   .category-grid { grid-template-columns: 1fr 1fr; }
   .article-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
-  .article-layout { padding: 24px 16px 60px; }
-  .list-layout { padding: 24px 16px 60px; }
-  .nav-container { padding: 0 16px; }
+  .article-layout { padding: 24px var(--site-gutter) 60px; }
+  .list-layout { padding: 24px var(--site-gutter) 60px; }
   .cta-banner { padding: 28px 20px; }
   .cta-inner {
     padding: 20px;
@@ -2794,7 +2794,7 @@ a:hover .nav-ext-icon,
 .bz-container {
   max-width: var(--site-max);
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 var(--site-gutter);
 }
 
 /* HERO : warm cream + graph paper texture */
@@ -3707,7 +3707,6 @@ a.bz-arch-layer-label--link:hover { opacity: 0.7; }
 
 /* ── Responsive ── */
 @media (max-width: 768px) {
-  .bz-container { padding: 0 20px; }
   .bz-toc-level-hd { grid-template-columns: 1fr; gap: 4px; }
   .bz-toc-row { grid-template-columns: 1fr; gap: 2px; padding-left: 0; }
   .bz-toc-row-desc { display: none; }
@@ -3805,13 +3804,14 @@ a.bz-arch-layer-label--link:hover { opacity: 0.7; }
 .idx-hero > .bz-container {
   position: relative;
   z-index: 2;
+  width: 100%; /* a flex item: without this the frame shrinks to the text and ends short of the header's right edge */
   padding-top: 80px;
   padding-bottom: 80px;
   margin-left: 0;
   margin-right: 0;
   max-width: none;
-  padding-left: max(calc((100vw - var(--site-max)) / 2 + 32px), 32px);
-  padding-right: max(calc((100vw - var(--site-max)) / 2 + 32px), 32px);
+  padding-left: max(calc((100% - var(--site-max)) / 2 + var(--site-gutter)), var(--site-gutter));
+  padding-right: max(calc((100% - var(--site-max)) / 2 + var(--site-gutter)), var(--site-gutter));
 }
 
 .idx-hero-inner {
@@ -4018,6 +4018,25 @@ a.idx-stat-block:hover .idx-stat-label {
   font-size: 0.75rem;
   flex-shrink: 0;
 }
+
+/* Start page hero: the entry points as pills on the dark picture. */
+.idx-hero-pills { gap: 10px; }
+.idx-hero-pills .idx-hero-path-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid rgba(240,237,232,0.3);
+  border-radius: 999px;
+  background: rgba(13,13,13,0.38);
+  color: rgba(240,237,232,0.9);
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.idx-hero-pills .idx-hero-path-link:hover {
+  border-color: #f0ede8;
+  background: rgba(13,13,13,0.6);
+  color: #fff;
+}
+.idx-browse-stats { margin-top: 22px; }
 
 /* Keep old classes so no 404s if referenced from old cached pages */
 .idx-hero-counts { display: none; }
@@ -4400,6 +4419,9 @@ a.idx-stat-block:hover .idx-stat-label {
 .tg-stat[data-provider] { cursor: pointer; }
 .tg-stat.is-active { border-color: var(--text-muted); color: var(--text-primary); background: var(--surface-hover); }
 .tg-stat b { color: var(--text-primary); font-weight: 700; margin-right: 4px; }
+/* A count that is only a count (a span, not a button or link) must not look clickable. */
+span.tg-stat { cursor: default; }
+span.tg-stat:not(.is-active):hover { border-color: var(--border); color: var(--text-secondary); }
 .tg-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; align-items: start; padding-top: 32px; padding-bottom: 48px; }
 .tg-rail { position: sticky; top: 78px; max-height: calc(100vh - 96px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; display: flex; flex-direction: column; gap: 20px; padding-right: 6px; }
 .tg-rail-group { display: flex; flex-direction: column; gap: 3px; }
@@ -5696,7 +5718,7 @@ a.td-alt:hover { color: var(--text-primary); border-color: var(--border-strong);
    Library page (.libpage-*)
    ========================================================================== */
 
-.libpage-container { max-width: var(--site-max); margin: 0 auto; padding: 40px 24px; }
+.libpage-container { max-width: var(--site-max); margin: 0 auto; padding: 40px var(--site-gutter); }
 
 .libpage-header {
   margin-bottom: 32px;
@@ -7615,18 +7637,6 @@ details[open] > .faq-question::after {
   color: var(--primary-hover);
 }
 
-/* Homepage "What just happened" news strip */
-.idx-news{padding:2.4rem 0 0.5rem}
-.idx-news-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem;flex-wrap:wrap}
-.idx-news-all{font-size:.85rem;font-weight:600;color:var(--primary);text-decoration:none;white-space:nowrap}
-.idx-news-all:hover{text-decoration:underline}
-.idx-news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
-.idx-news-card{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem 1.2rem;background:var(--surface);border:1px solid var(--border);border-radius:12px;text-decoration:none;transition:border-color .15s,transform .15s}
-.idx-news-card:hover{border-color:var(--border-strong);transform:translateY(-2px)}
-.idx-news-date{font:600 .72rem/1 ui-monospace,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--text-secondary)}
-.idx-news-title{font-weight:700;font-size:1rem;line-height:1.3;color:var(--text-primary)}
-.idx-news-desc{font-size:.85rem;line-height:1.45;color:var(--text-secondary)}
-
 /* Service logos (Simple Icons, inlined and themed via currentColor) */
 .svc-icon{display:inline-flex;align-items:center;justify-content:center;width:1.05em;height:1.05em;vertical-align:-0.16em}
 .svc-icon svg{width:100%;height:100%;fill:currentColor}
@@ -7669,8 +7679,18 @@ details[open] > .faq-question::after {
    Facts and a link per row. Filters come from static/js/events.js. */
 .ev-hero-note { margin: 14px 0 0; font-size: .86rem; color: var(--text-muted); }
 .ev-hero-note a { color: var(--text-secondary); }
-.ev-page { padding-top: 28px; padding-bottom: 60px; max-width: 1040px; }
-.ev-filters { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 12px 14px; align-items: end; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px 18px; margin-bottom: 28px; }
+.ev-page { padding-top: 28px; padding-bottom: 60px; }
+.ev-stats a.tg-stat { display: inline-block; text-decoration: none; }
+.ev-stats a.tg-stat:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+a.ev-topic { text-decoration: none; cursor: pointer; }
+a.ev-topic:hover { border-color: var(--border-strong); color: var(--text-primary); }
+a.ev-topic:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.ev-filters { scroll-margin-top: calc(var(--nav-height) + 16px); }
+.ev-layout { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 40px; align-items: start; }
+.ev-main-col { min-width: 0; container-type: inline-size; }
+.ev-aside nav + nav { margin-top: 2px; }
+.ev-aside li[hidden] { display: none; }
+.ev-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 14px; align-items: end; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px 18px; margin-bottom: 28px; }
 .ev-filters[hidden] { display: none; }
 .ev-f { display: flex; flex-direction: column; gap: 6px; font-size: .78rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
 .ev-f input, .ev-f select { font: 500 .92rem/1.2 var(--font); text-transform: none; letter-spacing: 0; color: var(--text-primary); background: var(--bg); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); padding: 9px 10px; min-width: 0; }
@@ -7708,10 +7728,18 @@ details[open] > .faq-question::after {
 .ev-dirs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
 .ev-dirs li { padding: 10px 0; border-bottom: 1px solid var(--border); }
 .ev-dirs a { font-weight: 600; }
-.ev-about { margin-top: 12px; max-width: 760px; }
+.ev-about { margin-top: 12px; }
+@media (max-width: 940px) {
+  .ev-layout { grid-template-columns: 1fr; }
+  .ev-aside { display: none; }
+}
+/* The filter box follows its own column, not the window: every option of a dropdown must fit
+   ("Conferences and events" is the longest, about 215px with padding and arrow).
+   Search has its own row; the four dropdowns share the next one when there is room. */
+.ev-f--q { grid-column: 1 / -1; }
+@container (max-width: 940px) { .ev-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 480px) { .ev-filters { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 800px) {
-  .ev-filters { grid-template-columns: 1fr 1fr; }
-  .ev-f--q { grid-column: 1 / -1; }
   .ev-row { grid-template-columns: 1fr; }
   .ev-tags { flex-direction: row; flex-wrap: wrap; align-items: center; }
   .ev-dirs { grid-template-columns: 1fr; }
