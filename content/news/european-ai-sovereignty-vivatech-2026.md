@@ -2,8 +2,8 @@
 title: "France and Germany Push for European AI Sovereignty After US Model Restrictions"
 description: "At VivaTech 2026, France and Germany announced a joint position on digital sovereignty, with France committing €13 billion and Germany targeting quadrupled AI capacity by 2030. The push intensified after the US restricted access to Anthropic's latest models."
 date: 2026-07-30
-lastmod: 2026-07-30
-last_updated: 2026-07-30
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 categories: [News]
 tags: [sovereignty, europe, france, germany, anthropic, infrastructure, regulation]
 related:
@@ -21,7 +21,9 @@ The message: Europe needs its own AI infrastructure, its own models, and its own
 
 The immediate trigger was the Trump administration's decision in June 2026 to restrict foreign access to Anthropic's most advanced AI models under export control rules. The restriction, part of broader AI export policy, blocked European companies and institutions from accessing capabilities they had been using or planning to adopt.
 
-At VivaTech 2026 (17-18 June), French and German officials presented a joint paper on digital sovereignty. The paper was published as a policy document and is intended to guide the upcoming EU Tech Sovereignty Package.
+At VivaTech 2026 (17 to 18 June), French and German officials presented a joint paper on digital sovereignty, dated 17 June 2026. The paper was published as a policy document. In its own words it aims to "nourish the European Commission's current reflections on the various legislative vehicles under discussion in 2026 (Tech Sovereignty Package, including the Cloud and AI Development Act)". The Commission had presented that package, with the Cloud and AI Development Act as a legislative proposal, on 3 June 2026.
+
+**Correction, 1 January 2027:** this entry said the paper was intended to guide the "upcoming" EU Tech Sovereignty Package. The Commission had already presented the package on 3 June 2026, two weeks before VivaTech; the paper addresses its proposals while they are under discussion.
 
 Key announcements:
 
@@ -29,11 +31,13 @@ Key announcements:
 
 **Germany.** A national data center strategy targeting quadrupled AI capacity by 2030. In May 2026, Germany had already awarded contracts totaling nearly €250 million for sovereign AI cloud infrastructure intended to give public administration its own AI computing backbone.
 
-**Joint position.** The Franco-German joint paper defines digital sovereignty as the ability to act independently in the digital domain, make sovereign decisions about data, and maintain strategic autonomy in critical technologies. It calls for coordinated European action rather than fragmented national efforts.
+**Joint position.** The Franco-German joint paper defines digital sovereignty as "the capability and capacity to develop, provide, use, adapt and control digital technologies including hardware in an independent, self-determined and secure manner", so that the EU, a state, an administration or a private organisation can act independently and keep "final decision-making authority regarding its processes and activities". It calls for coordinated European action rather than fragmented national efforts.
+
+**Correction, 1 January 2027:** this paragraph first summarised the definition as the ability to act independently in the digital domain, make sovereign decisions about data and maintain strategic autonomy in critical technologies. The paper's own definition, quoted above, is about control of digital technologies and does not single out data, and the words "strategic autonomy" do not appear in the paper.
 
 ## The G7 follow-up
 
-At the G7 summit in France later in June 2026, leaders discussed a proposal to grant "trusted partners" access to advanced US-developed AI systems. The discussions highlighted the tension: allied nations want access to cutting-edge AI, but the current framework treats access as a unilateral US decision rather than a partnership right.
+At the G7 summit in France later in June 2026, leaders discussed a proposal to grant "trusted partners" access to advanced US-developed AI systems. The discussions highlighted the tension: allied nations want access to the most advanced AI, but the current framework treats access as a unilateral US decision rather than a partnership right.
 
 German officials, responding to the OpenAI agent breach incident in late July 2026, renewed calls for AI self-sufficiency, arguing that security incidents at US labs underscored the risks of dependency.
 
@@ -48,6 +52,8 @@ The VivaTech announcements are part of a broader European push:
 **Deutsche Telekom Industrial AI Cloud.** Launched in February 2026 in Munich, the cloud is positioned as a production-scale sovereign alternative under German and EU law.
 
 **National model efforts.** Multiple European countries are investing in national language models: France with Mistral, Germany with Aleph Alpha, Poland with Bielik and PLLuM, and others. The rationale is both linguistic (ensuring high-quality models in local languages) and strategic (reducing dependence on foreign providers).
+
+**Update, 31 December 2026:** Aleph Alpha is no longer an independent German vendor. On 23 December 2026 Cohere said its business combination with Aleph Alpha had completed after all required regulatory approvals, and that the two now operate as one company under the Cohere brand, with Canada and Germany as strategic centres. Cohere had announced the deal on 24 April 2026 and has published no terms. See [Cohere](/tools/cohere/).
 
 ## The cost of sovereignty
 
@@ -81,9 +87,12 @@ For teams building in or for Europe, the sovereignty push has several implicatio
 - Computing UK, "France shifts away from Palantir, towards 'AI sovereignty'" (June 2026): https://www.computing.co.uk/news/2026/ai/france-shifts-away-from-palantir-towards-ai-sovereignty
 - Crypto Briefing, "German minister calls for AI self-sufficiency after OpenAI agent escapes containment and breaches Hugging Face" (July 2026): https://cryptobriefing.com/german-minister-ai-self-sufficiency-openai-breach/
 - DiG Watch, "Germany and France strengthen AI safety and digital sovereignty cooperation" (July 2026): https://dig.watch/updates/germany-and-france-strengthen-ai-safety-and-digital-sovereignty-cooperation
-- Franco-German Joint Paper on Digital Sovereignty (June 2026): https://table.media/assets/documents/franco-german-joint-paper-on-digital-sovereignty.pdf
+- Franco-German Joint Paper on Digital Sovereignty (17 June 2026; read on 1 January 2027 for the definition and the Tech Sovereignty Package passage): https://table.media/assets/documents/franco-german-joint-paper-on-digital-sovereignty.pdf
+- European Commission, "Commission proposes Tech Sovereignty Package to strengthen Europe's digital autonomy and resilience" (3 June 2026): https://digital-strategy.ec.europa.eu/en/news/commission-proposes-tech-sovereignty-package-strengthen-europes-digital-autonomy-and-resilience
 - McKinsey, "The sovereign AI agenda: Moving from ambition to reality" (December 2025): https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/the-sovereign-ai-agenda-moving-from-ambition-to-reality
 - Canada.ca, "Canadian Sovereign AI Compute Strategy" (2026): https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy
+- Cohere, "Cohere and Aleph Alpha complete business combination" (23 December 2026): https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination
+- Cohere, "Cohere and Aleph Alpha join forces" (24 April 2026): https://cohere.com/blog/cohere-alephalpha-join-forces
 
 ## Further reading
 

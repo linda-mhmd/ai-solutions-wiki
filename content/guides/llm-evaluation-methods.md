@@ -15,8 +15,8 @@ related:
   - glossary/ai-benchmark
   - glossary/agent-as-a-judge
   - glossary/llm-as-a-judge
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -126,7 +126,7 @@ Public benchmarks provide standardized comparison across models:
 
 **MT-Bench** (Zheng et al., 2023). 80 multi-turn conversation questions across 8 categories, scored by GPT-4 as judge. The LLM-as-judge methodology introduced in this benchmark is now widely replicated.
 
-**Current leaderboards.** Static per-benchmark scores age quickly as new models release; for a live comparison, two independent trackers are widely cited as of 2026: [Artificial Analysis](https://artificialanalysis.ai/) combines multiple benchmarks into a composite Intelligence Index alongside cost and speed metrics for each model/provider endpoint, and [Arena](https://arena.ai/) - the platform formerly known as LMArena, and before that Chatbot Arena, renamed on January 28, 2026 - ranks models by aggregated pairwise human-preference votes rather than a fixed question set. Both should be read as a snapshot of a fast-moving landscape, not a permanent ranking.
+**Current leaderboards.** Static per-benchmark scores age quickly as new models release; for a live comparison, two independent trackers are widely cited as of 2026: [Artificial Analysis](https://artificialanalysis.ai/) combines multiple benchmarks into a composite Intelligence Index alongside cost and speed metrics for each model/provider endpoint, and [Arena](https://arena.ai/) (the platform formerly known as LMArena, and before that Chatbot Arena, renamed on 28 January 2026) ranks models by aggregated pairwise human-preference votes rather than a fixed question set. Its agent leaderboards work differently: they are built from signals observed in user sessions. The Agent Arena Index, introduced on 18 November 2026, averages four of them (Task Completion, Praise vs Complaint, Steerability and Bash Reliability) over more than 2.9 million user sessions, according to Arena. At each leaderboard release Arena recomputes a constant offset so that the mean score of the models that appear in both releases and have many sessions stays the same, which Arena says keeps scores stable between two subsequent releases; the offset does not change the ranking. Both should be read as a snapshot of a fast-moving landscape, not a permanent ranking.
 
 **Limitations of benchmarks:** Models can be optimized for benchmarks without improving real-world performance. Benchmark contamination (training data including benchmark questions) inflates scores - this is well documented for GSM8K specifically: Zhang et al. (2024) built GSM1k, a fresh benchmark matched to GSM8K in difficulty but guaranteed absent from training data, and found accuracy drops of up to 8 percentage points for some model families on the new problems, evidence of memorization rather than pure reasoning, though the frontier models they tested showed little to no such drop. Public benchmark saturation is also why harder successors exist for some of the benchmarks above (for example MMLU-Pro, which raises MMLU's four answer choices to ten and adds more reasoning-heavy questions; Wang et al., 2024). Always supplement benchmarks with domain-specific evaluation.
 
@@ -188,7 +188,8 @@ LLM evaluation is an ongoing practice, not a one-time task. Build the infrastruc
 - Wang, Y. et al. "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark." *NeurIPS* (2024). https://arxiv.org/abs/2406.01574, Harder successor to MMLU with 10 answer choices and more reasoning-heavy questions.
 - Zhuge, M. et al. (Meta AI and KAUST). "Agent-as-a-Judge: Evaluate Agents with Agents." (2024). https://arxiv.org/abs/2410.10934, Introduces agent-as-a-judge and the DevAI benchmark, reporting it outperforms LLM-as-a-judge for evaluating multi-step agents.
 - Artificial Analysis. Independent AI model leaderboard and Intelligence Index. https://artificialanalysis.ai/
-- Arena (formerly LMArena, formerly Chatbot Arena). Pairwise human-preference leaderboard. https://arena.ai/
+- Arena (formerly LMArena, formerly Chatbot Arena). Pairwise human-preference leaderboards, and agent leaderboards built from session signals. https://arena.ai/
+- Arena. "Introducing the Agent Arena Index." (18 November 2026, fetched 2026-12-31). https://arena.ai/blog/introducing-the-agent-arena-index, The four session signals, how they are averaged, and the offset recomputed at each leaderboard release.
 - Papineni, K. et al. "BLEU: a Method for Automatic Evaluation of Machine Translation." *ACL* (2002). https://aclanthology.org/P02-1040/, Original BLEU paper.
 - Lin, C.-Y. "ROUGE: A Package for Automatic Evaluation of Summaries." *ACL Workshop on Text Summarization* (2004). https://aclanthology.org/W04-1013/, Original ROUGE paper.
 - Cohen, J. "A Coefficient of Agreement for Nominal Scales." *Educational and Psychological Measurement* 20, no. 1 (1960): 37-46. https://doi.org/10.1177/001316446002000104, Cohen's kappa, the inter-annotator agreement metric referenced in the human evaluation section.

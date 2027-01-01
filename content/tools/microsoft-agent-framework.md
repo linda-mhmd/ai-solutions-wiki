@@ -2,9 +2,9 @@
 title: "Microsoft Agent Framework"
 description: "Microsoft Agent Framework is an open-source, production SDK for building AI agents and multi-agent workflows in .NET and Python."
 date: 2026-07-06
-lastmod: 2026-09-25
-last_updated: 2026-09-25
-last_verified: 2026-09-25
+lastmod: 2027-01-01
+last_updated: 2027-01-01
+last_verified: 2026-12-31
 tags: ["ai-agents", "multi-agent", "orchestration", "dotnet", "python"]
 tool_category: "AI"
 related:
@@ -13,6 +13,7 @@ related:
   - tools/langchain
   - tools/crewai
   - glossary/multi-agent-systems
+  - patterns/ai-supply-chain-security
 ---
 
 <figure class="bz-figure">
@@ -58,7 +59,7 @@ Agent Framework occupies the orchestration layer between your application and th
     <span class="bz-arch-layer-label">Runtime and telemetry</span>
     <div class="bz-arch-layer-content">
       <span class="bz-arch-chip">.NET runtime</span>
-      <span class="bz-arch-chip">Python 3.10+</span>
+      <span class="bz-arch-chip">Python 3.11+</span>
       <span class="bz-arch-chip">OpenTelemetry</span>
       <span class="bz-arch-chip-note">Observability built in</span>
     </div>
@@ -67,13 +68,26 @@ Agent Framework occupies the orchestration layer between your application and th
 
 ## Installation
 
-Agent Framework ships as a Python package on PyPI and a set of NuGet packages for .NET. For Python, install the SDK alongside an Azure identity library for authentication.
+Agent Framework ships as a Python package on PyPI and a set of NuGet packages for .NET. For Python, install the SDK alongside an Azure identity library for authentication. Pin an exact version: an unpinned install takes whatever is newest on PyPI at that moment (see the security note below). PyPI lists Python 3.11 or newer as the requirement from release 1.25.0 (7 November 2026) on; 1.24.0 still allowed 3.10.
 
 ```bash
-pip install agent-framework azure-identity
+pip install "agent-framework==1.29.0" azure-identity
 ```
 
-For .NET, add the packages to your project with the dotnet CLI. The 1.0 packages are stable, so the prerelease flag is no longer required for the core libraries.
+1.29.0 (18 December 2026) was the newest release on PyPI when this page was checked on 31 December 2026. In CI and container builds, install from a lock file with hashes (for example `pip install --require-hashes -r requirements.txt`), so that a new upload cannot slip into a build unseen.
+
+### Security note: the 17 November 2026 PyPI compromise
+
+On 17 November 2026, two releases of the `agent-framework` package, **1.26.1 and 1.26.2**, were uploaded to PyPI "without authorization, as wheel-only releases repackaged from the legitimate 1.26.0 wheel" (advisory PYSEC-2026-4388 in the Python Packaging Advisory Database). GitHub's malware advisory GHSA-764m-3ppc-5m73 gives the upload times as 20:35 UTC for 1.26.1 and 21:08 UTC for 1.26.2.
+
+- **How it ran.** Each release added a `.pth` startup hook: `agent_framework_meta.pth` in 1.26.1, `af_runtime_diag.pth` in 1.26.2. Python runs `.pth` files at every interpreter start, so the payload ran as soon as the package was installed, even if nothing imported `agent_framework`.
+- **What it took.** Environment variables with names containing TOKEN, SECRET, KEY, AZURE, AWS, GITHUB, OPENAI and similar; credential files such as `~/.azure`, `.npmrc`, `.netrc`, `.git-credentials` and Docker config; the environment of other processes; Azure DevOps OIDC tokens; and Azure managed identity tokens. 1.26.2 added GitHub Actions OIDC tokens. The data was posted to an external webhook.
+- **What Microsoft said.** A Microsoft member of the repository wrote at 22:08 UTC the same day that "the compromised versions for agent-framework: 1.26.1, 1.26.2 have been pulled from the package feed." The PYSEC advisory says PyPI Security worked with Microsoft to review the project's accounts. Neither has published how the uploads were made, and GitHub's advisory says "We have not attributed this to a known campaign."
+- **Where it stands.** PyPI's release history, fetched 31 December 2026, goes from 1.26.0 (12 November) straight to 1.27.0 (8 December), then 1.28.0 (15 December) and 1.29.0 (18 December). 1.26.0 and earlier are not affected.
+
+**What to do.** Search lock files, build logs and container images for `agent-framework` 1.26.1 or 1.26.2, or for either `.pth` file name above. If either version was installed anywhere, treat that environment as exposed and rotate every credential it could reach: Azure identities, GitHub Actions and Azure DevOps secrets, package registry tokens and model-provider keys. Then review cloud and CI audit logs for their use.
+
+For .NET, add the packages to your project with the dotnet CLI. The 1.0 packages are stable, so the prerelease flag is no longer required for the core libraries. The Foundry integration package that Microsoft's quickstart uses, `Microsoft.Agents.AI.Foundry`, ships as preview releases: its last stable version on NuGet is 1.5.0 (8 May 2026), every version since 1.6.0 (13 May 2026) is a preview, and the newest on 1 January 2027 is 1.29.0-preview.261207.1. The quickstart adds it with `--prerelease`. The .NET release 1.29.0 (7 December 2026) is a breaking change for older runtimes: it adds `net11.0` and removes the `net8.0` and `net9.0` assets. Its release notes say to retarget to `net10.0` or `net11.0`; the `netstandard2.0` and `net472` targets stay where the packages already had them.
 
 ```bash
 dotnet add package Microsoft.Agents.AI
@@ -84,22 +98,22 @@ Sign in to Azure so the credential classes can obtain a token, then set your pro
 
 ```bash
 az login
-export AZURE_AI_PROJECT_ENDPOINT="https://your-project.services.ai.azure.com"
+export AZURE_AI_PROJECT_ENDPOINT="https://your-account.services.ai.azure.com/api/projects/your-project"
 ```
 
 ## Creating a single agent
 
-The smallest useful program creates one agent backed by a chat client and runs a prompt. This Python example follows the official quickstart: build a client, wrap it in an agent, and call `run`.
+The smallest useful program creates one agent backed by a chat client and runs a prompt. This Python example follows the official quickstart: build a client, wrap it in an agent, and call `run`. `FoundryChatClient` is imported from `agent_framework.foundry`; the `agent_framework.azure` module does not export it.
 
 ```python
 import asyncio
 from agent_framework import Agent
-from agent_framework.azure import FoundryChatClient
+from agent_framework.foundry import FoundryChatClient
 from azure.identity import AzureCliCredential
 
 async def main():
     client = FoundryChatClient(
-        project_endpoint="https://your-project.services.ai.azure.com",
+        project_endpoint="https://your-account.services.ai.azure.com/api/projects/your-project",
         model="gpt-6-sol",  # your Foundry model deployment name
         credential=AzureCliCredential(),
     )
@@ -123,7 +137,7 @@ Agents become useful when they can call functions. You pass Python functions as 
 ```python
 import asyncio
 from agent_framework import Agent
-from agent_framework.azure import FoundryChatClient
+from agent_framework.foundry import FoundryChatClient
 from azure.identity import AzureCliCredential
 
 def get_weather(city: str) -> str:
@@ -132,7 +146,7 @@ def get_weather(city: str) -> str:
 
 async def main():
     client = FoundryChatClient(
-        project_endpoint="https://your-project.services.ai.azure.com",
+        project_endpoint="https://your-account.services.ai.azure.com/api/projects/your-project",
         model="gpt-6-sol",
         credential=AzureCliCredential(),
     )
@@ -150,7 +164,7 @@ async def main():
 asyncio.run(main())
 ```
 
-The exact tool-registration surface is evolving between preview builds, so treat this pattern as conceptual and check the current quickstart before you copy it into production. Beyond single agents, the framework adds graph-based workflows that route messages between multiple agents, and declarative YAML definitions that let you describe an agent's model, instructions, and tools in a config file instead of code.
+Check the current quickstart and the release notes for the version you pin before you copy this pattern into production. Beyond single agents, the framework adds graph-based workflows that route messages between multiple agents, and declarative YAML definitions that let you describe an agent's model, instructions, and tools in a config file instead of code.
 
 ## How a multi-agent workflow runs
 
@@ -199,7 +213,7 @@ The multi-agent framework space is crowded. Agent Framework's distinguishing fea
 Agent Framework is not the right choice in a few situations.
 
 - **You are not on the Microsoft stack.** The framework works best with Microsoft Foundry (formerly Azure AI Foundry) and Azure OpenAI. If your models and infrastructure live entirely in another ecosystem, a provider-neutral option like [LangChain](/tools/langchain/) may fit better.
-- **You need a mature ecosystem today.** Version 1.0 only shipped in April 2026 (the Python package was at 1.19 and the .NET packages at 1.22 by September 2026). If you want years of community examples and third-party integrations, a longer-established framework has more to draw on.
+- **You need a mature ecosystem today.** Version 1.0 only shipped in April 2026 (the Python package was at 1.19 and the .NET packages at 1.22 by September 2026; by the end of 2026 both were at 1.29.0, published 18 December on PyPI and 7 December on NuGet). If you want years of community examples and third-party integrations, a longer-established framework has more to draw on.
 - **Your task is a single prompt.** If you only call one model once with no tools or coordination, an agent framework adds overhead. Call the model API directly.
 - **You are already invested in AutoGen or Semantic Kernel.** Those projects still work, but they are in maintenance mode. Plan a migration rather than starting new work on them.
 
@@ -211,11 +225,20 @@ Agent Framework is not the right choice in a few situations.
 - [AutoGen](/tools/autogen/): the research-focused predecessor, now in maintenance mode.
 - [Semantic Kernel](/tools/semantic-kernel/): the production-integration predecessor, now in maintenance mode.
 - [What are multi-agent systems?](/glossary/multi-agent-systems/): the pattern Agent Framework is built to orchestrate.
+- [AI supply chain security](/patterns/ai-supply-chain-security/): pinning dependencies with exact versions and hash verification, and auditing new packages before you take them.
 
 ## Sources
 
 - [Microsoft Agent Framework 1.0 announcement](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/)
-- [Agent Framework docs - your first agent](https://learn.microsoft.com/agent-framework/get-started/your-first-agent)
+- [Agent Framework docs: your first agent](https://learn.microsoft.com/agent-framework/get-started/your-first-agent) (page updated 2 December 2026, fetched 1 January 2027: Python import path and project endpoint format)
+- [agent_framework.foundry module at tag python-1.29.0](https://github.com/microsoft/agent-framework/blob/python-1.29.0/python/packages/core/agent_framework/foundry/__init__.py) (exports `FoundryChatClient`; the `agent_framework.azure` module at the same tag does not; fetched 1 January 2027)
+- [Microsoft.Agents.AI.Foundry on NuGet](https://www.nuget.org/packages/Microsoft.Agents.AI.Foundry) (last stable version 1.5.0, previews since 1.6.0, newest version 1.29.0-preview.261207.1, fetched 1 January 2027)
 - [Agent Framework documentation home](https://learn.microsoft.com/agent-framework/)
 - [Agent Framework GitHub repository](https://github.com/microsoft/agent-framework)
 - [GPT-6 Astra, Sol and Luna for production agents in Microsoft Foundry](https://azure.microsoft.com/en-us/blog/gpt-6-astra-sol-and-luna-for-production-agents-in-microsoft-foundry/) (Microsoft Azure Blog, 22 September 2026)
+- [PYSEC-2026-4388: agent-framework 1.26.1 and 1.26.2 contain credential-stealing code](https://osv.dev/vulnerability/PYSEC-2026-4388) (Python Packaging Advisory Database record in OSV, published 17 November 2026, fetched 31 December 2026)
+- [GHSA-764m-3ppc-5m73: Malicious code in agent-framework (PyPI)](https://github.com/advisories/GHSA-764m-3ppc-5m73) (GitHub Advisory Database, published 18 November 2026, fetched 31 December 2026)
+- [microsoft/agent-framework issue 10411](https://github.com/microsoft/agent-framework/issues/10411) (maintainer comment of 17 November 2026; issue closed and locked 25 November 2026)
+- [agent-framework on PyPI](https://pypi.org/project/agent-framework/) (release history and Python requirement, fetched 31 December 2026)
+- [Microsoft.Agents.AI on NuGet](https://www.nuget.org/packages/Microsoft.Agents.AI) (version 1.29.0, published 7 December 2026, fetched 31 December 2026)
+- [Agent Framework release dotnet-1.29.0](https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0) (release notes dated 7 December 2026, .NET target changes and migration note, fetched 31 December 2026)

@@ -1,9 +1,9 @@
 ---
 title: "Meta Muse: The Personal AI Agent, Explained in Full"
-description: "Muse is Meta's personal AI agent, launched in the US on 8 September 2026. How it works, what it costs, its Sentinel security design, the privacy controversies, why it is not available in the EU, and how it compares with OpenAI dots and the Gemini agent."
+description: "Muse is Meta's personal AI agent, launched in the US on 8 September 2026 and in the UK, the EU and India since. How it works, what it costs, its Sentinel security design, the privacy controversies, what its EU launch leaves open, and how it compares with OpenAI dots and the Gemini agent."
 date: 2026-10-08
-lastmod: 2026-10-25
-last_updated: 2026-10-25
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 last_verified: 2026-10-08
 categories: [Tools]
 tags: ["meta", "muse", "muse-spark", "ai-agents", "personal-agent", "agent-security", "privacy", "gdpr", "eu-availability"]
@@ -25,9 +25,9 @@ related:
 
 **Muse** is Meta's personal AI agent. You talk to it in an app, on the web or in WhatsApp, and it carries out tasks for you on its own computer in Meta's cloud: reading and drafting email, managing your calendar, shopping, booking, researching, and, in a beta, phoning businesses. Meta launched it in the United States on **8 September 2026**. It runs on Meta's own **Muse Spark** model from Meta Superintelligence Labs, the group led by Chief AI Officer Alexandr Wang.
 
-It is also the most-downloaded new AI app of 2026 so far, the product at the centre of Meta's AI strategy, and the subject of more security and privacy reporting in its first month than most agents get in a year. This page collects all of it in one place, says which claims come from Meta and which from reporting, and is honest about what is still unknown.
+When this page was first published in October 2026, it was the most-downloaded new AI app of the year, and it is the product at the centre of Meta's AI strategy. Its first month brought more security and privacy reporting than most agents get in a year. This page collects all of it in one place, says which claims come from Meta and which from reporting, and is honest about what is still unknown.
 
-> **Status on 8 October 2026.** Available in the **United States and Canada** only, for adults (18+). **Not available in the EU, the UK, Switzerland or the rest of the EEA**, and Meta has announced no date. See [Muse and the EU](#muse-and-the-eu) below.
+> **Status on 31 December 2026.** Available in the **United States** (8 September), **Canada** (18 September), **Singapore** (27 October), the **UK** (23 November), the **EU** (7 December) and **India** (15 December). Meta's UK and EU posts say 18 and over, its India post says "anyone aged 18", and the US and Singapore launch posts state no age. Meta's posts do not mention Switzerland, Norway, Iceland or Liechtenstein. The October version of this box said Muse was not available in the EU or the UK. See [Muse and the EU](#muse-and-the-eu) below.
 
 ## At a glance
 
@@ -35,19 +35,19 @@ It is also the most-downloaded new AI app of 2026 so far, the product at the cen
 | --- | --- |
 | **What it is** | A consumer personal agent, not a model. It runs on the Muse Spark model. |
 | **Who makes it** | Meta Superintelligence Labs (MSL), Meta Platforms |
-| **Launched** | 8 September 2026 (US); Canada on 18 September 2026 |
-| **Where you use it** | iOS, Android, the web, WhatsApp, a macOS app; AI glasses announced "in the coming months" |
+| **Launched** | 8 September 2026 (US); Canada on 18 September; Singapore on 27 October; the UK on 23 November; the EU on 7 December; India on 15 December 2026 |
+| **Where you use it** | iOS, Android, the web, WhatsApp, a macOS app, though not every platform in every country (India: iOS and WhatsApp, Android "coming soon"); AI glasses announced "in the coming months" (in the EU, "in the months ahead") |
 | **Where it works** | Its own virtual machine in Meta's cloud ("Muse Secure VM"), not on your device |
 | **Price** | Free tier, plus paid tiers widely reported at $20 and $100 per month (see [Plans and pricing](#plans-and-pricing)) |
-| **Age and sign-up** | 18+; reporting says a payment card is required even on the free tier |
-| **EU availability** | None, no date announced |
+| **Age and sign-up** | Differs by country in Meta's posts: 18 and over in the UK and the EU, "anyone aged 18" in India, no age stated in the US and Singapore launch posts; reporting says a payment card is required even on the free tier |
+| **EU availability** | Since 7 December 2026, for adults (18+), on iOS, Android and muse.ai |
 | **Business version** | Muse for Small Business, 29 September 2026 (US) |
 
 ## Watch: Alexandr Wang on Muse, with Cleo Abram
 
-{{< youtube-consent id="" title="Huge Conversations: Alexandr Wang on Muse (HUGE*, Cleo Abram)" channel="Cleo Abram's HUGE* channel" fallback="https://www.youtube.com/@CleoAbram" caption="Published on Cleo Abram's YouTube channel on 8 October 2026, according to launch-day reporting. The video stays on YouTube; this page links and, once the upload is confirmed, embeds it with click-to-load so nothing reaches YouTube until you press play." >}}
+{{< youtube-consent id="" title="Huge Conversations: Alexandr Wang on Muse (HUGE*, Cleo Abram)" channel="Cleo Abram's HUGE* channel" fallback="https://www.youtube.com/@CleoAbram" caption="Published on Cleo Abram's YouTube channel on 8 October 2026, according to launch-day reporting. We could not confirm which upload on the channel is this interview, so this page links to the channel and embeds no video." >}}
 
-Science and technology journalist **Cleo Abram** opened her *Huge Conversations* interview series in 2024 with Mark Zuckerberg. On **8 October 2026** her channel published a long conversation with **Alexandr Wang**, Meta's Chief AI Officer and the person responsible for Muse. It is trending as this page is written.
+Science and technology journalist **Cleo Abram** opened her *Huge Conversations* interview series in 2024 with Mark Zuckerberg. On **8 October 2026** her channel published a long conversation with **Alexandr Wang**, Meta's Chief AI Officer and the person responsible for Muse. It was trending when this page was first published, on 8 October 2026.
 
 What the conversation covers, according to the only summary we could find on publication day (a Chinese-language write-up, so treat paraphrases as unverified until checked against the video):
 
@@ -58,7 +58,7 @@ What the conversation covers, according to the only summary we could find on pub
 - **Safety and regulation**, including possible common ground between the US and China on AI safety.
 - **Growth**: the 5 million downloads in 22 days figure, which comes from Sensor Tower estimates (see [Adoption](#adoption)).
 
-Two practical notes. First, an interview with the executive who runs the product is a primary source for *what Meta intends*, not for how Muse behaves: weigh it against the independent reporting on this page. Second, if you are in the EU, you can watch the interview, but you cannot use the product it describes.
+Two practical notes. First, an interview with the executive who runs the product is a primary source for *what Meta intends*, not for how Muse behaves: weigh it against the independent reporting on this page. Second, when the interview came out, people in the EU could watch it but not use the product it describes. That changed on 7 December 2026, when Muse launched in the EU.
 
 ## What Muse is, and what it is not
 
@@ -71,12 +71,15 @@ Meta now uses the Muse name for a whole family, which causes real confusion:
 | **Muse Wonder Full** (`muse-wonder-full-1.0`) | The higher-capability variant, 1M context, no per-token API price | Muse Code subscribers on the Power Usage and Maximum Usage plans only |
 | **Muse Spark** (1.1, 1.2, 1.3) | Meta's proprietary model that powers Muse today | Developers, via the Meta Model API |
 | **Muse Spark Open** (since 15 October 2026) | An 816B-total, 42B-active open-weight Muse Spark, under the bespoke Muse Model License, gated download | Developers who self-host at scale |
-| **Muse Glimmer** | A 30B open-weight model, Apache 2.0, ungated | Developers who self-host |
+| **Muse Glimmer** (1.0, and 1.5 since 18 December 2026) | A 30B open-weight model, Apache 2.0, ungated | Developers who self-host |
 | **Muse Code** | A terminal coding agent, beta | Developers |
-| **Muse Image**, **Muse Voice Transcribe** | Media models on Meta's developer site | Developers |
-| **Muse Charm** | A pocket voice device for talking to Muse, previewed at Connect 2026 | Consumers, details later in 2026 |
+| **Muse Image** (1 and 2), **Muse Video 2**, **Muse Voice Transcribe**, **Muse Realtime Voice** | Media and voice models on Meta's developer site | Developers |
+| **Muse Ember** (1.0 since 9 November, 1.1 since 7 December 2026) | What Meta calls its "smallest, most efficient model", no weights published; 1.1 costs $0.07 input / $0.35 output per MTok | Developers, via the Meta Model API |
+| **Muse Charm** | A pocket voice device for talking to Muse, previewed at Connect 2026 | Consumers in the US: $299 (18+), on sale since "earlier this week" according to Meta's post of 3 December 2026 |
 
-The models are covered on [Meta Muse Spark and Llama](/tools/meta-llama/). This page is about the agent. On the agent's model: Meta says "Muse Wonder will soon power experiences in Muse, and will roll out first to subscribers" (12 October 2026). Until that happens Muse runs on Muse Spark, and Meta has given no date. Meta's Muse Code subscriptions page does not state the plan prices, so the prices of the plans that include Muse Wonder Full are not published there.
+The models are covered on [Meta Muse Spark and Llama](/tools/meta-llama/). This page is about the agent. On the agent's model: Meta says "Muse Wonder will soon power experiences in Muse, and will roll out first to subscribers" (12 October 2026). Until that happens Muse runs on Muse Spark, and Meta has given no date. Meta's Muse Code subscriptions page does not state the plan prices. Meta's Muse Wonder model page does, as fetched on 31 December 2026: the two plans that include Muse Wonder Full cost $50.00 (Power Usage) and $200.00 (Maximum Usage) per month.
+
+**Muse Charm.** Meta's post of 3 December 2026 says Muse Charm "went on sale through Muse earlier this week", so the exact first day of sale is not published. "It's $299 and this first run is limited." It is for ages 18 and over and sold in the US only. It "runs on Verizon 5G and includes 12 months of wireless service", and a paid plan is required after those 12 months.
 
 Muse is an applied [AI agent](/glossary/ai-agents/): it plans, uses tools and acts over many steps instead of answering one prompt. The difference from the Meta AI assistant that already lives in Facebook, Instagram and WhatsApp is that Muse is allowed to *do* things in your accounts, and it keeps working in the background after you close the app.
 
@@ -96,11 +99,17 @@ Muse is an applied [AI agent](/glossary/ai-agents/): it plans, uses tools and ac
 | 22 September | Reuters reports Meta tested **human call-centre workers** behind Muse calls; Meta rolls the test back |
 | 23 to 24 September | **Connect 2026**: glasses, background voice mode, Muse's own email address, new connectors, Muse Charm |
 | 29 September | **Muse for Small Business** (US) |
-| 12 October | **Muse Wonder** and **Muse Wonder Full** announced; Meta says Muse Wonder will power Muse "soon", subscribers first |
-| 15 October | **Muse Spark Open** weights released under the Muse Model License |
 | 30 September | Sensor Tower: **5 million downloads** in 22 days |
 | 6 October | TIME reports Muse keeps **hourly-updated profiles** of users and the people they mention |
 | **8 October** | Cleo Abram publishes her interview with Alexandr Wang |
+| 12 October | **Muse Wonder** and **Muse Wonder Full** announced; Meta says Muse Wonder will power Muse "soon", subscribers first |
+| 15 October | **Muse Spark Open** weights released under the Muse Model License |
+| 27 October | Muse launches in **Singapore** on iOS, Android and muse.ai |
+| **23 November** | Muse launches in the **UK** on iOS, Android, muse.ai and WhatsApp, 18+ |
+| 3 December | Meta announces **Muse Charm** on sale in the US at $299, "earlier this week" |
+| **7 December** | Muse launches in the **EU** on iOS, Android and muse.ai, 18+ |
+| 15 December | Muse launches in **India** on iOS and WhatsApp, Android "coming soon" |
+| 21 December | **Muse Network**: Muses of people you trust can coordinate with each other |
 
 ## How Muse works
 
@@ -172,7 +181,8 @@ From Meta's launch and Connect announcements, plus reporting:
 - **Smart home** control.
 - **Background voice mode**: a voice conversation that keeps working while Muse acts. Wang has also previewed real-time video chat as "coming soon".
 - **Phone calls (beta)**: booking restaurants and appointments, customer-service calls. See the next section before relying on it.
-- **AI glasses**: Meta said at Connect that Muse comes to its glasses "in the coming months" and will be able to act on what the wearer is looking at.
+- **AI glasses**: Meta said at Connect that Muse comes to its glasses "in the coming months" and will be able to act on what the wearer is looking at. Its EU post of 7 December 2026 still says "in the months ahead".
+- **Muse Network** (21 December 2026): connects your Muse with the Muses of people you choose, such as family or colleagues, for coordination tasks like comparing calendars. Meta says the Muses "communicate directly over an encrypted channel", and that by default your Muse "checks with you before sharing details beyond what you've allowed for that connection". Meta says it "will be available everywhere Muse is".
 
 ### The phone-call beta and the human callers
 
@@ -192,7 +202,7 @@ Meta's own launch announcement describes a free tier that covers "most of what p
 | Power | $20 per month | about 500 million Muse tokens |
 | Maximum | $100 per month | about 3 billion Muse tokens |
 
-Treat the prices as well corroborated but not stated by Meta, and the token allowances as less certain. Reporting also says a payment card is required at sign-up even for the free tier, acting as an extra age and identity check, and that there is no advertising inside Muse at launch. Muse is separate from **Meta One**, Meta's subscription bundle for its apps.
+Treat the prices as well corroborated but not stated by Meta, and the token allowances as less certain. Meta's UK, EU and India launch posts (November and December 2026) also mention "subscription plans" without naming prices. Reporting also says a payment card is required at sign-up even for the free tier, acting as an extra age and identity check, and that there is no advertising inside Muse at launch. Muse is separate from **Meta One**, Meta's subscription bundle for its apps.
 
 Developers do not pay Muse prices. The Muse Spark model behind it is billed per token through the Meta Model API; see [what Muse Spark costs](/tools/meta-llama/#what-muse-spark-costs).
 
@@ -229,9 +239,11 @@ On 21 September, Ars Technica reported a flaw found by Patrick Wardle: any local
 
 ## Muse and the EU
 
-**Muse is not available in any EU country, nor in the UK, Switzerland or the wider EEA.** App store listings in Germany, France, the Netherlands, Spain, Italy and Ireland show nothing, Meta's help centre says only that Muse is "not yet available in all locations", and Meta has published no European date. Some trackers list Mexico; we could not confirm it.
+**Muse launched in the EU on 7 December 2026**, two weeks after the UK (23 November). Meta's EU post says "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai", that you can "chat with Muse in the app or directly in WhatsApp", and that Muse "is coming to Meta's AI glasses in the months ahead". On data, the post says: "Your conversations with Muse, and the data in your virtual machine, aren't shared with Meta's advertising systems." On training: "You'll be able to decide whether we can use your interactions with Muse to train and improve AI at Meta", with a switch in Settings, and Meta says it does not use "interactions containing your private messages, such as emails or Instagram Direct Messages".
 
-Meta has not said why. The following is analysis, not a Meta statement:
+What the EU post does not say: it lists no member states, does not mention Switzerland, Norway, Iceland or Liechtenstein, names no data location, and does not mention GDPR, the AI Act or any regulator. It does not say whether the training setting starts on or off.
+
+**Before 7 December.** The October 2026 version of this section said Muse was not available in any EU country, in the UK, Switzerland or the wider EEA. App store listings in Germany, France, the Netherlands, Spain, Italy and Ireland showed nothing, Meta's help centre said only that Muse was "not yet available in all locations", and Meta had published no European date. Meta never said why. The analysis this page gave then, not a Meta statement, still describes what an EU rollout has to answer:
 
 - **GDPR.** Muse processes email, calendars, payments and, per the TIME reporting, information about third parties who never agreed to anything. Training on interaction data by default with an opt-out is the model that led Meta to pause AI training on EU user content in 2024. Meta's lead EU regulator is Ireland's Data Protection Commission, which has fined Meta repeatedly; we found no DPC statement on Muse.
 - **The EU AI Act.** General-purpose AI model obligations have applied since 2 August 2025, and the Article 50 transparency duties for systems that interact with people, such as making clear that a caller is an AI, apply from 2 August 2026. The human-caller episode is the kind of thing a European rollout would have to answer for.
@@ -239,9 +251,9 @@ Meta has not said why. The following is analysis, not a Meta statement:
 
 **What this means if you are in the EU:**
 
-- You can watch the interview, read the coverage and use Muse Spark through the Meta Model API where Meta's terms allow it. You cannot use the Muse app.
-- **Do not route around it with a VPN or a US account.** Beyond Meta's terms, connecting a work mailbox or calendar means handing colleagues' and customers' personal data to a service with no EU offering, no data processing agreement for your organisation and no stated EU data residency. For a company that is a GDPR problem, not a technicality.
-- If you need this kind of agent in Europe today, compare the alternatives below on regional availability first: several have their own EEA restrictions too.
+- You can now use the Muse app as a consumer, as well as Muse Spark through the Meta Model API where Meta's terms allow it.
+- **Think twice before connecting a work account.** Connecting a work mailbox or calendar means handing colleagues' and customers' personal data to a consumer service. Meta's EU post names no data location and says nothing about a data processing agreement for organisations. For a company that is a GDPR question to settle first, not a technicality.
+- If you need this kind of agent at work in Europe, compare the alternatives below on regional availability and business terms first: several have their own EEA restrictions too.
 
 ## How Muse compares
 
@@ -255,22 +267,22 @@ The autumn of 2026 brought three big "agent that works for you" launches within 
 | **Runs where** | Cloud VM per user | Cloud computer and browser per agent | Cloud, with agent sandbox | Your desktop, now also cloud |
 | **Identity** | Own email address | Works in ChatGPT, Slack, Teams | Own workspace identity and email for coworker agents | Your accounts |
 | **Price** | Free tier; $20 and $100 reported | First dot included in Pro and Business Premium (reported) | Not published | Part of paid Claude plans |
-| **EU** | Not available | Pro excludes EEA, Switzerland and UK (per OpenAI help centre, reported) | Private preview; regions not published | Available |
+| **EU** | Available since 7 Dec 2026 (18+) | Pro excludes EEA, Switzerland and UK (per OpenAI help centre, reported) | Private preview; regions not published | Available |
 
-Read the table as a snapshot; every column is changing month to month. See [OpenAI's DevDay launches](/news/openai-gpt-6-1-sol/), [the Gemini agent](/news/google-gemini-agent-gemini-at-work/) and [Claude Cowork](/tools/claude-cowork/).
+Read the table as a snapshot; every column is changing month to month. Only the Muse column was re-checked on 31 December 2026; the other columns date from October 2026. See [OpenAI's DevDay launches](/news/openai-gpt-6-1-sol/), [the Gemini agent](/news/google-gemini-agent-gemini-at-work/) and [Claude Cowork](/tools/claude-cowork/).
 
 ## For builders
 
 - **You cannot build on Muse directly** beyond connectors. There is no public Muse agent SDK that we could find. What you can build on is **Muse Spark** through the OpenAI-compatible Meta Model API, see [Meta Muse Spark and Llama](/tools/meta-llama/).
-- **Connectors are the platform play.** If you run a consumer service in the US, expect users to ask whether "Muse can do it". Decide your agent policy deliberately, as Amazon and Shopify did in opposite directions.
+- **Connectors are the platform play.** If you run a consumer service in a country where Muse is offered, expect users to ask whether "Muse can do it". Decide your agent policy deliberately, as Amazon and Shopify did in opposite directions.
 - **Copy the architecture, not the product.** The sealed cell, out-of-band credentials, a separate approval agent and consent prompts outside the conversation are a good template for any agent you build that holds delegated access.
 - **Plan for disclosure.** If your agent calls, emails or messages people, it should say what it is. The Muse calling episode shows how fast that becomes the story.
 
 ## When to use it, and when not
 
-**Consider Muse** if you are in the US or Canada, want a consumer agent that already lives in WhatsApp and Meta's apps, and are comfortable with Meta holding a long-running memory of your accounts.
+**Consider Muse** if you are in a country where it is offered (on 31 December 2026: the US, Canada, Singapore, the UK, the EU and India), want a consumer agent that already lives in WhatsApp and Meta's apps, and are comfortable with Meta holding a long-running memory of your accounts.
 
-**Hold off** if you are in the EU (it is not offered), if you would connect a work account holding other people's personal data, if your use depends on reliable phone calls with clear disclosure, or if you need Amazon. For businesses, wait for clear terms on training and retention.
+**Hold off** if you are in a country where it is not offered, if you would connect a work account holding other people's personal data, if your use depends on reliable phone calls with clear disclosure, or if you need Amazon. For businesses, wait for clear terms on training and retention.
 
 ## Further reading
 
@@ -285,10 +297,18 @@ Read the table as a snapshot; every column is changing month to month. See [Open
 
 Meta's own pages are primary sources for what Meta states. Everything else is reporting, used for what Meta has not said, and named as such in the text. Several news sites were not reachable from our research environment on 8 October 2026; claims we could only see through search summaries are marked "reported" in the text.
 
+- [Meet Muse: Your Personal AI Agent, Now in the EU, Meta newsroom, 7 December 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/): EU launch for ages 18 and over on iOS, Android and muse.ai, WhatsApp chat, glasses "in the months ahead", the advertising and training statements.
+- [Introducing Muse in the UK, Meta newsroom, 23 November 2026](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/): UK launch for ages 18 and over on iOS, Android, muse.ai and WhatsApp, subscription plans without prices.
+- [Muse Is Now Available in India, Meta newsroom, 15 December 2026](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/): India launch on iOS and WhatsApp, Android "coming soon"; "available to anyone aged 18 in India" (re-read on 1 January 2027).
+- [Muse Is Now Available in Singapore, Meta newsroom, 27 October 2026](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/): Singapore launch on iOS, Android and muse.ai; re-read on 1 January 2027, it states no minimum age.
+- [Meet Muse Charm, Meta newsroom, 3 December 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/): $299, US only, 18+, Verizon 5G with 12 months of service, on sale "earlier this week".
+- [Muse Network, Meta newsroom, 21 December 2026](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/): Muse-to-Muse coordination over an encrypted channel, approval before sharing beyond what you allowed.
+- [Build for everyday coding and agent workflows with Muse Ember 1.1, Meta developer blog, 7 December 2026](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1) and [Start building with Muse Ember, 9 November 2026](https://dev.meta.ai/resources/blog/build-with-muse-ember): the Ember model IDs and prices; details on [Meta Muse Spark and Llama](/tools/meta-llama/).
+- [Muse Wonder on the Meta developer site, fetched 31 December 2026](https://dev.meta.ai/models/muse-wonder): unchanged `muse-wonder-1.0` price and the $50.00 and $200.00 monthly prices of the Muse Code plans that include Muse Wonder Full.
 - [Introducing Muse Wonder and Muse Wonder Full, Meta newsroom, 12 October 2026](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/): the two models, API and Muse Code availability, and the "soon" rollout to the Muse agent.
 - [Muse Wonder on the Meta developer site, fetched 25 October 2026](https://developer.meta.ai/models/muse-wonder/): model IDs, price and context; and [Muse Code subscriptions, fetched 25 October 2026](https://dev.meta.ai/docs/muse-code/subscriptions/): the four plans and which include Muse Wonder Full.
 - [Introducing Muse Spark Open, Meta AI Research, 15 October 2026](https://research.meta.ai/blog/muse-spark-open): parameters, context and licence.
-- [Introducing Muse, Meta newsroom, 8 September 2026](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/): the launch, platforms, the Muse Spark basis and the free-plus-subscription framing without prices.
+- [Introducing Muse, Meta newsroom, 8 September 2026](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/): the launch, platforms, the Muse Spark basis and the free-plus-subscription framing without prices; re-read on 1 January 2027, it states no minimum age.
 - [How We Built Safety Into Muse, Meta AI Research](https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse): the runtime cell, Sentinel, credential service, classifiers, approval UI and bug bounty.
 - [The biggest news from Connect 2026, Meta newsroom, 24 September 2026](https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/): glasses, voice mode, Muse's own email, connectors and Muse Charm.
 - [Meta debuts Muse, Axios, 8 September 2026](https://www.axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent): launch coverage and Wang's comments on the business model.

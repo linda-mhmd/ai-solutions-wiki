@@ -19,14 +19,14 @@ alternatives:
 solutions:
   - solutions/finance/document-processing
   - solutions/retail/recommendation-engine
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
 LangChain is the most widely adopted framework for building applications powered by large language models. It provides abstractions for common LLM patterns (retrieval-augmented generation, agents, chains) and integrations with hundreds of models, vector stores, document loaders, and tools. For enterprise AI projects, LangChain accelerates development by providing tested patterns for common workflows and a consistent interface across different LLM providers.
 
-LangChain reached its first stable release, version 1.0, on October 22, 2025. Version 1.0 reorients the framework around agents (a new `create_agent` abstraction built on the LangGraph runtime) and adopts semantic versioning, with a commitment to no breaking changes until 2.0. The release also moved legacy modules into a separate `langchain-classic` package. Version 1.1 followed on December 2, 2025, then 1.2 (December 2025), 1.3 (May 2026), and 1.4 (3 September 2026); the current release is 1.4.2. LangChain is available in both Python and JavaScript or TypeScript, with the Python ecosystem being the more mature of the two.
+LangChain reached its first stable release, version 1.0, in October 2025: `langchain` 1.0.0 was published on GitHub and PyPI on 17 October 2025, and LangChain announced it on its blog on 22 October 2025. Version 1.0 reorients the framework around agents (a new `create_agent` abstraction built on the LangGraph runtime) and adopts semantic versioning, with a commitment to no breaking changes until 2.0. The release also moved legacy modules into a separate `langchain-classic` package. Version 1.1 followed on 24 November 2025, then 1.2 (15 December 2025), 1.3 (12 May 2026), 1.4 (3 September 2026), 1.5 (11 November 2026), 1.6 (10 December 2026) and 1.7 (15 December 2026, UTC). On 31 December 2026 the current release is 1.7.1 (21 December 2026). The 1.5.0 release notes say it "drops support for Python 3.10": the minimum is now Python 3.11, and "Users on Python 3.10 will continue to resolve `langchain` 1.4.x." LangChain is available in both Python and JavaScript or TypeScript, with the Python ecosystem being the more mature of the two.
 
 Official documentation: https://docs.langchain.com/ (the legacy site at https://python.langchain.com/docs/ still resolves).
 
@@ -57,7 +57,7 @@ LCEL chains are inspectable (you can see the internal steps), streamable (partia
 
 ## Agent Middleware
 
-LangChain 1.0 introduced a middleware system that gives fine-grained control at each step of the agent loop. Middleware can run before or after the model call, modify state, or short-circuit execution. Built-in middleware covers common production needs: human-in-the-loop approval, conversation summarization to manage long contexts, and PII redaction. Version 1.1 added more, including a model-retry middleware with configurable exponential backoff for transient provider errors, and content moderation middleware that can apply OpenAI moderation across user input, model responses, and tool output. Version 1.1 also added model profiles, a `.profile` attribute on chat models that describes capabilities such as structured output and function calling, sourced from the open-source models.dev project.
+LangChain 1.0 introduced a middleware system that gives fine-grained control at each step of the agent loop. Middleware can run before or after the model call, modify state, or short-circuit execution. Built-in middleware covers common production needs: human-in-the-loop approval, conversation summarization to manage long contexts, and PII redaction. Version 1.1 added more, including a model-retry middleware with configurable exponential backoff for transient provider errors, and content moderation middleware that can apply OpenAI moderation across user input, model responses, and tool output. Version 1.1 also added model profiles, a `.profile` attribute on chat models that describes capabilities such as structured output and function calling, sourced from the open-source models.dev project. Later releases kept extending the agent loop: 1.5.0 added model router and auto mode middleware (with `ModelRouterMiddleware` marked beta), 1.6.0 added a native tool search mode and tool search middleware, and 1.7.0 deprecates the agent's v3 event streaming hooks.
 
 ## RAG with LangChain
 
@@ -84,7 +84,7 @@ LangChain is less suitable when you need a minimal, dependency-light solution (c
 
 ## LangGraph and Deep Agents
 
-LangGraph is a separate library in the LangChain ecosystem for building stateful, multi-actor applications. It supports cycles, conditional branching, and persistent state, and LangGraph reached its own 1.0 release in October 2025. As of LangChain 1.0 the two are closely linked: `create_agent` is built on the LangGraph runtime, so a LangChain agent inherits LangGraph features like streaming, checkpointing, and human-in-the-loop. LangChain now frames its agent stack as three layers: LangGraph for low-level orchestration, LangChain (`create_agent`) for a configurable agent harness, and Deep Agents for a higher-level, batteries-included option. See the {{< relref "tools/langgraph" >}} article for details.
+LangGraph is a separate library in the LangChain ecosystem for building stateful, multi-actor applications. It supports cycles, conditional branching, and persistent state, and LangGraph reached its own 1.0 release in October 2025. LangGraph 1.3.0 (8 December 2026) dropped Python 3.10 across `langgraph`, `prebuilt`, the CLI and the Python SDK. As of LangChain 1.0 the two are closely linked: `create_agent` is built on the LangGraph runtime, so a LangChain agent inherits LangGraph features like streaming, checkpointing, and human-in-the-loop. LangChain now frames its agent stack as three layers: LangGraph for low-level orchestration, LangChain (`create_agent`) for a configurable agent harness, and Deep Agents for a higher-level, batteries-included option. See the {{< relref "tools/langgraph" >}} article for details.
 
 Deep Agents is a newer, standalone agent harness from LangChain (the `deepagents` package, first published in July 2025 and at 0.7 by September 2026) aimed at long-running, multi-step tasks. It packages sensible defaults around the tool-calling loop: a planning tool to break work into steps, file-system style tools to offload large outputs and avoid context overflow, sub-agent delegation for specialized tasks, and persistent memory across threads via the LangGraph store. Like `create_agent`, it runs on the LangGraph runtime.
 
@@ -95,10 +95,15 @@ LangChain is open-source (MIT license) and free. LangSmith is the commercial sid
 ## Sources and Further Reading
 
 - [LangChain Documentation](https://docs.langchain.com/) - Official unified documentation covering all components, integrations, and usage patterns
-- [LangChain 1.0 release announcement](https://changelog.langchain.com/announcements/langchain-1-0-now-generally-available) - Official changelog entry detailing create_agent, middleware, standard content blocks, and the stability commitment
+- [LangChain and LangGraph 1.0 announcement](https://www.langchain.com/blog/langchain-langgraph-1dot0) (22 October 2025): LangChain's blog post on create_agent, middleware, standard content blocks, and the stability commitment. The changelog entry this page used to link now redirects to the LangSmith changelog.
+- [LangChain Python changelog](https://docs.langchain.com/oss/python/releases/changelog) and the GitHub releases [langchain==1.0.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.0.0) (17 October 2025) and [langchain==1.1.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.1.0) (24 November 2025, UTC; the docs changelog shows 25 November 2025), checked 1 January 2027
 - [LangChain GitHub Repository](https://github.com/langchain-ai/langchain) - Source code, examples, and community contributions
 - [LangSmith Documentation](https://docs.smith.langchain.com/) - Observability platform documentation for tracing and evaluation
 - [LangChain Blog](https://www.langchain.com/blog) - Technical articles on new features, best practices, and use cases
-- [langchain on PyPI](https://pypi.org/project/langchain/) and [deepagents on PyPI](https://pypi.org/project/deepagents/) - release history (checked 25 September 2026)
+- [langchain on PyPI](https://pypi.org/project/langchain/) and [deepagents on PyPI](https://pypi.org/project/deepagents/) - release history (checked 25 September 2026 and 31 December 2026; langchain 1.7.1 uploaded 21 December 2026)
+- [langchain 1.5.0 release notes](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.0) (11 November 2026), [1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) (10 December 2026), [1.7.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0) (15 December 2026, UTC) and [1.7.1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1) (21 December 2026) - GitHub releases
+- [LangGraph 1.3.0 release notes](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) (8 December 2026) - drops Python 3.10
+- [MCP Events and Skills reach the SDKs, agent frameworks drop Python 3.10 and .NET 8](/news/mcp-a2a-agent-frameworks-december-2026/) - this wiki's December 2026 roundup
+- [LangChain Series B announcement](https://www.langchain.com/blog/series-b) (20 October 2025): "$125M at a $1.25B valuation", led by IVP
 - [LangSmith pricing](https://www.langchain.com/pricing) - Developer, Plus ($39 per seat per month), and Enterprise tiers
 - [Amazon Kendra availability change](https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html) - AWS notice closing Kendra to new customers

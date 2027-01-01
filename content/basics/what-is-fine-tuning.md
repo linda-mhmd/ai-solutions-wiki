@@ -2,13 +2,14 @@
 title: "What is Fine-tuning?"
 description: "Fine-tuning adapts a pre-trained AI model to a specific task or domain using your own data. When it makes sense, what it costs, and when prompt engineering is better."
 date: 2026-06-22
-lastmod: 2026-09-25
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 last_verified: 2026-09-25
 level: 2
 categories: [Basics]
 tags: ["fine-tuning", "lora", "llm", "model-training", "custom-model", "ai-basics"]
-docs: "https://platform.openai.com/docs/guides/fine-tuning"
-docs_label: "OpenAI Fine-tuning Guide"
+docs: "https://huggingface.co/docs/peft"
+docs_label: "Hugging Face PEFT documentation"
 faqs:
   - question: "What is the difference between fine-tuning and prompt engineering?"
     answer: "Prompt engineering shapes the model's output through instructions in the prompt. Fine-tuning changes the model's weights (parameters) so it permanently behaves differently. Prompt engineering is fast and cheap but requires the instructions every time. Fine-tuning is expensive and slow upfront but produces a model that has internalized the behavior, runs faster at inference time, and does not need lengthy instructions in every prompt. Try prompt engineering first; fine-tune only if the quality ceiling with prompts is insufficient."
@@ -19,7 +20,7 @@ faqs:
   - question: "What is LoRA and why does everyone use it?"
     answer: "LoRA (Low-Rank Adaptation) trains only a small set of additional parameters rather than updating all of the original model's billions of weights. This makes fine-tuning 10-100x cheaper and faster while achieving comparable results. A LoRA adapter is a small file (a few hundred MB) that you apply on top of a base model at inference time. Multiple LoRA adapters can be trained for different tasks and swapped without reloading the full model."
   - question: "Can I fine-tune ChatGPT or Claude?"
-    answer: "Mostly not any more, for new users. OpenAI is winding down its self-serve fine-tuning platform: since 7 May 2026 organisations that have never run fine-tuning cannot start, and existing customers lose the ability to create new jobs on 6 January 2027 (the remaining trainable base models are the GPT-4.1 family). Anthropic does not offer fine-tuning through its own API; Amazon Bedrock still lists fine-tuning only for the older Claude 3 Haiku. For open-weight models (Llama, Mistral, Qwen, Gemma, Phi), you can fine-tune on your own infrastructure or via cloud providers including Amazon Bedrock and Hugging Face."
+    answer: "Not on OpenAI's own platform any more. OpenAI shut down its self-serve fine-tuning API and the Fine-tuning tab in its dashboard on 15 December 2026, ahead of the original 6 January 2027 cutoff for new jobs. Models you already fine-tuned there still serve inference until their base model shuts down. Anthropic does not offer fine-tuning through its own API; Amazon Bedrock still lists fine-tuning only for the older Claude 3 Haiku. For open-weight models (Llama, Mistral, Qwen, Gemma, Phi), you can fine-tune on your own infrastructure or via cloud providers including Amazon Bedrock and Hugging Face."
 ---
 
 {{< quickanswer >}}
@@ -127,7 +128,7 @@ Fine-tuning bakes the knowledge or behaviour into the model itself, so you do no
 
 ## Fine-tuning with the OpenAI API
 
-**Note (September 2026):** OpenAI is winding down its self-serve fine-tuning platform. Since 7 May 2026 it is closed to organisations that have not fine-tuned before; since 2 July 2026 organisations that have not used a fine-tuned model in the past 60 days cannot create new jobs either; and from 6 January 2027 no one can create new jobs; already fine-tuned models keep working until their base model is retired. The example below shows the general shape of an API fine-tuning workflow; for new projects, LoRA on an open-weight model (next section) or a cloud provider's managed fine-tuning is the realistic route.
+**Note (updated 31 December 2026):** OpenAI has shut down its self-serve fine-tuning platform. It closed to organisations that had not fine-tuned before on 7 May 2026, and to organisations that had not used a fine-tuned model in the past 60 days on 2 July 2026. On 15 December 2026 the self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down for everyone, ahead of the original 6 January 2027 cutoff for new jobs. OpenAI's deprecations page says `/v1/fine_tuning/jobs` and its subpaths now return HTTP 410, so the `client.fine_tuning.jobs.create` call below no longer works against OpenAI, and job history is gone. Already fine-tuned models keep serving inference until their base model shuts down. For models fine-tuned on the `gpt-4o`, `gpt-4o-mini`, `gpt-4.1` and `gpt-4.1-mini` snapshots that is 14 January 2027, because fine-tuned versions "follow the same shutdown schedule as their underlying base models". The example below shows the general shape of an API fine-tuning workflow. For new projects, LoRA on an open-weight model (next section) or a cloud provider's managed fine-tuning is the realistic route.
 
 ```bash
 pip install openai
@@ -161,7 +162,7 @@ with open("training.jsonl", "rb") as f:
     response = client.files.create(file=f, purpose="fine-tune")
     file_id = response.id
 
-# Start fine-tuning job
+# Start fine-tuning job (OpenAI returns HTTP 410 here since 15 December 2026)
 job = client.fine_tuning.jobs.create(
     training_file=file_id,
     model="gpt-4.1-mini-2025-04-14",
@@ -219,6 +220,7 @@ The LoRA adapter saves as a small file. Apply it to the base model at inference 
 ## Further reading
 
 - [OpenAI Supervised Fine-tuning Guide](https://developers.openai.com/api/docs/guides/supervised-fine-tuning): Data format specs, supported base models and the wind-down notice
-- [OpenAI Deprecations: self-serve fine-tuning](https://developers.openai.com/api/docs/deprecations): Timeline for the fine-tuning wind-down (checked 25 September 2026)
+- [OpenAI Deprecations: self-serve fine-tuning](https://developers.openai.com/api/docs/deprecations): Timeline for the fine-tuning wind-down, the 15 December 2026 shutdown, the endpoints that return HTTP 410 and the 14 January 2027 GPT-4o and GPT-4.1 shutdown (checked 31 December 2026)
+- [OpenAI API changelog, 15 December 2026](https://developers.openai.com/api/docs/changelog): "You can no longer create jobs or retrieve job history." (checked 31 December 2026)
 - [Hugging Face PEFT documentation](https://huggingface.co/docs/peft): LoRA, prefix tuning, and other parameter-efficient methods
 - [Amazon Bedrock fine-tuning](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html): Managed fine-tuning for Amazon Nova, Titan, Llama 3.1/3.2 and Claude 3 Haiku models

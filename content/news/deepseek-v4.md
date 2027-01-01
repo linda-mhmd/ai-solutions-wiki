@@ -2,8 +2,8 @@
 title: "DeepSeek Releases V4 Open-Weight Models"
 description: "On 24 April 2026 DeepSeek released a preview of DeepSeek-V4-Pro and DeepSeek-V4-Flash as open weights under the MIT license on Hugging Face."
 date: 2026-07-06
-lastmod: 2026-07-06
-last_updated: 2026-07-06
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 categories: [News]
 tags: [deepseek, open-weights, mixture-of-experts, long-context, model-release]
 related:
@@ -29,6 +29,7 @@ A 1 million token context window makes DeepSeek-V4 a {{< relref "glossary/long-c
 ## Sources
 
 1. DeepSeek. "DeepSeek-V4 release" (24 April 2026). [https://api-docs.deepseek.com/news/news260424](https://api-docs.deepseek.com/news/news260424)
+2. Hugging Face, deepseek-ai/DeepSeek-V4-Pro model card, licence MIT (read 1 January 2027). [https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
 
 ## Further reading
 

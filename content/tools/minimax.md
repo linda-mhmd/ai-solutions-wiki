@@ -1,10 +1,10 @@
 ---
 title: "MiniMax"
-description: "MiniMax's current language models, MiniMax-M3 and MiniMax-M3.1-Flash: a 428B total, 23B active multimodal mixture-of-experts line with sparse attention and a 1M token context. Architecture, API prices, the MiniMax Community License and self-reported benchmarks."
+description: "MiniMax's language models: MiniMax M4 (2.74T total, 66B active, released 3 December 2026, weights not yet out) and the open-weight MiniMax-M3 and M3.1-Flash (428B total, 23B active, sparse attention, 1M context). Architecture, API prices, the MiniMax Community License and self-reported benchmarks."
 date: 2026-10-25
-last_updated: 2026-10-25
-lastmod: 2026-10-25
-last_verified: 2026-10-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
+last_verified: 2026-12-31
 tags: ["open-weight", "llm", "minimax", "mixture-of-experts", "sparse-attention", "multimodal", "model-provider", "api"]
 tool_category: "AI"
 related:
@@ -25,21 +25,31 @@ related:
   <figcaption>M3.1-Flash keeps M3's core and changes the layers around it: attention, quantisation and decoding.</figcaption>
 </figure>
 
-**MiniMax** builds foundation models across text, video, speech and music, and sells them through its own apps and an API. Its current language models are **MiniMax-M3** (1 June 2026) and **MiniMax-M3.1-Flash** (19 October 2026). Both are natively multimodal [mixture-of-experts](/glossary/mixture-of-experts/) models of roughly 428 billion total and 23 billion active parameters, built on MiniMax's own sparse attention, with a context window of up to 1 million tokens. Both are published as open weights under the **MINIMAX COMMUNITY LICENSE**, which is not an open-source licence: read the licence section before you build on either.
+**MiniMax** builds foundation models across text, video, speech and music, and sells them through its own apps and an API. Its newest language model is **MiniMax M4** (3 December 2026), a 2.74T-total, 66B-active model that MiniMax calls an open-weight flagship but whose weights are not yet published (see below). Its open-weight language models are **MiniMax-M3** (1 June 2026) and **MiniMax-M3.1-Flash** (19 October 2026); MiniMax's pricing page now lists M3 under "Legacy Models". M3 and M3.1-Flash are natively multimodal [mixture-of-experts](/glossary/mixture-of-experts/) models of roughly 428 billion total and 23 billion active parameters, built on MiniMax's own sparse attention, with a context window of up to 1 million tokens. Both are published as open weights under the **MINIMAX COMMUNITY LICENSE**, which is not an open-source licence: read the licence section before you build on either.
 
 MiniMax describes itself as "a global AI foundation model company" founded in early 2022. Its M3.1 Flash announcement compares the model against "Chinese models", and the wiki groups it with the Chinese open-weight labs in the [2026 LLM landscape](/comparisons/llm-landscape-2026/). Every benchmark on this page is MiniMax's own and has not been independently reproduced.
 
 ## The current line-up
 
-As of 25 October 2026:
+As of 25 October 2026, with the M4 and H3 Image rows added on 31 December 2026:
 
 | Model | Released | Shape | Input / output | Context | Licence |
 |---|---|---|---|---|---|
+| **MiniMax M4** (and M4-Highspeed on the API) | 3 December 2026 (release notes); weights not published | 2.74T total, 66B active per token | "Natively multimodal"; modalities not listed | 1M tokens | Not published |
+| **MiniMax-H3-Image** | 10 November 2026 (release notes); Hugging Face repository created 3 November | 33.1B diffusion transformer; text-to-image and image editing | Text and image in; image out | Not applicable | MiniMax-H3-Image Community License Agreement (terms not reviewed here) |
 | **MiniMax-M3.1-Flash** | API 19 October 2026; open weights on Hugging Face (date not published, see below) | ~428B total, 23B active MoE | Text, image, video in; text out | Up to 1,000,000 tokens | MINIMAX COMMUNITY LICENSE |
 | **MiniMax-M3** | 1 June 2026 | ~428B total, ~23B active MoE | Text, image, video in; text out | Up to 1M tokens on the API, "with a guaranteed minimum of 512K tokens" | MINIMAX COMMUNITY LICENSE |
 | **MiniMax-H3** | 31 July 2026 | 33B dense single-stream transformer (H3-Omni-Transformer) | Text, image, video, audio in; video with audio out | Not applicable | MiniMax H3 Community License, with excluded territories |
 
-MiniMax-M3 remains available on the API alongside M3.1-Flash. MiniMax says a larger **Pro** model "will also arrive later"; no date is given.
+MiniMax-M3 remains available on the API alongside M3.1-Flash, but the pricing page now files it under "Legacy Models", so treat it as on its way out. In October MiniMax said a larger **Pro** model "will also arrive later". The model that arrived in December is called M4, and MiniMax does not say whether it is that Pro model.
+
+### MiniMax M4
+
+MiniMax's release notes list **MiniMax M4** on **3 December 2026**: "New Open-Weight Flagship: Scaling Model Intelligence Under Compute Constraints." The blog post itself is undated. Per the post, M4 is "Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token", with a 1-million-token context; the GitHub README gives the same figures. "All 68 attention layers of M4 adopt our newly proposed sparse attention mechanism, MSA2", which MiniMax says cuts the per-token KV cache by four times against the previous version. A technical report is in the `MiniMax-AI/MiniMax-M4` GitHub repository (created 3 December 2026).
+
+**The weights are not out.** The blog says MiniMax will open-source them after "internal and third-party safety evaluations" and adds "We hope to complete this within the next few weeks." The GitHub README says "We will release the weights soon." As of 31 December 2026 there is no M4 repository among MiniMax's Hugging Face models, and no licence is published, so M4 is in practice a closed API for now. Do not assume the MINIMAX COMMUNITY LICENSE will carry over.
+
+**Vendor claims, not reproduced.** MiniMax says that M4 "deployed on Huawei's 950DT delivers 3× the throughput of Kimi K3.1 deployed on NVIDIA's most advanced GB300", citing SemiAnalysis for the Kimi figure. That compares different chips and uses a third-party number for the rival, so it says little about either model alone. The only benchmark score in the post's text is 38.2 on Posttrain Bench v1.2; the other results are in images.
 
 ### Dates, precisely
 
@@ -76,19 +86,24 @@ The M3 model card quotes different numbers, "9× prefill and 15× decode speedup
 
 ## API pricing
 
-From MiniMax's pricing page, fetched 25 October 2026, in US dollars per million tokens:
+From MiniMax's pricing page, fetched 25 October 2026 and again on 31 December 2026 (all rows below checked that day), in US dollars per million tokens:
 
 | Model | Input | Output | Cache read |
 |---|---|---|---|
+| **MiniMax-M4** | $0.80 | $3.10 | $0.05 |
+| **MiniMax-M4-Highspeed** | $1.60 | $6.20 | $0.10 |
+| **MiniMax-M4**, US hosting by partners | $1.20 | $4.65 | $0.075 |
+| **MiniMax-M4-Highspeed**, US hosting by partners | $2.40 | $9.30 | $0.15 |
 | **MiniMax-M3.1-Flash** | $0.15 | $0.60 | $0.015 |
-| **MiniMax-M3**, up to 512K input tokens, Standard | $0.30 | $1.20 | $0.06 |
+| **MiniMax-M3** (Legacy), up to 512K input tokens, Standard | $0.30 | $1.20 | $0.06 |
 | **MiniMax-M3**, over 512K input tokens, Standard | $0.60 | $2.40 | $0.12 |
 | **MiniMax-M3**, up to 512K input tokens, Priority | $0.45 | $1.80 | $0.09 |
 | **MiniMax-M3**, over 512K input tokens, Priority | $0.90 | $3.60 | $0.18 |
 
 How to read it:
 
-- **M3.1-Flash is flat.** MiniMax's announcement calls it "Flat pricing per 1M tokens", with no long-context surcharge. On the pricing page its row sits in its own table above the Standard and Priority tabs and carries no tier label, so it is most likely the standard rate. The page does not say whether Priority applies to M3.1-Flash.
+- **M4 costs about five times M3.1-Flash** on input ($0.80 against $0.15) and output ($3.10 against $0.60), by arithmetic. Highspeed doubles every M4 rate, and US hosting by partners costs 1.5 times the standard M4 rate. The pricing page shows no cache-write price for M4 (not published).
+- **M3.1-Flash is flat.** MiniMax's announcement calls it "Flat pricing per 1M tokens", with no long-context surcharge. On the pricing page it now sits with M4 under "Official Models" and carries no tier label; the Standard and Priority tabs appear only for M3, under "Legacy Models". The page does not say whether Priority applies to M3.1-Flash or M4.
 - **M3's rates are discounted list prices.** Each M3 row is labelled "Permanent 50% off" against a struck-through price twice as high ($0.60 and $2.40 standard, up to 512K).
 - **Priority** "provides priority admission for faster response times and improved request reliability", is enabled with `service_tier: priority`, and "is 1.5x standard". The M3 Priority rows match that rule exactly.
 - **The "70% cheaper" claim is not a per-token figure.** MiniMax says that for agentic tasks M3.1-Flash's "overall usage cost is 70% lower than its predecessor". Per token, against M3's discounted standard rate up to 512K, M3.1-Flash is 50% lower on input ($0.15 against $0.30) and output ($0.60 against $1.20), and 75% lower on cache reads ($0.015 against $0.06). Any saving beyond that would have to come from using fewer tokens per task, which MiniMax asserts but does not break down.
@@ -142,7 +157,7 @@ What to notice before quoting any of it:
 
 ## How to access it
 
-1. **MiniMax API.** MiniMax recommends its Anthropic-compatible endpoint and also offers an OpenAI-compatible one; its documentation covers using M-series models inside Claude Code, Cursor and other coding tools. M3.1-Flash is also in MiniMax's **M Plan** subscription and its **MiniMax Code** app.
+1. **MiniMax API.** MiniMax recommends its Anthropic-compatible endpoint and also offers an OpenAI-compatible one; its documentation covers using M-series models inside Claude Code, Cursor and other coding tools. M3.1-Flash is also in MiniMax's **M Plan** subscription and its **MiniMax Code** app. The pricing page lists MiniMax-M4 and MiniMax-M4-Highspeed as API models; the M4 post itself names no model id.
 2. **Download the weights** from Hugging Face (`MiniMaxAI/MiniMax-M3.1-Flash`, `MiniMaxAI/MiniMax-M3`) and serve them with SGLang, vLLM or TokenSpeed, which the M3.1-Flash card recommends; Transformers, KTransformers, Unsloth and ATOM support are listed as "in progress". At about 428B total parameters, this is a multi-GPU server model.
 3. **Third-party hosts.** The wiki's [Together AI](/tools/together-ai/) page lists MiniMax M3 on serverless and provisioned throughput as of September 2026, and OpenRouter lists both M3 and M3.1-Flash. Check each host's current catalogue; availability of M3.1-Flash on other hosts was not verified for this page.
 
@@ -161,6 +176,8 @@ Recommended sampling for both models is `temperature=1.0` and `top_p=0.95`.
 - **You need an OSI-approved licence.** For permissive terms, look at [Reflection Beam](/tools/reflection-beam/) (Apache 2.0) or [DeepSeek](/tools/deepseek/) (MIT).
 - **You are in the EU, UK, Korea or the US and want H3.** Its licence excludes those territories.
 - **You need the strongest coding model.** On MiniMax's own numbers, the DeepSeek V4.1 Flash-1017 snapshot it tested and Anthropic's Opus 5 score higher on most coding rows.
+- **You want to self-host M4.** As of 31 December 2026 its weights and licence are not published; MiniMax only says it hopes to release them "within the next few weeks".
+- **You are starting new work on M3.** The pricing page lists it under "Legacy Models"; M3.1-Flash has the same core at half the per-token price.
 
 ## Further reading
 
@@ -192,3 +209,11 @@ Primary sources first. All fetched 25 October 2026.
 11. MiniMax, MiniMax-H3 model card and LICENSE (33B dense transformer, Excluded Territories): https://huggingface.co/MiniMaxAI/MiniMax-H3
 12. MiniMax, About page (company description, founded early 2022): https://www.minimax.io/about
 13. OpenRouter, public models API (MiniMax listings, timestamps and per-token prices; third-party router, secondary source): https://openrouter.ai/api/v1/models
+
+Added on 31 December 2026, all fetched that day:
+
+14. MiniMax API Docs, release notes for models (MiniMax M4, 3 December 2026; MiniMax H3 Image, 10 November 2026): https://platform.minimax.io/docs/release-notes/models
+15. MiniMax, "MiniMax M4" blog post (undated; parameters, MSA2, weights timing, throughput claim, prices): https://www.minimax.io/blog/m4
+16. MiniMax, MiniMax-M4 GitHub repository (created 3 December 2026; technical report in `docs/`, "We will release the weights soon."): https://github.com/MiniMax-AI/MiniMax-M4
+17. MiniMax API Docs, pricing (M4, M4-Highspeed and US partner hosting rows; M3.1-Flash under Official Models; M3 under Legacy Models): https://platform.minimax.io/docs/guides/pricing-paygo
+18. MiniMax, MiniMax-H3-Image model card (repository created 3 November 2026; 33.1B DiT, MiniMax-H3-Image Community License Agreement): https://huggingface.co/MiniMaxAI/MiniMax-H3-Image

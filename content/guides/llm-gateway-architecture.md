@@ -9,8 +9,8 @@ related:
   - patterns/multi-provider-llm-failover
   - patterns/rate-limiting-ai
   - patterns/semantic-caching
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 last_verified: 2026-09-25
 ---
 
@@ -44,12 +44,14 @@ The concept of an API gateway predates LLMs by over a decade. Early API manageme
 
 Place the gateway close to your application infrastructure to minimize added latency. Use asynchronous logging to avoid blocking request processing. Encrypt API keys at rest and rotate them through the gateway rather than distributing them to individual services. Implement circuit breakers so that a failing provider triggers automatic failover rather than cascading errors.
 
-Treat the gateway as critical, internet-facing infrastructure, because it holds every provider key your organisation has. In September 2026 CISA added two LiteLLM flaws to its Known Exploited Vulnerabilities catalog: an MCP endpoint authentication bypass (CVE-2026-59822) and CVE-2026-42271, which can be chained with a Starlette request-smuggling bug (CVE-2026-48710) to bypass authentication and execute code [4]. Separately, Wiz found that 294 of 3,074 internet-facing LiteLLM gateways it scanned accepted `sk-1234`, the example admin key from LiteLLM's own setup guide [5]. Patch the gateway promptly, never ship example credentials, and keep the admin interface off the public internet.
+Treat the gateway as critical, internet-facing infrastructure, because it holds every provider key your organisation has. CISA's Known Exploited Vulnerabilities catalog lists four LiteLLM flaws: a SQL injection (CVE-2026-42208, added on 8 May 2026), a command injection (CVE-2026-42271, added on 8 June 2026), an MCP endpoint authentication bypass (CVE-2026-59822, added on 2 September 2026 together with a Starlette request-smuggling bug, CVE-2026-48710) and CVE-2026-40217 (added on 18 November 2026) [6]. On its own, CVE-2026-42271 needs a valid proxy API key, though any key will do, including a low-privilege internal-user key [4]. Microsoft's security team writes that public research chains it with the Starlette bug "to achieve unauthenticated remote code execution in vulnerable exposed deployments", and for one intrusion it investigated it "assesses with high confidence that initial access likely occurred through exploitation of the exposed LiteLLM gateway surface" [5]. Separately, Wiz scanned 3,074 internet-facing LiteLLM gateways in February 2026: 294 accepted `sk-1234`, the example master key in LiteLLM's documentation, and 191 of those required no authentication at all [7]. Patch the gateway promptly, never ship example credentials, and keep the admin interface off the public internet.
 
 ## Sources
 
 1. LiteLLM documentation and GitHub repository (2023). Open-source LLM proxy supporting 100+ providers.
 2. Portkey documentation (2023). Managed AI gateway with observability and reliability features.
 3. Richardson, C. *Microservices Patterns* (2018). Foundational API gateway patterns that informed LLM gateway design.
-4. The Hacker News, "CISA Adds Seven Exploited Flaws..." (3 September 2026): https://thehackernews.com/2026/09/cisa-adds-seven-exploited-flaws-as.html
-5. The Hacker News, "Nearly 1 in 10 Exposed LiteLLM Gateways Accepted the Example 'sk-1234' Admin Key" (10 September 2026): https://thehackernews.com/2026/09/nearly-1-in-10-exposed-litellm-gateways.html
+4. GitHub Advisory Database, GHSA-v4p8-mg3p-g94g / CVE-2026-42271, "LiteLLM: Authenticated command execution via MCP stdio test endpoints" (25 April 2026; fetched 1 January 2027): https://github.com/advisories/GHSA-v4p8-mg3p-g94g
+5. Microsoft Security Blog, "When AI infrastructure becomes the target: Securing gateways and control points" (26 August 2026; fetched 1 January 2027): https://www.microsoft.com/en-us/security/blog/2026/08/26/when-ai-infrastructure-becomes-target-securing-gateways-control-points/
+6. CISA, Known Exploited Vulnerabilities Catalog, entries for CVE-2026-42208 (added 8 May 2026), CVE-2026-42271 (added 8 June 2026), CVE-2026-59822 and CVE-2026-48710 (both added 2 September 2026) and CVE-2026-40217 (added 18 November 2026), catalog version 2026.12.31, fetched 1 January 2027: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+7. Wiz, "Off Guard: Breaking LiteLLM from authentication bypass to cloud compromise" (9 September 2026; fetched 1 January 2027): https://www.wiz.io/blog/off-guard-breaking-litellm-from-authentication-bypass-to-cloud-compromise

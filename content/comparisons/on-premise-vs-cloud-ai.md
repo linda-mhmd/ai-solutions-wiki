@@ -5,8 +5,8 @@ date: 2026-03-28
 last_verified: 2026-06-14
 categories: [Comparisons]
 tags: [on-premise, cloud, infrastructure, AI-infrastructure, comparison, vendor-lock-in, data-sovereignty]
-last_updated: 2026-09-03
-lastmod: 2026-09-03
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 related:
   - guides/constraint-driven-comparisons
   - glossary/sovereign-ai
@@ -20,6 +20,7 @@ related:
   - guides/hybrid-and-multicloud-ai
   - comparisons/gpu-clouds-and-neoclouds
   - glossary/hybrid-cloud
+  - news/aws-reinvent-2026
 ---
 
 <figure class="bz-figure">
@@ -35,7 +36,7 @@ For this specific decision, four constraint categories are load-bearing: **regul
 
 ### Physically air-gapped and classified workloads rule out cloud, by definition
 
-A small number of workloads - certain classified government systems, some defense and critical-infrastructure environments - must run in a physically isolated environment under direct custodial control, with no network path to a third party. This isn't a preference a good SLA or a sovereign cloud region can satisfy: NIST's own definition of cloud computing rests on "broad network access" and "resource pooling" across a shared, provider-operated environment as essential characteristics [1]. A genuine air-gap requirement is incompatible with that definition regardless of vendor or region. Where it applies, it's a gate, not a score, and it rules out cloud - including sovereign and government cloud offerings - not only the public hyperscalers.
+A small number of workloads - certain classified government systems, some defense and critical-infrastructure environments - must run in a physically isolated environment under direct custodial control, with no network path to a third party. This isn't a preference a good SLA or a sovereign cloud region can satisfy: NIST's own definition of cloud computing rests on "broad network access" and "resource pooling" across a shared, provider-operated environment as essential characteristics [1]. A genuine air-gap requirement is incompatible with that definition regardless of vendor or region. Where it applies, it's a gate, not a score, and it rules out cloud - including sovereign and government cloud offerings - not only the public hyperscalers. The same goes for provider-operated hardware on your own premises unless the provider confirms it can run disconnected: AWS describes its AI Factories as connected "to your selected AWS Region over the high-bandwidth, low-latency AWS Global Network" and does not say they can operate air-gapped [15].
 
 ### Jurisdictional exposure gates the *default* cloud option, but not always cloud as a category
 
@@ -94,10 +95,12 @@ If neither gate above applies to you, and cost and lock-in don't settle it on th
 | Time to first workload | Weeks to months (procurement, install) | Minutes to hours |
 | GPU generation access | Whatever was purchased, until the next refresh cycle (3-4 years) | Current generation on demand, plus short-term reserved access to scarce chips via AWS EC2 Capacity Blocks for ML [10] |
 | Scaling headroom | Limited to installed capacity | Effectively unlimited, billed per use |
-| Managed AI/ML services | None natively - build or self-host equivalents | Foundation model APIs (Bedrock, Azure OpenAI), managed training (SageMaker), managed data processing (EMR, Glue, Athena), managed labeling (Ground Truth) |
+| Managed AI/ML services | None natively - build or self-host equivalents, or have a provider run its managed layer in your data centre (AWS AI Factories, below) | Foundation model APIs (Bedrock, Azure OpenAI), managed training (SageMaker), managed data processing (EMR, Glue, Athena), managed labeling (Ground Truth) |
 | Operational staffing | Dedicated ops team required | Reduced - the provider operates the managed layer |
 
 Cloud's managed AI services are the largest genuine capability gap: an on-premise team building equivalent training orchestration, auto-scaling inference, or data-labeling workflows from open-source components is taking on real engineering investment that a cloud managed service absorbs. That gap has narrowed, not closed, on the inference side specifically: on-premise engines such as [Xinity](/tools/xinity/) provide an OpenAI-compatible API on owned GPUs with zero data egress, letting a team keep application code that would otherwise be written against Bedrock or a similar API while still meeting a jurisdictional gate from the section above.
+
+Since December 2026 a third shape sits between the two columns. On 2 December Amazon said that "for the first time, Claude models are available on-premises in AWS AI Factories, through Amazon Bedrock", with inference "processed on AI infrastructure and accelerators in customers' data centers" [13]. On 1 December it said AI Factories "now bring OpenAI models to customers' data centers through Amazon Bedrock for the first time" [14]. By Amazon's account, closed frontier models from Anthropic and OpenAI are therefore no longer cloud-only for a buyer who can get an AI Factory. Read the offer against the gates above before you count it as on-premise. AWS "deploys and fully manages" the environment in your facility and connects it to an AWS Region [15], so the provider for the jurisdictional question is still AWS, and the air-gap gate is not met unless AWS confirms disconnected operation. AWS quotes "approximately 3-6 months once the data center is ready and handed over to AWS", prices each deployment after a joint assessment, and says model availability varies by geography [15]. Neither the Claude nor the OpenAI offer has a published date, price or country list [13][14].
 
 ## Security: a responsibility boundary, not a ranking
 
@@ -147,6 +150,7 @@ If none of those apply, the decision is a genuine tradeoff along the axes above:
 - [Hybrid and multi-cloud AI](/guides/hybrid-and-multicloud-ai/): splitting workloads across on-premise and cloud along the gates above.
 - [Xinity](/tools/xinity/): an on-premise, OpenAI-compatible engine for meeting a jurisdictional gate without losing managed-service-style ergonomics.
 - [GPU clouds and neoclouds](/comparisons/gpu-clouds-and-neoclouds/): where to rent GPUs when cloud is the answer.
+- [AWS re:Invent 2026](/news/aws-reinvent-2026/): Claude and OpenAI models in customer data centres through AWS AI Factories, and what is still unpublished about them.
 - [What is data sovereignty?](/glossary/data-sovereignty/): the data-control vocabulary underneath the jurisdictional gate.
 
 ## Sources
@@ -163,3 +167,6 @@ If none of those apply, the decision is a genuine tradeoff along the axes above:
 10. [Amazon EC2 Capacity Blocks for ML, AWS](https://aws.amazon.com/ec2/capacityblocks/) - reserving the latest NVIDIA GPU instances for short-duration ML workloads.
 11. [Governance thresholds as you scale](/guides/governance-thresholds-as-you-scale/) - on SOC 2 and other customer-driven, non-regulatory triggers, with primary sourcing.
 12. [Cloud exit costs and data gravity](/guides/cloud-exit-costs-and-data-gravity/) - the transfer-time arithmetic and coupling mechanics cited above, with full primary sourcing.
+13. About Amazon. AWS and Anthropic on Claude on-premises in AWS AI Factories, through Amazon Bedrock (2 December 2026; fetched 1 January 2027). [https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
+14. About Amazon. AWS and OpenAI partnership expansion, including OpenAI models in AWS AI Factories (1 December 2026, updated 2 December 2026; fetched 1 January 2027). [https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)
+15. [AWS AI Factories FAQs, AWS](https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/) (fetched 31 December 2026) - AWS deploys and fully manages the environment in the customer's data centre, its connection to an AWS Region, deployment time, pricing and model availability.
