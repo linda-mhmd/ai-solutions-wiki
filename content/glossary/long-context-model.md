@@ -30,7 +30,7 @@ Long context transforms what AI systems can do in a single inference call. Inste
 
 ## Practical Considerations
 
-Longer contexts cost more per query -- both in latency and compute. A 200K-token query costs roughly 50x more than a 4K-token query. Evaluate whether your use case genuinely benefits from long context or whether retrieval-augmented generation with shorter context is more cost-effective. Many models show degraded performance in the middle of very long contexts ("lost in the middle" phenomenon). Test with your actual data at the lengths you plan to use, and consider that KV cache memory scales linearly with context length, impacting concurrent request capacity.
+Longer contexts cost more per query, both in latency and in compute. A 200K-token query costs roughly 50x more than a 4K-token query. Evaluate whether your use case genuinely benefits from long context or whether retrieval-augmented generation with shorter context is more cost-effective. Many models show degraded performance in the middle of very long contexts ("lost in the middle" phenomenon). Test with your actual data at the lengths you plan to use, and consider that KV cache memory scales linearly with context length, impacting concurrent request capacity.
 
 ## Sources
 

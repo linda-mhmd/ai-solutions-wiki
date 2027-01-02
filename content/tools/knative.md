@@ -1,5 +1,5 @@
 ---
-title: "Knative - Serverless Platform for Kubernetes"
+title: "Knative: Serverless Platform for Kubernetes"
 description: "Knative is an open-source platform that extends Kubernetes to provide serverless workload management with automatic scaling to zero and event-driven capabilities."
 date: 2026-03-28
 categories: [Tools]

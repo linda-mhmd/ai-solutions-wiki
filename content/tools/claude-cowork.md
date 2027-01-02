@@ -1,5 +1,5 @@
 ---
-title: "Claude Cowork - Anthropic's Agent for Knowledge Work"
+title: "Claude Cowork: Anthropic's Agent for Knowledge Work"
 description: "Claude Cowork is Anthropic's agentic assistant inside the Claude Desktop app. It reads and writes your local files, runs multi-step and scheduled tasks, and is available to any paying subscriber."
 date: 2026-06-25
 categories: [Tools]

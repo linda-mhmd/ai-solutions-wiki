@@ -1,5 +1,5 @@
 ---
-title: "PCA - Principal Component Analysis"
+title: "PCA: Principal Component Analysis"
 description: "What PCA is, how it identifies principal components, and when to use it for dimensionality reduction in ML pipelines."
 date: 2026-03-28
 categories: [Glossary]

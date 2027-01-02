@@ -1,5 +1,5 @@
 ---
-title: "Amazon MWAA - Managed Workflows for Apache Airflow"
+title: "Amazon MWAA: Managed Workflows for Apache Airflow"
 description: "Amazon MWAA is a fully managed service that runs Apache Airflow on AWS to orchestrate data, ETL, and ML pipelines without managing the infrastructure."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "NeMo Guardrails - Conversational Safety Framework"
+title: "NeMo Guardrails: Conversational Safety Framework"
 description: "A comprehensive reference for NVIDIA NeMo Guardrails: programmable safety rails for LLM conversations, Colang, topic control, and enterprise deployment patterns."
 date: 2026-03-28
 categories: [Tools]

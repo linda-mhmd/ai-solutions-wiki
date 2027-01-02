@@ -1,5 +1,5 @@
 ---
-title: "Prosci ADKAR for AI Adoption - Change Management for AI Transformation"
+title: "Prosci ADKAR for AI Adoption: Change Management for AI Transformation"
 description: "How the ADKAR change management model applies to AI adoption, addressing the human side of AI transformation through Awareness, Desire, Knowledge, Ability, and Reinforcement."
 date: 2026-03-28
 categories: [Frameworks]

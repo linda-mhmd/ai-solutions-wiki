@@ -1,5 +1,5 @@
 ---
-title: "LLM - Large Language Model"
+title: "LLM: Large Language Model"
 description: "What large language models are, how they work at a high level, key characteristics, and what they can and cannot do reliably."
 date: 2026-03-24
 categories: [Glossary]

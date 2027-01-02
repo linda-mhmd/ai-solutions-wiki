@@ -1,5 +1,5 @@
 ---
-title: "Mobile Navigation Patterns - Bottom Tabs, Hamburger Menus, and When to Use Each"
+title: "Mobile Navigation Patterns: Bottom Tabs, Hamburger Menus, and When to Use Each"
 description: "Learn the vocabulary of mobile and web navigation so you can tell an AI coding tool exactly which pattern to build."
 date: 2026-06-22
 categories: [Guides]

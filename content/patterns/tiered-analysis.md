@@ -1,5 +1,5 @@
 ---
-title: "Tiered Analysis Pattern - Progressive Depth for AI Processing"
+title: "Tiered Analysis Pattern: Progressive Depth for AI Processing"
 description: "Apply cheap analysis first, score results, then apply expensive analysis only to candidates that pass a threshold. Reduces AI API costs by 80-90% in practice."
 date: 2026-03-26
 categories: [Patterns]

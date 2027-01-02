@@ -32,7 +32,7 @@ The EU AI Act (Regulation (EU) 2024/1689) is the first comprehensive legal frame
 
 ## Step 1: Inventory Your AI Systems
 
-Create a complete inventory of all AI systems your organization develops, deploys, or uses. For each system, document its purpose, the decisions it makes or influences, the data it processes, and who is affected by its outputs. Include systems built with third-party APIs -- if you use an LLM to influence business decisions, that is an AI system under the Act.
+Create a complete inventory of all AI systems your organization develops, deploys, or uses. For each system, document its purpose, the decisions it makes or influences, the data it processes, and who is affected by its outputs. Include systems built with third-party APIs: if you use an LLM to influence business decisions, that is an AI system under the Act.
 
 ## Step 2: Classify Risk
 

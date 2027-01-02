@@ -1,5 +1,5 @@
 ---
-title: "AI Model Governance - Managing Models in Production"
+title: "AI Model Governance: Managing Models in Production"
 description: "How to implement model governance for production AI systems, covering model registries, approval workflows, audit trails, and lifecycle management."
 date: 2026-03-28
 categories: [Guides]

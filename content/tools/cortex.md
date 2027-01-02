@@ -1,5 +1,5 @@
 ---
-title: "Cortex - Scorecards and Engineering Operations Platform"
+title: "Cortex: Scorecards and Engineering Operations Platform"
 description: "Cortex is a commercial internal developer portal built around service scorecards and time-boxed initiatives, used to measure and drive engineering standards across an organization."
 date: 2026-09-03
 categories: [Tools]

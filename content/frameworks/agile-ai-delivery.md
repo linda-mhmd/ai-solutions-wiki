@@ -1,5 +1,5 @@
 ---
-title: "Agile AI Delivery - Iterative Development for AI Projects"
+title: "Agile AI Delivery: Iterative Development for AI Projects"
 description: "Adapting Agile methodologies for AI project delivery: sprint structures, uncertainty management, and balancing exploration with production readiness."
 date: 2026-03-28
 categories: [Frameworks]

@@ -1,5 +1,5 @@
 ---
-title: "GitHub Actions - CI/CD for AI Projects"
+title: "GitHub Actions: CI/CD for AI Projects"
 description: "GitHub Actions workflow syntax, Hugo deployment pattern, Python testing pipelines, Docker builds, Terraform plan/apply, and model evaluation as a CI step for AI projects."
 date: 2026-03-25
 categories: [Tools]

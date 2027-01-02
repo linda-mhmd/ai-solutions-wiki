@@ -54,7 +54,7 @@ What did we decide? Be specific.
 What other options did we evaluate? Why didn't we choose them?
 
 ## Consequences
-What are the implications—good and bad—of this decision?
+What are the implications, good and bad, of this decision?
 
 ## Date
 When was this decision made?
@@ -184,7 +184,7 @@ flexible, and well-maintained.
 
 ## 2026-08-05: Railway for hosting
 Simpler than AWS, cheaper than Heroku, good PostgreSQL and Redis support. 
-Can migrate later if needed—not deeply locked in.
+Can migrate later if needed, not deeply locked in.
 ```
 
 Even a few sentences capture the reasoning.

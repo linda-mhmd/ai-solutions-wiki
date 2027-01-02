@@ -1,5 +1,5 @@
 ---
-title: "The Intake-to-Action Pattern - Structured Data from Unstructured Input"
+title: "The Intake-to-Action Pattern: Structured Data from Unstructured Input"
 description: "A reusable pattern for converting unstructured inputs - forms, emails, documents - into structured data with risk flags and suggested next actions. Used across insurance, government, legal, and HR."
 date: 2026-03-24
 categories: [Patterns]

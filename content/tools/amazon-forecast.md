@@ -1,5 +1,5 @@
 ---
-title: "Amazon Forecast - Time Series Forecasting"
+title: "Amazon Forecast: Time Series Forecasting"
 description: "Amazon Forecast: managed time series prediction, now closed to new customers. Migrate to Amazon SageMaker Canvas for forecasting."
 date: 2026-03-28
 categories: [Tools]

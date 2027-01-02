@@ -1,5 +1,5 @@
 ---
-title: "Waterfall for AI Projects - When Sequential Planning Works"
+title: "Waterfall for AI Projects: When Sequential Planning Works"
 description: "Understanding when and how waterfall methodology applies to AI projects: regulatory environments, fixed-scope contracts, and phase-gated delivery."
 date: 2026-03-28
 categories: [Frameworks]

@@ -1,5 +1,5 @@
 ---
-title: "DORA - Digital Operational Resilience Act Framework"
+title: "DORA: Digital Operational Resilience Act Framework"
 description: "DORA framework for financial services: ICT risk management, incident reporting, digital operational resilience testing, third-party risk management, and information sharing."
 date: 2026-03-28
 categories: [Frameworks]

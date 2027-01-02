@@ -1,0 +1,62 @@
+name: Suggest a community program, or a correction
+description: Suggest a developer community program (experts, MVPs, ambassadors, group leaders, student programs, open source mentorships) for the list at ai-solutions.wiki/community-programs/, or tell us that an entry is out of date. Facts and a public link only.
+title: "[PROGRAM] "
+labels: ["program-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. The list holds facts from each program's own pages, with the page every fact came from: its benefits, who can join, how people are chosen, how to apply and the application window. No names of members or staff.
+
+        **This issue is public.** Please do not write names of people, email addresses or phone numbers here.
+
+        Every suggestion is read on the program's own page before it goes on the list. How the list is made: https://ai-solutions.wiki/community-programs/#how-this-list-is-made
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is this about?
+      options:
+        - A program that is not on the list
+        - An entry that is out of date or wrong
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the program's own page
+      description: The company's or foundation's page for the program, which anyone can open without an account. Not a blog post about it by someone else.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name of the program
+      description: As the company or foundation writes it.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change? (for a correction)
+      description: What the list says now, and what the program's own page says. A link to that page, please.
+  - type: dropdown
+    id: involved
+    attributes:
+      label: Do you run this program?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Please confirm
+      options:
+        - label: The link is a public page that anyone can open without an account.
+          required: true
+        - label: I have not written any names of people, email addresses or phone numbers in this issue.
+          required: true
+        - label: I understand this issue is public on GitHub.
+          required: true

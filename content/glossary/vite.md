@@ -20,7 +20,7 @@ Vite (French for "fast," pronounced /vit/) is a frontend build tool that provide
 
 By 2020, Webpack had been the dominant JavaScript bundler for years, but developer experience had degraded as applications grew larger. Cold-starting a Webpack dev server on a large project could take tens of seconds, and hot module replacement (HMR) slowed proportionally with application size because the entire module graph had to be re-analyzed on each change.
 
-Evan You had been experimenting with a prototype called Vue Dev Server as early as 2019, exploring whether native ES module imports in modern browsers could eliminate the need for bundling during development. On the night of April 19, 2020, the approach crystallized --- as You later described it, "it just clicked how to do hot module replacement over native ESM" [1]. He coded through the night and announced Vite publicly on the morning of April 20, 2020, via a tweet that quickly spread through the JavaScript community [2].
+Evan You had been experimenting with a prototype called Vue Dev Server as early as 2019, exploring whether native ES module imports in modern browsers could eliminate the need for bundling during development. On the night of April 19, 2020, the approach crystallized. As You later described it, "it just clicked how to do hot module replacement over native ESM" [1]. He coded through the night and announced Vite publicly on the morning of April 20, 2020, via a tweet that quickly spread through the JavaScript community [2].
 
 The initial prototype was Vue-specific, but community feedback pushed You to redesign Vite as a framework-agnostic tool by mid-2020. Vite 2.0, released on February 16, 2021, formalized this direction with a plugin API based on Rollup's plugin interface, enabling first-class support for React, Svelte, Preact, and other frameworks [3].
 
@@ -32,7 +32,7 @@ The initial prototype was Vue-specific, but community feedback pushed You to red
 
 **Hot module replacement (HMR).** When a file changes, Vite determines the precise module boundary affected and pushes only that module to the browser over WebSocket. Because only the changed module is replaced (not the entire dependency graph), HMR remains fast regardless of project size.
 
-**Production builds.** For production, Vite uses Rollup (Vite 7 and earlier) or Rolldown (Vite 8 and later) to produce optimized, tree-shaken bundles with code splitting. The development and production pipelines are separate --- native ESM for speed during development, full bundling for optimization in production.
+**Production builds.** For production, Vite uses Rollup (Vite 7 and earlier) or Rolldown (Vite 8 and later) to produce optimized, tree-shaken bundles with code splitting. The development and production pipelines are separate: native ESM for speed during development, full bundling for optimization in production.
 
 ## Why It Replaced Webpack for Development
 

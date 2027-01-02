@@ -1,5 +1,5 @@
 ---
-title: "Rasa - Open-Source Conversational AI Framework"
+title: "Rasa: Open-Source Conversational AI Framework"
 description: "Rasa is an open-source framework for building contextual AI assistants and chatbots with natural language understanding and dialogue management."
 date: 2026-03-28
 categories: [Tools]

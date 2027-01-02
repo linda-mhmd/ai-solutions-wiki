@@ -1,5 +1,5 @@
 ---
-title: "Ollama - Local LLM Inference Engine"
+title: "Ollama: Local LLM Inference Engine"
 description: "Ollama is an open-source tool for running large language models locally on personal hardware with a simple command-line interface."
 date: 2026-03-28
 categories: [Tools]

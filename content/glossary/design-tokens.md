@@ -9,7 +9,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-Design tokens are named entities that store visual design attributes -- colors, typography, spacing, border radii, shadows, motion timing -- as platform-agnostic data rather than hard-coded values. They serve as the single source of truth for design decisions, allowing those decisions to be translated into variables, classes, or constants for any platform: CSS custom properties for web, XML resources for Android, Swift constants for iOS, or JSON for design tools.
+Design tokens are named entities that store visual design attributes (colors, typography, spacing, border radii, shadows, motion timing) as platform-agnostic data rather than hard-coded values. They serve as the single source of truth for design decisions, allowing those decisions to be translated into variables, classes, or constants for any platform: CSS custom properties for web, XML resources for Android, Swift constants for iOS, or JSON for design tools.
 
 ## Origins and History
 
@@ -23,7 +23,7 @@ At the time, the Salesforce team still called their work a "style guide." The la
 
 A design token has three components: a **name** (semantic, describing purpose rather than value, such as `color-background-primary` rather than `blue-500`), a **value** (the actual design attribute, such as `#0070D2` or `16px`), and a **type** (color, dimension, font family, etc.).
 
-Tokens are typically organized in tiers. **Global tokens** (or reference tokens) define the raw palette: `blue-500: #0070D2`. **Semantic tokens** (or alias tokens) assign meaning: `color-action-primary: {blue-500}`. **Component tokens** apply semantic values to specific components: `button-background-color: {color-action-primary}`. This hierarchy enables theming -- switching from a light theme to a dark theme means remapping semantic tokens to different global values without changing component code.
+Tokens are typically organized in tiers. **Global tokens** (or reference tokens) define the raw palette: `blue-500: #0070D2`. **Semantic tokens** (or alias tokens) assign meaning: `color-action-primary: {blue-500}`. **Component tokens** apply semantic values to specific components: `button-background-color: {color-action-primary}`. This hierarchy enables theming, switching from a light theme to a dark theme means remapping semantic tokens to different global values without changing component code.
 
 **Token generators** transform token source files into platform-specific output. Salesforce's Theo was the first. Amazon's Style Dictionary (by Danny Banks) became the most widely adopted open-source alternative, supporting custom transforms and format templates. As of version 4, Style Dictionary has first-class support for the W3C DTCG format.
 

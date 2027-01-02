@@ -1,5 +1,5 @@
 ---
-title: "CRISP-DM vs Microsoft TDSP - Data Science Project Methodologies Compared"
+title: "CRISP-DM vs Microsoft TDSP: Data Science Project Methodologies Compared"
 description: "Comparing CRISP-DM and Microsoft Team Data Science Process (TDSP) for structuring data science projects, covering phases, team roles, and practical guidance."
 date: 2026-03-28
 last_verified: 2026-06-14

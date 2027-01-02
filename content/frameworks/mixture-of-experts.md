@@ -1,5 +1,5 @@
 ---
-title: "Mixture of Experts - Routing Queries to Specialist Sub-Networks"
+title: "Mixture of Experts: Routing Queries to Specialist Sub-Networks"
 description: "How Mixture of Experts architecture enables large-scale AI models by activating only a subset of parameters per input, achieving efficiency and specialization."
 date: 2026-03-28
 categories: [Frameworks]

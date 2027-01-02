@@ -41,11 +41,10 @@
       {{ if .Params.youtube_id }}
       <div class="bz-video-card" data-pagefind-ignore>
         <a href="https://www.youtube.com/watch?v={{ .Params.youtube_id }}" target="_blank" rel="noopener" class="bz-video-card-link">
-          <div class="bz-video-thumb">
-            <img src="https://img.youtube.com/vi/{{ .Params.youtube_id }}/mqdefault.jpg"
-                 alt="{{ .Params.youtube_title | default "Video tutorial" }} thumbnail"
-                 loading="lazy">
-            <div class="bz-play-btn" aria-hidden="true">▶</div>
+          {{/* No thumbnail from img.youtube.com: the privacy page promises that nothing
+               is requested from YouTube before a click. The card is drawn locally. */}}
+          <div class="bz-video-thumb bz-video-thumb--local" aria-hidden="true">
+            <div class="bz-play-btn">▶</div>
           </div>
           <div class="bz-video-info">
             <span class="bz-video-label">

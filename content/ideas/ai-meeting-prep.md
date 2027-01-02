@@ -1,5 +1,5 @@
 ---
-title: "AI Meeting Prep - Automated Attendee Research and Briefing Docs"
+title: "AI Meeting Prep: Automated Attendee Research and Briefing Docs"
 description: "Use AI to research meeting attendees and generate pre-meeting briefing documents with context, talking points, and relationship history."
 date: 2026-03-28
 categories: [Ideas]

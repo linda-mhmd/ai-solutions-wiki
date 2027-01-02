@@ -1,5 +1,5 @@
 ---
-title: "Prefect - Modern Workflow Orchestration"
+title: "Prefect: Modern Workflow Orchestration"
 description: "Prefect is an open-source workflow orchestration framework that makes it easy to build, observe, and react to data pipelines using Python."
 date: 2026-03-28
 categories: [Tools]
@@ -11,7 +11,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-Prefect is a modern workflow orchestration framework designed to make building and monitoring data pipelines as simple as writing Python code. Positioned as a next-generation alternative to Apache Airflow, Prefect eliminates the need for DAG files, cron-based scheduling configurations, and rigid task dependency declarations. Instead, developers add decorators (@flow and @task) to existing Python functions, and Prefect automatically tracks execution, manages retries, handles concurrency, and provides observability -- transforming ordinary scripts into observable, resilient workflows.
+Prefect is a modern workflow orchestration framework designed to make building and monitoring data pipelines as simple as writing Python code. Positioned as a next-generation alternative to Apache Airflow, Prefect eliminates the need for DAG files, cron-based scheduling configurations, and rigid task dependency declarations. Instead, developers add decorators (@flow and @task) to existing Python functions, and Prefect automatically tracks execution, manages retries, handles concurrency, and provides observability, transforming ordinary scripts into observable, resilient workflows.
 
 Prefect 2 (Orion), a complete rewrite released in 2022, introduced a dynamic, DAG-free execution model where workflows are defined imperatively rather than declaratively. This means tasks can be called conditionally, in loops, or based on runtime data, without pre-declaring a static dependency graph. The Prefect server provides a real-time dashboard for monitoring flow runs, viewing logs, inspecting task states, and managing deployments. Features include automatic retries with configurable policies, caching of task results, concurrent task execution (async-native), parameterized flows, notifications, and scheduling via cron, interval, or RRule expressions. Prefect integrates with cloud storage (S3, GCS, Azure Blob), databases, dbt, Spark, Kubernetes, Docker, and dozens of other tools through its collections (plugin) system.
 

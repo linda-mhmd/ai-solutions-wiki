@@ -1,5 +1,5 @@
 ---
-title: "Chain-of-Thought Prompting - Step-by-Step Reasoning for LLMs"
+title: "Chain-of-Thought Prompting: Step-by-Step Reasoning for LLMs"
 description: "Chain-of-thought prompting techniques that improve LLM performance on reasoning tasks by encouraging explicit intermediate steps."
 date: 2026-03-28
 categories: [Patterns]

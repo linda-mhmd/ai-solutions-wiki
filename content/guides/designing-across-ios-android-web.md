@@ -1,5 +1,5 @@
 ---
-title: "Designing Across iOS, Android, and Web - One Design Language, Three Platforms"
+title: "Designing Across iOS, Android, and Web: One Design Language, Three Platforms"
 description: "Learn the consistency-first process: ship one design language across iOS, Android, and web, then adapt each platform to feel native."
 date: 2026-06-22
 categories: [Guides]

@@ -1,5 +1,5 @@
 ---
-title: "LangGraph - Stateful AI Agent Graphs"
+title: "LangGraph: Stateful AI Agent Graphs"
 description: "How LangGraph models AI agent workflows as stateful graphs, enabling cyclic execution, human-in-the-loop, and complex multi-step agent patterns."
 date: 2026-03-24
 categories: [Tools]

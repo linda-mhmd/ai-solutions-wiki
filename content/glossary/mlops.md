@@ -1,5 +1,5 @@
 ---
-title: "MLOps - Machine Learning Operations"
+title: "MLOps: Machine Learning Operations"
 description: "What MLOps is, how it applies DevOps principles to machine learning, and the practices that enable reliable, repeatable ML system delivery."
 date: 2026-03-28
 categories: [Glossary]
@@ -15,7 +15,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-MLOps (Machine Learning Operations) is the set of practices, tools, and organizational patterns for deploying and maintaining machine learning models in production reliably and efficiently. It applies the principles of DevOps -- automation, continuous integration, continuous delivery, monitoring, and collaboration -- to the unique challenges of machine learning systems.
+MLOps (Machine Learning Operations) is the set of practices, tools, and organizational patterns for deploying and maintaining machine learning models in production reliably and efficiently. It applies the principles of DevOps (automation, continuous integration, continuous delivery, monitoring, and collaboration) to the unique challenges of machine learning systems.
 
 <figure class="bz-figure">
   <img src="/img/obsidian-lab/cycle-five-nodes-notext.png" alt="A continuous cycle connecting five nodes: the MLOps lifecycle of data, training, evaluation, deployment, and monitoring in perpetual motion." loading="lazy">

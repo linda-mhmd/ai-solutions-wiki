@@ -2085,7 +2085,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---- Responsive ---- */
 @media (max-width: 1100px) {
   .article-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .article-sidebar {
     display: none;
@@ -2096,6 +2096,39 @@ img { max-width: 100%; height: auto; display: block; }
   .footer-grid {
     grid-template-columns: 1.5fr 1fr 1fr;
   }
+}
+
+/* The full header row (menu, search box, icons) needs about 1380px. Below that the search box
+   gives way to the search icon, and below 1240px the menu moves behind the menu button, so the
+   header never runs past its right edge and the page never scrolls sideways. */
+@media (max-width: 1400px) {
+  .nav-search-form { display: none; }
+  .nav-search-link { display: flex; }
+}
+@media (max-width: 1240px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+/* Narrow screens: a wide table scrolls inside its own box, and a long address or code word
+   wraps, so an article never makes the whole page scroll sideways. */
+@media (max-width: 800px) {
+  .article-body { min-width: 0; }
+  .article-body table { display: block; max-width: 100%; overflow-x: auto; }
+  .article-body p, .article-body li, .article-body dd { overflow-wrap: anywhere; }
+  .sl-card-title, .sl-card-desc, .sl-card-name, .pg-what { overflow-wrap: anywhere; }
+}
+/* On a phone the icons on the right need room too: tighter gaps, a smaller logo, and the
+   knowledge graph icon moves into the menu (it is listed there). Below 360px only the logo
+   picture stays, without the words. */
+@media (max-width: 440px) {
+  .nav-container { gap: 12px; }
+  .nav-right { gap: 8px; }
+  .nav-logo { gap: 6px; }
+  .nav-logo-img { width: 36px; height: 36px; }
+  .nav-right .nav-library-link[href*="knowledge-graph"] { display: none; }
+}
+@media (max-width: 359px) {
+  .nav-logo span { display: none; }
 }
 
 @media (max-width: 900px) {
@@ -3286,6 +3319,9 @@ a:hover .nav-ext-icon,
   background: #111;
 }
 .bz-video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Drawn locally instead of a thumbnail from img.youtube.com (no request to YouTube before a click). */
+.bz-video-thumb--local { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 40%, #3b1d1d, #0b0b0f 75%); }
+.bz-video-thumb--local .bz-play-btn { width: 52px; height: 36px; border-radius: 10px; background: #dc2626; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; line-height: 1; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
 
 .bz-video-info {
   flex: 1;
@@ -4144,7 +4180,7 @@ a.idx-stat-block:hover .idx-stat-label {
 
 .sl-article-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -4888,11 +4924,11 @@ a.td-alt:hover { color: var(--text-primary); border-color: var(--border-strong);
 }
 
 @media (max-width: 1024px) {
-  .sl-article-grid { grid-template-columns: repeat(2, 1fr); }
+  .sl-article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
-  .sl-article-grid { grid-template-columns: 1fr; }
+  .sl-article-grid { grid-template-columns: minmax(0, 1fr); }
   .sl-hero { padding: 32px 0 28px; }
 }
 
@@ -7743,4 +7779,40 @@ a.ev-topic:focus-visible { outline: 2px solid var(--primary); outline-offset: 2p
   .ev-row { grid-template-columns: 1fr; }
   .ev-tags { flex-direction: row; flex-wrap: wrap; align-items: center; }
   .ev-dirs { grid-template-columns: 1fr; }
+}
+
+/* Community programs list (/community-programs/). It reuses the events list's rows, filters and
+   sidebar (the .ev-* rules above) and adds the fold-out details, the quotes and the status badges. */
+.pg-row { grid-template-columns: 170px minmax(0, 1fr) auto; }
+.pg-owner { font-weight: 600; color: var(--text-primary); }
+.pg-what { margin: 6px 0 0; font-size: .92rem; line-height: 1.5; color: var(--text-secondary); }
+.pg-status-note { margin: 6px 0 0; font-size: .86rem; line-height: 1.45; color: var(--text-secondary); }
+.pg-more { margin-top: 8px; }
+.pg-more > summary { cursor: pointer; font-size: .86rem; font-weight: 600; color: var(--primary); list-style: none; }
+.pg-more > summary::-webkit-details-marker { display: none; }
+.pg-more > summary::before { content: "+"; display: inline-block; width: 1.1em; font-weight: 700; }
+.pg-more[open] > summary::before { content: "\2212"; }
+.pg-more > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+.pg-more-body { margin-top: 8px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); font-size: .88rem; line-height: 1.5; color: var(--text-secondary); }
+.pg-more-body h4 { margin: 12px 0 4px; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); }
+.pg-more-body h4:first-child { margin-top: 0; }
+.pg-more-body ul { margin: 0; padding-left: 1.1em; }
+.pg-more-body li { margin: 3px 0; }
+.pg-q { font-style: italic; color: var(--text-primary); }
+.pg-src { font-size: .78rem; color: var(--text-muted); white-space: nowrap; }
+.pg-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 12px 0 0; }
+.pg-facts dt { font-weight: 600; color: var(--text-primary); }
+.pg-facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.pg-sources { margin: 12px 0 0; font-size: .8rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.pg-sources a { color: var(--text-secondary); }
+.pg-badge { border: 1px solid var(--border); color: var(--text-secondary); }
+.pg-badge--open { color: var(--text-primary); border-color: transparent; background: color-mix(in srgb, var(--accent) 24%, transparent); }
+.pg-badge--periodic { color: var(--text-primary); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.pg-badge--ended { color: var(--text-muted); }
+.pg-badge--closed { color: var(--text-muted); border-style: dashed; }
+.pg-sources--unread { color: var(--text-muted); }
+.pg-row[data-status="ended"] { opacity: .65; }
+@media (max-width: 800px) {
+  .pg-row { grid-template-columns: 1fr; }
+  .pg-facts { grid-template-columns: 1fr; }
 }

@@ -1,5 +1,5 @@
 ---
-title: "Value Stream Mapping for AI - Identifying Waste and Opportunity"
+title: "Value Stream Mapping for AI: Identifying Waste and Opportunity"
 description: "Applying value stream mapping to AI project delivery and business processes: visualizing flow, identifying bottlenecks, and targeting AI interventions."
 date: 2026-03-28
 categories: [Frameworks]

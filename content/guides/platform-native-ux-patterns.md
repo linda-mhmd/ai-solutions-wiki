@@ -1,5 +1,5 @@
 ---
-title: "Platform-Native UX - Making Android Feel Android, iOS Feel iOS, Web Feel Web"
+title: "Platform-Native UX: Making Android Feel Android, iOS Feel iOS, Web Feel Web"
 description: "Adapt one shared app so each platform follows local conventions for navigation, the back action, primary controls, and feedback."
 date: 2026-06-22
 categories: [Guides]

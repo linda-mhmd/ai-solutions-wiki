@@ -1,5 +1,5 @@
 ---
-title: "Amazon Cognito - User Authentication and Identity"
+title: "Amazon Cognito: User Authentication and Identity"
 description: "What user authentication is and how Amazon Cognito handles sign-up, sign-in, MFA, and federation, with where it fits when you secure an AI application."
 date: 2026-03-24
 categories: [Tools]

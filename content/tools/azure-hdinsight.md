@@ -1,5 +1,5 @@
 ---
-title: "Azure HDInsight - Managed Open-Source Big Data Clusters"
+title: "Azure HDInsight: Managed Open-Source Big Data Clusters"
 description: "Azure HDInsight is a managed cloud service for running open-source big data frameworks including Apache Spark, Hadoop, Hive, HBase, and Kafka on Azure."
 date: 2026-03-28
 categories: [Tools]

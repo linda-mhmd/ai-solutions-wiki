@@ -1,5 +1,5 @@
 ---
-title: "Argo Workflows - Kubernetes-Native Workflow Engine"
+title: "Argo Workflows: Kubernetes-Native Workflow Engine"
 description: "Argo Workflows is an open-source, container-native workflow engine that runs each step of a workflow as a Kubernetes pod, defined declaratively as a custom resource."
 date: 2026-09-03
 categories: [Tools]

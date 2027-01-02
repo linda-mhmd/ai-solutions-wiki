@@ -1,5 +1,5 @@
 ---
-title: "AutoGen - Multi-Agent Conversation Framework"
+title: "AutoGen: Multi-Agent Conversation Framework"
 description: "A comprehensive reference for AutoGen: Microsoft's framework for multi-agent AI systems, conversational patterns, code execution, and human-in-the-loop workflows."
 date: 2026-03-28
 categories: [Tools]

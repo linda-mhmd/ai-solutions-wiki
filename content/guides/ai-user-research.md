@@ -1,5 +1,5 @@
 ---
-title: "AI User Research - Testing and Measuring Trust"
+title: "AI User Research: Testing and Measuring Trust"
 description: "User research methods for AI products including Wizard-of-Oz testing, measuring user trust in AI, and designing studies for probabilistic systems."
 date: 2026-03-28
 categories: [Guides]

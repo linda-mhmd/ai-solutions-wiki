@@ -1,5 +1,5 @@
 ---
-title: "Data Fabric Framework - Metadata-Driven Architecture for Connected Data"
+title: "Data Fabric Framework: Metadata-Driven Architecture for Connected Data"
 description: "How data fabric architecture uses metadata, knowledge graphs, and automation to connect diverse data sources and enable AI-ready data access across the enterprise."
 date: 2026-03-28
 categories: [Frameworks]
@@ -18,7 +18,7 @@ Data fabric is an architectural approach that uses metadata, knowledge graphs, a
 
 Large enterprises typically have data distributed across hundreds of systems: relational databases, data warehouses, data lakes, SaaS applications, mainframes, file shares, and streaming platforms. Each system has its own schema, security model, and access patterns. Making this data available for AI workloads requires solving several problems simultaneously: knowing what data exists, understanding what it means, ensuring it meets quality standards, enforcing access controls, and delivering it in the format and latency that consumers need.
 
-Traditional approaches to this problem -- building point-to-point integrations or consolidating everything into a central warehouse -- do not scale. Point-to-point integrations create brittle, unmaintainable architectures. Centralization projects take years, cost millions, and are never truly complete because new data sources appear continuously.
+Traditional approaches to this problem (building point-to-point integrations or consolidating everything into a central warehouse) do not scale. Point-to-point integrations create brittle, unmaintainable architectures. Centralization projects take years, cost millions, and are never truly complete because new data sources appear continuously.
 
 ## Core Components
 

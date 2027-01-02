@@ -1,5 +1,5 @@
 ---
-title: "Amazon QuickSight - Business Intelligence and AI Insights"
+title: "Amazon QuickSight: Business Intelligence and AI Insights"
 description: "A comprehensive reference for Amazon QuickSight: managed BI dashboards, ML-powered insights, natural language queries, and embedded analytics for AI projects."
 date: 2026-03-28
 categories: [Tools]

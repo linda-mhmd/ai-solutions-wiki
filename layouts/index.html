@@ -380,6 +380,35 @@
 </script>
 {{ end }}
 
+<!-- COMMUNITY PROGRAMS: the list at /community-programs/ on the start page, counted from
+     data/programs/programs.yaml at every build. Same frame and stat tiles as the events block. -->
+{{ with hugo.Data.programs.programs }}
+{{ $pItems := partial "programs-items.html" . }}
+{{ $pOpen := 0 }}{{ $pWin := 0 }}{{ $pInv := 0 }}
+{{ range $pItems }}
+  {{ if eq .status "open" }}{{ $pOpen = add $pOpen 1 }}{{ else if eq .status "periodic" }}{{ $pWin = add $pWin 1 }}{{ else if eq .status "invitation" }}{{ $pInv = add $pInv 1 }}{{ end }}
+{{ end }}
+<section class="idx-ev idx-pg" aria-labelledby="idx-pg-h2">
+  <div class="bz-container">
+    <div class="idx-sec-head">
+      <div>
+        <p class="bz-section-label">Get involved</p>
+        <h2 class="idx-h2" id="idx-pg-h2">Community programs: benefits, application windows and how people get in</h2>
+        <p class="idx-sub">Expert, ambassador, group leader, student and open source programs of companies, foundations and projects, each checked against the program's own pages. AI agents can read the whole list as <a href="{{ "community-programs/programs.json" | relURL }}">programs.json</a>.</p>
+      </div>
+      <a class="idx-all" href="{{ "community-programs/" | relURL }}">The full list &rarr;</a>
+    </div>
+    <ul class="idx-stats">
+      <li><a href="{{ "community-programs/?status=open#pg-app" | relURL }}"><b>{{ $pOpen }}</b><span>open to apply now</span></a></li>
+      <li><a href="{{ "community-programs/?status=periodic#pg-app" | relURL }}"><b>{{ $pWin }}</b><span>opens in windows</span></a></li>
+      <li><a href="{{ "community-programs/?status=invitation#pg-app" | relURL }}"><b>{{ $pInv }}</b><span>by invitation or nomination</span></a></li>
+      <li><a href="{{ "community-programs/" | relURL }}"><b>{{ len $pItems }}</b><span>programs in all</span></a></li>
+    </ul>
+    <p class="idx-count-note">Counted from the list on the <a href="{{ "community-programs/" | relURL }}">community programs page</a> when this page was built, on {{ now.Format "2 January 2006" }}. How these programs work: <a href="{{ "basics/developer-community-programs/" | relURL }}">developer community programs explained</a>.</p>
+  </div>
+</section>
+{{ end }}
+
 <!-- FRONT DOOR: the two things a returning reader wants: their own reading
      list (or entry points on a first visit), and what changed on this site. -->
 <style>

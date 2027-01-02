@@ -1,5 +1,5 @@
 ---
-title: "Model Tier Routing - Matching Request Complexity to Model Cost"
+title: "Model Tier Routing: Matching Request Complexity to Model Cost"
 description: "Route AI requests to different model tiers based on complexity, cost sensitivity, and quality requirements. Reduce spend without sacrificing quality where it matters."
 date: 2026-03-28
 categories: [Patterns]

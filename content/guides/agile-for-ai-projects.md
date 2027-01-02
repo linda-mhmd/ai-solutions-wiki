@@ -1,5 +1,5 @@
 ---
-title: "Agile for AI Projects - Adapting Agile to Machine Learning"
+title: "Agile for AI Projects: Adapting Agile to Machine Learning"
 description: "How to apply Agile principles to AI and ML projects, addressing the unique challenges of experimentation, data dependencies, and uncertain outcomes."
 date: 2026-03-28
 categories: [Guides]

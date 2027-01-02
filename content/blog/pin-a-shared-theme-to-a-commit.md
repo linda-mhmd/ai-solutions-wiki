@@ -91,7 +91,7 @@ The sites did not upgrade together, and they did not all take the same path. `in
 
 ### One build failed, and it failed safely
 
-On 4 September 2026 at 12:10 UTC, `incredible-consulting.com` pushed a content commit. Its pages referenced an icon partial and 26 images that exist only from theme commit `67b105f` onward. The site's gitlink still recorded `f27a218`. The build failed "on the first missing partial", in the words of the commit that repaired it. That commit moved the pin and nothing else, and its deploy succeeded at 12:19 UTC.
+On 4 September 2026 at 12:10 pm UTC, `incredible-consulting.com` pushed a content commit. Its pages referenced an icon partial and 26 images that exist only from theme commit `67b105f` onward. The site's gitlink still recorded `f27a218`. The build failed "on the first missing partial", in the words of the commit that repaired it. That commit moved the pin and nothing else, and its deploy succeeded at 12:19 pm UTC.
 
 Three things made this a nine-minute event and not an outage. The workflow checks out submodules at the recorded commit. The build runs with `--panicOnWarning`, so a missing template is an error and not a blank space on a page. And the deploy job depends on the build job, so a failed build publishes nothing and the previous version of the site stays up.
 

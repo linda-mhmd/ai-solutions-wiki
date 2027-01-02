@@ -1,5 +1,5 @@
 ---
-title: "AI for Small Businesses - Where to Start"
+title: "AI for Small Businesses: Where to Start"
 description: "Low-cost AI tools, quick wins in email automation and document processing, and guidance on when to invest in custom solutions."
 date: 2026-03-24
 categories: [Guides]

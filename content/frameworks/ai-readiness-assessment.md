@@ -1,5 +1,5 @@
 ---
-title: "AI Readiness Assessment - Is Your Organization Ready?"
+title: "AI Readiness Assessment: Is Your Organization Ready?"
 description: "A five-dimension self-assessment to understand where your organization stands before committing to an AI program."
 date: 2026-03-24
 categories: [Frameworks]

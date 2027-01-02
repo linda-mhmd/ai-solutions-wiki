@@ -105,7 +105,7 @@ const paragraphs = document.getElementsByTagName('p');
 // Change text
 element.textContent = 'New text';
 
-// Change HTML (be careful with user input—XSS risk)
+// Change HTML (be careful with user input: XSS risk)
 element.innerHTML = '<strong>Bold text</strong>';
 
 // Change attribute

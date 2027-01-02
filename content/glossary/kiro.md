@@ -18,7 +18,7 @@ Kiro is an AI-powered integrated development environment (IDE) created by AWS th
 
 ## Origins and History
 
-AWS launched Kiro in public preview on July 15, 2025, at the AWS Summit in New York City. The IDE was introduced as a response to what the industry had begun calling "vibe coding" -- the practice of using AI assistants to generate code from informal natural language prompts without formal specification or design. Kiro's thesis was that production-quality software requires structured planning, and that AI agents perform better when guided by explicit specifications.
+AWS launched Kiro in public preview on July 15, 2025, at the AWS Summit in New York City. The IDE was introduced as a response to what the industry had begun calling "vibe coding": the practice of using AI assistants to generate code from informal natural language prompts without formal specification or design. Kiro's thesis was that production-quality software requires structured planning, and that AI agents perform better when guided by explicit specifications.
 
 Kiro reached general availability on November 17, 2025, with an expanded feature set announced at AWS re:Invent 2025. The GA release introduced autonomous agents for individual developers, GitHub integration with issue assignment workflows, property-based testing, checkpointing for rollback, a CLI with agent capabilities, and enterprise management through IAM Identity Center. AWS announced that it was standardizing its own internal developers on Kiro.
 

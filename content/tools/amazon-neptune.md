@@ -1,5 +1,5 @@
 ---
-title: "Amazon Neptune - Graph Database for AI Applications"
+title: "Amazon Neptune: Graph Database for AI Applications"
 description: "A comprehensive reference for Amazon Neptune: graph data modeling, knowledge graphs, GraphRAG, fraud detection, and AI/ML workflows."
 date: 2026-03-28
 categories: [Tools]

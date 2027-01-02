@@ -1,5 +1,5 @@
 ---
-title: "Temporal - Durable Workflow Orchestration Platform"
+title: "Temporal: Durable Workflow Orchestration Platform"
 description: "Temporal is an open-source durable execution platform for building reliable, long-running workflows and distributed applications."
 date: 2026-03-28
 categories: [Tools]

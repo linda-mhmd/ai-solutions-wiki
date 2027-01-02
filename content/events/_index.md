@@ -5,6 +5,7 @@ date: 2026-12-23
 last_updated: 2027-01-01
 type: events
 listed_without_pages: true
+dataset_file: /events/events.json
 outputs: ["HTML", "EventsJSON"]
 ---
 

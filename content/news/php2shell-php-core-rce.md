@@ -47,21 +47,21 @@ The Foundation is unusually direct about the delay between those reports and the
 
 ### A leak, a moved date and a broken embargo
 
-The release was planned for **22 October, 14:00 UTC**. According to the PHP Foundation:
+The release was planned for **22 October, 2 pm UTC**. According to the PHP Foundation:
 
-- On **20 October at around 15:00 UTC** the two CVE IDs "began circulating on online forums and social media", with a wrong release time and the wrong CVSS score of 10.0. "No technical details leaked."
-- PHP published its pre-announcement at **19:30 UTC** that day and moved the release to **21 October, 14:00 UTC**. php.net's pre-announcement says PHP reserved the right to release earlier if details became public or exploitation appeared.
-- Around **20:00 UTC**, Calif "mistakenly published a video" of its proof of concept working against several targets. It was deleted, but copies circulated.
-- On **21 October at 07:41 UTC**, more than six hours before the coordinated release, "Chainguard unilaterally broke the embargo and published built images containing the fix."
+- On **20 October at around 3 pm UTC** the two CVE IDs "began circulating on online forums and social media", with a wrong release time and the wrong CVSS score of 10.0. "No technical details leaked."
+- PHP published its pre-announcement at **7:30 pm UTC** that day and moved the release to **21 October, 2 pm UTC**. php.net's pre-announcement says PHP reserved the right to release earlier if details became public or exploitation appeared.
+- Around **8 pm UTC**, Calif "mistakenly published a video" of its proof of concept working against several targets. It was deleted, but copies circulated.
+- On **21 October at 7:41 am UTC**, more than six hours before the coordinated release, "Chainguard unilaterally broke the embargo and published built images containing the fix."
 
-The EU's joint statement gives 13:40 UTC as the time the updates were issued. According to php.net, Linux distributions and LTS vendors received the patches in advance, so their users could check for updated packages at release.
+The EU's joint statement gives 1:40 pm UTC as the time the updates were issued. According to php.net, Linux distributions and LTS vendors received the patches in advance, so their users could check for updated packages at release.
 
 ### Exploitation
 
 Reports from security vendors, each attributed to its source:
 
 - **Cloudflare** says it deployed WAF mitigations for all customers while the vulnerability was leaked "and we observed attack traffic targeting our customers".
-- **Cisco Talos** said that as of 21 October 14:00 UTC it had not seen exploitation in the wild, and then "began observing exploitation attempts within hours of the vulnerabilities' disclosure. So far, most of the activity is scanning".
+- **Cisco Talos** said that as of 21 October 2 pm UTC it had not seen exploitation in the wild, and then "began observing exploitation attempts within hours of the vulnerabilities' disclosure. So far, most of the activity is scanning".
 - **Unit 42** (Palo Alto Networks, updated 23 October) reports that "At least one European government has taken its website offline as a precaution", and that in one case attackers targeting a European government entity accessed password hashes and multi-factor authentication secrets within two hours of initial exploitation. Unit 42 attributes the post-exploitation activity to "agentic AI attack platforms". That is Unit 42's assessment, not an independently confirmed finding.
 - **Amazon Threat Intelligence** (21 October) says it "identified a PHP2Shell exploitation attempt dating to Oct. 17, 2026, in MadPot telemetry", four days before the release, and adds that "it's unclear if any of these attempts would have succeeded in real-world systems."
 

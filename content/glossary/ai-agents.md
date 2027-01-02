@@ -1,5 +1,5 @@
 ---
-title: "AI Agents - Autonomous Task Execution"
+title: "AI Agents: Autonomous Task Execution"
 description: "What AI agents are, how they differ from simple LLM calls, the key design patterns, and what makes agents fail in production."
 date: 2026-03-24
 categories: [Glossary]

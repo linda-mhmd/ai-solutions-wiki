@@ -1,5 +1,5 @@
 ---
-title: "KPI Framework for AI - Measuring AI Impact"
+title: "KPI Framework for AI: Measuring AI Impact"
 description: "A structured approach to defining, tracking, and reporting KPIs for AI initiatives across technical performance, business impact, and operational health."
 date: 2026-03-28
 categories: [Frameworks]

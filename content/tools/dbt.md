@@ -1,5 +1,5 @@
 ---
-title: "dbt - Data Build Tool for Analytics Engineering"
+title: "dbt: Data Build Tool for Analytics Engineering"
 description: "dbt (data build tool) is an open-source transformation framework that enables analytics engineers to transform data in warehouses using SQL SELECT statements."
 date: 2026-03-28
 categories: [Tools]
@@ -15,7 +15,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-dbt (data build tool) is an open-source command-line tool that enables analytics engineers to transform data inside their data warehouses by writing SQL SELECT statements. dbt handles the boilerplate of materializing those SELECT statements as tables and views, managing dependencies between models, running tests, generating documentation, and building a dependency-aware execution graph. By applying software engineering practices -- version control, testing, documentation, modularity, and CI/CD -- to the analytics workflow, dbt has defined the discipline of "analytics engineering."
+dbt (data build tool) is an open-source command-line tool that enables analytics engineers to transform data inside their data warehouses by writing SQL SELECT statements. dbt handles the boilerplate of materializing those SELECT statements as tables and views, managing dependencies between models, running tests, generating documentation, and building a dependency-aware execution graph. By applying software engineering practices (version control, testing, documentation, modularity, and CI/CD) to the analytics workflow, dbt has defined the discipline of "analytics engineering."
 
 dbt operates on the ELT (Extract, Load, Transform) paradigm: data is first loaded into a warehouse by extraction tools (Fivetran, Airbyte, Stitch; Fivetran now owns dbt Labs, see below), and then dbt handles the "T" (Transform) inside the warehouse using the warehouse's own compute. Models are SQL files that define transformations as SELECT statements, with Jinja templating for dynamic SQL generation, macros for reusable logic, and ref() functions for dependency management. dbt automatically infers the DAG of model dependencies and executes them in the correct order. Built-in testing validates data assumptions (uniqueness, not-null, referential integrity, accepted values), and dbt generates a browsable documentation site with lineage graphs.
 

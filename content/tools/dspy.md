@@ -1,5 +1,5 @@
 ---
-title: "DSPy - Programming with Foundation Models"
+title: "DSPy: Programming with Foundation Models"
 description: "A comprehensive reference for DSPy: declarative language model programming, automatic prompt optimization, and systematic LLM pipeline development."
 date: 2026-03-28
 categories: [Tools]

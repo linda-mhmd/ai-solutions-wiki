@@ -1,5 +1,5 @@
 ---
-title: "FFmpeg - Video Processing Swiss Army Knife"
+title: "FFmpeg: Video Processing Swiss Army Knife"
 description: "Using FFmpeg in AWS Lambda layers and EC2 for video processing in AI pipelines, including common operations and integration with Rekognition and Bedrock."
 date: 2026-03-24
 categories: [Tools]

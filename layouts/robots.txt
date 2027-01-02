@@ -12,7 +12,8 @@
 # endless, and without content of their own.
 #
 # For AI agents: {{ .Site.BaseURL }}llms.txt lists the main sections page by page, and
-# {{ .Site.BaseURL }}events/events.json holds the AI events list in one file.
+# {{ .Site.BaseURL }}events/events.json holds the AI events list in one file, and
+# {{ .Site.BaseURL }}community-programs/programs.json the community programs list.
 
 User-agent: *
 Disallow: /search/

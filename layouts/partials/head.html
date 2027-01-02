@@ -15,6 +15,7 @@
 {{ if eq (urls.Parse .Site.BaseURL).Host "ai-solutions.wiki" }}
 {{- if eq .Section "search" }}
 {{- else if eq .Section "my-library" }}<meta name="robots" content="noindex, follow">
+{{- else if and (eq .Kind "term") (lt (len .Pages) 2) }}<meta name="robots" content="noindex, follow">
 {{- else }}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{{ end }}
 {{ end }}
 
@@ -220,6 +221,24 @@
   {{ end }}
 {{ end }}
 
+{{- /* The two lists that are also published as one JSON file each (the events list and the
+       community programs list) describe themselves as a Dataset, so dataset search can find the
+       file and its licence. The page's front matter names the file: dataset_file. */}}
+{{ with .Params.dataset_file }}
+  {{ $graph = $graph | append (dict
+    "@type" "Dataset"
+    "@id" (printf "%s#dataset" $.Permalink)
+    "name" $.Title
+    "description" $desc
+    "url" $.Permalink
+    "license" "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "isAccessibleForFree" true
+    "creator" (dict "@id" $personId)
+    "publisher" (dict "@id" $orgId)
+    "inLanguage" $lang
+    "distribution" (slice (dict "@type" "DataDownload" "encodingFormat" "application/json" "contentUrl" (. | absURL)))
+  ) }}
+{{ end }}
 {{ $jsonld := dict "@context" "https://schema.org" "@graph" $graph }}
 <script type="application/ld+json">
 {{ $jsonld | jsonify (dict "indent" "  ") | safeJS }}
@@ -229,10 +248,11 @@
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 <link rel="stylesheet" href="{{ "pagefind/pagefind-ui.css" | relURL }}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+{{/* Inter is served from this site, not from Google Fonts: the privacy page promises no
+     third-party requests on a page view apart from the disclosed analytics. */}}
+<link rel="preload" href="/fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+{{ $fonts := resources.Get "css/fonts.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $fonts.RelPermalink }}">
 
 {{ range .AlternativeOutputFormats -}}
   {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}

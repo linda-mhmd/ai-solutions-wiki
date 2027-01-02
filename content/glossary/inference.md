@@ -1,5 +1,5 @@
 ---
-title: "Inference - Running AI Models in Production"
+title: "Inference: Running AI Models in Production"
 description: "What inference means in AI context, the key operational parameters that matter (latency, throughput, cost), and the main deployment options for enterprise workloads."
 date: 2026-03-24
 categories: [Glossary]

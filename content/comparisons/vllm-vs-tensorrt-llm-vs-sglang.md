@@ -1,5 +1,5 @@
 ---
-title: "vLLM vs TensorRT-LLM vs SGLang - Choosing a Self-Hosted Serving Engine"
+title: "vLLM vs TensorRT-LLM vs SGLang: Choosing a Self-Hosted Serving Engine"
 description: "Once self-hosting is the constraint-driven choice, the question becomes which serving engine: checked against hardware lock-in, operational capability, and support-contract constraints before any throughput benchmark, not after."
 date: 2026-09-04
 categories: [Comparisons]

@@ -257,7 +257,7 @@ With a working setup, the next steps are small and concrete:
 - [Git: Install on macOS](https://git-scm.com/install/mac): Homebrew and Xcode Command Line Tools options
 - [Git: Install on Windows](https://git-scm.com/install/windows): official winget install command
 - [Pro Git: First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup): git config identity commands
-- [Microsoft Learn: Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install): the wsl --install command and Ubuntu default
+- [Microsoft Learn: Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install): the `wsl --install` command and Ubuntu default
 - [Microsoft Learn: WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/): availability, search, and install commands
 - [Node.js downloads](https://nodejs.org/en/download): LTS installers and platform options
 - [Homebrew formula: node](https://formulae.brew.sh/formula/node): install command and tracked version

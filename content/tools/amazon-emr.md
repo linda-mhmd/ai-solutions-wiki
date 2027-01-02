@@ -1,5 +1,5 @@
 ---
-title: "Amazon EMR - Big Data Processing for AI"
+title: "Amazon EMR: Big Data Processing for AI"
 description: "A comprehensive reference for Amazon EMR: managed Spark and Hadoop clusters, large-scale data processing, and feature engineering for machine learning workflows."
 date: 2026-03-28
 categories: [Tools]

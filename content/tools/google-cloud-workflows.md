@@ -1,5 +1,5 @@
 ---
-title: "Cloud Workflows - Serverless Orchestration Service"
+title: "Cloud Workflows: Serverless Orchestration Service"
 description: "Google Cloud Workflows is a serverless orchestration service that sequences HTTP-based API calls, Cloud Functions, and GCP services into reliable workflows."
 date: 2026-03-28
 categories: [Tools]
@@ -12,11 +12,11 @@ related:
 last_updated: 2026-09-03
 ---
 
-Google Cloud Workflows is a fully managed orchestration service that executes workflows defined as a sequence of steps. Each step can call an HTTP endpoint, invoke a Cloud Function or Cloud Run service, access GCP APIs, perform conditional logic, or iterate over data. Workflows manages execution state, handles retries and error handling, and ensures that multi-step processes complete reliably even when individual steps fail temporarily. It is serverless -- there is no infrastructure to manage, and you pay only per step executed.
+Google Cloud Workflows is a fully managed orchestration service that executes workflows defined as a sequence of steps. Each step can call an HTTP endpoint, invoke a Cloud Function or Cloud Run service, access GCP APIs, perform conditional logic, or iterate over data. Workflows manages execution state, handles retries and error handling, and ensures that multi-step processes complete reliably even when individual steps fail temporarily. It is serverless: there is no infrastructure to manage, and you pay only per step executed.
 
 In AI pipelines, Workflows orchestrates the multi-step processing chains that connect data sources to AI services and outputs. A document processing workflow might: (1) receive a Cloud Storage notification, (2) call Document AI to extract text, (3) call Vertex AI (rebranded Gemini Enterprise Agent Platform in April 2026 - see [Google Vertex AI](/tools/google-vertex-ai/) for the full story) Gemini for classification, (4) write results to Firestore, and (5) send a notification via Pub/Sub. Each step is defined declaratively in YAML or JSON, with built-in support for error handling, retry policies with exponential backoff, conditional branching, parallel execution, and sub-workflows. Workflows supports long-running operations that can pause and resume, with a maximum execution duration of one year.
 
-Workflows differs from Cloud Composer (managed Airflow) in its scope and complexity. Workflows is lightweight and event-driven, ideal for API orchestration and microservice coordination with execution durations from seconds to hours. Cloud Composer is a heavier platform for complex data pipeline DAGs with scheduling, dependency management, and rich operator libraries. For most AI service orchestration patterns -- calling a sequence of APIs with branching and error handling -- Workflows is the simpler and more cost-effective choice. Cloud Composer is better suited for scheduled batch data pipelines with complex dependencies.
+Workflows differs from Cloud Composer (managed Airflow) in its scope and complexity. Workflows is lightweight and event-driven, ideal for API orchestration and microservice coordination with execution durations from seconds to hours. Cloud Composer is a heavier platform for complex data pipeline DAGs with scheduling, dependency management, and rich operator libraries. For most AI service orchestration patterns (calling a sequence of APIs with branching and error handling), Workflows is the simpler and more cost-effective choice. Cloud Composer is better suited for scheduled batch data pipelines with complex dependencies.
 
 ## Key Capabilities
 
@@ -31,7 +31,7 @@ Cloud Workflows is Google Cloud's counterpart to AWS Step Functions. Both servic
 
 ## Origins and History
 
-Google Cloud Workflows was announced at Google Cloud Next 2020 and reached general availability in January 2021. The service filled a gap in the GCP ecosystem -- previously, orchestrating multi-step processes required Cloud Composer (overpowered for simple workflows) or custom code. Parallel execution support was added in 2022, enabling fan-out/fan-in patterns. Connectors for Vertex AI, Document AI, and other AI services were progressively added throughout 2022 and 2023. In 2023, Google introduced Workflows callbacks, enabling workflows to pause and wait for external events before resuming.
+Google Cloud Workflows was announced at Google Cloud Next 2020 and reached general availability in January 2021. The service filled a gap in the GCP ecosystem: previously, orchestrating multi-step processes required Cloud Composer (overpowered for simple workflows) or custom code. Parallel execution support was added in 2022, enabling fan-out/fan-in patterns. Connectors for Vertex AI, Document AI, and other AI services were progressively added throughout 2022 and 2023. In 2023, Google introduced Workflows callbacks, enabling workflows to pause and wait for external events before resuming.
 
 ## Sources
 

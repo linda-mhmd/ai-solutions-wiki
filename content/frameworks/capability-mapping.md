@@ -1,5 +1,5 @@
 ---
-title: "Capability Mapping for AI - Identifying Automation Opportunities"
+title: "Capability Mapping for AI: Identifying Automation Opportunities"
 description: "Using business capability maps to systematically identify where AI can enhance, automate, or transform organizational capabilities."
 date: 2026-03-28
 categories: [Frameworks]

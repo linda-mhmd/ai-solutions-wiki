@@ -1,5 +1,5 @@
 ---
-title: "OpenTelemetry - Observability Framework Standard"
+title: "OpenTelemetry: Observability Framework Standard"
 description: "OpenTelemetry is a vendor-neutral open-source observability framework for generating, collecting, and exporting telemetry data (traces, metrics, logs)."
 date: 2026-03-28
 categories: [Tools]
@@ -17,7 +17,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-OpenTelemetry (OTel) is a vendor-neutral, open-source observability framework that provides a single set of APIs, SDKs, and tools for generating, collecting, processing, and exporting telemetry data -- traces, metrics, and logs -- from applications and infrastructure. It is the industry standard for instrumenting cloud-native software, supported by virtually every observability vendor, cloud provider, and monitoring platform. OpenTelemetry's goal is to make high-quality telemetry a built-in feature of all software, eliminating vendor lock-in for observability data.
+OpenTelemetry (OTel) is a vendor-neutral, open-source observability framework that provides a single set of APIs, SDKs, and tools for generating, collecting, processing, and exporting telemetry data (traces, metrics, and logs) from applications and infrastructure. It is the industry standard for instrumenting cloud-native software, supported by virtually every observability vendor, cloud provider, and monitoring platform. OpenTelemetry's goal is to make high-quality telemetry a built-in feature of all software, eliminating vendor lock-in for observability data.
 
 OpenTelemetry provides instrumentation libraries in 11+ languages (Go, Java, Python, JavaScript/TypeScript, .NET, Ruby, PHP, Rust, C++, Erlang, Swift) with both manual and automatic instrumentation capabilities. Auto-instrumentation agents can capture traces and metrics from popular frameworks and libraries (HTTP servers, database clients, messaging systems) without code changes. The OpenTelemetry Collector is a vendor-agnostic proxy that receives, processes, and exports telemetry data to multiple backends simultaneously. It supports receivers (OTLP, Prometheus, Jaeger, Zipkin), processors (batching, filtering, sampling, attribute manipulation), and exporters (Prometheus, Jaeger, Zipkin, OTLP, and vendor-specific backends).
 

@@ -1,5 +1,5 @@
 ---
-title: "GDPR - General Data Protection Regulation"
+title: "GDPR: General Data Protection Regulation"
 description: "The EU's comprehensive data protection law governing how personal data is collected, processed, and stored, with significant implications for AI systems."
 date: 2026-03-28
 categories: [Glossary]

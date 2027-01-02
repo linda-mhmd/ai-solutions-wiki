@@ -1,5 +1,5 @@
 ---
-title: "Amazon S3 - Object Storage for AI Pipelines"
+title: "Amazon S3: Object Storage for AI Pipelines"
 description: "How Amazon S3 functions as the storage backbone for AI data pipelines: ingest, staging, output, and lifecycle management."
 date: 2026-03-25
 categories: [Tools]
@@ -70,7 +70,7 @@ Amazon S3 launched on March 14, 2006 (Pi Day), making it the first generally ava
 
 The priority of S3 in the AWS launch sequence is sometimes debated. Amazon Simple Queue Service (SQS) entered public preview on November 3, 2004, more than a year before S3. However, SQS did not reach general availability until July 2006, after S3. This makes S3 the first GA service and SQS the first service to enter preview.
 
-When AWS launched, S3 was its only production service. EC2 for compute followed a few months later. Werner Vogels later revealed that S3 was built with eight microservices at launch; by 2022, that number had grown to over 300. S3 did not have a graphical interface until the AWS Management Console appeared in 2010 -- for its first four years, all interaction was via REST, SOAP, or BitTorrent APIs.
+When AWS launched, S3 was its only production service. EC2 for compute followed a few months later. Werner Vogels later revealed that S3 was built with eight microservices at launch; by 2022, that number had grown to over 300. S3 did not have a graphical interface until the AWS Management Console appeared in 2010: for its first four years, all interaction was via REST, SOAP, or BitTorrent APIs.
 
 SmugMug, the photo hosting service, became one of the first significant S3 customers in April 2006. After an initial period of outages and slowdowns, they described it after one year as "considerably more reliable than our own internal storage" and claimed savings of nearly $1 million in storage costs.
 

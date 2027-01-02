@@ -1,5 +1,5 @@
 ---
-title: "Weaviate vs pgvector - Vector Database Comparison"
+title: "Weaviate vs pgvector: Vector Database Comparison"
 description: "Comparing Weaviate and pgvector for vector search, covering architecture, performance, operational complexity, and when to choose each."
 date: 2026-03-28
 last_verified: 2026-09-25

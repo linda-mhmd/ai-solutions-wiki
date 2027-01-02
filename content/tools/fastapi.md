@@ -1,5 +1,5 @@
 ---
-title: "FastAPI - Modern Python API Framework"
+title: "FastAPI: Modern Python API Framework"
 description: "FastAPI is a high-performance, async Python web framework for building APIs, built on Starlette and Pydantic. It is the standard choice for Python developers building AI model serving endpoints."
 date: 2026-05-28
 categories: [Tools]

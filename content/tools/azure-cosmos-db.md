@@ -1,5 +1,5 @@
 ---
-title: "Azure Cosmos DB - Globally Distributed Multi-Model Database"
+title: "Azure Cosmos DB: Globally Distributed Multi-Model Database"
 description: "Azure Cosmos DB is a fully managed, globally distributed NoSQL and relational database service designed for low-latency, high-throughput applications at any scale."
 date: 2026-03-28
 categories: [Tools]

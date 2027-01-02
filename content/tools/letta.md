@@ -1,5 +1,5 @@
 ---
-title: "Letta - Agent Runtime with First-Class Memory"
+title: "Letta: Agent Runtime with First-Class Memory"
 description: "What Letta (formerly MemGPT) is, how its operating-system-inspired design lets an agent manage its own memory like RAM, and when a memory-native runtime beats a drop-in memory library."
 date: 2026-06-14
 lastmod: 2026-06-14

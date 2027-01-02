@@ -15,7 +15,7 @@ The formal study of computational complexity began in the 1960s. Juris Hartmanis
 
 ## Key Classes
 
-**P (Polynomial time)** contains problems solvable by a deterministic Turing machine in polynomial time. These are considered "efficiently solvable" -- examples include sorting, shortest paths, and linear programming. **NP (Nondeterministic Polynomial time)** contains problems whose solutions can be verified in polynomial time. Every problem in P is also in NP. **NP-complete** problems are the hardest problems in NP: every NP problem can be reduced to an NP-complete problem in polynomial time. If any NP-complete problem were solvable in polynomial time, then P = NP. Examples include SAT, traveling salesman (decision version), graph coloring, and subset sum. **NP-hard** problems are at least as hard as NP-complete problems but need not be in NP (they may not even be decision problems).
+**P (Polynomial time)** contains problems solvable by a deterministic Turing machine in polynomial time. These are considered "efficiently solvable": examples include sorting, shortest paths, and linear programming. **NP (Nondeterministic Polynomial time)** contains problems whose solutions can be verified in polynomial time. Every problem in P is also in NP. **NP-complete** problems are the hardest problems in NP: every NP problem can be reduced to an NP-complete problem in polynomial time. If any NP-complete problem were solvable in polynomial time, then P = NP. Examples include SAT, traveling salesman (decision version), graph coloring, and subset sum. **NP-hard** problems are at least as hard as NP-complete problems but need not be in NP (they may not even be decision problems).
 
 ## Practical Applications
 

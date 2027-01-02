@@ -1,5 +1,5 @@
 ---
-title: "Strands Agents - AWS-Native Agent SDK"
+title: "Strands Agents: AWS-Native Agent SDK"
 description: "What Strands Agents is, how it differs from CrewAI and LangGraph, and when to use it for AWS-hosted agent applications."
 date: 2026-03-25
 categories: [Tools]

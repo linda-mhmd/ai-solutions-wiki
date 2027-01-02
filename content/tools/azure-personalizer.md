@@ -1,5 +1,5 @@
 ---
-title: "Azure Personalizer - Real-Time Content Personalization"
+title: "Azure Personalizer: Real-Time Content Personalization"
 description: "Azure Personalizer is a reinforcement learning service that selects the best content, layout, or action for individual users based on real-time context and learned preferences."
 date: 2026-03-28
 categories: [Tools]
@@ -16,7 +16,7 @@ Azure Personalizer is an Azure AI service that uses reinforcement learning to se
 
 The core workflow involves two API calls. The Rank API accepts actions with their features and context features, then returns the recommended action. The Reward API accepts a score between 0 and 1 indicating how well the recommended action performed. This reward loop enables the model to learn continuously from real interactions without explicit training data or offline model building. The exploration rate (configurable between 0% and 100%) controls the balance between exploiting known-good actions and exploring alternatives that might yield better outcomes. Personalizer handles the cold-start problem automatically by exploring broadly when it lacks data about a user or context.
 
-Personalizer is particularly effective for scenarios where content selection needs to adapt to individual preferences in real time: selecting which news articles, products, or promotions to highlight, ordering search results, choosing notification content, personalizing tutorial flows, or adapting chatbot responses. The service is stateless with respect to user identity -- it does not store user profiles but learns patterns across all interactions through the features provided in each request. This makes it suitable for anonymous user personalization and simplifies data privacy compliance.
+Personalizer is particularly effective for scenarios where content selection needs to adapt to individual preferences in real time: selecting which news articles, products, or promotions to highlight, ordering search results, choosing notification content, personalizing tutorial flows, or adapting chatbot responses. The service is stateless with respect to user identity: it does not store user profiles but learns patterns across all interactions through the features provided in each request. This makes it suitable for anonymous user personalization and simplifies data privacy compliance.
 
 Official documentation: https://learn.microsoft.com/en-us/azure/ai-services/personalizer/
 

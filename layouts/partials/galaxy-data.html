@@ -1,0 +1,23 @@
+{{- /* The knowledge galaxy data (data/galaxy_planet.json), with each article's name taken from
+       the page itself, so the galaxy and the list view show the page's current title and never
+       an old copy of it. An id that matches no page keeps the name from the data file. */ -}}
+{{- $d := hugo.Data.galaxy_planet -}}
+{{- $domains := slice -}}
+{{- range $d.domains -}}
+  {{- $subs := slice -}}
+  {{- range .subdomains -}}
+    {{- $s := . -}}
+    {{- with .concepts -}}
+      {{- $cs := slice -}}
+      {{- range . -}}
+        {{- $c := . -}}
+        {{- with site.GetPage (printf "/%s" .id) -}}{{- $c = merge $c (dict "name" .Title) -}}{{- end -}}
+        {{- $cs = $cs | append $c -}}
+      {{- end -}}
+      {{- $s = merge $s (dict "concepts" $cs) -}}
+    {{- end -}}
+    {{- $subs = $subs | append $s -}}
+  {{- end -}}
+  {{- $domains = $domains | append (merge . (dict "subdomains" $subs)) -}}
+{{- end -}}
+{{- return merge $d (dict "domains" $domains) -}}

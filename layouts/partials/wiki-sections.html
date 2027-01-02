@@ -1,10 +1,10 @@
 {{- /* Grouped "Wiki sections" navigator as a single-open accordion: only the group the
        reader is currently in is open; opening another collapses the rest (native
        <details name>). Shown on every wiki page. Only lists sections with content, or a
-       section that is a page of its own (front matter `listed_without_pages: true`, such as /events/). */ -}}
+       section that is a page of its own (front matter `listed_without_pages: true`, such as /events/ and /community-programs/). */ -}}
 {{ $cur := .Section }}
 {{ $groups := slice
-  (dict "label" "Updates"   "items" (slice "news" "events") "direct" true)
+  (dict "label" "Updates"   "items" (slice "news" "events" "community-programs") "direct" true)
   (dict "label" "Course"    "items" (slice "course"))
   (dict "label" "Reference" "items" (slice "tools" "glossary" "comparisons" "frameworks"))
   (dict "label" "Learn"     "items" (slice "basics" "levels" "foundations"))
@@ -12,7 +12,7 @@
   (dict "label" "Applied"   "items" (slice "solutions" "case-patterns" "ideas"))
 }}
 {{ $labels := dict
-  "news" "News" "events" "AI Events" "course" "Film Crew Course"
+  "news" "News" "events" "AI Events" "community-programs" "Community Programs" "course" "Film Crew Course"
   "tools" "Tools" "glossary" "Glossary" "comparisons" "Comparisons" "frameworks" "Frameworks"
   "basics" "Start at Zero" "levels" "Levels" "foundations" "Foundations"
   "guides" "Guides" "patterns" "Patterns" "build" "Build" "architecture" "Architecture"

@@ -1,5 +1,5 @@
 ---
-title: "RAG - Retrieval Augmented Generation"
+title: "RAG: Retrieval Augmented Generation"
 description: "What RAG is, how it works, when to use it, and the common implementation pitfalls that reduce retrieval quality."
 date: 2026-03-24
 categories: [Glossary]

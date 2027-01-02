@@ -1,5 +1,5 @@
 ---
-title: "Amazon Timestream - Time Series Database"
+title: "Amazon Timestream: Time Series Database"
 description: "A comprehensive reference for Amazon Timestream: purpose-built time series storage, query patterns, and integration with IoT and operational AI workloads."
 date: 2026-03-28
 categories: [Tools]

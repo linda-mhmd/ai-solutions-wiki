@@ -21,7 +21,7 @@ React's origins trace to 2011, when Facebook engineer Jordan Walke created an in
 
 Facebook deployed React internally on the News Feed in 2011 and on Instagram's web application after the 2012 acquisition. Instagram's team needed React to work as a standalone library rather than a Facebook-internal tool, which pushed the team toward open-sourcing it.
 
-On May 29, 2013, Tom Occhino and Jordan Walke presented React publicly at JSConf US in Amelia Island, Florida [1]. The initial reception was notably hostile. Attendees were skeptical of a UI library from a corporate sponsor, and JSX --- the syntax extension that embedded HTML-like markup directly in JavaScript --- drew particular criticism. The audience largely viewed mixing markup with logic as a regression.
+On May 29, 2013, Tom Occhino and Jordan Walke presented React publicly at JSConf US in Amelia Island, Florida [1]. The initial reception was notably hostile. Attendees were skeptical of a UI library from a corporate sponsor, and JSX (the syntax extension that embedded HTML-like markup directly in JavaScript) drew particular criticism. The audience largely viewed mixing markup with logic as a regression.
 
 Facebook published an accompanying blog post, "Why did we build React?" on June 5, 2013, explaining the motivations behind the project [2]. The React team then embarked on a deliberate advocacy campaign. Pete Hunt's subsequent talk at JSConf EU in September 2013, "React: Rethinking Best Practices," reframed the discussion around React's architectural advantages rather than defending JSX syntax, and the community response improved dramatically [3].
 

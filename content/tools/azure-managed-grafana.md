@@ -1,5 +1,5 @@
 ---
-title: "Azure Managed Grafana - Managed Grafana Dashboards"
+title: "Azure Managed Grafana: Managed Grafana Dashboards"
 description: "Azure Managed Grafana is a fully managed Grafana instance that provides rich data visualization and monitoring dashboards natively integrated with Azure data sources."
 date: 2026-03-28
 categories: [Tools]
@@ -12,7 +12,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Azure Managed Grafana is a fully managed service that runs Grafana, the popular open-source data visualization and monitoring platform, on Azure infrastructure. It provides the full Grafana dashboarding experience -- interactive panels, alerting, annotations, and team collaboration features -- without the operational burden of managing Grafana servers, upgrades, plugins, and high availability configuration. For AI operations teams, Managed Grafana serves as the visualization layer for monitoring ML model performance, tracking inference endpoint latency and throughput, observing data pipeline health, and creating executive dashboards that combine AI metrics with business KPIs.
+Azure Managed Grafana is a fully managed service that runs Grafana, the popular open-source data visualization and monitoring platform, on Azure infrastructure. It provides the full Grafana dashboarding experience (interactive panels, alerting, annotations, and team collaboration features) without the operational burden of managing Grafana servers, upgrades, plugins, and high availability configuration. For AI operations teams, Managed Grafana serves as the visualization layer for monitoring ML model performance, tracking inference endpoint latency and throughput, observing data pipeline health, and creating executive dashboards that combine AI metrics with business KPIs.
 
 The service comes with pre-configured data source plugins for Azure Monitor (metrics and logs), Azure Data Explorer, Azure Managed Prometheus, and Microsoft Entra ID. This native integration means teams can query Azure Monitor metrics and KQL-based log data directly from Grafana dashboards without configuring credentials or network connectivity. Additional data source plugins support Prometheus, InfluxDB, Elasticsearch, PostgreSQL, MySQL, and dozens of other data sources, enabling unified dashboards that combine Azure-native telemetry with data from external systems. Grafana alerting rules can trigger notifications through email, Slack, Teams, PagerDuty, and other channels when metrics cross thresholds.
 

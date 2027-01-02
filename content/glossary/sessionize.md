@@ -19,17 +19,17 @@ Since launch, Sessionize has grown to serve thousands of events across more than
 
 ## How It Works
 
-**Call for Papers** -- Event organizers create a CFP with configurable fields: session title, description, level, track, tags, and custom questions. Speakers submit through a public submission form, and organizers review submissions in a dashboard with rating, tagging, and filtering tools. Multiple reviewers can score submissions independently, with aggregate scores guiding selection.
+**Call for Papers**: Event organizers create a CFP with configurable fields: session title, description, level, track, tags, and custom questions. Speakers submit through a public submission form, and organizers review submissions in a dashboard with rating, tagging, and filtering tools. Multiple reviewers can score submissions independently, with aggregate scores guiding selection.
 
-**Speaker profiles** -- Speakers maintain a single Sessionize profile across all events. The profile includes biography, photo, social links, and a history of speaking engagements. When a speaker submits to a new event, their profile data is pre-populated, reducing friction for repeat speakers.
+**Speaker profiles**: Speakers maintain a single Sessionize profile across all events. The profile includes biography, photo, social links, and a history of speaking engagements. When a speaker submits to a new event, their profile data is pre-populated, reducing friction for repeat speakers.
 
-**Schedule management** -- After sessions are selected, organizers build schedules using a drag-and-drop interface with room and time slot management. The platform handles conflict detection (a speaker scheduled in two rooms at the same time) and provides public-facing schedule views.
+**Schedule management**: After sessions are selected, organizers build schedules using a drag-and-drop interface with room and time slot management. The platform handles conflict detection (a speaker scheduled in two rooms at the same time) and provides public-facing schedule views.
 
-**API** -- Sessionize provides a read-only JSON API for each event that exposes sessions, speakers, rooms, and schedule data. This API enables event websites to pull session and speaker information directly into their own pages rather than linking out to Sessionize. The API supports multiple response formats: a flat list of all sessions, sessions grouped by time slot or room, and speaker data with linked sessions. Third-party tools and community-built integrations consume this API for custom schedule displays, mobile event apps, and digital signage.
+**API**: Sessionize provides a read-only JSON API for each event that exposes sessions, speakers, rooms, and schedule data. This API enables event websites to pull session and speaker information directly into their own pages rather than linking out to Sessionize. The API supports multiple response formats: a flat list of all sessions, sessions grouped by time slot or room, and speaker data with linked sessions. Third-party tools and community-built integrations consume this API for custom schedule displays, mobile event apps, and digital signage.
 
 ## Business Model
 
-Sessionize uses a per-event pricing model rather than subscriptions. First-time users can test the full platform without cost or feature limitations. Community-driven conferences -- events organized by volunteers and offered free of charge -- receive free Sessionize licenses, making the platform particularly popular in the developer community ecosystem.
+Sessionize uses a per-event pricing model rather than subscriptions. First-time users can test the full platform without cost or feature limitations. Community-driven conferences (events organized by volunteers and offered free of charge) receive free Sessionize licenses, making the platform particularly popular in the developer community ecosystem.
 
 ## Integration Patterns
 

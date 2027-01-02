@@ -25,21 +25,21 @@ Other major technology companies adopted similar approaches: Facebook (now Meta)
 
 ## Advantages
 
-**Atomic changes** -- A single commit can modify a library and all of its consumers simultaneously. When a shared API changes, the library update and all call-site updates land together, eliminating version coordination across repositories.
+**Atomic changes**: A single commit can modify a library and all of its consumers simultaneously. When a shared API changes, the library update and all call-site updates land together, eliminating version coordination across repositories.
 
-**Unified dependency graph** -- All internal dependencies are resolved from source rather than from published packages. This eliminates "dependency hell" -- the situation where service A requires library v2 but service B is stuck on library v1 with an incompatible change.
+**Unified dependency graph**: All internal dependencies are resolved from source rather than from published packages. This eliminates "dependency hell": the situation where service A requires library v2 but service B is stuck on library v1 with an incompatible change.
 
-**Code visibility** -- Any engineer can search, read, and learn from any code in the organization. Cross-team code reuse is discovered through search rather than through documentation or word of mouth.
+**Code visibility**: Any engineer can search, read, and learn from any code in the organization. Cross-team code reuse is discovered through search rather than through documentation or word of mouth.
 
-**Consistent tooling** -- Linting rules, test frameworks, build configurations, and CI pipelines are defined once and applied uniformly across all projects.
+**Consistent tooling**: Linting rules, test frameworks, build configurations, and CI pipelines are defined once and applied uniformly across all projects.
 
 ## Challenges
 
-**Build performance** -- As the repository grows, naive build systems that rebuild everything become unusable. Monorepos require build tools that understand the dependency graph and only rebuild what changed.
+**Build performance**: As the repository grows, naive build systems that rebuild everything become unusable. Monorepos require build tools that understand the dependency graph and only rebuild what changed.
 
-**CI/CD complexity** -- A commit to a shared library may trigger tests across dozens of dependent projects. Without intelligent change detection, CI pipelines run unnecessary work.
+**CI/CD complexity**: A commit to a shared library may trigger tests across dozens of dependent projects. Without intelligent change detection, CI pipelines run unnecessary work.
 
-**Repository size** -- Git was not designed for repositories at the scale Google operates. Large monorepos can strain Git's performance for clone, fetch, and status operations.
+**Repository size**: Git was not designed for repositories at the scale Google operates. Large monorepos can strain Git's performance for clone, fetch, and status operations.
 
 ## Modern Monorepo Tools
 

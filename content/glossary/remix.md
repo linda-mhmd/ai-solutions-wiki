@@ -14,13 +14,13 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Remix is a full-stack web framework for React that emphasizes web standards, progressive enhancement, and server-centric data loading. Created by Ryan Florence and Michael Jackson --- the same developers behind React Router --- Remix introduced the loader/action pattern and nested routing to simplify how React applications fetch data and handle form submissions.
+Remix is a full-stack web framework for React that emphasizes web standards, progressive enhancement, and server-centric data loading. Created by Ryan Florence and Michael Jackson (the same developers behind React Router), Remix introduced the loader/action pattern and nested routing to simplify how React applications fetch data and handle form submissions.
 
 ## Origins and History
 
 Ryan Florence and Michael Jackson had been central figures in the React ecosystem since 2014 through their work on React Router and their company React Training. After years of teaching thousands of teams how to build React applications, they identified a persistent pain point: data loading and mutation in React applications was unnecessarily complex. Client-side state management libraries like Redux had become de facto requirements, and the disconnect between routing and data fetching produced cascading loading states and waterfall requests.
 
-In early 2020, Florence and Jackson began building Remix as a framework that would leverage web platform primitives --- HTTP, HTML forms, cookies, and standard Request/Response objects --- rather than inventing framework-specific abstractions. They launched a paid "supporter preview" in October 2020 to fund development [1].
+In early 2020, Florence and Jackson began building Remix as a framework that would leverage web platform primitives (HTTP, HTML forms, cookies, and standard Request/Response objects) rather than inventing framework-specific abstractions. They launched a paid "supporter preview" in October 2020 to fund development [1].
 
 On October 10, 2021, they announced $3 million in seed funding led by OSS Capital, with participation from Naval Ravikant, Ram Shriram, and Sahil Lavingia [2]. With the funding, they committed to releasing Remix under the MIT license. Remix v1 shipped as a free, open-source framework on November 22, 2021 [3].
 
@@ -36,7 +36,7 @@ On October 10, 2021, they announced $3 million in seed funding led by OSS Capita
 
 ## Merger with React Router
 
-In 2023, the Remix team recognized that Remix v2 had become a thin wrapper around React Router. Rather than maintain the artificial separation, they announced in May 2024 that they would merge Remix's server runtime and bundler capabilities directly into React Router v7, released on 22 November 2024. React Router v7 in "framework mode" provides the full Remix feature set --- loaders, actions, server rendering --- under the React Router name, and it is the upgrade path for Remix v1 and v2 applications.
+In 2023, the Remix team recognized that Remix v2 had become a thin wrapper around React Router. Rather than maintain the artificial separation, they announced in May 2024 that they would merge Remix's server runtime and bundler capabilities directly into React Router v7, released on 22 November 2024. React Router v7 in "framework mode" provides the full Remix feature set (loaders, actions, server rendering) under the React Router name, and it is the upgrade path for Remix v1 and v2 applications.
 
 ## Remix 3
 

@@ -1,5 +1,5 @@
 ---
-title: "Evidence Bundling Pattern - Collecting and Organizing Proof for AI Decisions"
+title: "Evidence Bundling Pattern: Collecting and Organizing Proof for AI Decisions"
 description: "How to design AI systems that collect, organize, and present evidence for their recommendations. Critical for regulated industries and any context where decisions must be explainable."
 date: 2026-03-24
 categories: [Patterns]

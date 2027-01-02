@@ -155,8 +155,8 @@
     }
 
     var out = ['# My AI Learning Plan',
-      'Generated ' + new Date().toLocaleDateString() + ' from AI Solutions Wiki', '',
-      '**' + entries.length + ' articles saved** — ' + done.length + ' done, ' + reading.length + ' reading, ' + saved.length + ' to read', ''];
+      'Generated ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' from AI Solutions Wiki', '',
+      '**' + entries.length + ' articles saved**: ' + done.length + ' done, ' + reading.length + ' reading, ' + saved.length + ' to read', ''];
     if (reading.length) { out.push('## Currently Reading'); reading.forEach(function (e) { out.push(artLine(e[0], e[1])); }); out.push(''); }
     if (saved.length) { out.push('## Up Next'); saved.forEach(function (e) { out.push(artLine(e[0], e[1])); }); out.push(''); }
     if (done.length) { out.push('## Completed'); done.forEach(function (e) { out.push(artLine(e[0], e[1])); }); out.push(''); }

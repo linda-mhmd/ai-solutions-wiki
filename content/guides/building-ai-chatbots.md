@@ -1,5 +1,5 @@
 ---
-title: "Building AI Chatbots - From Prototype to Production"
+title: "Building AI Chatbots: From Prototype to Production"
 description: "A practical guide to building production AI chatbots, covering architecture, conversation design, context management, guardrails, and deployment."
 date: 2026-03-28
 categories: [Guides]

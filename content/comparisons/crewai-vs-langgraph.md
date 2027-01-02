@@ -1,5 +1,5 @@
 ---
-title: "CrewAI vs LangGraph - Choosing Your Multi-Agent Framework"
+title: "CrewAI vs LangGraph: Choosing Your Multi-Agent Framework"
 description: "Architecture differences, use case fit, complexity trade-offs, and AWS integration considerations for CrewAI and LangGraph."
 date: 2026-03-24
 last_verified: 2026-06-14

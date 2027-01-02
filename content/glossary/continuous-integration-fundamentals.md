@@ -7,7 +7,7 @@ tags: [continuous-integration, CI, DevOps, automation, build, testing]
 last_updated: 2026-05-30
 ---
 
-Continuous Integration (CI) is a software development practice where team members integrate their work frequently -- ideally multiple times per day -- with each integration verified by an automated build and automated tests. The goal is to detect integration problems early, when they are small and easy to fix.
+Continuous Integration (CI) is a software development practice where team members integrate their work frequently (ideally multiple times per day) with each integration verified by an automated build and automated tests. The goal is to detect integration problems early, when they are small and easy to fix.
 
 ## Origins and History
 
@@ -15,7 +15,7 @@ The term "continuous integration" was coined by Grady Booch in his 1991 book *Ob
 
 ## Core Practices
 
-**Maintain a single source repository** where all code lives and is the definitive source of truth. **Automate the build** so that the entire system can be built from a single command. **Make the build self-testing** by including automated tests (unit, integration) that run as part of every build. **Everyone commits to the mainline frequently**, at least daily, to minimize divergence. **Every commit triggers a build** on the CI server, providing rapid feedback. **Fix broken builds immediately** -- a failing build is the team's highest priority. **Keep the build fast** (ideally under 10 minutes) to maintain the feedback loop.
+**Maintain a single source repository** where all code lives and is the definitive source of truth. **Automate the build** so that the entire system can be built from a single command. **Make the build self-testing** by including automated tests (unit, integration) that run as part of every build. **Everyone commits to the mainline frequently**, at least daily, to minimize divergence. **Every commit triggers a build** on the CI server, providing rapid feedback. **Fix broken builds immediately**: a failing build is the team's highest priority. **Keep the build fast** (ideally under 10 minutes) to maintain the feedback loop.
 
 ## Practical Applications
 

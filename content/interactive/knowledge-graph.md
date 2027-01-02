@@ -4,5 +4,6 @@ description: "The interactive concept graph: AI concepts and how they connect as
 date: 2026-06-24
 type: explore
 layout: knowledge-graph
+aliases: ["/explore/knowledge-graph/"]
 tags: ["interactive", "knowledge-graph"]
 ---

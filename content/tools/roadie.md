@@ -1,5 +1,5 @@
 ---
-title: "Roadie - Managed Backstage Hosting"
+title: "Roadie: Managed Backstage Hosting"
 description: "Roadie is a commercial SaaS product that hosts and operates a Backstage instance for a customer, adding its own plugins, a scaffolder-actions directory, and AI-agent context tooling on top of the open-source framework."
 date: 2026-09-03
 categories: [Tools]

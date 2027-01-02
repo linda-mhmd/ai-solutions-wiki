@@ -1,5 +1,5 @@
 ---
-title: "Model Cards - AI Transparency Documentation"
+title: "Model Cards: AI Transparency Documentation"
 description: "What model cards document, why they matter for AI governance, and how to create one."
 date: 2026-03-24
 categories: [Glossary]

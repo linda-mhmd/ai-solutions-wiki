@@ -1,7 +1,10 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- /* A tag page that lists a single page has no text of its own: it says noindex and stays
+         out of the sitemap (see partials/head.html). */}}
   {{ range .Data.Pages }}
+  {{ if not (and (eq .Kind "term") (lt (len .Pages) 2)) }}
   {{ $section := .Section }}
   {{ $priority := 0.5 }}
   {{ $changefreq := "monthly" }}
@@ -55,5 +58,6 @@
     <changefreq>{{ $changefreq }}</changefreq>
     <priority>{{ $priority }}</priority>
   </url>
+  {{ end }}
   {{ end }}
 </urlset>

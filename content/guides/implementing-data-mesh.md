@@ -25,7 +25,7 @@ Data mesh flips this model. Domain teams own their data end-to-end, from ingesti
 
 **Domain ownership** - Each business domain (marketing, supply chain, finance, customer service) owns its data as a product. The domain team is responsible for data quality, documentation, SLAs, and serving interfaces. They understand the data because they generate it.
 
-**Data as a product** - Domains treat their data outputs as products with defined consumers, quality standards, documentation, and discoverability. A data product has a clear owner, an SLA, a schema, and documentation -- just like a software product has an API contract.
+**Data as a product** - Domains treat their data outputs as products with defined consumers, quality standards, documentation, and discoverability. A data product has a clear owner, an SLA, a schema, and documentation, just like a software product has an API contract.
 
 **Self-serve data platform** - A central platform team provides the infrastructure, tooling, and templates that domain teams use to build and operate their data products. This includes storage provisioning, pipeline orchestration, quality monitoring, catalog registration, and access control. The platform reduces the engineering burden on domain teams without centralizing data ownership.
 

@@ -1,5 +1,5 @@
 ---
-title: "Eclipse Mosquitto - Lightweight MQTT Broker"
+title: "Eclipse Mosquitto: Lightweight MQTT Broker"
 description: "Eclipse Mosquitto is an open-source lightweight MQTT message broker for implementing publish/subscribe messaging in IoT and M2M communication."
 date: 2026-03-28
 categories: [Tools]

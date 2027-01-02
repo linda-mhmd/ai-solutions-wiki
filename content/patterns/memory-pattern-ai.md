@@ -1,5 +1,5 @@
 ---
-title: "Memory Patterns for Conversational AI - Short-Term and Long-Term"
+title: "Memory Patterns for Conversational AI: Short-Term and Long-Term"
 description: "Architectural patterns for giving AI systems memory across conversations, from sliding context windows to persistent vector stores and user profiles."
 date: 2026-03-28
 categories: [Patterns]

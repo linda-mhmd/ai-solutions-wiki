@@ -1,5 +1,5 @@
 ---
-title: "Apache Spark - Unified Big Data Processing Engine"
+title: "Apache Spark: Unified Big Data Processing Engine"
 description: "Apache Spark is a multi-language engine for large-scale data processing, machine learning, and streaming analytics."
 date: 2026-03-28
 categories: [Tools]

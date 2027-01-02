@@ -1,5 +1,5 @@
 ---
-title: "Higgsfield - AI Video Generation Platform"
+title: "Higgsfield: AI Video Generation Platform"
 description: "What Higgsfield is, how its Cinema and Marketing studios wrap frontier video models behind motion presets, when a generative video tool fits versus code-based rendering, and its practical limits."
 date: 2026-06-14
 lastmod: 2026-09-25

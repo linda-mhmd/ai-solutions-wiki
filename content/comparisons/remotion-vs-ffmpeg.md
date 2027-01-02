@@ -1,5 +1,5 @@
 ---
-title: "Remotion vs FFmpeg - Video Processing Approaches"
+title: "Remotion vs FFmpeg: Video Processing Approaches"
 description: "When to use Remotion (React-based programmatic video) vs FFmpeg (command-line video processing) for AI video pipelines."
 date: 2026-03-24
 last_verified: 2026-09-25

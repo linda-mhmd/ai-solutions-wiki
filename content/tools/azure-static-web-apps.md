@@ -1,5 +1,5 @@
 ---
-title: "Azure Static Web Apps - Serverless Web Application Hosting"
+title: "Azure Static Web Apps: Serverless Web Application Hosting"
 description: "Azure Static Web Apps is a service that automatically builds and deploys full-stack web applications from a code repository with integrated serverless API backends."
 date: 2026-03-28
 categories: [Tools]

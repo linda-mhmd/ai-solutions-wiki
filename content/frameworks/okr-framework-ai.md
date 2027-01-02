@@ -1,5 +1,5 @@
 ---
-title: "OKR Framework for AI - Objectives and Key Results"
+title: "OKR Framework for AI: Objectives and Key Results"
 description: "Applying OKRs to AI initiatives: setting measurable objectives, defining AI-appropriate key results, and aligning AI programs with business strategy."
 date: 2026-03-28
 categories: [Frameworks]

@@ -1,5 +1,5 @@
 ---
-title: "Amazon MSK - Managed Streaming for Apache Kafka"
+title: "Amazon MSK: Managed Streaming for Apache Kafka"
 description: "A comprehensive reference for Amazon MSK: managed Kafka clusters, event streaming patterns, and integration with AI/ML data pipelines."
 date: 2026-03-28
 categories: [Tools]

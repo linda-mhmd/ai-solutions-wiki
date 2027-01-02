@@ -1,5 +1,5 @@
 ---
-title: "Double Diamond for AI - Diverge and Converge Twice"
+title: "Double Diamond for AI: Diverge and Converge Twice"
 description: "Applying the Double Diamond design process to AI projects: discovering the right problem, then discovering the right AI solution through structured divergence and convergence."
 date: 2026-03-28
 categories: [Frameworks]

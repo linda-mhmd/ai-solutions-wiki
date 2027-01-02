@@ -1,5 +1,5 @@
 ---
-title: "User Story Mapping - Visualising the User Journey"
+title: "User Story Mapping: Visualising the User Journey"
 description: "A complete guide to User Story Mapping, the technique Jeff Patton developed to replace flat backlogs with a two-dimensional view of the user journey that preserves context and drives better release slicing."
 date: 2026-05-28
 categories: [Guides]

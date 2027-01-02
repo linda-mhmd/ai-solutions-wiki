@@ -1,5 +1,5 @@
 ---
-title: "Great Expectations - Data Validation and Quality"
+title: "Great Expectations: Data Validation and Quality"
 description: "Great Expectations is an open-source Python library for validating, documenting, and profiling data to ensure data quality in pipelines."
 date: 2026-03-28
 categories: [Tools]
@@ -12,11 +12,11 @@ related:
 last_updated: 2026-05-30
 ---
 
-Great Expectations (GX) is an open-source Python library for data validation, documentation, and profiling. It enables data teams to define "expectations" -- declarative assertions about what data should look like -- and automatically validate data against these expectations at any point in a pipeline. This approach treats data quality as a first-class engineering concern, catching data issues before they propagate to downstream models, dashboards, or business decisions.
+Great Expectations (GX) is an open-source Python library for data validation, documentation, and profiling. It enables data teams to define "expectations" (declarative assertions about what data should look like) and automatically validate data against these expectations at any point in a pipeline. This approach treats data quality as a first-class engineering concern, catching data issues before they propagate to downstream models, dashboards, or business decisions.
 
 The library's core concept is the Expectation, a verifiable assertion about data such as "this column should never be null," "values should be between 0 and 100," or "this table should have between 1 million and 2 million rows." Great Expectations ships with over 300 built-in expectation types covering nullity, uniqueness, value ranges, regular expressions, distributions, referential integrity, and more. Expectations are organized into Expectation Suites that can be versioned, shared, and applied to different data sources. The library connects to pandas DataFrames, Spark DataFrames, and SQL databases (PostgreSQL, MySQL, BigQuery, Snowflake, Redshift, and others) through its Datasource abstraction.
 
-When validations run, Great Expectations generates Data Docs -- automatically built, human-readable HTML documentation that shows the validation results, data statistics, and expectation definitions. This makes data quality visible and auditable across the organization. Great Expectations integrates with orchestration tools like Airflow, Prefect, and Dagster through checkpoint-based workflows. GX Cloud, a managed service, provides a collaborative UI for creating and managing expectations without code.
+When validations run, Great Expectations generates Data Docs: automatically built, human-readable HTML documentation that shows the validation results, data statistics, and expectation definitions. This makes data quality visible and auditable across the organization. Great Expectations integrates with orchestration tools like Airflow, Prefect, and Dagster through checkpoint-based workflows. GX Cloud, a managed service, provides a collaborative UI for creating and managing expectations without code.
 
 ## Key Capabilities
 

@@ -1,5 +1,5 @@
 ---
-title: "Neo4j - Graph Database Platform"
+title: "Neo4j: Graph Database Platform"
 description: "Neo4j is an open-source native graph database that stores and queries data as nodes and relationships, optimized for connected data workloads."
 date: 2026-03-28
 categories: [Tools]

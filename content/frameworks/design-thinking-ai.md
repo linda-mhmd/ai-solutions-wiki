@@ -1,5 +1,5 @@
 ---
-title: "Design Thinking for AI - Human-Centered AI Development"
+title: "Design Thinking for AI: Human-Centered AI Development"
 description: "Applying Design Thinking to AI projects: empathizing with users, defining AI-appropriate problems, ideating solutions, and prototyping with AI capabilities."
 date: 2026-03-28
 categories: [Frameworks]

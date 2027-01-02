@@ -1,5 +1,5 @@
 ---
-title: "Amazon Comprehend - NLP at Scale"
+title: "Amazon Comprehend: NLP at Scale"
 description: "Sentiment analysis, entity extraction, topic modeling, and language detection with Amazon Comprehend. When to use Comprehend vs Bedrock for NLP tasks."
 date: 2026-03-24
 categories: [Tools]

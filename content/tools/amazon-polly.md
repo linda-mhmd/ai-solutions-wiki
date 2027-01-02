@@ -1,5 +1,5 @@
 ---
-title: "Amazon Polly - Text-to-Speech for Applications"
+title: "Amazon Polly: Text-to-Speech for Applications"
 description: "Amazon Polly turns text into lifelike speech with standard, neural, long-form, and generative voices, SSML control, and speech marks."
 date: 2026-03-25
 categories: [Tools]

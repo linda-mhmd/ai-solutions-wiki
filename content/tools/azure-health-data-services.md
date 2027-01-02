@@ -1,5 +1,5 @@
 ---
-title: "Azure Health Data Services - Healthcare Data Platform"
+title: "Azure Health Data Services: Healthcare Data Platform"
 description: "Azure Health Data Services is a managed platform for ingesting, persisting, and connecting healthcare data using industry standards like FHIR, DICOM, and MedTech."
 date: 2026-03-28
 categories: [Tools]

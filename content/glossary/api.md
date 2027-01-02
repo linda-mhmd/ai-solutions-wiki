@@ -1,5 +1,5 @@
 ---
-title: "API - Application Programming Interface"
+title: "API: Application Programming Interface"
 description: "What an API is, REST vs GraphQL vs gRPC, authentication patterns, rate limiting, and how AI services are accessed through standardized API contracts."
 date: 2026-03-26
 categories: [Glossary]

@@ -34,7 +34,7 @@ Not sure which one fits? That is what the first call is for. Most people need le
 
 The best first step is a short conversation. No cost, no pressure, and no obligation to buy anything.
 
-**[Book a free 30-minute call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/)** to talk through your project, an architecture question, or where you are stuck.
+**[Book a free 30-minute call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/)** to talk through your project, an architecture question, or where you are stuck.
 
 <div class="bz-flow">
   <div class="bz-flow-step">

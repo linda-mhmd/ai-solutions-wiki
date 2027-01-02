@@ -1,5 +1,5 @@
 ---
-title: "Wardley Mapping for AI - Strategic Technology Positioning"
+title: "Wardley Mapping for AI: Strategic Technology Positioning"
 description: "Using Wardley Maps to visualize the AI value chain, assess component maturity, and make strategic build-vs-buy decisions for AI capabilities."
 date: 2026-03-28
 categories: [Frameworks]

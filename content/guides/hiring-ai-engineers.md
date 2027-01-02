@@ -1,5 +1,5 @@
 ---
-title: "Hiring AI Engineers - A Practical Guide"
+title: "Hiring AI Engineers: A Practical Guide"
 description: "How to hire AI and ML engineers effectively, covering role definition, sourcing, technical evaluation, and common hiring mistakes in the AI talent market."
 date: 2026-03-28
 categories: [Guides]

@@ -1,5 +1,5 @@
 ---
-title: "MVC - Model-View-Controller"
+title: "MVC: Model-View-Controller"
 description: "An architectural pattern that separates application concerns into model (data), view (presentation), and controller (input handling)."
 date: 2026-03-28
 categories: [Glossary]

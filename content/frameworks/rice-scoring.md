@@ -1,5 +1,5 @@
 ---
-title: "RICE Scoring for AI - Quantitative Use Case Prioritization"
+title: "RICE Scoring for AI: Quantitative Use Case Prioritization"
 description: "Applying the RICE scoring model (Reach, Impact, Confidence, Effort) to prioritize AI use cases with transparent, repeatable evaluation criteria."
 date: 2026-03-28
 categories: [Frameworks]

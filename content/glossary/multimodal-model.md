@@ -14,7 +14,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-A multimodal model is a neural network that can process and reason across multiple data types -- text, images, audio, video, or other modalities -- within a single architecture. Unlike specialized models that handle one input type, multimodal models accept mixed inputs and can generate outputs in one or more modalities. At the time of writing (September 2026), OpenAI's GPT-6 models, Google's Gemini, and Anthropic's Claude are prominent examples that understand both text and images, with some supporting audio and video as well (see [OpenAI API](/tools/openai-api/), [Claude by Anthropic](/tools/claude-anthropic/), and the [LLM landscape](/comparisons/llm-landscape-2026/) for each provider's current lineup).
+A multimodal model is a neural network that can process and reason across multiple data types (text, images, audio, video, or other modalities) within a single architecture. Unlike specialized models that handle one input type, multimodal models accept mixed inputs and can generate outputs in one or more modalities. At the time of writing (September 2026), OpenAI's GPT-6 models, Google's Gemini, and Anthropic's Claude are prominent examples that understand both text and images, with some supporting audio and video as well (see [OpenAI API](/tools/openai-api/), [Claude by Anthropic](/tools/claude-anthropic/), and the [LLM landscape](/comparisons/llm-landscape-2026/) for each provider's current lineup).
 
 ## How It Works
 

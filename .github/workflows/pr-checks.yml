@@ -6,6 +6,7 @@ name: PR checks
 #   3. internal links on changed pages resolve to pages the build produced
 #   4. no secrets, and the workflows themselves are audited
 #   5. the AI events list holds facts and a link only (ci/check_events.py, on every PR)
+#   6. the community programs list holds sourced facts only (ci/check_programs.py, on every PR)
 #
 # Style rules are scoped to the lines a PR adds. The repo carries a legacy
 # backlog (run `python3 ci/check_content.py --backlog`), and this gate is here
@@ -55,6 +56,14 @@ jobs:
           python3 -m pip install --quiet --disable-pip-version-check pyyaml
           python3 ci/check_events.py --self-test
           python3 ci/check_events.py
+
+      - name: Programs data gate
+        env:
+          TZ: Europe/Vienna
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pyyaml
+          python3 ci/check_programs.py --self-test
+          python3 ci/check_programs.py
 
       - name: Work out what changed
         id: changed

@@ -1,5 +1,5 @@
 ---
-title: "ISO/IEC 42001 - AI Management System"
+title: "ISO/IEC 42001: AI Management System"
 description: "The international standard specifying requirements for establishing, implementing, and improving an AI management system within organizations."
 date: 2026-03-28
 categories: [Glossary]

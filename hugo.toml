@@ -5,6 +5,11 @@ enableRobotsTXT = true
 enableGitInfo = false
 buildFuture = true
 
+# The date a reader sees as "Updated" is last_updated; the sitemap, the structured data and
+# IndexNow take the same date, so a search engine is never told a page is older than it is.
+[frontmatter]
+  lastmod = ["last_updated", ":default"]
+
 [sitemap]
   changefreq = "weekly"
   priority = 0.5
@@ -91,6 +96,11 @@ buildFuture = true
   [outputFormats.EventsJSON]
     mediaType = "application/json"
     baseName = "events"
+    isPlainText = true
+  # The community programs list as one file for AI agents and scripts: /community-programs/programs.json.
+  [outputFormats.ProgramsJSON]
+    mediaType = "application/json"
+    baseName = "programs"
     isPlainText = true
 
 [menu]

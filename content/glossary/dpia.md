@@ -1,5 +1,5 @@
 ---
-title: "DPIA - Data Protection Impact Assessment"
+title: "DPIA: Data Protection Impact Assessment"
 description: "A structured process required under GDPR Article 35 to identify and mitigate data protection risks in high-risk processing, including most AI systems that handle personal data."
 date: 2026-03-28
 categories: [Glossary]

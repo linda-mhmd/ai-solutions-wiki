@@ -1,5 +1,5 @@
 ---
-title: "Guardrails Pattern - Input and Output Safety for AI Systems"
+title: "Guardrails Pattern: Input and Output Safety for AI Systems"
 description: "Implementing input validation, output filtering, and safety layers that prevent AI systems from generating harmful, off-topic, or non-compliant content."
 date: 2026-03-28
 categories: [Patterns]

@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare - CDN, Edge Compute and AI Gateway"
+title: "Cloudflare: CDN, Edge Compute and AI Gateway"
 description: "What Cloudflare offers beyond the CDN: Workers at the edge, Workers AI, AI Gateway in front of model providers, and R2 object storage without egress fees."
 date: 2026-10-19
 categories: [Tools]

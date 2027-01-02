@@ -1,5 +1,5 @@
 ---
-title: "LangChain vs LlamaIndex - LLM Framework Comparison"
+title: "LangChain vs LlamaIndex: LLM Framework Comparison"
 description: "Compare LangChain and LlamaIndex for building LLM apps: architecture, use cases, developer experience, and when to choose each in 2026."
 date: 2026-03-28
 last_verified: 2026-09-25

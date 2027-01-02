@@ -1,5 +1,5 @@
 ---
-title: "AI for Housing Assistance - Intake and Waitlist Prioritization"
+title: "AI for Housing Assistance: Intake and Waitlist Prioritization"
 description: "Automated intake processing, eligibility scoring, and transparent waitlist prioritization for housing assistance programs."
 date: 2026-03-24
 categories: [Solutions]

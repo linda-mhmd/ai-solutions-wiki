@@ -1,5 +1,5 @@
 ---
-title: "Prometheus - Open-Source Monitoring and Alerting"
+title: "Prometheus: Open-Source Monitoring and Alerting"
 description: "Prometheus is an open-source systems monitoring and alerting toolkit designed for reliability, featuring a dimensional data model and powerful query language."
 date: 2026-03-28
 categories: [Tools]

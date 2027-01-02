@@ -1,5 +1,5 @@
 ---
-title: "Langfuse - LLM Observability and Tracing"
+title: "Langfuse: LLM Observability and Tracing"
 description: "Using Langfuse to trace LLM calls, evaluate outputs, and monitor AI application quality in production."
 date: 2026-03-24
 categories: [Tools]

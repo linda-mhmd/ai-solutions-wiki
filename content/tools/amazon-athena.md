@@ -1,5 +1,5 @@
 ---
-title: "Amazon Athena - Serverless SQL Analytics"
+title: "Amazon Athena: Serverless SQL Analytics"
 description: "Reference for Amazon Athena: serverless SQL query engine for data in Amazon S3, with Glue Data Catalog integration and analytics patterns for AI/ML."
 date: 2026-03-28
 categories: [Tools]

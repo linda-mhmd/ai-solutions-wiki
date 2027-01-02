@@ -1,5 +1,5 @@
 ---
-title: "MLflow vs Weights & Biases - Experiment Tracking Compared"
+title: "MLflow vs Weights & Biases: Experiment Tracking Compared"
 description: "Comparing MLflow and Weights & Biases (W&B) for ML experiment tracking, model registry, and collaboration features."
 date: 2026-03-28
 last_verified: 2026-09-26

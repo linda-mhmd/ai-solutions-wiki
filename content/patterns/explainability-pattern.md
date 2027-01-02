@@ -1,5 +1,5 @@
 ---
-title: "Explainability Pattern - Transparent AI Decision-Making"
+title: "Explainability Pattern: Transparent AI Decision-Making"
 description: "Middleware and architectural patterns for making AI decisions explainable, auditable, and trustworthy for users, regulators, and internal teams."
 date: 2026-03-28
 categories: [Patterns]

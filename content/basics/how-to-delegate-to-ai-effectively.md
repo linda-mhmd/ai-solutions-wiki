@@ -68,7 +68,7 @@ AI doesn't know: What framework? Email/password or OAuth? Session or JWT? What U
 ```markdown
 ## Context
 I'm building a Next.js 14 (App Router) task management app.
-Currently no auth—all tasks are accessible to anyone.
+Currently no auth: all tasks are accessible to anyone.
 
 ## Current State
 - Using Prisma with PostgreSQL

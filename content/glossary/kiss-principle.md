@@ -1,5 +1,5 @@
 ---
-title: "KISS Principle - Keep It Simple"
+title: "KISS Principle: Keep It Simple"
 description: "A design principle stating that systems work best when they are kept simple rather than made complex, favoring straightforward solutions over elaborate ones."
 date: 2026-03-28
 categories: [Glossary]

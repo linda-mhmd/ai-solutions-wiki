@@ -1,5 +1,5 @@
 ---
-title: "IEEE 7000 - Standard for Ethical AI Design Processes"
+title: "IEEE 7000: Standard for Ethical AI Design Processes"
 description: "How IEEE 7000 provides a systematic engineering process for embedding ethical values into AI and autonomous systems from the earliest design stages."
 date: 2026-03-28
 categories: [Frameworks]

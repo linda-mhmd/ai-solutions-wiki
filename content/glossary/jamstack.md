@@ -19,9 +19,9 @@ JAMstack (JavaScript, APIs, and Markup) is a web architecture pattern that decou
 
 The practices that would become JAMstack had roots in the static site generator movement (Jekyll, 2008) and the rise of headless CMSs and third-party APIs. By 2015, developers were building sites that combined static HTML generation with client-side JavaScript and API calls, but the pattern lacked a name and a coherent identity.
 
-Mathias Biilmann, co-founder and CEO of Netlify, coined the term "JAMstack" and formally introduced it on stage at a Smashing Magazine conference in San Francisco in 2016 [1]. A friend of Biilmann's, Andreas Saebjoernsen (then at Uber), originally suggested the name. Biilmann's insight was that this was not a new technology but a new architecture --- a way of composing existing technologies (static site generators, CDNs, APIs, client-side JavaScript) into a coherent stack that could replace the traditional LAMP (Linux, Apache, MySQL, PHP) stack for many use cases.
+Mathias Biilmann, co-founder and CEO of Netlify, coined the term "JAMstack" and formally introduced it on stage at a Smashing Magazine conference in San Francisco in 2016 [1]. A friend of Biilmann's, Andreas Saebjoernsen (then at Uber), originally suggested the name. Biilmann's insight was that this was not a new technology but a new architecture: a way of composing existing technologies (static site generators, CDNs, APIs, client-side JavaScript) into a coherent stack that could replace the traditional LAMP (Linux, Apache, MySQL, PHP) stack for many use cases.
 
-The name itself encoded the three layers: **J**avaScript for dynamic functionality in the browser, **A**PIs for server-side operations accessed over HTTPS, and **M**arkup pre-built at deploy time (typically by a static site generator). The critical architectural principle was that the markup was pre-rendered --- not generated on each request by an application server --- and served directly from a CDN.
+The name itself encoded the three layers: **J**avaScript for dynamic functionality in the browser, **A**PIs for server-side operations accessed over HTTPS, and **M**arkup pre-built at deploy time (typically by a static site generator). The critical architectural principle was that the markup was pre-rendered (not generated on each request by an application server) and served directly from a CDN.
 
 Smashing Magazine itself became a high-profile case study. Biilmann scraped Smashing's entire WordPress site, hosted the static HTML on Netlify, and demonstrated that the static version was more than six times faster on average [2]. Smashing Magazine subsequently completed a full migration from WordPress to a JAMstack architecture.
 
@@ -39,7 +39,7 @@ Smashing Magazine itself became a high-profile case study. Biilmann scraped Smas
 
 ## Evolution of the Term
 
-By 2020, the community dropped the capitalization from "JAMstack" to "Jamstack," reflecting that the term had evolved from an acronym describing specific technologies to a proper noun describing an architectural philosophy. Sites built with Next.js ISR (Incremental Static Regeneration) or Remix server rendering stretched the original definition, leading to debates about what qualified as "Jamstack." The core principle --- pre-rendering where possible, enhancing with JavaScript, accessing services via APIs --- remained the unifying thread.
+By 2020, the community dropped the capitalization from "JAMstack" to "Jamstack," reflecting that the term had evolved from an acronym describing specific technologies to a proper noun describing an architectural philosophy. Sites built with Next.js ISR (Incremental Static Regeneration) or Remix server rendering stretched the original definition, leading to debates about what qualified as "Jamstack." The core principle (pre-rendering where possible, enhancing with JavaScript, accessing services via APIs) remained the unifying thread.
 
 ## Sources
 

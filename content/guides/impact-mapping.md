@@ -1,5 +1,5 @@
 ---
-title: "Impact Mapping - Connecting Goals to Deliverables"
+title: "Impact Mapping: Connecting Goals to Deliverables"
 description: "A step-by-step guide to Impact Mapping, the strategic planning technique that stops teams building features nobody asked for by anchoring every deliverable to a business goal."
 date: 2026-05-28
 categories: [Guides]

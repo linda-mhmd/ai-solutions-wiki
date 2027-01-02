@@ -1,5 +1,5 @@
 ---
-title: "Crossplane - Kubernetes-Native Control Plane Framework"
+title: "Crossplane: Kubernetes-Native Control Plane Framework"
 description: "Crossplane is an open-source, CNCF-graduated framework that extends the Kubernetes API with custom resources representing cloud infrastructure, reconciled continuously by controllers."
 date: 2026-09-03
 categories: [Tools]

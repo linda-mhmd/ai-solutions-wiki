@@ -1,5 +1,5 @@
 ---
-title: "Terraform - Infrastructure as Code for AI Projects"
+title: "Terraform: Infrastructure as Code for AI Projects"
 description: "Using Terraform to provision and manage AWS infrastructure for AI projects: modular design, state management, and multi-environment patterns."
 date: 2026-03-24
 categories: [Tools]
@@ -96,7 +96,7 @@ The primary trade-off: Terraform is multi-cloud and uses its own DSL (HCL); CDK 
 
 Mitchell Hashimoto first recognized the need for a cloud-agnostic infrastructure provisioning tool in 2011, when AWS released CloudFormation. The day after that launch, Hashimoto published a blog post arguing that an open-source, provider-neutral alternative was needed and invited the community to build one. When no one did, HashiCorp built it themselves.
 
-On July 28, 2014, HashiCorp released Terraform 0.1 with support for AWS and DigitalOcean. The announcement described Terraform as "a tool for safely and efficiently building, combining, and launching infrastructure." The initial vision was to compose resources across multiple providers -- servers from AWS, DNS from CloudFlare, databases from Heroku -- and build them all in parallel.
+On July 28, 2014, HashiCorp released Terraform 0.1 with support for AWS and DigitalOcean. The announcement described Terraform as "a tool for safely and efficiently building, combining, and launching infrastructure." The initial vision was to compose resources across multiple providers (servers from AWS, DNS from CloudFlare, databases from Heroku) and build them all in parallel.
 
 Terraform was far from an overnight success. Downloads were largely stagnant for the first eighteen months, and the team considered shutting the project down. By late 2016, however, the provider ecosystem had grown to over 750 contributors and dozens of providers including Azure, Google Cloud, and OpenStack. Downloads began doubling monthly in 2017. Terraform 1.0 reached general availability in June 2021, signaling production stability. In August 2023 HashiCorp moved Terraform from the Mozilla Public License 2.0 to the source-available Business Source License 1.1, which prompted the Linux Foundation-hosted open-source fork OpenTofu (MPL 2.0). In April 2024, IBM announced the acquisition of HashiCorp for $6.4 billion, closing in February 2025. Terraform remains on the 1.x line (1.16.4, September 2026).
 

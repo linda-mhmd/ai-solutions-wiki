@@ -1,5 +1,5 @@
 ---
-title: "Novu - Open-Source Notification Infrastructure"
+title: "Novu: Open-Source Notification Infrastructure"
 description: "Novu is an open-source notification infrastructure platform for managing multi-channel notifications across email, SMS, push, in-app, and chat."
 date: 2026-03-28
 categories: [Tools]

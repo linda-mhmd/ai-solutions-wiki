@@ -1,5 +1,5 @@
 ---
-title: "White Space and Visual Hierarchy - How to Make Interfaces Feel Designed"
+title: "White Space and Visual Hierarchy: How to Make Interfaces Feel Designed"
 description: "Learn the vocabulary of spacing, grouping, and hierarchy so you can direct AI coding tools to build interfaces that feel professional, not cluttered."
 date: 2026-06-22
 categories: [Guides]

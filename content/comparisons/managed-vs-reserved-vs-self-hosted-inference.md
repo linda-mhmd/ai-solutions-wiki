@@ -1,5 +1,5 @@
 ---
-title: "Managed vs Reserved vs Self-Hosted Inference - Choosing by Utilization"
+title: "Managed vs Reserved vs Self-Hosted Inference: Choosing by Utilization"
 description: "The four ways to pay for LLM inference - pay-as-you-go API calls, provisioned/reserved throughput, committed-spend contracts with third-party inference providers, and fully self-hosted hardware - checked first against the constraints that can rule one out (jurisdiction, the CLOUD Act, lock-in, capability, contracts), then compared on the variable that decides among what's left: how continuously you use the capacity."
 date: 2026-09-03
 last_verified: 2026-09-25

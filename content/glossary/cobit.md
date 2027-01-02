@@ -1,5 +1,5 @@
 ---
-title: "COBIT - Control Objectives for Information and Related Technologies"
+title: "COBIT: Control Objectives for Information and Related Technologies"
 description: "An IT governance and management framework developed by ISACA for aligning IT with business goals."
 date: 2026-03-28
 categories: [Glossary]

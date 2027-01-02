@@ -1,5 +1,5 @@
 ---
-title: "Apache Hive - Data Warehouse on Hadoop"
+title: "Apache Hive: Data Warehouse on Hadoop"
 description: "Apache Hive is a data warehouse infrastructure built on top of Apache Hadoop that provides SQL-like querying capabilities for large-scale data summarization, analysis, and ETL."
 date: 2026-03-28
 categories: [Tools]

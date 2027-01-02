@@ -1,5 +1,5 @@
 ---
-title: "Apache Superset - Open-Source Business Intelligence Platform"
+title: "Apache Superset: Open-Source Business Intelligence Platform"
 description: "Apache Superset is a modern, open-source data exploration and visualization platform designed for interactive analytics and dashboard creation."
 date: 2026-03-28
 categories: [Tools]

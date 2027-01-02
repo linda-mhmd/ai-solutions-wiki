@@ -1,5 +1,5 @@
 ---
-title: "InfluxDB - Purpose-Built Time Series Database"
+title: "InfluxDB: Purpose-Built Time Series Database"
 description: "InfluxDB is an open-source time series database designed for high-write-throughput storage and real-time querying of timestamped data from sensors, applications, and infrastructure."
 date: 2026-03-28
 categories: [Tools]

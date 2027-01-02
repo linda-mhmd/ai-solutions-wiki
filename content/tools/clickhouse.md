@@ -1,5 +1,5 @@
 ---
-title: "ClickHouse - High-Performance Columnar Analytics Database"
+title: "ClickHouse: High-Performance Columnar Analytics Database"
 description: "ClickHouse is an open-source columnar database management system optimized for real-time analytical queries on large datasets."
 date: 2026-03-28
 categories: [Tools]

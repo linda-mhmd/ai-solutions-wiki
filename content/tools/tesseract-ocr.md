@@ -1,5 +1,5 @@
 ---
-title: "Tesseract OCR - Open-Source Optical Character Recognition"
+title: "Tesseract OCR: Open-Source Optical Character Recognition"
 description: "Tesseract is an open-source optical character recognition engine that extracts text from images and scanned documents in over 100 languages."
 date: 2026-03-28
 categories: [Tools]

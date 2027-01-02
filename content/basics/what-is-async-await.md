@@ -25,7 +25,7 @@ JavaScript doesn't wait:
 
 ```javascript
 const response = fetch('/api/users');  // Starts fetching
-console.log(response);  // Doesn't wait—logs a Promise, not the data
+console.log(response);  // Doesn't wait: logs a Promise, not the data
 ```
 
 Output: `Promise { <pending> }`
@@ -117,7 +117,7 @@ When operations don't depend on each other, run them simultaneously:
 
 ```javascript
 async function getDashboardData(userId) {
-  // These run at the same time—faster!
+  // These run at the same time, so it is faster!
   const [user, orders, notifications] = await Promise.all([
     getUser(userId),
     getOrders(userId),
@@ -153,7 +153,7 @@ async function getUser() {
   return fetch('/api/user').then(r => r.json());  // Missing await is fine here
 }
 
-const user = getUser();  // Missing await here—user is a Promise!
+const user = getUser();  // Missing await here: user is a Promise!
 console.log(user.name);  // undefined
 ```
 

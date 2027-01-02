@@ -1,8 +1,9 @@
 ---
 title: "Impressum"
-description: "Legal information and imprint for AI Solutions Wiki"
+description: "Legal information and imprint for AI Solutions Wiki: the site operator, the address and the contact, as Austrian law requires."
+date: 2026-05-04
 layout: "single"
-last_updated: 2026-05-30
+last_updated: 2027-01-01
 ---
 
 ## Impressum
@@ -21,7 +22,7 @@ Grazerstrasse 15
 
 ### Kontakt
 
-E-Mail: hello@lindamohamed.com
+E-Mail: letstalk@lindamohamed.com
 
 ### Gewerbeaufsichtbehörde
 
@@ -37,7 +38,7 @@ IT Consultant (Dienstleistungen in der automatischen Datenverarbeitung und Infor
 
 ### Online Streitbeilegung
 
-Verbraucher, welche in Österreich oder in einem sonstigen Vertragsstaat der ODR-VO niedergelassen sind, haben die Möglichkeit Probleme bezüglich dem entgeltlichen Kauf von Waren oder Dienstleistungen im Rahmen einer Online-Streitbeilegung (nach OS, AStG) zu lösen. Die Europäische Kommission stellt eine Plattform hierfür bereit: [https://ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr)
+Die Plattform der Europäischen Kommission zur Online-Streitbeilegung wurde am 20. Juli 2025 eingestellt ([Verordnung (EU) 2024/3228](https://eur-lex.europa.eu/eli/reg/2024/3228/oj)). Bei Fragen oder Beschwerden erreichen Sie uns unter letstalk@lindamohamed.com.
 
 ### Urheberrecht
 

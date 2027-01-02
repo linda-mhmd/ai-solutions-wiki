@@ -1,5 +1,5 @@
 ---
-title: "MinIO - S3-Compatible Object Storage"
+title: "MinIO: S3-Compatible Object Storage"
 description: "MinIO is a high-performance, S3-compatible object storage system designed for large-scale AI and data infrastructure workloads."
 date: 2026-03-28
 categories: [Tools]

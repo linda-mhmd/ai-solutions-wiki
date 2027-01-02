@@ -1,5 +1,5 @@
 ---
-title: "Cloud Pub/Sub - Messaging and Event Streaming"
+title: "Cloud Pub/Sub: Messaging and Event Streaming"
 description: "Google Cloud Pub/Sub is a fully managed real-time messaging service for asynchronous event-driven architectures, data streaming, and service integration."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Google Cloud Storage - Scalable Object Storage"
+title: "Google Cloud Storage: Scalable Object Storage"
 description: "Google Cloud Storage is a unified object storage service for storing and accessing data across analytics, AI/ML, and application workloads."
 date: 2026-03-28
 categories: [Tools]

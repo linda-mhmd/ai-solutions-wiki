@@ -1,5 +1,5 @@
 ---
-title: "Cloud Run - Serverless Container Platform"
+title: "Cloud Run: Serverless Container Platform"
 description: "Google Cloud Run is a fully managed serverless platform for running containerized applications that scale automatically from zero to thousands of instances."
 date: 2026-03-28
 categories: [Tools]
@@ -29,7 +29,7 @@ Cloud Run services respond to HTTPS requests, while Cloud Run jobs execute batch
 
 ## AWS Equivalent
 
-Cloud Run is Google Cloud's counterpart to AWS Fargate (serverless containers) combined with aspects of AWS App Runner (simplified container deployment). Fargate runs containers on ECS or EKS without managing servers but requires more configuration around task definitions, services, and load balancers. Cloud Run provides a simpler deployment model -- a single `gcloud run deploy` command -- with automatic HTTPS endpoints. AWS App Runner offered a similar simplicity but stopped accepting new customers on 30 April 2026; AWS now recommends Amazon ECS Express Mode for simple container deployments.
+Cloud Run is Google Cloud's counterpart to AWS Fargate (serverless containers) combined with aspects of AWS App Runner (simplified container deployment). Fargate runs containers on ECS or EKS without managing servers but requires more configuration around task definitions, services, and load balancers. Cloud Run provides a simpler deployment model (a single `gcloud run deploy` command) with automatic HTTPS endpoints. AWS App Runner offered a similar simplicity but stopped accepting new customers on 30 April 2026; AWS now recommends Amazon ECS Express Mode for simple container deployments.
 
 ## Origins and History
 

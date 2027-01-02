@@ -1,5 +1,5 @@
 ---
-title: "Waterfall vs Agile for AI Projects - When Each Approach Works"
+title: "Waterfall vs Agile for AI Projects: When Each Approach Works"
 description: "A practical comparison of waterfall and agile methodologies for AI and ML projects, including hybrid approaches and decision criteria for choosing between them."
 date: 2026-03-28
 categories: [Guides]

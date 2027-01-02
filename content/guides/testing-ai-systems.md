@@ -1,5 +1,5 @@
 ---
-title: "Testing AI Systems - Unit Tests to Production Monitoring"
+title: "Testing AI Systems: Unit Tests to Production Monitoring"
 description: "A practical testing strategy for AI systems: property-based testing, integration testing with mocked models, evaluation frameworks, and production monitoring that catches quality regressions."
 date: 2026-03-25
 categories: [Guides]

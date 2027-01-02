@@ -1,5 +1,5 @@
 ---
-title: "Amazon EventBridge - Event-Driven AI Orchestration"
+title: "Amazon EventBridge: Event-Driven AI Orchestration"
 description: "Amazon EventBridge is a serverless event bus that routes events between AWS services, SaaS apps, and your code to build loosely coupled workflows."
 date: 2026-03-25
 categories: [Tools]

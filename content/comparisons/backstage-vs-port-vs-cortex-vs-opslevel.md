@@ -1,5 +1,5 @@
 ---
-title: "Backstage vs Port vs Cortex vs OpsLevel - Which Enforces Standards with AI"
+title: "Backstage vs Port vs Cortex vs OpsLevel: Which Enforces Standards with AI"
 description: "Comparing the four dominant internal developer portals on the axis that is actually changing in 2026: whether an AI agent can read a standard, write a fix, and route it for human approval, or whether that loop still has to be built by hand."
 date: 2026-09-03
 last_verified: 2026-09-03

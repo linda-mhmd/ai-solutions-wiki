@@ -1,5 +1,5 @@
 ---
-title: "Multi-Agent AI Systems - When One Model Is Not Enough"
+title: "Multi-Agent AI Systems: When One Model Is Not Enough"
 description: "A practical introduction to multi-agent AI architectures: when to use them, how they work, and which frameworks are production-ready."
 date: 2026-03-24
 categories: [Guides]

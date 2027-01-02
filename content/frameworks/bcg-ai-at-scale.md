@@ -1,5 +1,5 @@
 ---
-title: "BCG AI at Scale - The 10-20-70 Rule for Enterprise AI"
+title: "BCG AI at Scale: The 10-20-70 Rule for Enterprise AI"
 description: "How BCG's 10-20-70 rule structures enterprise AI investment across algorithms, data, and business transformation for successful scaling."
 date: 2026-03-28
 categories: [Frameworks]

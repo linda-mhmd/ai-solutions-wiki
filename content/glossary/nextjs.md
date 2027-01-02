@@ -21,7 +21,7 @@ By 2016, React had established itself as the dominant UI library, but deploying 
 
 Guillermo Rauch, CEO of Zeit (later Vercel), recognized this gap. Rauch was already known in the JavaScript community as the creator of Socket.IO. His philosophy was that rendering should occur as close to the data source as possible, and that server-side rendering should be a default rather than an afterthought.
 
-On October 25, 2016, Rauch and the Zeit team released Next.js as an open-source project on GitHub [1]. The initial release was built on six principles: zero-configuration setup, JavaScript everywhere (same language on client and server), automatic code splitting, server-side rendering by default, file-system-based routing, and simplicity of deployment. The framework aimed to be the "Ruby on Rails" of the React ecosystem --- opinionated defaults with the ability to eject when needed.
+On October 25, 2016, Rauch and the Zeit team released Next.js as an open-source project on GitHub [1]. The initial release was built on six principles: zero-configuration setup, JavaScript everywhere (same language on client and server), automatic code splitting, server-side rendering by default, file-system-based routing, and simplicity of deployment. The framework aimed to be the "Ruby on Rails" of the React ecosystem: opinionated defaults with the ability to eject when needed.
 
 Tim Neutkens joined as lead maintainer and drove much of the framework's subsequent evolution, alongside contributors Naoyuki Kanezawa, Arunoda Susiripala, Tony Kovanen, and Dan Zajdband [2].
 

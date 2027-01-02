@@ -131,7 +131,7 @@ Without criteria, you'll say "that's not what I meant" after implementation. Wit
 
 ❌ Not Small:
 "As a user, I want a complete e-commerce checkout"
-(Too big—break it down)
+(Too big: break it down)
 
 ❌ Not Testable:
 "As a user, I want a beautiful dashboard"
@@ -244,7 +244,7 @@ This gives AI everything needed to implement correctly.
    (Specifying UI solution)
 
 ✓ "As a user, I want to filter results by status (active/completed/all)"
-   (Need, not solution—maybe tabs are better than dropdown)
+   (Need, not solution: maybe tabs are better than dropdown)
 ```
 
 ### 3. Missing the "so that"

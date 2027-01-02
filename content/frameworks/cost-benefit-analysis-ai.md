@@ -1,5 +1,5 @@
 ---
-title: "Cost-Benefit Analysis for AI - Building the Business Case"
+title: "Cost-Benefit Analysis for AI: Building the Business Case"
 description: "A structured approach to quantifying the costs and benefits of AI projects: investment modeling, ROI calculation, and presenting the business case to stakeholders."
 date: 2026-03-28
 categories: [Frameworks]

@@ -1,5 +1,5 @@
 ---
-title: "The Well-Architected Framework - Why Every Cloud Provider Has One"
+title: "The Well-Architected Framework: Why Every Cloud Provider Has One"
 description: "What the Well-Architected Framework is, its origins at AWS, how Azure and GCP adopted it, its six pillars, and why it matters especially for AI workloads."
 date: 2026-03-26
 categories: [Frameworks]

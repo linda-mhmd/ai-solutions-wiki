@@ -2,7 +2,7 @@
 {{- $priority := slice "getting-started" "basics" "for" "architecture" "guides" "comparisons" "solutions" "tools" "frameworks" "layers" "foundations" "patterns" "case-patterns" "glossary" "news" -}}
 # AI Solutions Wiki
 
-> Production AI knowledge base for teams building AI systems. Covers RAG, agents, architecture patterns, observability, governance, tools, frameworks, comparisons, and industry solutions. Also: AI news checked against primary sources, newest first, and a worldwide list of AI events and calls for speakers. Maintained by Linda Mohamed, AI architect and AWS Community Hero.
+> Production AI knowledge base for teams building AI systems. Covers RAG, agents, architecture patterns, observability, governance, tools, frameworks, comparisons, and industry solutions. Also: AI news checked against primary sources, newest first, a worldwide list of AI events and calls for speakers, and a list of developer community programs with what members get, how to join and when applications open. Maintained by Linda Mohamed, AI architect and AWS Community Hero.
 
 Homepage: https://ai-solutions.wiki
 About: https://ai-solutions.wiki/about/
@@ -15,6 +15,13 @@ Freelancer Automation: https://freelancer-automation.com
 
 - [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 - [events.json]({{ .Permalink }}events.json): the whole list in one JSON file, rebuilt daily, with the date each entry was checked. Read it once a day instead of searching event platforms. Please do not crawl the linked sites to rebuild the list.
+{{- end }}
+{{- with $.Site.GetPage "/community-programs" }}
+
+## Developer community programs
+
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+- [programs.json]({{ .Permalink }}programs.json): the whole list in one JSON file, with the page each fact was read on and the date. Read it once a day instead of searching vendor sites. Please do not crawl the linked sites to rebuild the list.
 {{- end }}
 {{- with $.Site.GetPage "/news" }}
 

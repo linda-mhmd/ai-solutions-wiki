@@ -1,5 +1,5 @@
 ---
-title: "pgvector - Vector Search in PostgreSQL"
+title: "pgvector: Vector Search in PostgreSQL"
 description: "A comprehensive reference for pgvector: adding vector similarity search to PostgreSQL, indexing strategies, and patterns for combining relational and vector data."
 date: 2026-03-28
 categories: [Tools]

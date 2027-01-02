@@ -1,5 +1,5 @@
 ---
-title: "Amazon SageMaker - Custom ML Model Training and Deployment"
+title: "Amazon SageMaker: Custom ML Model Training and Deployment"
 description: "What SageMaker is, when to use it instead of Bedrock, key capabilities, pricing model, and the workflows that suit it best."
 date: 2026-03-24
 categories: [Tools]

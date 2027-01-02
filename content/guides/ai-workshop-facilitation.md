@@ -1,5 +1,5 @@
 ---
-title: "How to Facilitate an AI Workshop - A Practitioner's Guide"
+title: "How to Facilitate an AI Workshop: A Practitioner's Guide"
 description: "Preparation, agenda design, stakeholder management, use case brainstorming techniques, prioritization exercises, and gap management between sessions."
 date: 2026-03-24
 categories: [Guides]

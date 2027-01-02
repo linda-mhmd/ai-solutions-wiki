@@ -1,5 +1,5 @@
 ---
-title: "Hugging Face vs Amazon Bedrock - Choosing by Constraint, Not Catalog Size"
+title: "Hugging Face vs Amazon Bedrock: Choosing by Constraint, Not Catalog Size"
 description: "Hugging Face and Amazon Bedrock aren't really separated by how many models each offers. They're separated by who can self-host, who stays inside or outside US CLOUD Act jurisdiction, and who can absorb the operational burden - the gates and tradeoffs that decide the question before any feature list does."
 date: 2026-03-28
 last_verified: 2026-09-25

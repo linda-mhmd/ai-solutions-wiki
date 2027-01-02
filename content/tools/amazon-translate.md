@@ -1,5 +1,5 @@
 ---
-title: "Amazon Translate - Neural Machine Translation"
+title: "Amazon Translate: Neural Machine Translation"
 description: "Using Amazon Translate for real-time and batch document translation in multilingual AI applications."
 date: 2026-03-25
 categories: [Tools]

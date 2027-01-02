@@ -1,5 +1,5 @@
 ---
-title: "Plan-and-Execute Pattern - Separating Planning from Execution in AI Agents"
+title: "Plan-and-Execute Pattern: Separating Planning from Execution in AI Agents"
 description: "A two-phase agent pattern where a capable planner model creates a step-by-step plan, then delegates each step to cheaper, faster executor models."
 date: 2026-03-28
 categories: [Patterns]

@@ -15,7 +15,7 @@ The WBS concept originated in the US Department of Defense. The concept was form
 
 ## How It Works
 
-A WBS is structured as an inverted tree. The top level represents the project or final deliverable. Each subsequent level decomposes the parent element into smaller components. The lowest-level elements are called **work packages** -- discrete units of work that can be estimated, scheduled, assigned, and tracked. The **100% rule** states that the WBS must include 100% of the work defined by the project scope, and each level must represent 100% of the work in the parent element. Decomposition continues until work packages are small enough to be reliably estimated and managed (typically 8-80 hours of effort). The WBS is **deliverable-oriented**, not activity-oriented: it defines what is produced, not how the work is done.
+A WBS is structured as an inverted tree. The top level represents the project or final deliverable. Each subsequent level decomposes the parent element into smaller components. The lowest-level elements are called **work packages**: discrete units of work that can be estimated, scheduled, assigned, and tracked. The **100% rule** states that the WBS must include 100% of the work defined by the project scope, and each level must represent 100% of the work in the parent element. Decomposition continues until work packages are small enough to be reliably estimated and managed (typically 8-80 hours of effort). The WBS is **deliverable-oriented**, not activity-oriented: it defines what is produced, not how the work is done.
 
 ## Practical Applications
 

@@ -1,5 +1,5 @@
 ---
-title: "Azure Logic Apps - Low-Code Workflow Orchestration"
+title: "Azure Logic Apps: Low-Code Workflow Orchestration"
 description: "Azure Logic Apps is a cloud-based platform for creating and running automated workflows that integrate apps, data, services, and systems with minimal code."
 date: 2026-03-28
 categories: [Tools]
@@ -10,7 +10,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-Azure Logic Apps is Microsoft Azure's cloud-based workflow orchestration platform that enables the creation of automated, multi-step workflows connecting hundreds of services and systems. It provides a visual designer for building integration workflows that span Azure services, Microsoft 365, Dynamics 365, on-premises systems, and third-party SaaS applications. In AI solution architectures, Logic Apps orchestrates complex processing chains that involve multiple AI service calls, human approval steps, conditional branching, and data routing -- all without writing extensive code.
+Azure Logic Apps is Microsoft Azure's cloud-based workflow orchestration platform that enables the creation of automated, multi-step workflows connecting hundreds of services and systems. It provides a visual designer for building integration workflows that span Azure services, Microsoft 365, Dynamics 365, on-premises systems, and third-party SaaS applications. In AI solution architectures, Logic Apps orchestrates complex processing chains that involve multiple AI service calls, human approval steps, conditional branching, and data routing, all without writing extensive code.
 
 The platform offers more than 1,000 pre-built connectors organized into categories: Standard connectors (HTTP, Schedule, Azure services), Enterprise connectors (SAP, IBM MQ, Oracle), and custom connectors that wrap any REST API. Each connector provides triggers (events that start a workflow) and actions (steps that perform work). For AI pipelines, commonly used actions include calling Azure OpenAI for text generation, invoking Azure AI Services for document processing or translation, querying Azure AI Search for retrieval-augmented generation, and sending results via email, Teams, or Slack. Workflows support parallel branches, loops, conditional expressions, error handling with retry policies, and variable management.
 

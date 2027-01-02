@@ -1,5 +1,5 @@
 ---
-title: "Hugo - Static Site Generator"
+title: "Hugo: Static Site Generator"
 description: "Using Hugo to build fast, maintainable documentation sites and AI solution landing pages, with GitHub Pages and Amplify deployment."
 date: 2026-03-24
 categories: [Tools]

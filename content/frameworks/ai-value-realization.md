@@ -1,5 +1,5 @@
 ---
-title: "AI Value Realization - Measuring and Demonstrating ROI from AI Investments"
+title: "AI Value Realization: Measuring and Demonstrating ROI from AI Investments"
 description: "A framework for measuring, tracking, and communicating the business value delivered by AI initiatives across cost savings, revenue growth, and strategic impact."
 date: 2026-03-28
 categories: [Frameworks]

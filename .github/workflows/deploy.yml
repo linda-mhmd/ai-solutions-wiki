@@ -26,6 +26,9 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+    outputs:
+      indexnow_key: ${{ steps.indexnow.outputs.key }}
+      indexnow_urls: ${{ steps.indexnow.outputs.urls }}
     env:
       HUGO_VERSION: 0.165.0
     steps:
@@ -49,9 +52,22 @@ jobs:
           python3 ci/check_events.py --self-test
           python3 ci/check_events.py
 
+      - name: Programs data gate
+        env:
+          TZ: Europe/Vienna
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pyyaml
+          python3 ci/check_programs.py --self-test
+          python3 ci/check_programs.py
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      # Kept to compare with the new sitemap after the build, so that only the pages this
+      # deploy adds, changes or removes are sent to search engines (the IndexNow job below).
+      - name: Save the live sitemap
+        run: curl -sfL --max-time 30 https://ai-solutions.wiki/sitemap.xml -o "$RUNNER_TEMP/live-sitemap.xml" || true
 
       - name: Build with Hugo
         env:
@@ -65,6 +81,15 @@ jobs:
 
       - name: Index with Pagefind
         run: npx -y pagefind@latest --site public --output-subdir pagefind
+
+      - name: List the changed pages for IndexNow
+        id: indexnow
+        run: |
+          python3 ci/indexnow.py --self-test
+          python3 ci/indexnow.py changed "$RUNNER_TEMP/live-sitemap.xml" public/sitemap.xml > "$RUNNER_TEMP/indexnow.txt"
+          echo "key=$(python3 ci/indexnow.py key)" >> "$GITHUB_OUTPUT"
+          { echo 'urls<<END_OF_URLS'; cat "$RUNNER_TEMP/indexnow.txt"; echo 'END_OF_URLS'; } >> "$GITHUB_OUTPUT"
+          echo "$(wc -l < "$RUNNER_TEMP/indexnow.txt" | tr -d ' ') changed page(s)"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -84,3 +109,25 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # IndexNow needs no account: it tells Bing and the other engines that take part which pages
+  # changed, right after they are live. Google is not among them; it reads the sitemap named
+  # in robots.txt. A refused submission shows a warning and does not fail the run.
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.indexnow_urls != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout the script
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: ci
+          persist-credentials: false
+
+      - name: Send the changed pages to IndexNow
+        env:
+          KEY: ${{ needs.build.outputs.indexnow_key }}
+          URLS: ${{ needs.build.outputs.indexnow_urls }}
+        run: printf '%s\n' "$URLS" | python3 ci/indexnow.py submit ai-solutions.wiki "$KEY"

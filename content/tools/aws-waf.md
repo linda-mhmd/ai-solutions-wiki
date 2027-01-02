@@ -1,5 +1,5 @@
 ---
-title: "AWS WAF - Web Application Firewall"
+title: "AWS WAF: Web Application Firewall"
 description: "AWS WAF is a web application firewall that protects web applications and APIs from common exploits, bot traffic, and malicious requests at the edge."
 date: 2026-03-28
 categories: [Tools]

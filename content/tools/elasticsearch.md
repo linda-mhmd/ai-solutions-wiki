@@ -1,5 +1,5 @@
 ---
-title: "Elasticsearch - Search and Vector Engine"
+title: "Elasticsearch: Search and Vector Engine"
 description: "A comprehensive reference for Elasticsearch: full-text search, vector search, hybrid retrieval, and integration patterns for AI applications."
 date: 2026-03-28
 categories: [Tools]

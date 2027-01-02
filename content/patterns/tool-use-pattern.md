@@ -1,5 +1,5 @@
 ---
-title: "Tool Use Pattern - Function Calling for AI Agents"
+title: "Tool Use Pattern: Function Calling for AI Agents"
 description: "Enabling LLMs to invoke external tools and APIs through function calling, extending model capabilities beyond text generation."
 date: 2026-03-28
 categories: [Patterns]

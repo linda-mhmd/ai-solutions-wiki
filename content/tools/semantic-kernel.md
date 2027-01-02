@@ -1,5 +1,5 @@
 ---
-title: "Semantic Kernel - Microsoft's AI Orchestration SDK"
+title: "Semantic Kernel: Microsoft's AI Orchestration SDK"
 description: "A comprehensive reference for Semantic Kernel: Microsoft's SDK for integrating LLMs into applications, plugin architecture, planners, and enterprise .NET/Python AI development."
 date: 2026-03-28
 categories: [Tools]

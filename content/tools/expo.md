@@ -1,5 +1,5 @@
 ---
-title: "Expo - React Native Development Framework"
+title: "Expo: React Native Development Framework"
 description: "Expo is the standard toolkit for building React Native mobile apps. It wraps the raw React Native ecosystem in a cohesive SDK, build pipeline, and developer toolchain that dramatically reduces setup friction."
 date: 2026-05-28
 categories: [Tools]

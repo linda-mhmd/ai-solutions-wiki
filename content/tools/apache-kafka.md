@@ -1,5 +1,5 @@
 ---
-title: "Apache Kafka - Distributed Event Streaming Platform"
+title: "Apache Kafka: Distributed Event Streaming Platform"
 description: "Apache Kafka is a distributed event streaming platform used for high-throughput, fault-tolerant real-time data pipelines and streaming applications."
 date: 2026-03-28
 categories: [Tools]

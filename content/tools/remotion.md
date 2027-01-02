@@ -1,5 +1,5 @@
 ---
-title: "Remotion - Programmatic Video Creation with React"
+title: "Remotion: Programmatic Video Creation with React"
 description: "Using Remotion to generate videos programmatically from React components, with Lambda rendering for scalable AI-driven video production."
 date: 2026-03-24
 categories: [Tools]

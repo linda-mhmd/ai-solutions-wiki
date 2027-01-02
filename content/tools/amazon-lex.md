@@ -1,5 +1,5 @@
 ---
-title: "Amazon Lex - Conversational AI Interfaces"
+title: "Amazon Lex: Conversational AI Interfaces"
 description: "A comprehensive reference for Amazon Lex: building chatbots and voice interfaces, intent recognition, slot filling, and integration with Amazon Connect and Lambda."
 date: 2026-03-28
 categories: [Tools]

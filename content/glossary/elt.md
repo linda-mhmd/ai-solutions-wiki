@@ -1,5 +1,5 @@
 ---
-title: "ELT - Extract, Load, Transform"
+title: "ELT: Extract, Load, Transform"
 description: "What ELT is, how it differs from ETL, and why modern data architectures favor loading raw data before transforming."
 date: 2026-03-28
 categories: [Glossary]

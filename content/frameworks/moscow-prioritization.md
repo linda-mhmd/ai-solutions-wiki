@@ -1,5 +1,5 @@
 ---
-title: "MoSCoW Prioritization for AI - Must, Should, Could, Won't"
+title: "MoSCoW Prioritization for AI: Must, Should, Could, Won't"
 description: "Applying MoSCoW prioritization to AI project scope: managing stakeholder expectations, defining MVP boundaries, and making explicit trade-offs."
 date: 2026-03-28
 categories: [Frameworks]

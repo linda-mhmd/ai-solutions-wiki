@@ -77,7 +77,7 @@ For builders, the lesson is that the AI companies you depend on are not stable i
 
 - Axios, "A timeline of firings, interim CEOs, re-hirings and other twists" (November 2023): https://www.axios.com/2023/11/22/openai-microsoft-sam-altman-ceo-chaos-timeline
 - The Guardian, "Sacking, revolt, return: how crisis at OpenAI over Sam Altman unfolded" (November 2023): https://www.theguardian.com/technology/2023/nov/25/how-crisis-openai-sam-altman-unfolded
-- TechCrunch, "A timeline of Sam Altman's firing from OpenAI -- and the fallout" (January 2024): https://techcrunch.com/2024/01/05/a-timeline-of-sam-altmans-firing-from-openai-and-the-fallout/
+- TechCrunch, "A timeline of Sam Altman's firing from OpenAI -\- and the fallout" (January 2024): https://techcrunch.com/2024/01/05/a-timeline-of-sam-altmans-firing-from-openai-and-the-fallout/
 - ABC News, "4 days from fired to re-hired: A timeline of Sam Altman's ouster from OpenAI" (November 2023): https://abcnews.com/Business/sam-altman-reaches-deal-return-ceo-openai/story?id=105091534
 
 ## Further reading

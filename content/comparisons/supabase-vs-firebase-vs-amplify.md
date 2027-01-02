@@ -1,5 +1,5 @@
 ---
-title: "Supabase vs Firebase vs AWS Amplify - Backend-as-a-Service for AI Apps"
+title: "Supabase vs Firebase vs AWS Amplify: Backend-as-a-Service for AI Apps"
 description: "A constraint-driven comparison for teams building AI-powered apps: which of these three actually gates on exit cost and jurisdiction, and which one's vector search is native versus something you bolt on and pay for separately."
 date: 2026-09-04
 categories: [Comparisons]

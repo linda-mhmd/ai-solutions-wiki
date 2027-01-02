@@ -1,5 +1,5 @@
 ---
-title: "LangChain vs DSPy - LLM Application Development Compared"
+title: "LangChain vs DSPy: LLM Application Development Compared"
 description: "Comparing LangChain and DSPy for building LLM applications, covering programming models, prompt management, and optimization approaches."
 date: 2026-03-28
 last_verified: 2026-09-25

@@ -1,5 +1,5 @@
 ---
-title: "Azure Computer Vision - AI-Powered Image and Video Analysis"
+title: "Azure Computer Vision: AI-Powered Image and Video Analysis"
 description: "Azure Computer Vision is an AI service that analyzes images and videos to extract visual features, detect objects, read text, and generate descriptions using deep learning models."
 date: 2026-03-28
 categories: [Tools]

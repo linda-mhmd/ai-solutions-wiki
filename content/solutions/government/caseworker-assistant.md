@@ -1,5 +1,5 @@
 ---
-title: "AI Caseworker Assistant - Intake, Risk Flags, and Next Actions"
+title: "AI Caseworker Assistant: Intake, Risk Flags, and Next Actions"
 description: "An AI assistant that helps social services caseworkers process intake forms, surface risk signals, and identify appropriate next actions - reducing manual review time while keeping humans in control of all decisions."
 date: 2026-03-24
 categories: [Solutions]

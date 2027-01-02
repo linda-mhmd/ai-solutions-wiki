@@ -1,5 +1,5 @@
 ---
-title: "Data Preparation for AI Projects - A Practical Guide"
+title: "Data Preparation for AI Projects: A Practical Guide"
 description: "How to prepare data for AI projects: assessing what you have, cleaning and normalizing it, building evaluation datasets, and setting up ongoing data governance."
 date: 2026-03-24
 categories: [Guides]

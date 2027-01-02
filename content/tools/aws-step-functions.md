@@ -1,5 +1,5 @@
 ---
-title: "AWS Step Functions - Workflow Orchestration for AI Pipelines"
+title: "AWS Step Functions: Workflow Orchestration for AI Pipelines"
 description: "How Step Functions orchestrates multi-step AI workflows, handles retries and errors, and integrates with other AWS services - with practical patterns for AI use cases."
 date: 2026-03-24
 categories: [Tools]

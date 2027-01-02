@@ -1,5 +1,5 @@
 ---
-title: "Amazon Lookout for Metrics - Anomaly Detection"
+title: "Amazon Lookout for Metrics: Anomaly Detection"
 description: "A comprehensive reference for Amazon Lookout for Metrics: automated anomaly detection in business and operational metrics, alerting, and root cause analysis."
 date: 2026-03-28
 categories: [Tools]

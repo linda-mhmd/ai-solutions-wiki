@@ -1,5 +1,5 @@
 ---
-title: "Pinecone - Managed Vector Database"
+title: "Pinecone: Managed Vector Database"
 description: "A comprehensive reference for Pinecone: managed vector storage, similarity search, namespace management, and RAG integration patterns."
 date: 2026-03-28
 categories: [Tools]

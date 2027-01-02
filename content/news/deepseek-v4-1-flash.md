@@ -58,7 +58,7 @@ Other results include 90.9 on GPQA Diamond and 31.2 on Terminal-Bench 4.0. On De
 | Output | $0.66 / $1.32 | **$0.60 / $1.20** | about −9% |
 | *V4-Pro (unchanged)* | *$0.022 / $0.044 hit, $0.66 / $1.32 miss, $1.98 / $3.96 output* | | |
 
-Off-peak rates are half the peak rates. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday. Weekends and Chinese public holidays are now off-peak in full. The Flash concurrency limit is 2,500, against 500 for V4-Pro.
+Off-peak rates are half the peak rates. Peak hours are 1 am to 4 am and 6 am to 10 am UTC, Monday to Friday. Weekends and Chinese public holidays are now off-peak in full. The Flash concurrency limit is 2,500, against 500 for V4-Pro.
 
 ### Third-party availability
 

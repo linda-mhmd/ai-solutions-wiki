@@ -1,5 +1,5 @@
 ---
-title: "Chroma - Lightweight Embedding Database"
+title: "Chroma: Lightweight Embedding Database"
 description: "A comprehensive reference for Chroma: the open-source embedding database for AI applications, local development, and lightweight production deployments."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Amazon CloudFront - Content Delivery and Edge Compute"
+title: "Amazon CloudFront: Content Delivery and Edge Compute"
 description: "What Amazon CloudFront does, how its caching and signed URLs work, and where it fits in an AI pipeline that serves generated media or an inference API."
 date: 2026-10-19
 categories: [Tools]

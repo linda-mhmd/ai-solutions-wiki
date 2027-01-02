@@ -1,5 +1,5 @@
 ---
-title: "OECD AI Principles - The International Foundation for Trustworthy AI"
+title: "OECD AI Principles: The International Foundation for Trustworthy AI"
 description: "How the OECD AI Principles became the most widely adopted international framework for responsible AI, influencing policy in over 40 countries."
 date: 2026-03-28
 categories: [Frameworks]

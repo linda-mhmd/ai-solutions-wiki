@@ -1,5 +1,5 @@
 ---
-title: "AWS AI Services vs Google Cloud AI - Service Map and Decision Guide"
+title: "AWS AI Services vs Google Cloud AI: Service Map and Decision Guide"
 description: "A constraint-first look at what actually decides AWS vs Google Cloud for AI - model-family exclusivity, lock-in and exit cost, existing procurement commitments - plus a full service-by-service map for teams who already know which platform they need."
 date: 2026-03-24
 last_verified: 2026-09-25

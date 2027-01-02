@@ -1,5 +1,5 @@
 ---
-title: "ML Engineer vs Data Scientist - Roles, Skills, and When You Need Each"
+title: "ML Engineer vs Data Scientist: Roles, Skills, and When You Need Each"
 description: "A clear comparison of ML Engineer and Data Scientist roles, covering responsibilities, skills, career paths, and guidance on which to hire for different project needs."
 date: 2026-03-28
 categories: [Guides]

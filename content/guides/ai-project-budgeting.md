@@ -1,5 +1,5 @@
 ---
-title: "Budgeting an AI Project - What It Really Costs"
+title: "Budgeting an AI Project: What It Really Costs"
 description: "A practical cost breakdown for enterprise AI projects - from prototype to production - covering model inference, infrastructure, data, integration, and ongoing operations."
 date: 2026-03-24
 categories: [Guides]

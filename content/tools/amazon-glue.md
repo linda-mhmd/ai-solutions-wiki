@@ -1,5 +1,5 @@
 ---
-title: "AWS Glue - Serverless ETL and Data Integration"
+title: "AWS Glue: Serverless ETL and Data Integration"
 description: "A reference for AWS Glue: serverless data integration, ETL jobs, the Data Catalog, and data preparation for AI and ML pipelines."
 date: 2026-03-28
 categories: [Tools]

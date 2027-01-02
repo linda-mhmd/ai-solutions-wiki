@@ -1,5 +1,5 @@
 ---
-title: "Zustand - Lightweight React State Management"
+title: "Zustand: Lightweight React State Management"
 description: "Zustand is a minimal, unopinionated state management library for React and React Native. Create a store with actions, subscribe from any component, no boilerplate."
 date: 2026-05-28
 categories: [Tools]

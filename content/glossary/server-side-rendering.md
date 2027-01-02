@@ -13,7 +13,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-Server-side rendering (SSR) is the practice of generating HTML on the server in response to each client request, sending a fully rendered page to the browser. In its modern form, SSR combines server-generated HTML for fast initial display with client-side JavaScript that makes the page interactive --- a process called hydration.
+Server-side rendering (SSR) is the practice of generating HTML on the server in response to each client request, sending a fully rendered page to the browser. In its modern form, SSR combines server-generated HTML for fast initial display with client-side JavaScript that makes the page interactive: a process called hydration.
 
 ## Origins and History
 
@@ -27,7 +27,7 @@ The return of SSR began with **Next.js** (Vercel, October 2016), which made serv
 
 ## How Modern SSR Works
 
-**1. Server rendering.** When a request arrives, the server executes the React (or Vue, Svelte, etc.) component tree, fetching data and producing an HTML string. This HTML includes the full page content --- text, images, layout --- visible immediately when the browser receives it.
+**1. Server rendering.** When a request arrives, the server executes the React (or Vue, Svelte, etc.) component tree, fetching data and producing an HTML string. This HTML includes the full page content (text, images, layout) visible immediately when the browser receives it.
 
 **2. HTML delivery.** The server sends the HTML response along with references to JavaScript bundles. The user sees a fully rendered page before any JavaScript loads. This dramatically improves Time to First Contentful Paint (FCP) compared to client-side rendering, where the user sees a blank page or loading spinner until JavaScript executes.
 
@@ -39,7 +39,7 @@ The return of SSR began with **Next.js** (Vercel, October 2016), which made serv
 
 **Hydration.** The process of making server-rendered HTML interactive by attaching JavaScript event handlers and state. The term reflects the metaphor of "rehydrating" dry HTML with the "water" of interactivity. Hydration must produce a DOM identical to the server-rendered HTML; mismatches cause errors and visual glitches.
 
-**Isomorphic (Universal) JavaScript.** Code that runs identically on both server and client. SSR frameworks require components to be isomorphic --- they cannot reference browser-only APIs (window, document) during server rendering. This constraint shapes how SSR applications are architected.
+**Isomorphic (Universal) JavaScript.** Code that runs identically on both server and client. SSR frameworks require components to be isomorphic: they cannot reference browser-only APIs (window, document) during server rendering. This constraint shapes how SSR applications are architected.
 
 **Streaming SSR.** React 18 introduced streaming server-side rendering, where the server begins sending HTML to the browser before the entire page is rendered. Components that depend on slow data sources are wrapped in `<Suspense>` boundaries and stream in when ready. This allows the browser to start rendering the page progressively rather than waiting for the slowest data source.
 

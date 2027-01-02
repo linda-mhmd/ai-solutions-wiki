@@ -1,5 +1,5 @@
 ---
-title: "Azure Data Explorer - Real-Time Analytics and Time Series Database"
+title: "Azure Data Explorer: Real-Time Analytics and Time Series Database"
 description: "Azure Data Explorer is a fast, fully managed data analytics service optimized for real-time analysis of large volumes of streaming and time series data."
 date: 2026-03-28
 categories: [Tools]

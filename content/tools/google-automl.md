@@ -1,5 +1,5 @@
 ---
-title: "AutoML - Automated Machine Learning Model Training"
+title: "AutoML: Automated Machine Learning Model Training"
 description: "Google AutoML enables users to train custom ML models for vision, language, tabular data, and video with minimal machine learning expertise through automated model architecture search."
 date: 2026-03-28
 categories: [Tools]
@@ -14,7 +14,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Google AutoML is a suite of machine learning products that enables developers and data scientists to train custom, high-quality models with minimal ML expertise. AutoML uses neural architecture search (NAS) and transfer learning to automatically find the best model architecture and hyperparameters for a given dataset and task. Users provide labeled training data, select a task type, and AutoML handles feature engineering, architecture selection, hyperparameter tuning, and model evaluation -- producing a deployable model without writing training code.
+Google AutoML is a suite of machine learning products that enables developers and data scientists to train custom, high-quality models with minimal ML expertise. AutoML uses neural architecture search (NAS) and transfer learning to automatically find the best model architecture and hyperparameters for a given dataset and task. Users provide labeled training data, select a task type, and AutoML handles feature engineering, architecture selection, hyperparameter tuning, and model evaluation, producing a deployable model without writing training code.
 
 AutoML is now integrated into Vertex AI (rebranded Gemini Enterprise Agent Platform in April 2026 - see [Google Vertex AI](/tools/google-vertex-ai/) for the full story) as the primary interface for no-code/low-code model training. It originally covered four domains: AutoML Vision (image classification and object detection), AutoML Natural Language (text classification, entity extraction, sentiment analysis), AutoML Tables (tabular data classification, regression, and forecasting), and AutoML Video Intelligence (video classification, object tracking, action recognition). Two of those are gone. Training new AutoML Text models (classification, entity extraction, sentiment) ended on 15 September 2024, and existing AutoML Text models could be served only until 15 June 2025; Google points text customisation to Gemini prompting and tuning instead. AutoML Video was deprecated on 31 July 2024 and is no longer available since 31 July 2025, with Gemini fine-tuning on video data as the suggested path. Image and tabular AutoML remain. Each domain applies its own preprocessing, augmentation, and architecture search strategies. AutoML Tables is particularly notable because it competes with traditional ML approaches (XGBoost, random forests) on tabular data, often matching or exceeding manually tuned models.
 

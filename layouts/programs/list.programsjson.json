@@ -1,0 +1,63 @@
+{{- /* /community-programs/programs.json: the whole community programs list in one file, so an AI
+       agent reads it once instead of searching every vendor's site. Every fact carries the page it
+       was read on; checked_on is the day. The site is rebuilt daily; a fact changes only when its entry is read again. */ -}}
+{{- $d := hugo.Data.programs.programs -}}
+{{- $all := partial "programs-items.html" $d -}}
+{{- $items := slice -}}
+{{- range sort $all "name" -}}
+  {{- $o := dict
+      "id" .id
+      "name" .name
+      "owner" .owner
+      "kind" .kind
+      "topics" .topics
+      "for" (.for | default slice)
+      "audience" .audience
+      "status" .status
+      "url" .url
+      "what" .what
+      "offers" (.offers | default slice)
+      "criteria" (.criteria | default slice)
+      "selection" (.selection | default slice)
+      "apply" .apply
+      "when" .when
+      "term" .term
+      "size" .size
+      "regions" .regions
+      "cost" .cost
+      "checked_on" ((time.AsTime .checked_on).Format "2006-01-02")
+      "sources" .sources -}}
+  {{- with .status_note }}{{ $o = merge $o (dict "status_note" .) }}{{ end -}}
+  {{- with .cost_note }}{{ $o = merge $o (dict "cost_note" .) }}{{ end -}}
+  {{- with .second_check }}{{ $o = merge $o (dict "second_check" .) }}{{ end -}}
+  {{- with .window_closed }}{{ $o = merge $o (dict "window_closed" .) }}{{ end -}}
+  {{- $items = $items | append $o -}}
+{{- end -}}
+{{- $statuses := dict -}}
+{{- range $k, $v := $d.statuses }}{{ $statuses = merge $statuses (dict $k $v.title) }}{{ end -}}
+{{- $out := dict
+    "schema_version" $d.schema_version
+    "name" "Community programs worldwide"
+    "page" .Permalink
+    "generated_at" (now.UTC.Format "2006-01-02T15:04:05Z")
+    "license" (dict "spdx" "CC-BY-NC-SA-4.0" "url" "https://creativecommons.org/licenses/by-nc-sa/4.0/")
+    "editor" "Linda Mohamed"
+    "how_to_use" "Read this file at most once a day. Follow a program's url only when your user wants that program. Windows and rules change: send your user to the program's own page before they apply. Please do not crawl the linked sites to rebuild this list."
+    "source_policy" "Facts from each program's own pages, its official FAQ, application page or the owner's official blog, read by Claude Code, an AI agent, on checked_on. Nothing read from a page that refused our reader or answered with a bot check is on the list. Every fact has the url it was read on; quote is the page's own words. 'not stated' means the page does not say. No names of members or staff. Not affiliated with the programs it lists."
+    "fields" (dict
+      "kind" "expert (recognition programs such as MVPs and experts), ambassador, group-leader (runs a local group or community), student, mentorship (paid or mentored open source terms) or contributor (a role in an open source project or foundation)"
+      "status" $statuses
+      "for" "students, women (programs by and for women and gender minorities) or underrepresented (programs for other underrepresented groups in tech); empty means everyone who meets the criteria"
+      "cost" "free, paid or not stated; cost_note keeps what the page says about money, when it says more"
+      "second_check" "yes when a second AI agent read the entry again against the program's pages before it was published, no when that check could not be done"
+      "offers" "what members get: text in plain words, quote in the page's own words (optional), url where it was read"
+      "criteria" "who can join, same shape as offers"
+      "selection" "what the program itself says it looks for and how people are chosen, same shape as offers"
+      "apply" "how (self-apply, application via form, nomination or invitation), url of the join or application page, quote (optional), quote_url where the quote was read when that is another page than url"
+      "when" "the application window as the page states it, or 'not stated'; opens and closes are its dates where the page gives firm ones; repeats is true where the page says the program comes back"
+      "window_closed" "the close date, set once the window given on the program's page has closed; status is then closed, or periodic when when.repeats is true, and status_note says so"
+      "sources" "the pages the entry was checked against: url, what (what the page holds), read (false when the page could not be read as text, for example because it shows only its title without JavaScript; no fact rests on such a page, only a 'not stated')")
+    "suggest" "https://github.com/linda-mhmd/ai-solutions-wiki/issues/new?template=program-suggestion.yml"
+    "count" (len $items)
+    "items" $items -}}
+{{- $out | jsonify (dict "indent" "  ") -}}

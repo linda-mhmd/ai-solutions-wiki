@@ -1,5 +1,5 @@
 ---
-title: "Weights & Biases - ML Experiment Platform"
+title: "Weights & Biases: ML Experiment Platform"
 description: "A comprehensive reference for Weights & Biases: experiment tracking, hyperparameter sweeps, model evaluation, and team collaboration for ML and AI projects."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Pre-Built AI Services vs Foundation Models - When a Narrow API Beats an LLM"
+title: "Pre-Built AI Services vs Foundation Models: When a Narrow API Beats an LLM"
 description: "Task-specific AI APIs for OCR, transcription, and vision versus sending the same job to a general foundation model - organized around the regulatory gate that rules some tasks out before vendor choice matters, then the cost, lock-in, capability, and data-handling tradeoffs that decide the rest."
 date: 2026-09-02
 last_verified: 2026-09-03
