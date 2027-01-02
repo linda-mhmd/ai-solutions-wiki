@@ -30,7 +30,7 @@ For the rules that started on 1 January, see [AI rules at the turn of 2027](/new
 
 | Date | What happens | Source |
 |---|---|---|
-| 1 Jan | New York's RAISE Act, California's ADMT rules for existing users, two Colorado laws and Washington's companion chatbot law, HB 2225, start (see the January entry). Gemini 3.6 and 3.8 Flash prices double. | [6], [23] |
+| 1 Jan | New York's RAISE Act, California's ADMT rules for existing users, two Colorado laws, Washington's companion chatbot law, HB 2225, and Connecticut's AI companion rules in Public Act 26-15 start (see the January entry). Gemini 3.6 and 3.8 Flash prices double. | [6], [50], [23] |
 | 12 Jan | EU Data Act: the Commission says it will "entirely remove switching charges, including charges for data egress (i.e. charges for data transit)". Google: "cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate." | [5], [23] |
 | 14 Jan | OpenAI shuts down `gpt-4o`, `gpt-4o-mini`, `gpt-4.1` and `gpt-4.1-mini`, and fine-tunes on them stop too (see our [fine-tuning entry](/news/openai-fine-tuning-shutdown/)). On Microsoft Foundry, of these models only `gpt-4o` version 2024-05-13 retires that day; Global Standard and Data Zone Standard deployments upgrade to `gpt-5.1` automatically. | [20], [26] |
 | 22 Jan | Claude Opus 4.5 retires on Anthropic-operated platforms. | [19] |
@@ -66,7 +66,7 @@ For the rules that started on 1 January, see [AI rules at the turn of 2027](/new
 | 1 Jul | State chatbot laws reported to take effect: Nebraska LB 525 and Idaho S 1297 (Orrick, a law firm) and Georgia SB 540 (STACK Cybersecurity, a security firm). Not confirmed on the legislatures' own sites. | [8], [9] |
 | 8 Jul | Foundry lists `claude-opus-5` versions 1 and 2 for this day (see the conflicts below). | [19], [26] |
 | 13 Jul | Foundry retires `gpt-5-mini` and `gpt-5.1`. | [26] |
-| 2 Aug | EU AI Act: "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply." The AI omnibus also moved the member states' deadline to set up AI regulatory sandboxes to this date. | [2], [3] |
+| 2 Aug | EU AI Act: "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply." The AI omnibus also moved the member states' deadline to set up AI regulatory sandboxes to this date: each national sandbox "shall be operational by 2 August 2027". | [2], [3], [49] |
 | 1 and 2 Sep | Foundry retires `claude-opus-4-8` (1 September) and `gpt-5.4` (2 September). | [26] |
 
 ### October to December
@@ -176,10 +176,12 @@ Anthropic says its dates apply to "Anthropic-operated platforms", Microsoft Foun
 46. State of California, Executive Order N-9-26 (signed 18 September 2026; could not be reached on 1 January 2027, dates as quoted in our September entry): [https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf](https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf)
 47. Python Software Foundation, "PyCon US 2027" (fetched 2027-01-01): [https://us.pycon.org/2027/](https://us.pycon.org/2027/)
 48. NVIDIA Blog, "NVIDIA GTC 2026: Live Updates on What's Next in AI" (19 March 2026; fetched 2027-01-01): [https://blogs.nvidia.com/blog/gtc-2026-news/](https://blogs.nvidia.com/blog/gtc-2026-news/)
+49. Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 2026/1744, 24.7.2026, Article 1(22)(a) replacing Article 57(1) of the AI Act (fetched 2027-01-01): [https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)
+50. Connecticut General Assembly, Public Act No. 26-15, "An Act Concerning Online Safety", sections 4 to 6 "Effective January 1, 2027" (approved 27 May 2026, PDF; fetched 2027-01-01): [https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF)
 
 ## Further reading
 
-- [AI rules at the turn of 2027](/news/ai-rules-january-2027/): the New York, California, Colorado, Washington and EU rules that started on 1 January.
+- [AI rules at the turn of 2027](/news/ai-rules-january-2027/): the New York, California, Colorado, Washington, Connecticut and EU rules that started on 1 January.
 - [Model retirements, 14 November to 31 December 2026](/news/model-retirements-december-2026/) and [November 2026](/news/model-retirements-november-2026/): every January to June retirement in detail.
 - [Model retirements and price changes, January 2027](/news/model-retirements-and-price-changes-january-2027/): the January and February dates, Microsoft Foundry's included.
 - [AI in 2026: the year in review](/news/ai-in-2026-the-year-in-review/): how the year that led here went.

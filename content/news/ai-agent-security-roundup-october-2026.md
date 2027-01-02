@@ -178,7 +178,7 @@ The Claude Code changelog for the window also contains sandbox fixes that have n
 
 **AutoGPT Platform** shipped `JWT_VERIFY_KEY=your-super-secret-jwt-token-with-at-least-32-characters-long` in its `.env.default` files. With HS256, anyone who knows that value can sign tokens for any user or for the admin role. A self-hosted deployment that copied the default file unchanged was open to anyone. A companion advisory covers the default Fernet key that encrypts every stored OAuth token and API key. If you self-host, search your `.env` for those defaults, then rotate the keys and the credentials they protected. Upgrading the code does not change a key that is already in use.
 
-**MLflow's** path traversal matters most on deployments using FileStore, which the record says was the default tracking backend before MLflow 3.7.0. On the record's own dates, the NVD entry (19 October) and the database entry (20 October 00:31 UTC) were published before 3.17.2 reached PyPI (21 October 02:08 UTC).
+**MLflow's** path traversal matters most on deployments using FileStore, which the record says was the default tracking backend before MLflow 3.7.0. On the record's own dates, the NVD entry (19 October) and the database entry (20 October 12:31 am UTC) were published before 3.17.2 reached PyPI (21 October 2:08 am UTC).
 
 **Jupyter Server** is the longest disclosure gap in this roundup. The bug affects gateway mode with a restrictive custom Authorizer in 2.0.0 to 2.5.0. The fix in 2.6.0 dates from May 2023, but the advisory was published in September 2026 and reached the reviewed database in October. The record notes that the deprecated handler "is still present in current releases and can still be registered directly."
 
@@ -206,7 +206,7 @@ These credits are evidence that AI-assisted research is now producing a share of
 
 ### 7. Malicious packages
 
-GitHub's malware advisory feed listed 686 malware advisories published between 9 October and the afternoon (UTC) of 25 October 2026, of which 660 are npm (526) and PyPI (134); two more npm entries were added at 18:30 UTC on 25 October. A keyword filter on package names finds 13 with AI-agent themes. Examples include skill bundles (`opencode-skills-collection`, `agentic-awesome-skills`, `skillward`), setup helpers (`codex-setup`, `@decoopus/claude-setup`, `claude-desktop-setup`), names close to the real SDKs (`aanthropic` on PyPI, `api-anthropic` on npm) and an MCP server (`@revizahoshii/hoshino-mcp-server`). The feed shows no compromise of an established, widely used package in the window. This article did not search press coverage or check download counts, so it cannot rule out an incident reported elsewhere.
+GitHub's malware advisory feed listed 686 malware advisories published between 9 October and the afternoon (UTC) of 25 October 2026, of which 660 are npm (526) and PyPI (134); two more npm entries were added at 6:30 pm UTC on 25 October. A keyword filter on package names finds 13 with AI-agent themes. Examples include skill bundles (`opencode-skills-collection`, `agentic-awesome-skills`, `skillward`), setup helpers (`codex-setup`, `@decoopus/claude-setup`, `claude-desktop-setup`), names close to the real SDKs (`aanthropic` on PyPI, `api-anthropic` on npm) and an MCP server (`@revizahoshii/hoshino-mcp-server`). The feed shows no compromise of an established, widely used package in the window. This article did not search press coverage or check download counts, so it cannot rule out an incident reported elsewhere.
 
 ## What is actually new
 

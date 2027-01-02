@@ -1,5 +1,5 @@
 ---
-title: "OpenAI API - GPT and Image Generation"
+title: "OpenAI API: GPT and Image Generation"
 description: "A comprehensive reference for the OpenAI API: the GPT-6 (Astra/Sol/Luna), GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra and GPT-5.6 (Sol/Terra/Luna) model lineup, current pricing, prompt caching, the Agents and Live APIs, retirements, and integration patterns for enterprise AI applications."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "RAG vs Fine-Tuning - When to Use Each"
+title: "RAG vs Fine-Tuning: When to Use Each"
 description: "A practical framework for deciding between retrieval augmented generation and fine-tuning to customize LLM behavior for enterprise applications."
 date: 2026-03-24
 last_verified: 2026-09-25

@@ -145,7 +145,7 @@ On 1 December 2026 Anthropic launched Claude Managed Agents in beta on Amazon Be
 
 ### Claude Code 2.1.354
 
-Claude Code 2.1.354 was published to npm at 18:16 UTC on 21 December. Its changelog says:
+Claude Code 2.1.354 was published to npm at 6:16 pm UTC on 21 December. Its changelog says:
 
 - Opus 5.6 and Sonnet 5.6 are "now the default Opus model" and default Sonnet "on most plans and providers", with 1M context.
 - Effort starts at `medium` on both, and "a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over". Saved 5.5 picks move to 5.6; model IDs written in settings stay.

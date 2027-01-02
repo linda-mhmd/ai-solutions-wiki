@@ -1,5 +1,5 @@
 ---
-title: "Claude Code - Anthropic's Terminal Coding Agent"
+title: "Claude Code: Anthropic's Terminal Coding Agent"
 description: "Claude Code is Anthropic's agentic coding tool that lives in your terminal and IDE, edits and runs real code, and is included with a Pro, Max or Ultra subscription or billed through the API."
 date: 2026-06-25
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "LangChain - LLM Application Framework"
+title: "LangChain: LLM Application Framework"
 description: "A comprehensive reference for LangChain: building LLM-powered applications, chains, retrievers, agents, and integration patterns for enterprise AI."
 date: 2026-03-28
 categories: [Tools]

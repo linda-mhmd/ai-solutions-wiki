@@ -10,7 +10,165 @@
 #
 # `date` is when the correction landed. `page` must resolve to a real page.
 
-- date: 2027-01-01
+- date: 2027-01-02
+  page: /news/openai-anthropic-google-outages-sept-2026/
+  headline: "The outage entry said OpenAI opened its 3 September incident at 2:58 pm UTC; it was posted at 2:43 pm"
+  body: >
+    The entry said OpenAI's status page "opened an incident" at 2:58:23 pm
+    UTC. The incident page's own data, fetched 2 January 2027, has the first
+    update ("We are investigating the issue for the listed services")
+    published at 2:43 pm UTC, with ChatGPT and Codex listed as degraded from
+    2:58:23 pm to 4:55:49 pm UTC. The degraded window, and so the overlap
+    with Anthropic's incident, was right; the entry now gives both times.
+
+- date: 2027-01-02
+  page: /comparisons/llm-landscape-2026/
+  headline: "The landscape said Grok 5 had not shipped; SpaceXSI announced it in beta on 31 December"
+  body: >
+    The Grok section said "Grok 5 has not shipped as of 25 September 2026".
+    SpaceXSI, the company formerly called xAI, announced Grok 5 in beta on
+    31 December 2026. Its docs, fetched 1 January 2027, list grok-5-beta
+    with API access "limited to selected enterprise teams during the beta",
+    a 576,000-token context window and list prices of $2 input, $0.20
+    cached and $6 output per MTok below 256K prompt tokens, at 50% off
+    during the beta. The release notes have no Grok 5 entry. The section
+    and the context table now describe the beta.
+
+- date: 2027-01-02
+  page: /comparisons/llm-landscape-2026/
+  headline: "The landscape called the Grok maker SpaceXAI and gave api.x.ai/v1 as the endpoint"
+  body: >
+    The Grok section was headed "xAI / SpaceXAI", said the entity rebranded
+    to SpaceXAI, and said the API endpoint is still api.x.ai/v1. The
+    vendor's own pages, fetched 1 January 2027, say SpaceX Super
+    Intelligence: the spacexsi.com footer reads "© 2026 SpaceX Super
+    Intelligence LLC", the privacy policy of 11 December 2026 defines
+    "SpaceXSI", and the docs, titled "SpaceXSI Docs", use
+    https://api.grok.com/v1 in every example. The section now uses SpaceXSI,
+    names SpaceX Super Intelligence LLC where a contract is meant, and notes
+    that AWS still says SpaceXAI.
+
+- date: 2027-01-02
+  page: /comparisons/llm-landscape-2026/
+  headline: "The landscape said Copilot would move Grok 4.5 users onto Grok 4.6"
+  body: >
+    The Grok 4.6 entry said GitHub Copilot was moving Grok 4.5 users onto
+    Grok 4.6 on 19 October 2026. GitHub's changelog post of that day, read
+    1 January 2027, deprecates Grok 4.5 across most Copilot experiences and
+    names Grok 4.7 as the suggested alternative. The entry now says so.
+
+- date: 2027-01-02
+  page: /comparisons/llm-landscape-2026/
+  headline: "The landscape said DeepSeek ships no Jinja chat template for V4.1-Flash"
+  body: >
+    The DeepSeek section said there is no Jinja chat template and that
+    DeepSeek ships a reference encoder instead. The September
+    DeepSeek-V4.1-Flash repository on Hugging Face gained a chat template in
+    a commit of 1 October 2026, although its README still says there is
+    none, and the 1017 and 1214 repositories include one. DeepSeek marks the
+    template "for reference only" and treats its encoding implementation as
+    the authority on the prompt format. Checked 1 January 2027.
+
+- date: 2027-01-02
+  page: /tools/xai-grok/
+  headline: "The xAI page said the company trades as SpaceXAI and that Grok 5 had not shipped"
+  body: >
+    The page said xAI trades as SpaceXAI, quoted an x.ai footer reading
+    "© 2026 SpaceXAI LLC", and said Grok 5 had not shipped. The vendor's own
+    pages, fetched 1 January 2027, say SpaceX Super Intelligence, with
+    "© 2026 SpaceX Super Intelligence LLC" in the spacexsi.com footer and
+    "SpaceXSI" defined in the privacy policy of 11 December 2026; x.ai
+    answered 403, so its old footer was not re-checked. SpaceXSI announced
+    Grok 5 in beta on 31 December 2026, and its docs list grok-5-beta for
+    selected enterprise teams only. The page now uses SpaceXSI, names SpaceX
+    Super Intelligence LLC for contracts, and describes the beta.
+
+- date: 2027-01-02
+  page: /news/grok-4-7/
+  headline: "The Grok 4.7 entry said xAI's documentation and site use the name SpaceXAI"
+  body: >
+    The entry said "SpaceXAI is the name xAI's documentation and site now
+    use". The documentation's own release note for Grok 4.7 calls it
+    "SpaceXSI's frontier model", and the vendor's site, fetched 1 January
+    2027, reads "SpaceX Super Intelligence" with "© 2026 SpaceX Super
+    Intelligence LLC" in its footer. The entry now uses SpaceXSI and says
+    so in a dated note.
+
+- date: 2027-01-02
+  page: /news/openai-huggingface-breach-july-2026/
+  headline: "Gave 'over 1,100' as the number who signed the Pacing the Frontier letter on 28 July"
+  body: >
+    The entry said the breach triggered a letter from "over 1,100 AI
+    employees" and that "over 1,100 employees at OpenAI, Anthropic, Google
+    DeepMind, and Meta signed" it on 28 July 2026, while the letter's own
+    entry said "over 1,200". Both are press counts of 29 July (Business
+    Insider and Fortune), and the statement's page shows an undated running
+    count. On 1 January 2027 that page said "A statement from 1,386
+    employees of frontier AI companies", and its signatory list includes
+    people from Thinking Machines and Safe Superintelligence Inc. as well as
+    the four labs named. The entry now gives both press counts as press
+    counts and the page's figure with its date.
+
+- date: 2027-01-02
+  page: /news/pacing-the-frontier-letter/
+  headline: "The title gave 1,200 signatories, a press count the statement's page does not carry"
+  body: >
+    The title read "1,200 AI Employees Ask the US Government..." and the
+    description and opening said over 1,200 employees signed on 28 July
+    2026, while the wiki's Hugging Face breach entry said over 1,100. Both
+    are press counts of 29 July (Fortune and Business Insider). The
+    statement's page shows a running count with no date; on 1 January 2027
+    it said "A statement from 1,386 employees of frontier AI companies". The
+    title now reads "Frontier AI Employees Ask the US Government...", and
+    the entry gives the press counts as press counts, the page's figure
+    with its date, and marks its own earlier figure of 1,270 on 30 July as
+    not checked against a dated copy.
+
+- date: 2027-01-02
+  page: /comparisons/llm-landscape-2026/
+  headline: "DeepSeek-V4-Pro was given as roughly 1.7T total and 48-49B active, on secondary sources"
+  body: >
+    The architecture section listed DeepSeek-V4-Pro at "roughly 1.7T total,
+    reportedly 48-49B active", and the DeepSeek section gave the active
+    count as 48-49B from secondary sources, while other pages gave 1.6
+    trillion. DeepSeek's release note of 24 April 2026 and the
+    DeepSeek-V4-Pro model card, fetched 1 January 2027, give "1.6T total /
+    49B active params" for the April model, and Hugging Face lists that
+    repository at 1.6T. The 1.7T figure is Hugging Face's listing for the
+    later DeepSeek-V4-Pro-0813 checkpoint (1,650,497,936,906 in its
+    Safetensors data), for which DeepSeek's card and its 13 August release
+    note give no parameter count. Both places now say which checkpoint each
+    figure belongs to.
+
+- date: 2027-01-02
+  page: /tools/deepseek/
+  headline: "Said secondary sources disagree on V4-Pro's active parameters, without DeepSeek's own 49B"
+  body: >
+    The page said the V4-Pro-0813 card states no active-parameter count and
+    that "secondary sources disagree (48B to 49B)". DeepSeek's own figure,
+    in its 24 April 2026 release note and the DeepSeek-V4-Pro model card
+    (fetched 1 January 2027), is 1.6T total and 49B active for the April
+    preview; Hugging Face lists that repository at 1.6T and the 0813
+    checkpoint at 1.7T. DeepSeek publishes no count for 0813. The paragraph
+    now names both checkpoints and their sources.
+
+- date: 2027-01-02
+  page: /news/model-retirements-november-2026/
+  headline: "Said Claude Haiku 4.5 retires on Microsoft Foundry on 15 November; Microsoft now lists it as GA with no date"
+  body: >
+    The calendar listed Claude Haiku 4.5 (both versions) as retiring on
+    Microsoft Foundry on 15 November 2026, and used it as the example of a
+    model that leaves one platform while staying on another. Microsoft's
+    Foundry retirement schedule, last updated 16 December 2026 and fetched
+    1 January 2027, lists claude-haiku-4-5 versions 1 and 2 as GA with no
+    retirement date and no replacement; it does not say whether the
+    15 November date was withdrawn. The same page gives codex-mini
+    (2025-05-16) a retirement date of 17 November 2026, not 15 November.
+    Anthropic's deprecations page lists claude-haiku-4-5-20251001 as
+    Active. The rows carry dated corrections, and the example now uses
+    Claude Sonnet 4.5.
+
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "The landscape still recommended Meta's Contributor tier, removed on 16 December"
   body: >
@@ -27,17 +185,7 @@
     section says the tier is gone and that Contributor mode remains only in
     Muse Code subscriptions.
 
-- date: 2027-01-01
-  page: /comparisons/llm-landscape-2026/
-  headline: "The landscape's Grok 5 status was still dated 25 September 2026"
-  body: >
-    The xAI section said "Grok 5 has not shipped as of 25 September 2026", a
-    check more than three months old. xAI's release notes, now at
-    docs.grok.com and fetched 1 January 2027, list no Grok 5 and no new model
-    in December 2026. The sentence now gives 1 January 2027 as the date of the
-    check.
-
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Muse Glimmer was described only as version 1.0, with a 128K context"
   body: >
@@ -50,7 +198,7 @@
     Glimmer 1.0 as the earlier version. The context and licence tables list
     both.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "The high-volume row still named Claude Haiku 4.5"
   body: >
@@ -61,7 +209,7 @@
     $0.50 output per MTok for prompts up to 100,000 tokens. The row now names
     Haiku 5.5, with Meta's Muse Ember 1.1 added.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "The DeepSeek section stopped at the 17 October Flash update"
   body: >
@@ -71,7 +219,7 @@
     unchanged. The section now has the 14 December update and the MIT weights
     at deepseek-ai/DeepSeek-V4.1-Flash-1214.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "MiniMax M4 was missing from the landscape"
   body: >
@@ -82,7 +230,7 @@
     M3 is a legacy model, and notes that MiniMax had published no M4 weights
     on Hugging Face by 1 January 2027. The context and licence tables list M4.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Two use-case rows named the previous image and transcription models"
   body: >
@@ -94,19 +242,7 @@
     January 2027) announces that model on 3 December 2026. Both rows now name
     the newer models.
 
-- date: 2027-01-01
-  page: /news/model-retirements-december-2026/
-  headline: "The 1 January price step listed only the Gemini 3.6 and 3.8 Flash token rates"
-  body: >
-    The calendar's 1 January 2027 row gave the doubling of the Gemini 3.6
-    Flash and 3.8 Flash input, output and cached input rates. Google's pricing
-    page, fetched 1 January 2027, also doubles their cache storage ($0.50 to
-    $1.00 per MTok per hour), the Gemini 3.8 Flash TTS and Flash-Lite TTS
-    rates, and the Gemini Robotics ER 2 Preview rates. The row now lists all
-    of them, and a new entry adds the Microsoft Foundry, Meta and Claude dates
-    for January and February 2027.
-
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-phi/
   headline: "The Phi page lacked the Phi-4 retirement on Microsoft Foundry"
   body: >
@@ -117,7 +253,7 @@
     Compute as the replacement. The page presented Foundry as a place to run
     Phi without this date. It now gives the date and the replacement.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "The OpenAI page named GPT-Rosalind as its one specialist model"
   body: >
@@ -129,7 +265,7 @@
     three law configurations, and three cyber models. The page now covers
     them, and says OpenAI's sound generation is not available through the API.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Opus 5.6 and Sonnet 5.6 were missing, and the page still said to start with Opus 5.5"
   body: >
@@ -143,7 +279,7 @@
     medium default effort, breaking changes and Opus 5.6's 30-day retention
     requirement for organisations not eligible for ZDR.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /basics/what-is-fine-tuning/
   headline: "Six pages gave 6 January 2027 for the end of OpenAI fine-tuning, which shut down on 15 December"
   body: >
@@ -158,7 +294,7 @@
     works. Models fine-tuned on the GPT-4o and GPT-4.1 snapshots serve until
     14 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-agent-security-roundup-october-2026/
   headline: "October minimum safe versions were overtaken by later advisories for ten components"
   body: >
@@ -174,7 +310,7 @@
     dated note now lists them, with Nginx UI 3.0.9. Source: the advisory
     records, read through the GitHub API on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Cursor is now the Grok Build desktop app, and SpaceX has owned it since August 2026"
   body: >
@@ -187,7 +323,7 @@
     2026, cursor.com/pricing and cursor.com/docs answered with 308 redirects
     to grok.com/pricing and docs.grok.com/build.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /guides/llm-gateway-architecture/
   headline: "Dated a LiteLLM flaw to September 2026 in CISA's catalog; CISA added it on 8 June"
   body: >
@@ -199,7 +335,7 @@
     May 2026) and CVE-2026-40217 (18 November 2026). The guide now names all
     four with their dates and cites the catalog itself, not a press report.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-code/
   headline: "Opus 5.5 was presented as the current Opus in Claude Code"
   body: >
@@ -213,7 +349,7 @@
     CLAUDE_CODE_EXTRA_BODY sets thinking to disabled or between_tools. On
     Enterprise the new models start off and the default stays on Opus 5.5.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-code/
   headline: "October advisory table missed CVE-2026-88968, so its minimum safe version was too low"
   body: >
@@ -225,7 +361,7 @@
     Claude Code therefore needs 2.1.251 or later. Anthropic's repository lists
     no newer Claude Code advisory up to 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/claude-code-vs-cursor-vs-codex/
   headline: "Cursor pricing described plans that are now legacy"
   body: >
@@ -238,7 +374,7 @@
     Plus and Free do not include third-party models. The old Cursor tiers are
     kept on the page, labelled as legacy plans.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "The lineup stopped at GPT-6.1 and missed GPT-6.2 Astra, GPT-6.2 Sol and GPT-6.3 Astra"
   body: >
@@ -252,7 +388,7 @@
     The sources are OpenAI's API changelog, model pages and launch posts,
     fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "GPT-5.6 Sol's promotional $4/$20 price had ended, and it lists at $5/$30 again"
   body: >
@@ -266,7 +402,7 @@
     output. The OpenAI vs Anthropic comparison carried the same promotional
     rate and is corrected too.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/openai-vs-anthropic/
   headline: "The cost table still paired the top tier with GPT-6 Astra and said there was no GPT-6 Terra"
   body: >
@@ -279,7 +415,7 @@
     family for production. The OpenAI rows now pair these models with the
     Anthropic tiers, and GPT-6 Astra is listed as the flagship at launch.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/openai-vs-anthropic/
   headline: "The page said Google Cloud was Anthropic-only, but seven OpenAI GPT-6 models are listed there"
   body: >
@@ -294,7 +430,7 @@
     gives a launch date, and regions were not checked. The page no longer
     treats Google Cloud as a gate.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Opus 5.5 was still given as Anthropic's default recommendation"
   body: >
@@ -307,7 +443,7 @@
     retention, per Anthropic's What's new page. Opus 5.5 is still listed and
     available.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Fable 5.1 was still described as Anthropic's most capable model"
   body: >
@@ -318,7 +454,7 @@
     release notes and pricing page, fetched 31 December 2026. Fable 5.1 is
     still listed and available.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "GPT-6 Astra was still shown as OpenAI's top model, priced above its successors"
   body: >
@@ -330,7 +466,7 @@
     Both new Astra models cost $8/$40 per MTok against GPT-6 Astra's $10/$50,
     per the model pages fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "GPT-5.6 Sol was still listed at its $4/$20 promotional price"
   body: >
@@ -341,7 +477,7 @@
     promotional footnote. That is 25% more on input and 50% more on output.
     OpenAI does not publish the date of the change.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Gemini 4 Argon was still shown as Google's flagship, though new projects can no longer call it"
   body: >
@@ -353,7 +489,7 @@
     lists Argon's retirement as "October 13, 2027 or later". The move to
     $4/$20 per MTok on 1 December happened as the page had said.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Codestral was still recommended for IDE code completion after Mistral deprecated it"
   body: >
@@ -366,7 +502,7 @@
     Mistral's models overview and the Codestral 25.08 model page, fetched 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Argon was described as the top of the family and generally available on paid tiers"
   body: >
@@ -379,7 +515,7 @@
     call gemini-4-argon. Google Cloud's lifecycle table still lists "October
     13, 2027 or later" (both fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Gemini 2.5 was said to be not deprecated, and two of its models now route to others"
   body: >
@@ -392,7 +528,7 @@
     only for projects that used Gemini 2.5 before (Gemini API release notes
     and deprecations page, fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Gemini 3.6 Flash was listed as retiring on 19 November 2026 on the Gemini API"
   body: >
@@ -404,7 +540,7 @@
     January 2027. The Google Cloud lifecycle table gives the same 28 January
     date (all fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Lyria RealTime was still listed as a current music model"
   body: >
@@ -416,7 +552,7 @@
     (Gemini API release notes of 15 December 2026 and deprecations page,
     fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/gemini-4-argon/
   headline: "Argon was still described as generally available on the paid Gemini API"
   body: >
@@ -429,7 +565,7 @@
     API release notes and deprecations page, fetched 31 December 2026). Google
     Cloud's lifecycle table still lists "October 13, 2027 or later".
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/model-retirements-november-2026/
   headline: "Gemini 3.6 Flash was listed as retiring on 19 November on the Gemini API and Google Cloud"
   body: >
@@ -441,7 +577,7 @@
     January 2027, like 3.8 Flash (Google Cloud 3.6 Flash page, Gemini API
     deprecations and pricing pages, fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/model-retirements-november-2026/
   headline: "Claude Opus 4.5 was said to have no deprecation notice, and it now retires on 22 January 2027"
   body: >
@@ -455,7 +591,7 @@
     Bedrock model lifecycle page and Google Cloud's partner model deprecations
     page, fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Claude lineup on Bedrock was out of date and said Sonnet 5.5 and Haiku 5.5 were not available"
   body: >
@@ -469,7 +605,7 @@
     end of life since 14 October 2026, and Opus 4.1, Sonnet 4.5 and Opus 4.5,
     now Legacy.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Cohere Command R and R+ and older Llama models were listed after their end of life"
   body: >
@@ -480,7 +616,7 @@
     R+ on 19 August 2026. Both dates fall before the 25 September 2026
     catalogue check the list was based on. The page now gives both dates.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-agent-framework/
   headline: "The install step was unpinned, and the page did not mention the 17 November PyPI compromise"
   body: >
@@ -495,7 +631,7 @@
     PYSEC record in OSV, GitHub's advisory and PyPI's release history, fetched
     31 December 2026, and the 17 November comment in issue 10411.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-agent-framework/
   headline: "Python examples imported FoundryChatClient from agent_framework.azure, which does not export it"
   body: >
@@ -510,7 +646,7 @@
     quickstart and the repository at tag python-1.29.0, both read 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "Gemini 4 Argon, Gemini 3.8 Flash and MAI-Code-1.1-Flash were still listed after GitHub retired them"
   body: >
@@ -524,7 +660,7 @@
     users with an NVIDIA GPU. The page now lists every completed wave and
     GitHub's exceptions, citing its changelog posts, read 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "Cursor is now Grok Build, and the comparison table still showed Cursor's old prices"
   body: >
@@ -536,7 +672,7 @@
     for existing customers. Sources are Grok's post of 30 November 2026 and
     the Grok pricing page and Grok Build docs, fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "Devin's Teams plan was shown at $80 plus $40 per seat, and it is now a flat $80 a month"
   body: >
@@ -547,7 +683,7 @@
     not say when the price changed. The table and the note below it now give
     the flat price.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Mistral Large 4 weights were listed as unpublished, with no licence named"
   body: >
@@ -562,7 +698,7 @@
     Mistral. Sources: the Hugging Face model card and LICENSE, fetched 31
     December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Mistral Large 4 was shown as a preview at $1.36 / $4.18 per MTok, not GA at $0.70 / $2.10"
   body: >
@@ -575,7 +711,7 @@
     changelog gives a GA date. The October figure may have been the launch
     discount, so the size of the cut is not confirmed.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Codestral was described as Mistral's current code model after Mistral deprecated it"
   body: >
@@ -589,7 +725,7 @@
     Embed is not affected. The section now gives these dates, and the example
     uses Large 4's id, mistral-large-4-0.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/open-weight-models-october-2026/
   headline: "The entry still said Mistral Large 4 weights were not out and advised against building on them"
   body: >
@@ -603,7 +739,7 @@
     the new price of $0.70 / $0.07 / $2.10, and the docs model page shows GA
     at those rates. The original text is kept.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/alibaba-qwen/
   headline: "Qwen3.8-Max was still called Alibaba's top tier after Qwen4-Max launched"
   body: >
@@ -618,7 +754,7 @@
     qwen3.8-flash as its flagship text models. A Qwen4 section, table rows and
     sources were added.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/alibaba-model-studio/
   headline: "qwen3.8-max was still given as Model Studio's top tier after qwen4-max replaced it"
   body: >
@@ -632,7 +768,7 @@
     input and US$4.5 output per 1M tokens in Singapore with International
     scope and in US (Virginia), and US$1.413 and US$4.24 with Global scope.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/minimax/
   headline: "M3 and M3.1-Flash were called MiniMax's current models after M4 shipped and M3 went legacy"
   body: >
@@ -646,7 +782,7 @@
     lists M4 at $0.80 input, $3.10 output and $0.05 cache read per 1M tokens,
     and M3 under "Legacy Models".
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-muse/
   headline: "Muse launched in the UK and the EU while this page still said it was US and Canada only"
   body: >
@@ -659,7 +795,7 @@
     what it leaves out, such as member states, data location and regulators.
     The advice to hold off in the EU is gone.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "The cheap Muse Spark Contributor tier was shown as live after Meta removed it on 16 December"
   body: >
@@ -674,7 +810,7 @@
     $0.15 / $4.25. Contributor mode remains only in Muse Code subscriptions,
     which default to it. The cheapest hosted option is now Muse Ember 1.1.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/xai-grok/
   headline: "grok-build-0.1 was listed as a current coding model after it reached end of life"
   body: >
@@ -685,7 +821,7 @@
     failed since then. The row is now marked retired, and the page points
     coding work to grok-4.7, which xAI's models page recommends for code.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Cursor's Pro, Pro+ and Teams plans are now legacy plans, and new seats cost $0 to $200"
   body: >
@@ -699,7 +835,7 @@
     They say the old plans keep working as legacy plans. When the new plans
     started is not published.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-agent-security-roundup-october-2026/
   headline: "Missed a mem0 cross-tenant leak advisory, so the mem0ai 1.0.8 minimum was too low"
   body: >
@@ -713,7 +849,7 @@
     Advisory Database record and the PyPI and npm release times, read on 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /guides/eu-ai-act-compliance-checklist/
   headline: "Said the AI Act's social scoring ban covers only governments and public authorities"
   body: >
@@ -727,7 +863,7 @@
     applied since 2 February 2025. Source: the AI Act as published in the
     Official Journal, EUR-Lex, read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-layoffs-challenger-may-2026/
   headline: "AI is no longer the leading reason for US job cuts in 2026"
   body: >
@@ -741,7 +877,7 @@
     announced, against 155,638 for Market/Economic Conditions. The title now
     speaks of May 2026, and a dated update gives the new figures.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Opus 4.5 was said to have no deprecation notice; it retires on 22 January 2027"
   body: >
@@ -755,7 +891,7 @@
     requirement. Bedrock and Claude Models on Google Cloud (Google managed)
     set their own dates.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Lifecycle notes misdescribed Anthropic's model lists and named superseded defaults"
   body: >
@@ -769,7 +905,7 @@
     for Sonnet 4. The current models are Haiku 5.5, Sonnet 5.6, Opus 5.6 and
     Fable 5.2, with Mythos 5.2 for verified organisations.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Said Anthropic had published no ZDR statement for Opus 5.5 on its own API"
   body: >
@@ -783,7 +919,7 @@
     organisations that cannot meet Opus 5.6's retention requirement to Opus
     5.5.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-code/
   headline: "Subscription section still listed a $200 Max plan, renamed Ultra on 30 October 2026"
   body: >
@@ -797,7 +933,7 @@
     Anthropic's pages do not explain how the old 20x figure relates to the new
     one.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-design/
   headline: "Page said the standalone Claude Design keeps working; the site closed on 14 December 2026"
   body: >
@@ -810,7 +946,7 @@
     ZIP; chats and comments were not carried over either way. The 16 September
     note is kept as history, with a dated update.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-design/
   headline: "Claude Design was listed for paid plans only and as off by default on Enterprise"
   body: >
@@ -823,7 +959,7 @@
     customer-managed encryption keys, where nothing turns on by default. The 1
     December 2026 changelog post also puts the artifact type "on every plan".
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/claude-fable-5-2-mythos-5-2/
   headline: "The advice to start on Opus 5.5 was superseded by Opus 5.6 on 21 December 2026"
   body: >
@@ -836,7 +972,7 @@
     organisation is eligible for ZDR; Opus 5.5 has no such requirement. A
     dated update note records this, and the original text is kept.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/claude-fable-5-2-mythos-5-2/
   headline: "Fable 5.2 was said to support 300K output on the Batch API"
   body: >
@@ -847,7 +983,7 @@
     output-300k-2026-03-24 header, and both give its maximum output as 128K
     tokens. A dated update note says so, and the original line is kept.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/claude-code-vs-cursor-vs-codex/
   headline: "Cursor was still presented as Anysphere's editor; it is now SpaceX's Grok Build app"
   body: >
@@ -860,7 +996,7 @@
     third-party models are billed from prepaid credit on Premium and above,
     and the old Cursor plans continue as legacy plans with two monthly pools.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/claude-code-vs-cursor-vs-codex/
   headline: "Claude Code pricing still listed a $200 Max plan with 20x usage"
   body: >
@@ -874,7 +1010,7 @@
     Anthropic's pages do not explain how the old 20x figure relates to the new
     one.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/openai-anthropic-ipo-filings-2026/
   headline: "Anthropic's IPO was still described as unpriced; it priced at $83 a share on 18 November 2026"
   body: >
@@ -888,7 +1024,7 @@
     private placement of Class N shares for about $26.0 billion. A dated
     update has been added.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-code/
   headline: "Said programmatic Claude Code use draws from a separate Agent SDK credit since 15 June 2026"
   body: >
@@ -902,7 +1038,7 @@
     Help Center, "Use the Claude Agent SDK with your Claude plan", read 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Said the Cyber Verification Program did not yet give access to Mythos 5.1"
   body: >
@@ -916,7 +1052,7 @@
     Verification Program" (updated 6 October 2026), and the Claude Mythos 5.1
     model page, both read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "Flex was presented as a standing 50% discount, but OpenAI's newest models do not offer it"
   body: >
@@ -930,7 +1066,7 @@
     completion windows in public beta, billed 30% and 40% below Standard on
     the models that offer them.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "GPT-6 Sol was the recommended starting point, but OpenAI now recommends the GPT-6.2 family"
   body: >
@@ -942,7 +1078,7 @@
     GPT-6.2 Sol lists at GPT-6 Sol's $2 / $10 with half its cached-input rate,
     $0.10 against $0.20, on OpenAI's pricing page fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "GPT Image 2.6 was missing, gpt-image-2 is now deprecated, and past shutdowns were shown as future"
   body: >
@@ -956,7 +1092,7 @@
     the 11 December sweep of o3 and the GPT-5 base models as future events.
     The deprecations page, fetched 31 December 2026, lists both as past.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "GPT-Live 1 was shown as current after GPT-Live 1.1 and 1.2 shipped, and it is now deprecated"
   body: >
@@ -970,7 +1106,7 @@
     sets gpt-live-1 to shut down on 1 June 2027, with gpt-live-1.1 as the
     replacement. Both pages now say so.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/openai-vs-anthropic/
   headline: "The Anthropic side stopped in September and said Sonnet 5.5 and Haiku 5.5 had not shipped"
   body: >
@@ -983,7 +1119,7 @@
     now says to "start with Claude Opus 5.6 for most workloads". Both tables
     are updated.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/openai-vs-anthropic/
   headline: "The entry tier was called about 10x cheaper at OpenAI, but Haiku 5.5 now matches GPT-6 Luna"
   body: >
@@ -995,7 +1131,7 @@
     two list prices are now level. Between 100,000 and 272,000 tokens Haiku
     5.5 costs five times as much per token (arithmetic).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Sonnet 5.5 was shown as Anthropic's current balanced tier"
   body: >
@@ -1007,7 +1143,7 @@
     now returns a 400. Claude Code 2.1.354, published to npm on 21 December
     2026, made Sonnet 5.6 the default Sonnet on most plans and providers.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "OpenAI's retirement table had outdated replacements and was missing four notices"
   body: >
@@ -1021,7 +1157,7 @@
     gpt-5.5-cyber-preview (1 February 2027), gpt-image-2 (10 February 2027)
     and gpt-realtime-2 and gpt-live-1 (1 June 2027).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "gpt-live-1 and gpt-image-2.5-flare were shown as OpenAI's newest voice and image models"
   body: >
@@ -1033,7 +1169,7 @@
     date. The gpt-live-1.2 model page, fetched 31 December 2026, prices
     sessions at $0.05 per audio minute, $0.07 with video and $0.02 on standby.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Gemini 4 Carbon was described as not yet generally available"
   body: >
@@ -1045,7 +1181,7 @@
     now costs $4 input, $0.20 cached and $20 output per MTok, per Google's
     pricing page, fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Qwen3.8 was presented as Alibaba's current generation"
   body: >
@@ -1060,7 +1196,7 @@
     Qwen4-35B-A3B under Apache 2.0, are on Hugging Face in a repository
     created on 3 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Kimi K3.1 Pro's weights and licence were still listed as unpublished"
   body: >
@@ -1072,7 +1208,7 @@
     shows its licence matches the Kimi K3 License except for the model name,
     including the US$20 million Model-as-a-Service trigger.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Mistral Large 4's weights and licence were still listed as unpublished"
   body: >
@@ -1087,7 +1223,7 @@
     $0.70 input, $0.07 cached and $2.10 output per MTok, with no GA date,
     under the ID mistral-large-4-0, not mistral-large-4.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Mistral Large 3 was still recommended on Mistral's API after its 31 October 2026 deprecation"
   body: >
@@ -1099,7 +1235,7 @@
     and mistral-large-2512. Self-hosting the Apache 2.0 weights is unaffected.
     Source: Mistral's models overview and model pages, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Tencent was shown as sticking with Apache 2.0, but its later Hy4 models use a bespoke licence"
   body: >
@@ -1113,7 +1249,7 @@
     monthly active users. Hy4-preview is still Apache 2.0. Source: the three
     Hugging Face model cards and LICENSE files, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Gemini Omni 1.1 Flash was still recommended for video after its deprecation on 10 December 2026"
   body: >
@@ -1125,7 +1261,7 @@
     at 1.2 rates. The page now recommends Omni 1.2 Flash. Source: Gemini API
     release notes, deprecations and pricing pages, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Gemini 2.5 Pro and Flash were shown as available, but since 1 December 2026 they route elsewhere"
   body: >
@@ -1137,7 +1273,7 @@
     names 2.5 Pro or 2.5 Flash now gets a different model. Source: Gemini API
     release notes and deprecations page, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/llm-landscape-2026/
   headline: "Stability AI models suggested as Nova Canvas successors are Legacy on Bedrock in us-west-2"
   body: >
@@ -1149,7 +1285,7 @@
     customers can't use Legacy models. Source: Amazon Bedrock model lifecycle
     (Legacy) page, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Hydrogen was called the new everyday model, and its successor Gemini Helium was missing"
   body: >
@@ -1160,7 +1296,7 @@
     free and paid tiers. Hydrogen stays available: the Gemini API deprecations
     page, fetched 31 December 2026, lists "No shutdown date announced" for it.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "The advice named the GA Flash line and Pro for the top end, although Argon and Carbon were GA"
   body: >
@@ -1172,7 +1308,7 @@
     2026 at $3/$15 per MTok, with cached input at $0.15, on paid tiers only
     (Gemini API release notes and pricing page, fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Omni 1.1 Flash was presented as the Gemini API's video model"
   body: >
@@ -1185,7 +1321,7 @@
     the Veo 3.1 and Omni preview IDs (release notes and deprecations page,
     fetched 31 December 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "3.8 Live was called Google's default voice model, and the old previews had no shutdown dates"
   body: >
@@ -1200,7 +1336,7 @@
     2027. 3.8 Live and gemini-3.1-flash-live-preview still have no shutdown
     date.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "gemini-2.5-flash-image was given a 2 October 2026 shutdown on the Gemini API"
   body: >
@@ -1211,7 +1347,7 @@
     page had cited the same deprecations page, fetched 25 October 2026, for
     the October date.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "The Gemini agent was described as a private preview; a phased global rollout began 9 December 2026"
   body: >
@@ -1225,7 +1361,7 @@
     are still not published, and residency and compliance controls for
     regulated industries are promised for early 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "The model access on Google's consumer plans was out of date"
   body: >
@@ -1237,7 +1373,7 @@
     Helium, Neon and Carbon on Ultra. Google's page served euro prices, so the
     US prices were not rechecked.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Gemini 3.6 and 3.8 Flash were priced at their introductory rate, which ended on 31 December 2026"
   body: >
@@ -1249,7 +1385,7 @@
     $0.075 and cache storage at $1.00 instead of $0.50 per million tokens per
     hour. The page now gives the new prices as current.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/model-retirements-november-2026/
   headline: "Sonnet 4.5's named replacement changed, and Google Cloud gives 8 December as its shutdown date"
   body: >
@@ -1263,7 +1399,7 @@
     Anthropic-managed Google Cloud, the 30 November date applies. Both pages
     were fetched on 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/model-retirements-november-2026/
   headline: "Marengo Embed 3.0 was said to be listed only in Seoul, and its Legacy state there was missing"
   body: >
@@ -1277,7 +1413,7 @@
     2026, with end of life there on 22 March 2027, and new customers cannot
     use it (AWS model card and Bedrock lifecycle page, read 1 January 2027).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/model-retirements-november-2026/
   headline: "Hydrogen was said to cost the same as 3.8 Flash from January; its cached input is half the price"
   body: >
@@ -1290,7 +1426,7 @@
     that Helium, Hydrogen's successor since 18 December 2026, has Hydrogen's
     prices.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/gemini-4-hydrogen/
   headline: "Gemini 3.8 Flash and Hydrogen were said to cost the same from January; cached input differs"
   body: >
@@ -1303,7 +1439,7 @@
     says so, and notes that Helium, Hydrogen's successor, has Hydrogen's
     prices.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/google-gemini-agent-gemini-at-work/
   headline: "The agent was called a private preview and not generally available; a phased global rollout began"
   body: >
@@ -1317,7 +1453,7 @@
     industries only for early 2027, so the advice to ask before a pilot
     stands.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Stability AI and a large group of open-weight models went Legacy, and the Jamba end of life passed"
   body: >
@@ -1331,7 +1467,7 @@
     DeepSeek R1. The Jamba date has passed, though the lifecycle page still
     listed it as scheduled.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-nova/
   headline: "Stability AI was the image route with no Legacy warning, and the Nova models page list was outdated"
   body: >
@@ -1345,7 +1481,7 @@
     page now also covers Amazon Ergo-1.0, which AWS presents as a separate
     product.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/on-premise-vs-cloud-ai/
   headline: "Treated managed foundation models as cloud-only"
   body: >
@@ -1359,7 +1495,7 @@
     the air-gap gate is not met unless AWS confirms disconnected operation.
     Neither offer has a published date, price or country list.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/nvidia-ai/
   headline: "Still named Colette Kress as interim CEO after the board reinstated Jensen Huang"
   body: >
@@ -1372,7 +1508,7 @@
     search to fill a new position, Chief Compliance Officer, and that the
     independent directors' investigation "will proceed to conclusion".
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/nvidia-ai/
   headline: "Said there is no Nemotron 4, and the Nemotron table missed the late 2026 releases"
   body: >
@@ -1386,7 +1522,7 @@
     8B and Rerank 8B (20 October 2026), Transcribe 30B-A4B (28 October) and
     Decision 8B (15 December), all under OpenMDW-1.1.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/nvidia-ceo-jensen-huang-resigns/
   headline: "Still showed Colette Kress as interim CEO and a CEO search after Huang's 23 November reinstatement"
   body: >
@@ -1400,7 +1536,7 @@
     fiscal 2027 revenue of $115.8 billion. Both were fetched on 1 January
     2027. The title now says Kress was named interim CEO.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Output-to-input token price ratio was given as 3 to 5 times; Nova 2 Lite is about 8.4 times"
   body: >
@@ -1414,7 +1550,7 @@
     Bedrock in Frankfurt, published 29 December 2026 and fetched 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/microsoft-365-outage-november-2026/
   headline: "Microsoft's report named a latent Windows gateway defect, and the entry still had no root cause"
   body: >
@@ -1429,7 +1565,7 @@
     mention a network configuration or virtual-network change. Source:
     Microsoft's report as republished by Next, fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/microsoft-365-outage-november-2026/
   headline: "The outage's start times and length differed from Microsoft's own report"
   body: >
@@ -1443,7 +1579,7 @@
     minutes by our arithmetic. Source: Microsoft's report as republished by
     Next, fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/microsoft-365-outage-november-2026/
   headline: "Entry said Teams, SharePoint, Copilot and Defender went down with Exchange Online"
   body: >
@@ -1458,7 +1594,7 @@
     note. Source: Microsoft's report as republished by Next, read 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-phi/
   headline: "MAI-Code-1.1-Flash was shown in production in Copilot, and the MAI list stopped in September"
   body: >
@@ -1472,7 +1608,7 @@
     audio. Sources are Microsoft AI's posts, Microsoft's Foundry blog of 24
     November and GitHub's changelog posts of 17 November and 18 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-phi/
   headline: "MAI-Transcribe-2's $0.10 per hour price was described as a limited-time offer to the end of 2026"
   body: >
@@ -1483,7 +1619,7 @@
     gives the price without a time limit and notes that earlier versions of
     the page had added one.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-phi/
   headline: "Phi was no longer Microsoft's only open-weight model to run in your own perimeter"
   body: >
@@ -1498,7 +1634,7 @@
     the Aion model card, fetched 31 December 2026, and Microsoft AI's
     announcement.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-agent-framework/
   headline: "The stack diagram said Python 3.10+, but releases since 1.25.0 need Python 3.11 or newer"
   body: >
@@ -1507,7 +1643,7 @@
     1.25.0 (7 November 2026) on. Release 1.24.0 still allowed 3.10. The chip
     in the stack diagram and the installation text now say 3.11 or newer.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "The model list lacked MAI Code 2, Claude Opus 5.6 and the other models GitHub added after October"
   body: >
@@ -1520,7 +1656,7 @@
     preview on 21 December. A new table gives each model's date, plans and
     default settings from its changelog post, all read 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "The page called Copilot unavailable for GitHub Enterprise Server; the Copilot app now supports GHES"
   body: >
@@ -1533,7 +1669,7 @@
     the GHES account. Cloud sessions are not available for GHES. The page now
     gives both.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "Comparison said Cursor (now Grok Build) includes third-party models on all paid tiers"
   body: >
@@ -1546,7 +1682,7 @@
     Build models and pricing docs, the "Legacy Grok Build plans" docs and
     grok.com/pricing, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Deprecated Mistral Large 3 and Medium 3.5 were shown as current, with Large 3 as the flagship"
   body: >
@@ -1560,7 +1696,7 @@
     the old rates as its 9 September 2026 record, and compares Large 4 at
     $0.70 input with a 1M context.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Mistral's GA models were said to top out at 256K, and retired GLM 5.2 was named for long context"
   body: >
@@ -1574,7 +1710,7 @@
     GLM 5.4 post and its model pages. The long-context bullet under "When not
     to use it" was replaced with one on licences.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/open-weight-models-october-2026/
   headline: "Kimi K3.1 Pro weights and licence were still listed as unpublished"
   body: >
@@ -1588,7 +1724,7 @@
     carries the same US$20 million twelve-month MaaS trigger. Dated notes were
     added under the table and in the Kimi bullet.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/alibaba-qwen/
   headline: "Qwen3.8-27B was called the only Apache 2.0 model of the current generation"
   body: >
@@ -1602,7 +1738,7 @@
     1M tokens. The licensing, access, flow and comparison text now name both
     models.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/alibaba-qwen/
   headline: "Gave Mistral's common licence as Apache 2.0; its newest weights use Mistral's own licences"
   body: >
@@ -1615,7 +1751,7 @@
     licence. Sources: the licence files in each Mistral repository on Hugging
     Face, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/moonshot-kimi/
   headline: "Kimi K3.1 Pro weights, licence and size were still listed as unpublished"
   body: >
@@ -1629,7 +1765,7 @@
     License apart from the model name. Model Studio has listed kimi-k3.1-pro
     since 4 November 2026 (International).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/moonshot-kimi/
   headline: "Said Zero Data Retention is available for API customers; it is on request, for enterprises only"
   body: >
@@ -1641,7 +1777,7 @@
     option, so do not assume it applies to an ordinary API account. Source:
     Moonshot's ZDR guide, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/moonshot-kimi/
   headline: "Stated Kimi K2 models are retired by the end of December 2026; Moonshot has not confirmed it"
   body: >
@@ -1654,7 +1790,7 @@
     answer. Sources: Kimi pricing page and models overview, fetched 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/deepseek/
   headline: "Said deepseek-flash and the legacy Flash names serve V4.1-Flash-1017; since 14 December it is 1214"
   body: >
@@ -1668,7 +1804,7 @@
     table, chips and pricing row were updated, and a new 1214 section flags
     DeepSeek's own, unreproduced 21.9-point Terminal-Bench 4.1 gain.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/deepseek/
   headline: "Server-side search was said to be billed per request; since 18 November it counts as token usage"
   body: >
@@ -1682,7 +1818,7 @@
     according to the Search guide. A stale remark naming October's National
     Day holiday as the next off-peak holiday was removed.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "Said Muse was rolling out in the US only and that Muse Charm details were still to come"
   body: >
@@ -1694,7 +1830,7 @@
     "anyone aged 18". Meta's post of 3 December 2026 says Muse Charm "went on
     sale through Muse earlier this week" in the US at $299.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "Muse Glimmer was shown at a 128K context after Muse Glimmer 1.5 reached 1M+ tokens on 18 December"
   body: >
@@ -1707,7 +1843,7 @@
     Those are Meta's own figures, from runs at different effort settings, and
     the page flags them for caution.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cohere/
   headline: "Parse 5.0 was presented as Cohere's current parser after Parse 5.1 replaced it"
   body: >
@@ -1720,7 +1856,7 @@
     deprecated on 15 February 2027. Until then its requests return a
     deprecation notice.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /glossary/sovereign-ai/
   headline: "Aleph Alpha was named as a separate European model vendor after it combined with Cohere"
   body: >
@@ -1733,7 +1869,7 @@
     and that Cohere has published neither the deal terms nor where the
     combined company is headquartered.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/perplexity/
   headline: "Sonar Chat Completions support ended on 27 September, and the page still treated Sonar as current"
   body: >
@@ -1747,7 +1883,7 @@
     URL now redirects to the guide, which maps sonar and sonar-pro to the fast
     effort level, sonar-reasoning-pro to low and sonar-deep-research to high.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/perplexity/
   headline: "The 24 October retirement of seven OpenAI models on Perplexity never happened"
   body: >
@@ -1759,7 +1895,7 @@
     on the Agent API and the Orchestrator API." The same changelog says OpenAI
     shut down gpt-5, gpt-5-mini and gpt-5-nano on 11 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/xai-grok/
   headline: "The image-quality retirement was still future-dated and left out grok-imagine-image-pro"
   body: >
@@ -1772,7 +1908,7 @@
     quality. The page still advises switching to grok-imagine-image-2.0 and
     pinning the quality you want.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/xai-grok/
   headline: "The docs links and API base URL still pointed at x.ai after xAI's docs moved to grok.com"
   body: >
@@ -1783,7 +1919,7 @@
     US regional endpoint. The release notes do not mention the change or say
     whether api.x.ai is retired, so the page does not claim that it is.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/xai-grok/
   headline: "Cursor and Grok Build were treated as two products after Cursor became the Grok Build app"
   body: >
@@ -1796,7 +1932,7 @@
     page 308-redirects to the Grok Build docs, which do not repeat the
     "jointly trained" claim.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Cursor's model list stopped at Claude Opus 5.5 and GPT-5.6, and said GPT-6 was not listed"
   body: >
@@ -1809,7 +1945,7 @@
     Fable 5.1 and Muse Spark 1.3 are now on its older-models list, and GPT-5.6
     no longer appears.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Devin Teams no longer charges $40 per seat on top of its $80 monthly fee"
   body: >
@@ -1819,7 +1955,7 @@
     "Teams is a flat $80/month for up to 100 members, with no per-seat price."
     The table now shows Teams at a flat $80 for up to 100 members.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Said every VS Code Marketplace extension works in Cursor; it uses the Open VSX registry"
   body: >
@@ -1833,7 +1969,7 @@
     there. The page now says so and advises installing only from publishers
     you trust.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Said Agent edits wait for approval and described a semantic @codebase index; both are out of date"
   body: >
@@ -1848,7 +1984,7 @@
     Apply rules are included in every conversation. Both were read 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mcp-protocol/
   headline: "Python MCP SDK advisory: the maintainers rate it High and published it on 30 September 2026"
   body: >
@@ -1861,7 +1997,7 @@
     ratings and both dates. The minimum safe versions, 1.30.0 and 2.2.0, were
     right.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-agent-security-roundup-october-2026/
   headline: "A Claude Code advisory from 26 October was missing, and it needs 2.1.251, not 2.1.179"
   body: >
@@ -1875,7 +2011,7 @@
     it. Sources: the advisory, read through the GitHub API, and the npm
     registry, both fetched 31 December 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/vllm/
   headline: "The vLLM page still advised upgrading to 0.32.0, and later advisories need 0.36.0"
   body: >
@@ -1888,7 +2024,7 @@
     3.1 7.1, fixed in 0.27.0) and GHSA-55m4-88pw-2875 (7.5, fixed in 0.34.0).
     The two October advisories now carry CVE-2026-115915 and CVE-2026-115912.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/eu-ai-act-enforcement-begins-2026/
   headline: "Said the AI Act's new bans on nudification and CSAM tools had a grace period; they are new bans"
   body: >
@@ -1902,7 +2038,7 @@
     still said the bans did not yet apply. The European Commission's release
     of 2 December 2026, read 1 January 2027, confirms they now do.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-copyright-litigation-2026/
   headline: "Getty lost its UK appeal against Stability AI on 10 December 2026; it was no longer pending"
   body: >
@@ -1916,7 +2052,7 @@
     substantial part of any of its works. Both pages now cite the judgment on
     The National Archives' Find Case Law, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-copyright-litigation-2026/
   headline: "An appeals court had already ruled on AI training and fair use, and this entry missed it"
   body: >
@@ -1930,7 +2066,7 @@
     generative model is fair use. Source: the Third Circuit's opinion, filed
     29 September 2026, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/china-ai-governance-2026/
   headline: "China's AI law is past the signal stage: a draft had its first reading on 28 December 2026"
   body: >
@@ -1944,7 +2080,7 @@
     amounts or any public-comment period. A first reading is not adoption, and
     no adoption or effective date is published.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /guides/eu-ai-act-compliance-checklist/
   headline: "Said the Digital Omnibus changed only the high-risk date, not the requirements"
   body: >
@@ -1959,7 +2095,7 @@
     in the Article 17(2) proportionality rule. Sources: Regulation (EU)
     2026/1744 and Regulation (EU) 2024/1689 on EUR-Lex, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/gdpr-vs-eu-ai-act/
   headline: "Said the Digital Omnibus left the AI Act's AI literacy duty unaffected"
   body: >
@@ -1972,7 +2108,7 @@
     deployers to guarantee any specific level of AI literacy of any
     individual". Sources: both regulations on EUR-Lex, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-layoffs-challenger-may-2026/
   headline: "A 13% young-worker figure was a relative decline, given as a fall in jobs without a source"
   body: >
@@ -1987,7 +2123,7 @@
     in less-exposed occupations. The lab sees no widespread, economy-wide job
     displacement. A dated correction records it.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-layoffs-challenger-may-2026/
   headline: "Claims about where AI job displacement is concentrated had no source"
   body: >
@@ -2003,7 +2139,7 @@
     mainly through reduced hiring. It finds no widespread, economy-wide job
     displacement. The claims are removed.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/dead-internet-theory-confirmed-2026/
   headline: "The title said bots make 57% of web traffic, but the figure counts HTML page requests"
   body: >
@@ -2017,7 +2153,7 @@
     share, so the 42.5% is a remainder, not a published figure. The title and
     description now name the measure.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/dead-internet-theory-confirmed-2026/
   headline: "The 8,000% AI agent growth figure is not Cloudflare's, and its ranking had no source"
   body: >
@@ -2032,7 +2168,7 @@
     Year in Review (16 December 2026, fetched 31 December 2026) gives no
     growth figure for AI agents.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/dead-internet-theory-confirmed-2026/
   headline: "The three-in-four AI-written pages and X bot figures rested only on a Medium post"
   body: >
@@ -2046,7 +2182,7 @@
     ChatGPT was released. Graphite (15 May 2026) found 49.9% of new English
     web articles in the first quarter of 2026 primarily AI-generated.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Sonnet 4.5 was still described as due to retire; it retired on 30 November 2026"
   body: >
@@ -2059,7 +2195,7 @@
     claude-sonnet-5-6 as the replacement, while the 30 November release note
     still recommends Sonnet 5.5.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Opus 4.8 fast mode was listed as scheduled for removal and still priced as a preview"
   body: >
@@ -2073,7 +2209,7 @@
     research preview. Opus 5.6 fast mode runs only on Claude Models on Google
     Cloud.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Product table still placed Claude Design in Anthropic Labs for paid plans only"
   body: >
@@ -2085,7 +2221,7 @@
     Claude Code row also lacked Ultra, the name of the $200 Max 20x plan since
     30 October 2026, and now lists it.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "300K batch-output list left out Sonnet 5.5 and Haiku 5.5"
   body: >
@@ -2096,7 +2232,7 @@
     lists Sonnet 5.5 and Haiku 5.5 as well. It does not list Opus 5.6, Sonnet
     5.6, Fable 5.2 or Mythos 5.2, and Fable 5.1 and Mythos 5.1 still cannot.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-code/
   headline: "Claude Design was listed as a paid claude.ai Labs tool after its standalone site closed"
   body: >
@@ -2109,7 +2245,7 @@
     removed /design-login, /design consent and /design revoke "now that
     standalone Claude Design has closed".
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/claude-fable-5-2-mythos-5-2/
   headline: "Enterprise Frontier Safeguards was still described as a private beta"
   body: >
@@ -2122,7 +2258,7 @@
     most capable models". Since 17 December 2026 approved companies can offer
     it to their own eligible customers. A dated update note has been added.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Called the 5% cache-read rate a multiplier specific to Opus 5.5"
   body: >
@@ -2135,7 +2271,7 @@
     announced the Sonnet 5.5 cut in "Introducing Claude Haiku 5.5" on 7
     October 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/claude-anthropic/
   headline: "Named Fable 5.1 as the model Anthropic positions around programming"
   body: >
@@ -2147,7 +2283,7 @@
     long-horizon agentic work". Source: Anthropic, "Models overview", read 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/openai-anthropic-ipo-filings-2026/
   headline: "Said Anthropic's S-1 announcement named Goldman Sachs and Morgan Stanley as underwriters"
   body: >
@@ -2159,7 +2295,7 @@
     offering. Source: Anthropic, "Anthropic files S-1 with the SEC for
     proposed initial public offering" (26 October 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "Two OpenAI long-context price rows we had worked out by arithmetic are now published"
   body: >
@@ -2171,7 +2307,7 @@
     December 2026, now lists both rows itself, at the same figures. The notes
     under the table now say so.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/open-source-coding-agents/
   headline: "Codex CLI also runs through cloud providers, not only a ChatGPT account or an API key"
   body: >
@@ -2185,7 +2321,7 @@
     "is available on Amazon Bedrock and Google Vertex AI". The page now names
     cloud providers as a route.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/openai-api/
   headline: "GPT-5.6 Sol was still called GPT-5.5's successor as the flagship, after GPT-6 took over"
   body: >
@@ -2198,7 +2334,7 @@
     The paragraph now says GPT-5.6 Sol replaced GPT-5.5 as the flagship in
     July 2026 and the GPT-6 generation has since replaced both.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Genie 4 was said to have no public model ID"
   body: >
@@ -2208,7 +2344,7 @@
     2026, gives $1.50 per MTok input, $9.00 text output and $17.50 video
     output, and no free tier.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "Google had moved its Gemini documentation, and the page gave the old addresses"
   body: >
@@ -2221,7 +2357,7 @@
     pages redirect to aistudio.google.com/docs/. The sources now cite the new
     addresses.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/google-gemini/
   headline: "DeepMind's Pro page was said to carry a 3.5 Pro note; it now redirects to a general Gemini page"
   body: >
@@ -2232,7 +2368,7 @@
     page, both read on 1 January 2027, lists a 3.5 Pro model, and Gemini 3.1
     Pro is still a preview model with no shutdown date.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-nova/
   headline: "Said AWS had published nothing about the reported new frontier-model research group"
   body: >
@@ -2246,7 +2382,7 @@
     nothing to confirm the maintenance-only claim, and the page treats it as
     reporting.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Claude 3.5 Haiku was still described as listed on Bedrock"
   body: >
@@ -2259,7 +2395,7 @@
     Mythos 5, Opus 4.8, 4.7 and 4.6, and Sonnet 4.6) are still on Models at a
     glance. Source: AWS Bedrock documentation, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Titan Image Generator G1 v2 was described as still available on Bedrock"
   body: >
@@ -2271,7 +2407,7 @@
     to confirm access in their Region before they build on the image model.
     Source: AWS Bedrock documentation, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-bedrock/
   headline: "Bedrock provider count was given as 18; AWS now lists 19"
   body: >
@@ -2282,7 +2418,7 @@
     lists Luma AI under other providers. Source: AWS Bedrock Models at a
     glance page and Luma AI Ray2 model card, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-nova/
   headline: "The 30 September 2026 Nova retirements were still described as upcoming"
   body: >
@@ -2296,7 +2432,7 @@
     2026. The page now says no Nova image or video model has been generally
     available since 30 September 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/amazon-nova/
   headline: "Page said all current Nova models predate Bedrock's newer lifecycle policy"
   body: >
@@ -2309,7 +2445,7 @@
     with no geo or global profile. Source: Amazon Bedrock model card for Nova
     2.5 Sonic, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/microsoft-365-outage-november-2026/
   headline: "Said the AI assistants stayed up, but the Claude API had elevated errors on 13 November"
   body: >
@@ -2322,7 +2458,7 @@
     window for it and does not link it to Microsoft. Both sentences now say
     the models were not what failed, with a dated correction note.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-platform-outages-reliability-2026/
   headline: "Cited the Uptime Institute's 2025 Annual Outage Analysis; the figures are from the 2026 report"
   body: >
@@ -2334,7 +2470,7 @@
     outage cost more than $100,000, and one in five more than $1 million.
     Source: Uptime Institute report page, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/microsoft-phi/
   headline: "Said all of Microsoft's new summer 2026 model releases were MAI models"
   body: >
@@ -2349,7 +2485,7 @@
     Sources: Microsoft's Hugging Face organisation and the FrogNano-4B model
     card, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/github-copilot/
   headline: "Said Claude Fable 5.1 was the only model off by default under default model enablement"
   body: >
@@ -2364,7 +2500,7 @@
     models outside those policies are also excluded. Fable 5.2 was added on 9
     November 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mistral-ai/
   headline: "Said Mistral 7B appears only on Mistral's deprecation list; the pricing page still lists it"
   body: >
@@ -2378,7 +2514,7 @@
     now describes the conflict. Sources: Mistral's models, pricing and model
     pages, fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/open-weight-models-october-2026/
   headline: "Said DeepSeek's legacy Flash names are served by V4.1-Flash-1017; since 14 December it is 1214"
   body: >
@@ -2391,7 +2527,7 @@
     sentence. Source: DeepSeek's Models & Pricing page, fetched 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/moonshot-kimi/
   headline: "Quoted outdated wording from Moonshot's models overview on K3.1 Pro Highspeed"
   body: >
@@ -2402,7 +2538,7 @@
     page now quotes the current wording. Source: Kimi API models overview,
     fetched 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-muse/
   headline: "Muse Charm went on sale in the US at $299 while this page said details would come later"
   body: >
@@ -2413,7 +2549,7 @@
     on Verizon 5G with 12 months of wireless service included, and a paid plan
     is required after that. The post gives no first day of sale.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "Said Muse Spark ships roughly monthly, but no version has followed 1.3 since 2 September"
   body: >
@@ -2425,7 +2561,7 @@
     pace ran from July to September, and the table says there has been no new
     version since 2 September 2026.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "Meta's developer site had moved to dev.meta.ai and no longer lists Llama in its main model list"
   body: >
@@ -2436,7 +2572,7 @@
     Llama 4, Llama 3 and Llama 2 have their own page at dev.meta.ai/llama,
     with their licences and use policies.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/meta-llama/
   headline: "Said Muse Code bills only Model API tokens, while Meta also sells it on four monthly plans"
   body: >
@@ -2447,7 +2583,7 @@
     Model API rates or on four monthly plans: $5.00 (Everyday Usage), $15.00
     (High Usage), $50.00 (Power Usage) and $200.00 (Maximum Usage).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/european-ai-sovereignty-vivatech-2026/
   headline: "Aleph Alpha was still listed as Germany's national model effort after it became part of Cohere"
   body: >
@@ -2460,7 +2596,7 @@
     24 April 2026 and has published no terms. Both Cohere blog posts are now
     cited.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/perplexity/
   headline: "Used the Agent API's preset parameter, which Perplexity renamed effort in October 2026"
   body: >
@@ -2472,7 +2608,7 @@
     The example now uses effort="low" and notes that this needs Python SDK
     0.46.0 or TypeScript SDK 0.41.0 or later.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/xai-grok/
   headline: "Grok 4.5 row said GitHub Copilot 'drops' it on 19 October 2026, in the future tense"
   body: >
@@ -2484,7 +2620,7 @@
     'GitHub Copilot models deprecated on October 19, 2026', read on 1 January
     2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/perplexity/
   headline: "Further reading named a Perplexity 'Router API' whose pages now redirect to the Orchestrator API"
   body: >
@@ -2498,7 +2634,7 @@
     redirects. Sources: docs.perplexity.ai and the Orchestrator API
     quickstart, read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/perplexity/
   headline: "Architecture diagram listed 'Bing API' in Perplexity's search layer without a source"
   body: >
@@ -2510,7 +2646,7 @@
     diagram no longer shows the chip. Source: Microsoft Lifecycle, 'Bing
     Search APIs Retiring on August 11, 2025', read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cohere/
   headline: "Cohere page said it offers three product lines, leaving out Parse, Transcribe, North and Aya"
   body: >
@@ -2522,7 +2658,7 @@
     all of these families. Source: Cohere, 'An Overview of Cohere's Models',
     docs.cohere.com, read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/european-ai-sovereignty-vivatech-2026/
   headline: "Entry called the EU Tech Sovereignty Package 'upcoming' after the Commission had presented it"
   body: >
@@ -2535,7 +2671,7 @@
     under discussion in 2026. Sources: European Commission news item of 3 June
     2026, and the joint paper, read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/european-ai-sovereignty-vivatech-2026/
   headline: "Entry's summary of the Franco-German sovereignty definition added data and strategic autonomy"
   body: >
@@ -2550,7 +2686,7 @@
     the words 'strategic autonomy' do not appear in the paper. Source:
     Franco-German Joint Paper on Digital Sovereignty, read on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Setup steps were out of date: sign-in, VS Code import and the name of the editing panel"
   body: >
@@ -2564,7 +2700,7 @@
     launcher. Cmd+I opens the Agent panel, and Composer now names the
     company's own model.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/cursor-ai/
   headline: "Linked cursor.com/changelog as the release notes; releases now appear in the Grok Build changelog"
   body: >
@@ -2575,7 +2711,7 @@
     version 3.36 on 23 December 2026. The page now links the Grok Build
     changelog and notes the date of the Cursor changelog's latest entry.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/mcp-protocol/
   headline: "MCP SDK versions were out of date: Python is at 2.4.1 and TypeScript at 2.6.0"
   body: >
@@ -2588,7 +2724,7 @@
     2.4.0 release notes of 18 December 2026 say Python 3.10 is no longer
     supported and that pip and uv on Python 3.10 will keep installing 2.3.0.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/langchain/
   headline: "LangChain is at 1.7.1, not 1.4.2, and it no longer supports Python 3.10"
   body: >
@@ -2599,7 +2735,7 @@
     say it "drops support for Python 3.10": the minimum is now Python 3.11,
     and Python 3.10 users keep resolving 1.4.x.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/langchain/
   headline: "LangChain 1.1 release date was wrong, and the 1.0 date was the announcement, not the release"
   body: >
@@ -2611,7 +2747,7 @@
     now gives the release dates and the announcement date. It also gives exact
     dates for 1.2 (15 December 2025) and 1.3 (12 May 2026).
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/pydantic-ai/
   headline: "Pydantic AI 2.50.0 was no longer the latest release; 2.85.0 is"
   body: >
@@ -2623,7 +2759,7 @@
     link now uses the pydantic.dev address, to which the old ai.pydantic.dev
     address redirects.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/crewai/
   headline: "CrewAI 1.15.22 was no longer the latest release; 1.15.56 is"
   body: >
@@ -2633,7 +2769,7 @@
     version. The framework is still on the 1.x line. The page now gives
     1.15.56 and its release date, and cites the GitHub release next to PyPI.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /basics/what-is-vibe-coding/
   headline: "Cursor was listed without its rename to Grok Build, and its docs link redirected"
   body: >
@@ -2645,7 +2781,7 @@
     docs.grok.com/build. The table and the FAQ now give the rename, and the
     link points to the Grok Build documentation.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-agent-security-roundup-october-2026/
   headline: "LiteLLM GHSA-7hp6 row gave only the database copy's High rating and date"
   body: >
@@ -2659,7 +2795,7 @@
     on 28 October. Source: BerriAI's repository advisory and the database
     record, read through the GitHub API on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-agent-security-roundup-october-2026/
   headline: "Two vLLM advisory rows lacked the CVE IDs that NVD published on 26 October 2026"
   body: >
@@ -2672,7 +2808,7 @@
     vLLM repository advisories and GitHub Advisory Database records, read
     through the GitHub API on 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /tools/vllm/
   headline: "vLLM page misstated what the 2 to 4 times throughput figure was measured against"
   body: >
@@ -2686,7 +2822,7 @@
     instead. Source: the paper's abstract on arXiv (2309.06180), read on 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /comparisons/gdpr-vs-eu-ai-act/
   headline: "Said the Digital Omnibus left Article 50 untouched; older generative systems had until 2 December"
   body: >
@@ -2701,7 +2837,7 @@
     Regulation (EU) 2026/1744, Article 1, point (39)(b), EUR-Lex, read 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/us-ai-policy-preemption-2026/
   headline: "Colorado's SB26-189 took effect on 14 May 2026; 1 January 2027 is when its developer duty starts"
   body: >
@@ -2712,7 +2848,7 @@
     technical documentation starts on 1 January 2027. Source: the Colorado
     General Assembly's SB26-189 bill page, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /guides/eu-ai-act-compliance-checklist/
   headline: "Said prohibited AI practices are banned with no exceptions, and misstated the exceptions"
   body: >
@@ -2728,7 +2864,7 @@
     safety reasons. Source: AI Act Article 5(1)(f) and (h), EUR-Lex, read 1
     January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/eu-ai-act-enforcement-begins-2026/
   headline: "Called Article 50 the only AI Act tier with a deadline already passed"
   body: >
@@ -2741,7 +2877,7 @@
     Regulation (EU) 2024/1689, Articles 111 and 113, and Regulation (EU)
     2026/1744, EUR-Lex, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/eu-ai-act-enforcement-begins-2026/
   headline: "Said the Omnibus extended simplified documentation to medium-sized companies"
   body: >
@@ -2752,7 +2888,7 @@
     mid-cap enterprises (SMCs). Sources: Regulation (EU) 2024/1689 and
     Regulation (EU) 2026/1744 on EUR-Lex, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-copyright-litigation-2026/
   headline: "Said Getty had an appeal window in early 2026; permission was granted on 16 December 2025"
   body: >
@@ -2764,7 +2900,7 @@
     (Ch), the High Court's form of order of 16 December 2025, The National
     Archives Find Case Law, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-copyright-litigation-2026/
   headline: "Said first Anthropic settlement payments were due by 15 November; they went out later"
   body: >
@@ -2777,7 +2913,7 @@
     will be about 70% of the total award for each work. Source: Anthropic
     Copyright Settlement website, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/us-ai-policy-preemption-2026/
   headline: "Said the FTC's AI accuracy policy statement was open for comment; comments closed 31 July 2026"
   body: >
@@ -2789,7 +2925,7 @@
     statement. Sources: FTC press release and FTC Legal Library, Policy
     Statements, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/china-ai-governance-2026/
   headline: "Described China's companion-chatbot rule as upcoming; it has applied since 15 July 2026"
   body: >
@@ -2801,7 +2937,7 @@
     dependency-safeguard duties for AI companion chatbots now apply. Source:
     Cyberspace Administration of China, Decree No. 21, read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/china-ai-governance-2026/
   headline: "Described the 2026 World AI Conference before it opened, and named a plan its source did not"
   body: >
@@ -2814,7 +2950,7 @@
     report carried by the Shanghai municipal government says it concluded on
     20 July. Sources read 1 January 2027.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-layoffs-challenger-may-2026/
   headline: "The May Challenger report is dated 4 June 2026, not 5 June"
   body: >
@@ -2823,7 +2959,7 @@
     report page, fetched 31 December 2026, dates it 4 June 2026. Both places
     now say 4 June 2026, and a dated correction note records the change.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/ai-layoffs-challenger-may-2026/
   headline: "40% was called the highest monthly share, but the report says highest total"
   body: >
@@ -2835,7 +2971,7 @@
     and the description now speak of the total, and a dated correction note
     records the change.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/dead-internet-theory-confirmed-2026/
   headline: "The claim that AI agents drove the bot majority had no primary source"
   body: >
@@ -2848,7 +2984,7 @@
     break that growth down by kind of bot and gives no growth figure for AI
     agents. Both claims have been removed.
 
-- date: 2027-01-01
+- date: 2027-01-02
   page: /news/asia-ai-laws-2026/
   headline: "A Korean government source carried the wrong date"
   body: >

@@ -29,19 +29,19 @@ The Microsoft reports are worth reading in full. Two of the three incidents star
 
 Microsoft's preliminary post-incident report (PIR), dated 15 November 2026, replaces the working explanations that circulated during the outage, including the ones in [our first report](/news/microsoft-365-outage-november-2026/). Microsoft publishes PIRs in the Microsoft 365 admin centre, which needs a sign-in. We read the copy published by the French outlet Next, which carries Microsoft's title, report date and copyright notice. Expert Insights, used here only for corroboration, reports the same three causes and the same figures.
 
-In short, the PIR puts impact from 16:20 UTC on 12 November to 16:10 UTC on 13 November (23 hours 50 minutes, our arithmetic). Three factors together took down the networking gateway in front of many Microsoft 365 services: a latent defect in a Windows fix built for those gateway servers, deployed since July; extra load after Teams failed over at 01:07 UTC to the gateway that also serves Exchange Online; and nearly 14% of gateway capacity already out of service. Automatic traffic redirection carried the failure from server to server until "more than 80% of servers were unresponsive." Servers fell over again as they came back, and because the defect was months old, Microsoft says its normal rollback, flighting and feature flags could not quickly revert it. Microsoft's own times, the full list of affected services and the fix are on our dedicated entry, under [What Microsoft's report says](/news/microsoft-365-outage-november-2026/#what-microsofts-report-says).
+In short, the PIR puts impact from 4:20 pm UTC on 12 November to 4:10 pm UTC on 13 November (23 hours 50 minutes, our arithmetic). Three factors together took down the networking gateway in front of many Microsoft 365 services: a latent defect in a Windows fix built for those gateway servers, deployed since July; extra load after Teams failed over at 1:07 am UTC to the gateway that also serves Exchange Online; and nearly 14% of gateway capacity already out of service. Automatic traffic redirection carried the failure from server to server until "more than 80% of servers were unresponsive." Servers fell over again as they came back, and because the defect was months old, Microsoft says its normal rollback, flighting and feature flags could not quickly revert it. Microsoft's own times, the full list of affected services and the fix are on our dedicated entry, under [What Microsoft's report says](/news/microsoft-365-outage-november-2026/#what-microsofts-report-says).
 
-Anthropic's status page shows the same outage from the other side. Its incident "Elevated errors affecting the Microsoft 365 connector" says mail, calendar and search tools in the connector, and Claude for Outlook, "returned errors for many requests" from 16:03 UTC on 12 November to 16:40 UTC on 13 November "because of a Microsoft 365 service incident". Microsoft's own timeline has its anomaly detection monitor identifying "an increase in end-user connectivity issues" at 16:03 UTC.
+Anthropic's status page shows the same outage from the other side. Its incident "Elevated errors affecting the Microsoft 365 connector" says mail, calendar and search tools in the connector, and Claude for Outlook, "returned errors for many requests" from 4:03 pm UTC on 12 November to 4:40 pm UTC on 13 November "because of a Microsoft 365 service incident". Microsoft's own timeline has its anomaly detection monitor identifying "an increase in end-user connectivity issues" at 4:03 pm UTC.
 
 ### Azure Storage, 13 to 14 December (YG6T-SK8)
 
 | Item | What Microsoft's PIR says |
 |---|---|
-| Impact window | 17:20 UTC on 13 December to 11:55 UTC on 14 December (18 hours 35 minutes, our arithmetic). "By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored." |
+| Impact window | 5:20 pm UTC on 13 December to 11:55 am UTC on 14 December (18 hours 35 minutes, our arithmetic). "By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored." |
 | Scope | "Although 57 public Azure regions experienced some impact, no more than 10% of Storage nodes in any one region were affected during the incident." |
 | Cause | A latent defect in the Host Agent, "a component that runs on each server and manages its health", present "since it was first created". When the agent stops, the platform takes the server offline to protect data. |
-| Trigger | Microsoft says the defect "was triggered by one of our internal, authorized security scans". The scan "was treated as an operational security assessment, not a software deployment", so it was "not subject to the same 'safe deployment practices'". The scan ended at about 18:25 UTC. Microsoft "found no evidence of malicious activity or unauthorized access". |
-| Recovery | The recovery procedure "was new". Manual recovery started at 22:13 UTC "while challenges with recovery tooling and permissions delayed automating it". About one third of nodes were back by 23:46 UTC, about 97.8% by 02:28 UTC, and 100% of storage by 11:55 UTC. |
+| Trigger | Microsoft says the defect "was triggered by one of our internal, authorized security scans". The scan "was treated as an operational security assessment, not a software deployment", so it was "not subject to the same 'safe deployment practices'". The scan ended at about 6:25 pm UTC. Microsoft "found no evidence of malicious activity or unauthorized access". |
+| Recovery | The recovery procedure "was new". Manual recovery started at 10:13 pm UTC "while challenges with recovery tooling and permissions delayed automating it". About one third of nodes were back by 11:46 pm UTC, about 97.8% by 2:28 am UTC, and 100% of storage by 11:55 am UTC. |
 | Data | "Customer data durability was not at risk." |
 | Repairs | The scan is stopped and future scans roll out progressively (completed). Configuration changes for resilience, estimated January 2027. A permanent Host Agent fix, estimated April 2027. |
 
@@ -49,11 +49,11 @@ The PIR lists the dependent services one by one, with their own windows. The one
 
 | Service | Window (UTC) per the PIR | What failed |
 |---|---|---|
-| Azure AI Search | about 18:00 on 13 Dec to 05:00 on 14 Dec | Data plane and/or control plane failures, in 24 regions (our count from the PIR's list) |
-| Key Vault | 17:22 on 13 Dec to 04:29 on 14 Dec | Failed requests, varying "between vaults or between objects within a vault" |
-| Cosmos DB | 18:00 on 13 Dec to 01:25 on 14 Dec | Higher read latency or timeouts in Central US |
-| SQL Database and SQL Managed Instance | 17:20 on 13 Dec to 11:55 on 14 Dec | Data plane disruption |
-| Application Insights and Log Analytics | 18:16 on 13 Dec to 19:44 on 14 Dec | Data latency "which may have resulted in missed or delayed alerts" |
+| Azure AI Search | about 6 pm on 13 Dec to 5 am on 14 Dec | Data plane and/or control plane failures, in 24 regions (our count from the PIR's list) |
+| Key Vault | 5:22 pm on 13 Dec to 4:29 am on 14 Dec | Failed requests, varying "between vaults or between objects within a vault" |
+| Cosmos DB | 6 pm on 13 Dec to 1:25 am on 14 Dec | Higher read latency or timeouts in Central US |
+| SQL Database and SQL Managed Instance | 5:20 pm on 13 Dec to 11:55 am on 14 Dec | Data plane disruption |
+| Application Insights and Log Analytics | 6:16 pm on 13 Dec to 7:44 pm on 14 Dec | Data latency "which may have resulted in missed or delayed alerts" |
 
 Databricks, Event Hubs and Service Bus, App Service, Virtual Machines, AKS, Logic Apps, Backup, Container Registry and PostgreSQL flexible server are also listed. Azure OpenAI, Foundry Models and Foundry Agent Service are not in the list. Whether they were affected is not published.
 
@@ -63,7 +63,7 @@ One detail does not add up. Microsoft counts 57 regions, but the Storage region 
 
 | Item | What Microsoft's PIR says |
 |---|---|
-| Impact window | 10:55 to 16:00 UTC on 14 December (5 hours 5 minutes, our arithmetic). Resolver health was normal at 16:30 UTC. |
+| Impact window | 10:55 am to 4 pm UTC on 14 December (5 hours 5 minutes, our arithmetic). Resolver health was normal at 4:30 pm UTC. |
 | Cause | "A regression in a recent software release of one stack caused incorrect cache management." The resolver kept querying upstream servers for answers it should have served from cache. |
 | How it spread | Load balancer health probes moved traffic to the second, healthy stack "while DNS clients retrying earlier failures drove a surge". Every region absorbed the surge except West Europe. |
 | Why tests missed it | It "occurred only when a specific internal flag was present and the resolver was under load", a condition "not part of our regression testing". |
@@ -72,7 +72,7 @@ One detail does not add up. Microsoft counts 57 regions, but the Storage region 
 | Customers | "There was nothing that impacted customers could have done to avoid or minimize impact from this specific service incident." |
 | Repairs | Alerting re-enabled (completed). Rollback to the previous good build, estimated December 2026. Wider test suite, estimated January 2027. More capacity on both stacks, estimated April 2027. |
 
-The DNS incident began at 10:55 UTC, an hour before the Storage incident ended at 11:55 UTC (our arithmetic). West Europe is on the affected lists of both.
+The DNS incident began at 10:55 am UTC, an hour before the Storage incident ended at 11:55 am UTC (our arithmetic). West Europe is on the affected lists of both.
 
 ### Claude, 12 November to 31 December
 
@@ -82,21 +82,21 @@ The other model and platform-wide incidents in the same feed from 12 November to
 
 | Date (UTC) | What the status page names | Stated impact (UTC) |
 |---|---|---|
-| 13 Nov | Sign-in problems on claude.ai and Claude Code | Not stated; posted 09:58, resolved 11:58 |
-| 13 Nov | claude.ai, the API and Claude Code, then connectors, Managed Agents, Claude Security and Claude in Meetings | Not stated; posted 13:09, resolved 15:38 |
-| 16 Nov | Sonnet 5.5 and Fable 5.2 | 07:32 to 08:45 (73 min) |
-| 19 Nov | Mythos 5.2 and Fable 5.2 | 08:56 to 09:11 (15 min) |
-| 23 Nov | Mythos 5.2, Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 "and other Claude models" | 09:39 to 09:56 (17 min) |
-| 24 Nov | Haiku 5.5 | 17:09 to 17:27 (18 min) |
-| 25 Nov | Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5, posted after it ended | 04:52 to 05:16 (24 min) |
-| 27 Nov | Fable 5.2 | 10:20 to 10:40 (20 min) |
-| 7 Dec | "multiple Claude models", not named | 07:16 to 08:09 (53 min) |
-| 11 Dec | Fable 5.2, Mythos 5.2 and Opus 5.5 in fast mode | 00:26 to 00:48 (22 min) |
-| 18 Dec | Mythos 5.2 and Fable 5.2 | 15:08 to 15:27 (19 min) |
+| 13 Nov | Sign-in problems on claude.ai and Claude Code | Not stated; posted 9:58 am, resolved 11:58 am |
+| 13 Nov | claude.ai, the API and Claude Code, then connectors, Managed Agents, Claude Security and Claude in Meetings | Not stated; posted 1:09 pm, resolved 3:38 pm |
+| 16 Nov | Sonnet 5.5 and Fable 5.2 | 7:32 am to 8:45 am (73 min) |
+| 19 Nov | Mythos 5.2 and Fable 5.2 | 8:56 am to 9:11 am (15 min) |
+| 23 Nov | Mythos 5.2, Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 "and other Claude models" | 9:39 am to 9:56 am (17 min) |
+| 24 Nov | Haiku 5.5 | 5:09 pm to 5:27 pm (18 min) |
+| 25 Nov | Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5, posted after it ended | 4:52 am to 5:16 am (24 min) |
+| 27 Nov | Fable 5.2 | 10:20 am to 10:40 am (20 min) |
+| 7 Dec | "multiple Claude models", not named | 7:16 am to 8:09 am (53 min) |
+| 11 Dec | Fable 5.2, Mythos 5.2 and Opus 5.5 in fast mode | 12:26 am to 12:48 am (22 min) |
+| 18 Dec | Mythos 5.2 and Fable 5.2 | 3:08 pm to 3:27 pm (19 min) |
 
-Fable 5.2 is named in seven of these incidents and Mythos 5.2 in five (our count). None has a published cause. Other upstream dependencies show in the feed. The Claude add-in disappeared from Excel, Word and PowerPoint on Mac for users with a personal Microsoft account from 11:00 UTC on 19 November to 07:00 UTC on 26 November, and Anthropic says "Our upstream provider deployed a fix." On 27 December an "upstream cloud provider issue" made some Claude Code on the web and Claude Cowork sessions unresponsive. Anthropic says files in sessions used between 10:40 and 11:30 UTC that day "may be missing or damaged", and does not name the provider. An iOS purchases incident on 9 December also points to an upstream provider. Anthropic did not link either 13 November incident to the Microsoft 365 outage running the same day, and neither do we.
+Fable 5.2 is named in seven of these incidents and Mythos 5.2 in five (our count). None has a published cause. Other upstream dependencies show in the feed. The Claude add-in disappeared from Excel, Word and PowerPoint on Mac for users with a personal Microsoft account from 11 am UTC on 19 November to 7 am UTC on 26 November, and Anthropic says "Our upstream provider deployed a fix." On 27 December an "upstream cloud provider issue" made some Claude Code on the web and Claude Cowork sessions unresponsive. Anthropic says files in sessions used between 10:40 am and 11:30 am UTC that day "may be missing or damaged", and does not name the provider. An iOS purchases incident on 9 December also points to an upstream provider. Anthropic did not link either 13 November incident to the Microsoft 365 outage running the same day, and neither do we.
 
-The second 13 November incident shows how recovery can lag behind the headline. When errors on claude.ai, the API and Claude Code were back to normal at 15:33 UTC, Anthropic wrote that "Scheduled tasks and routines can run more than two hours late and some runs have been skipped", that adding a new connector was "temporarily unavailable", and that "Claude Security scans, reviews and project setup remain delayed". The incident was marked resolved five minutes later.
+The second 13 November incident shows how recovery can lag behind the headline. When errors on claude.ai, the API and Claude Code were back to normal at 3:33 pm UTC, Anthropic wrote that "Scheduled tasks and routines can run more than two hours late and some runs have been skipped", that adding a new connector was "temporarily unavailable", and that "Claude Security scans, reviews and project setup remain delayed". The incident was marked resolved five minutes later.
 
 ## Why it matters for builders
 

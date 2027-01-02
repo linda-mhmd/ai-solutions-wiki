@@ -1,5 +1,5 @@
 ---
-title: "Claude by Anthropic - Enterprise AI Assistant"
+title: "Claude by Anthropic: Enterprise AI Assistant"
 description: "Claude's current model lineup (Fable 5.2, Mythos 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5, plus previous-generation models still served), what each tier is for, current per-token pricing, and access options including Amazon Bedrock, Google Cloud, and Microsoft Foundry."
 date: 2026-03-24
 last_verified: 2026-10-25

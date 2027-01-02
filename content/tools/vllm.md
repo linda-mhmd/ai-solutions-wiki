@@ -1,5 +1,5 @@
 ---
-title: "vLLM - High-Performance LLM Serving Engine"
+title: "vLLM: High-Performance LLM Serving Engine"
 description: "vLLM is an open-source library for high-throughput, low-latency serving of large language models using PagedAttention memory management."
 date: 2026-03-28
 categories: [Tools]

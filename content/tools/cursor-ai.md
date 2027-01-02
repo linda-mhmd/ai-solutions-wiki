@@ -1,5 +1,5 @@
 ---
-title: "Cursor (now Grok Build) - AI Code Editor"
+title: "Cursor (now Grok Build): AI Code Editor"
 description: "Cursor is an AI-first code editor built on VS Code, owned by SpaceX and since 30 November 2026 the Grok Build desktop app. It uses Claude, GPT-6, Gemini, Muse and Grok models, plus its own Composer model, to autocomplete, explain, refactor, and generate code across your entire codebase."
 date: 2026-06-22
 tags: ["cursor", "ai-coding", "code-editor", "vibe-coding", "developer-tools", "ide", "claude", "gpt"]

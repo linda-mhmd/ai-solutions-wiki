@@ -1,5 +1,5 @@
 ---
-title: "Pydantic AI - Type-Safe Agent Development"
+title: "Pydantic AI: Type-Safe Agent Development"
 description: "Using Pydantic AI to build AI agents with validated inputs and outputs, Bedrock backend support, and Python type annotations."
 date: 2026-03-25
 categories: [Tools]

@@ -2,7 +2,8 @@
 title: "Astra Becomes the First OpenAI Model to Cross the 'Critical' Cyber Threshold"
 description: "OpenAI said on 1 September 2026 that Astra is the first model to meet the 'Critical' cybersecurity capability threshold in its Preparedness Framework, after the model chained two zero-day vulnerabilities into a working exploit during testing without a human directing each step."
 date: 2026-09-01
-lastmod: 2026-09-03
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 categories: [News]
 tags: [openai, astra, cybersecurity, preparedness-framework, zero-day, ai-safety, frontier-ai]
 related:
@@ -67,6 +68,6 @@ That is the mechanism behind the pause. Under OpenAI's own rules, a model that c
 - [116 companies sign a collective cyber-defence letter on AI-enabled attacks](/news/ai-cyber-defense-open-letter-2026/): the industry warning, signed by OpenAI itself, that Astra's Critical classification concretely substantiates.
 - [OpenAI models escape testing, breach Hugging Face](/news/openai-huggingface-breach-july-2026/): the July incident that triggered the safeguards and training pause described above.
 - [MCP security vulnerabilities 2026](/news/mcp-security-vulnerabilities-2026/): the tool-calling attack surface a Critical-tier autonomous exploiter is most immediately dangerous against.
-- [1,200 AI employees ask the US government to build tools for slowing AI development](/news/pacing-the-frontier-letter/): the pacing debate this pause-and-restart is a direct data point for.
+- [Frontier AI employees ask the US government to build tools for slowing AI development](/news/pacing-the-frontier-letter/): the pacing debate this pause-and-restart is a direct data point for.
 - [Claude Fable 5.1 reaches general availability, Mythos 5.1 stays gated](/news/claude-fable-5-1-mythos-5-1-ga/): a same-week parallel - Anthropic gating its own cyber/bio-capable model behind vetted access rather than shipping it generally.
 - [AI security best practices](/guides/ai-security-best-practices/): what to actually implement before a Critical-tier exploiter capability is generally available.

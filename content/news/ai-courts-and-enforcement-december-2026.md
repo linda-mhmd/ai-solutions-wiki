@@ -2,8 +2,8 @@
 title: "Getty loses UK appeal, Google to pay $1 billion over Gemini for children, acquihire HSR policy"
 description: "UK Court of Appeal dismisses Getty's appeal against Stability AI (10 December 2026). FTC says Google will pay $1 billion over Gemini on by default for under-13s (16 December). FTC and DOJ say license-and-hire deals can need HSR filings. Plus the Third Circuit's ROSS fair-use ruling."
 date: 2026-12-17
-lastmod: 2026-12-31
-last_updated: 2026-12-31
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 last_verified: 2026-12-31
 categories: [News]
 tags: [ai-copyright, litigation, legal, regulation, fair-use, stability-ai, google, gemini, ftc, coppa, children, privacy, antitrust, hsr-act]
@@ -116,19 +116,20 @@ See [AI solutions for education](/solutions/education/) and the [regulatory comp
 
 ## What is not known yet
 
-- **Getty.** This entry found no statement on whether Getty will ask the UK Supreme Court for permission to appeal. The judgment's cover page cites the High Court decision as [2025] EWHC 2862 (Ch), but paragraph 12 cites [2025] EWHC 2863 (Ch). Check the citation before you rely on it. Getty's separate US case against Stability AI is not covered here.
-- **Google.** The court had not signed the order as far as the FTC case page shows on 31 December 2026. The civil action number is not on the FTC page. This entry did not read the complaint or the order in full, and did not check Google's own statement.
+- **Getty.** This entry found no statement on whether Getty will ask the UK Supreme Court for permission to appeal. The Court of Appeal judgment's cover page cites the High Court decision as [2025] EWHC 2862 (Ch), but paragraph 12 cites [2025] EWHC 2863 (Ch). The High Court judgment itself, on The National Archives' Find Case Law, carries the neutral citation [2025] EWHC 2863 (Ch), case IL-2023-000007, and Find Case Law has no judgment at [2025] EWHC 2862 (Ch). Cite the High Court decision as [2025] EWHC 2863 (Ch). Getty's separate US case against Stability AI is not covered here.
+- **Google.** The court had not signed the order as far as the FTC case page shows on 31 December 2026. On 1 January 2027 the FTC's site answered our requests with an error page, even for its home page, so this was not rechecked. The civil action number is not on the FTC page. This entry did not read the complaint or the order in full, and did not check Google's own statement.
 - **Reverse acquihires.** The deal the FTC describes is not named. No Commission vote or effective date is published in the release or the statement.
 - **ROSS.** The appeal was interlocutory: the court affirmed a partial summary judgment, and this entry did not check the District of Delaware docket for what comes next. A denial of rehearing on 2 December 2026 has been reported, but this entry could not confirm it on a primary source, so treat it as unconfirmed. Courts outside the Third Circuit are not bound by the ruling.
 
 ## Sources
 
-1. Court of Appeal of England and Wales, via The National Archives Find Case Law, "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599" (10 December 2026; fetched 2026-12-31): [https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599)
+1. Court of Appeal of England and Wales, via The National Archives Find Case Law, "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599" (10 December 2026; fetched 2026-12-31, cover page and paragraph 12 read again 2027-01-01): [https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599)
 2. Federal Trade Commission, "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children" (16 December 2026; fetched 2026-12-31): [https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)
 3. Federal Trade Commission, "Google Gemini" case page, matter 2423011 (last updated 16 December 2026; fetched 2026-12-31): [https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini](https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini)
 4. Federal Trade Commission, "FTC, DOJ Issue Antitrust Policy Statement on 'Reverse Acquihires'" (17 December 2026; fetched 2026-12-31): [https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires)
 5. Federal Trade Commission and US Department of Justice, "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions" (17 December 2026, the date on its FTC Legal Library page; the PDF itself is undated; fetched 2026-12-31): [https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf](https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf)
 6. US Court of Appeals for the Third Circuit, "Thomson Reuters Enterprise Centre GmbH v. ROSS Intelligence Inc., No. 25-2153, Opinion of the Court" (filed 29 September 2026; fetched 2026-12-31): [https://www2.ca3.uscourts.gov/opinarch/252153p.pdf](https://www2.ca3.uscourts.gov/opinarch/252153p.pdf)
+7. High Court of England and Wales, via The National Archives Find Case Law, "Getty Images (US) Inc & Ors v Stability AI Limited [2025] EWHC 2863 (Ch)", case IL-2023-000007 (fetched 2027-01-01): [https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863)
 
 ## Further reading
 

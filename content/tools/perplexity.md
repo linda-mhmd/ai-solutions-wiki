@@ -1,5 +1,5 @@
 ---
-title: "Perplexity - AI Search Engine"
+title: "Perplexity: AI Search Engine"
 description: "Perplexity is an AI-powered answer engine that combines real-time web search with LLM synthesis. It cites its sources inline, making it the alternative to Google Search for technical research and competitive intelligence."
 date: 2026-06-22
 tags: ["perplexity", "ai-search", "llm", "research", "web-search", "rag", "citation"]

@@ -1,5 +1,5 @@
 ---
-title: "Claude Design - Anthropic's Conversational Design Tool"
+title: "Claude Design: Anthropic's Conversational Design Tool"
 description: "Claude Design turns conversation into editable HTML and CSS prototypes, slides, and one-pagers. Since 14 December 2026 it lives only inside Claude conversations, as an artifact type on every plan, Free included; the standalone site has closed."
 date: 2026-06-25
 categories: [Tools]

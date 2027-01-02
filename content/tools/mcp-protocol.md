@@ -1,5 +1,5 @@
 ---
-title: "Model Context Protocol (MCP) - Universal Tool Interface for AI Agents"
+title: "Model Context Protocol (MCP): Universal Tool Interface for AI Agents"
 description: "What the Model Context Protocol is, how it enables AI agents to use tools through a standard interface, and server/client architecture."
 date: 2026-03-25
 categories: [Tools]
@@ -156,4 +156,4 @@ MCP servers can expose AWS services as tools for agents. An agent hosted on Amaz
 20. modelcontextprotocol/servers v2.9.0 release notes (18 December 2026; GHSA-rppc-7pwm-qf4p and GHSA-3vc8-qc33-7g2j). https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0
 21. modelcontextprotocol/servers v2.10.0 release notes (25 December 2026; GHSA-wmqp-mjqx-wrvr, High). https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0
 22. `@modelcontextprotocol/server-filesystem` on npm (latest 2.6.0, 25 December 2026; fetched 31 December 2026). https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem
-23. mcp on PyPI (2.4.1 uploaded 23 December 2026, 00:59 UTC; latest on 1 January 2027). https://pypi.org/project/mcp/
+23. mcp on PyPI (2.4.1 uploaded 23 December 2026, 12:59 am UTC; latest on 1 January 2027). https://pypi.org/project/mcp/

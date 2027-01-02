@@ -1,5 +1,5 @@
 ---
-title: "Amazon Bedrock AgentCore - Serverless AI Agent Hosting"
+title: "Amazon Bedrock AgentCore: Serverless AI Agent Hosting"
 description: "How Amazon Bedrock AgentCore provides managed infrastructure for building and running AI agents at scale without managing servers, and why it replaces Bedrock Agents Classic for new builds."
 date: 2026-03-25
 categories: [Tools]

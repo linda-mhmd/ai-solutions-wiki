@@ -18,7 +18,7 @@ related:
   - news/gemini-4-neon-and-helium
 ---
 
-The next seven weeks hold an unusual number of model retirements and price changes, spread across six platforms. Several apply on one platform but not another: Claude Haiku 4.5 leaves Microsoft Foundry on 15 November but stays Active on the Claude API. Here is the list, in date order, checked against each vendor's own page.
+The next seven weeks hold an unusual number of model retirements and price changes, spread across six platforms. Several apply on one platform but not another: Claude Sonnet 4.5 left the Claude API on 30 November, while Amazon Bedrock gives it an end of life of 8 April 2027 in the commercial Regions AWS lists (see the update of 31 December below). (Corrected 1 January 2027: the example here was Claude Haiku 4.5 leaving Microsoft Foundry on 15 November; Microsoft's schedule now lists it with no retirement date, see the Foundry update below.) Here is the list, in date order, checked against each vendor's own page.
 
 **Update, 1 January 2027:** The recheck of 31 December below widened the list: it adds dates from 9 November 2026 to 30 January 2027 and a seventh platform, Mistral.
 
@@ -26,8 +26,8 @@ The next seven weeks hold an unusual number of model retirements and price chang
 
 | Date | Platform | What changes | Replacement or action |
 | --- | --- | --- | --- |
-| **15 Nov 2026** | Microsoft Foundry | **Claude Haiku 4.5** retires (both versions) | Microsoft lists no replacement. `claude-haiku-5-5` is the current Haiku on Foundry |
-| **15 Nov 2026** | Microsoft Foundry | **codex-mini** (2025-05-16) retires | None listed |
+| **15 Nov 2026** | Microsoft Foundry | **Claude Haiku 4.5** retires (both versions) (corrected 1 January 2027: Microsoft's schedule now lists both versions as GA with no retirement date, see the Foundry update below) | Microsoft lists no replacement. `claude-haiku-5-5` is the current Haiku on Foundry |
+| **15 Nov 2026** | Microsoft Foundry | **codex-mini** (2025-05-16) retires (1 January 2027: Microsoft's schedule now gives 17 November 2026, see the Foundry update below) | None listed |
 | **16 Nov 2026** | GitHub Copilot | **Claude Opus 4.8**, **Claude Opus 5** and **GPT-5.6 Terra** deprecated in all Copilot experiences | Opus 5.5 for the Claude models; GPT-6.1 Sol or GPT-6 Luna for Terra. Opus 4.8 stays for individual subscribers on annual plans |
 | **19 Nov 2026** | Microsoft Foundry | **o1** and **o1-pro** retire | `gpt-5.6-sol` |
 | **19 Nov 2026** | Gemini API and Google Cloud | **Gemini 3.6 Flash** retires (corrected 31 December 2026: it did not retire outright, see the update below) | Gemini 3.8 Flash, or Gemini 4 Hydrogen, which Google now recommends for 3.8 Flash users |
@@ -45,6 +45,8 @@ The next seven weeks hold an unusual number of model retirements and price chang
 - **The Sonnet 4.5 replacement changed.** Anthropic's deprecations page now names `claude-sonnet-5-6`, while its 30 November release note recommends Claude Sonnet 5.5. On Amazon Bedrock, Sonnet 4.5 has been Legacy since 8 October 2026, with public extended access (prices may rise) from 8 January 2027 and end of life on 8 April 2027 in the commercial Regions AWS lists.
 - **Claude Sonnet 4.5 on Google Cloud shut down on 8 December, not 30 November.** Google Cloud's partner model deprecations page, which covers the Claude models Google manages, now says "Claude Sonnet 4.5 is no longer available", gives 8 December 2026 as the shutdown date and names Claude Sonnet 4.6 as the replacement. It does not say whether the date moved. On Anthropic-managed Google Cloud, Anthropic's 30 November date applies. The same Google Cloud page gives Claude Opus 4.5 a shutdown date of 22 January 2027.
 - **Marengo Embed 3.0 is Legacy in ap-northeast-2.** AWS's lifecycle page lists it as Legacy in that Region since 22 September 2026, with end of life there on 22 March 2027, so in Seoul it is a short-lived target for a re-index. It stays Active in AWS's other Regions, see the correction under "Embeddings are the hard case".
+
+**Update, 1 January 2027: the Foundry rows.** Microsoft's retirement schedule for Foundry, last updated on 16 December 2026 and read on 1 January 2027, lists `claude-haiku-4-5` versions 1 and 2 as GA, with no retirement date and no replacement. It gives `codex-mini` (2025-05-16) a retirement date of 17 November 2026, and `o1` and `o1-pro` 19 November 2026, as listed above. The page does not say whether the 15 November date for Haiku 4.5 was withdrawn. Anthropic's deprecations page, read the same day, lists `claude-haiku-4-5-20251001` as Active, with retirement "Not sooner than October 15, 2026". The GitHub Copilot rows were not rechecked.
 
 These dates were missing from the calendar, or were announced after it was written:
 
@@ -67,7 +69,7 @@ These dates were missing from the calendar, or were announced after it was writt
 
 **Retirement means errors, not a slower model.** On Bedrock, AWS says an end-of-life model "becomes completely inaccessible across all AWS Regions", and migration "doesn't happen automatically". Microsoft says retirement dates are not extendable. Anthropic's fast mode page says requests to the removed configuration "will return an error". Search your code and infrastructure for these model IDs now, including in prompt templates, configuration files and evaluation harnesses.
 
-**The same model can retire on one platform and stay on another.** Claude Haiku 4.5 retires on Foundry on 15 November but is still listed as Active on the Claude API, even though its own published floor of 15 October 2026 has passed. Claude Sonnet 4.5 retires on 30 November on both the Claude API and Google Cloud (corrected 31 December 2026: Google Cloud's own page now gives 8 December for the Claude models it manages, see the update above), and Bedrock sets its own date. Check the platform you actually call, not the model vendor's page alone.
+**The same model can retire on one platform and stay on another.** Claude Haiku 4.5 is still listed as Active on the Claude API, even though its own published floor of 15 October 2026 has passed. (Corrected 1 January 2027: this sentence said Haiku 4.5 retires on Foundry on 15 November; Microsoft's schedule now lists both versions as GA with no retirement date.) Claude Sonnet 4.5 retires on 30 November on both the Claude API and Google Cloud (corrected 31 December 2026: Google Cloud's own page now gives 8 December for the Claude models it manages, see the update above), and Bedrock sets its own date. Check the platform you actually call, not the model vendor's page alone.
 
 **Copilot changes defaults for you.** GitHub says the suggested replacements are enabled automatically for Copilot Business and Enterprise unless an administrator has turned off default model enablement. If your organisation pins models for compliance reasons, review the setting before 16 November.
 
@@ -79,7 +81,7 @@ These dates were missing from the calendar, or were announced after it was writt
 
 ## Sources
 
-- Microsoft, "Model retirement schedule - Microsoft Foundry": https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+- Microsoft, "Model retirement schedule - Microsoft Foundry" (last updated 16 December 2026; fetched 1 January 2027 for the Haiku 4.5, codex-mini and o1 rows): https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 - Microsoft, "Foundry Models lifecycle and support policy": https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements
 - GitHub Changelog, "Upcoming deprecation of selected GitHub Copilot models in mid-November" (15 October 2026): https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november/
 - Google Cloud, Gemini 3.6 Flash model page and lifecycle table: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-6-flash and https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions
@@ -93,6 +95,7 @@ These dates were missing from the calendar, or were announced after it was writt
 - Google, Gemini Developer API pricing, for the Argon and 3.8 Flash price steps: https://ai.google.dev/gemini-api/docs/pricing
 - Anthropic, Model deprecations (fetched 31 December 2026), for the Sonnet 4.5 retirement, the new replacement and the Opus 4.5 deprecation: https://platform.claude.com/docs/en/about-claude/model-deprecations
 - Anthropic, Claude Platform release notes, 23 and 30 November 2026 entries (fetched 31 December 2026): https://platform.claude.com/docs/en/release-notes/overview
+- Anthropic, Model deprecations (fetched 1 January 2027), for Haiku 4.5 still Active: https://platform.claude.com/docs/en/about-claude/model-deprecations
 - Google, Gemini API deprecations (fetched 31 December 2026), for the 2.5 Pro, 2.5 Flash, Omni 1.1, Argon, Lyria RealTime and TTS preview dates, and the 3.6 Flash entry with no shutdown date: https://aistudio.google.com/docs/deprecations
 - Google, Gemini API release notes, 2 November to 15 December 2026 entries (fetched 31 December 2026): https://aistudio.google.com/docs/changelog
 - Google, Gemini API pricing (fetched 31 December 2026), for the 1 January 2027 Flash step and the 12 January 2027 cache-write charge: https://aistudio.google.com/docs/pricing

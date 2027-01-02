@@ -1,5 +1,5 @@
 ---
-title: "Amazon Bedrock - Enterprise AI Foundation"
+title: "Amazon Bedrock: Enterprise AI Foundation"
 description: "A comprehensive reference for Amazon Bedrock: available models, key features, use cases, and pricing patterns for enterprise teams."
 date: 2026-03-24
 categories: [Tools]
@@ -29,8 +29,8 @@ solutions:
   - solutions/finance/credit-scoring
   - solutions/retail/recommendation-engine
   - solutions/healthcare/medical-imaging
-last_updated: 2026-12-31
-lastmod: 2026-12-31
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 last_verified: 2026-09-26
 ---
 
@@ -66,7 +66,7 @@ AWS's "Models at a glance" page lists models from 19 providers (fetched 1 Januar
 - **Meta Llama** - Llama 4 Maverick 17B and Llama 4 Scout 17B, plus Llama 3.3 70B and Llama 3.1 8B and 70B. All of these have been Legacy since 30 September 2026, with end of life on 30 March 2027, so plan the exit before you build on them; Llama 3.1 405B and the Llama 3.2 models reached end of life on 7 July 2026. Meta's newer Muse Spark models are not open-weight and are not on Bedrock.
 - **Google Gemma** - Gemma 4 31B, 26B-A4B and E2B (Apache 2.0), with Gemma 3 still listed (Legacy, end of life 30 March 2027). Separately, Gemma-4-31B-it-assistant and an NVIDIA NVFP4 quantization arrived on SageMaker JumpStart on 14 September 2026 for self-managed deployment.
 - **Mistral AI** - Mistral Large 3, Devstral 2 123B, Magistral Small, Pixtral Large, the Ministral 3 series and Voxtral speech models, with older Mistral 7B, Mixtral 8x7B and Mistral Large still listed. Devstral 2 123B, Mistral 7B, Mixtral 8x7B and the two Voxtral 2507 models are Legacy, with end of life on 30 March 2027. Mistral remains the European provider option for teams with GDPR and EU AI Act sensitivities.
-- **Also available**: DeepSeek (V3.2, V3.1, R1), Qwen (Qwen3 235B, Qwen3 Coder 480B, Qwen3 Next, Qwen3 VL), Z.AI (GLM 5, GLM 4.7), MiniMax (M2.5), NVIDIA Nemotron (including Nemotron 3 Super 120B), and xAI Grok 4.6 and 4.3. Of these, DeepSeek R1 and V3.1, Qwen3 Coder 480B and GLM 4.7 are Legacy, with end of life on 30 March 2027 (see [Model lifecycle](#model-lifecycle)). Note that the Bedrock-listed versions often trail each provider's own latest release: DeepSeek's latest API model is V4.1-Flash-1017, not listed on Bedrock in the September catalogue this list follows. xAI's **Grok 4.7** is on Bedrock now: AWS announced it in **AWS GovCloud (US)** on 19 October 2026, calling the vendor "SpaceXAI" (xAI's own release notes use "SpaceXSI"). Its model card, fetched 1 January 2027, gives a launch date of 28 September 2026 and offers it in commercial Regions through the US geo profile and Global cross-Region inference only, so from EU Regions the only route is Global.
+- **Also available**: DeepSeek (V3.2, V3.1, R1), Qwen (Qwen3 235B, Qwen3 Coder 480B, Qwen3 Next, Qwen3 VL), Z.AI (GLM 5, GLM 4.7), MiniMax (M2.5), NVIDIA Nemotron (including Nemotron 3 Super 120B), and SpaceXSI (formerly xAI) Grok 4.6 and 4.3. Of these, DeepSeek R1 and V3.1, Qwen3 Coder 480B and GLM 4.7 are Legacy, with end of life on 30 March 2027 (see [Model lifecycle](#model-lifecycle)). Note that the Bedrock-listed versions often trail each provider's own latest release: DeepSeek's latest API model is V4.1-Flash-1017, not listed on Bedrock in the September catalogue this list follows. SpaceXSI's **Grok 4.7** is on Bedrock now: AWS announced it in **AWS GovCloud (US)** on 19 October 2026, calling the vendor "SpaceXAI" (the vendor's own release notes and site use "SpaceXSI" and "SpaceX Super Intelligence"). Its model card, fetched 1 January 2027, gives a launch date of 28 September 2026 and offers it in commercial Regions through the US geo profile and Global cross-Region inference only, so from EU Regions the only route is Global.
 
 **Cohere** - Embed v4, Embed English/Multilingual and Rerank 3.5. Command R and Command R+ reached end of life on Bedrock on 19 August 2026. Cohere's embedding and rerank models remain particularly strong for semantic search. Cohere's newer Command A-series models are not listed on Bedrock's models page.
 
@@ -123,7 +123,7 @@ For workloads over 40-50 API calls per minute sustained, Provisioned Throughput 
 
 AWS announced Amazon Bedrock in April 2023 during a special announcement event, positioning it as the primary way to access foundation models within the AWS ecosystem. The service reached general availability on September 28, 2023, with an announcement describing five generative AI innovations aimed at making it easier for organizations to "build new generative AI applications, enhance employee productivity, and transform businesses."
 
-At GA launch, Bedrock offered models from AI21 Labs, Anthropic (Claude), Cohere, Stability AI, and Amazon (Titan), with Meta's Llama models following shortly after. The serverless architecture meant customers had no infrastructure to provision -- they made API calls and paid per token.
+At GA launch, Bedrock offered models from AI21 Labs, Anthropic (Claude), Cohere, Stability AI, and Amazon (Titan), with Meta's Llama models following shortly after. The serverless architecture meant customers had no infrastructure to provision: they made API calls and paid per token.
 
 At re:Invent 2023 (November/December), AWS announced significant expansions: access to Anthropic's Claude 2.1 with a 200,000-token context window, general availability of Agents for Amazon Bedrock (enabling multi-step task execution using company systems and data), and the introduction of Guardrails for Amazon Bedrock (allowing companies to define content filtering policies). At re:Invent 2024 (December), AWS introduced Amazon's own Nova model family (Micro, Lite, Pro, and Premier, plus Nova Canvas and Nova Reel), alongside Bedrock Knowledge Bases for RAG, reranking capabilities, and model evaluation tools. At re:Invent 2025 (December), AWS announced the Amazon Nova 2 generation (Nova 2 Lite and Nova 2 Pro in preview) and made Amazon Bedrock AgentCore, its production agent platform, generally available (October 2025). In 2026 Bedrock broadened well beyond its original providers: OpenAI's closed GPT-5.x and GPT-6 models, Moonshot AI's Kimi, Z.AI's GLM, MiniMax and xAI's Grok joined the catalogue, and in September 2026 AWS introduced a new model lifecycle policy, a cross-model tokens-per-day quota and the next-generation AgentCore Runtime. In December 2026 Amazon added its own open-weight model, Amazon Ergo-1.0, launched Claude Managed Agents (preview), in which the agents' tools and code run in the customer's own AWS account, and said that Claude and OpenAI models were available in customers' data centres through AWS AI Factories, without publishing a date, a price or a country list for either offer.
 

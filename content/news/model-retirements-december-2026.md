@@ -6,7 +6,7 @@ lastmod: 2027-01-01
 last_updated: 2027-01-01
 last_verified: 2026-12-31
 categories: [News]
-tags: [model-lifecycle, deprecation, retirement, migration, anthropic, openai, google, mistral, xai, github-copilot, kiro, claude-design, amazon-bedrock]
+tags: [model-lifecycle, deprecation, retirement, migration, anthropic, openai, google, mistral, xai, spacexsi, github-copilot, kiro, claude-design, amazon-bedrock]
 related:
   - news/model-retirements-november-2026
   - news/openai-fine-tuning-shutdown
@@ -21,7 +21,7 @@ related:
   - tools/amazon-bedrock
 ---
 
-Between 14 November and 31 December 2026, models and products retired at Anthropic, OpenAI, Google, Mistral and xAI, and inside GitHub Copilot, Kiro and Claude Design. Some calls now fail with an error. Others still succeed but are answered by a different model: Google routes `gemini-2.5-pro` to `gemini-3.8-flash`, and xAI serves two older image slugs from another model. This entry lists both kinds in date order, then the retirements vendors have set for January to March 2027. Every row was checked against the vendor's own page on 31 December 2026.
+Between 14 November and 31 December 2026, models and products retired at Anthropic, OpenAI, Google, Mistral and SpaceXSI (formerly xAI), and inside GitHub Copilot, Kiro and Claude Design. Some calls now fail with an error. Others still succeed but are answered by a different model: Google routes `gemini-2.5-pro` to `gemini-3.8-flash`, and SpaceXSI serves two older image slugs from another model. This entry lists both kinds in date order, then the retirements vendors have set for January to March 2027. Every row was checked against the vendor's own page on 31 December 2026.
 
 It also corrects our [November calendar](/news/model-retirements-november-2026/) in five places (see Caveats). Where a replacement is a new model, such as `gpt-6.2-sol` or `claude-opus-5-6`, its launch has its own entry under Further reading. Numbers in the Sources column refer to the numbered list at the end.
 
@@ -32,7 +32,7 @@ It also corrects our [November calendar](/news/model-retirements-november-2026/)
 | Date | Vendor and surface | What retired | Replacement the vendor names | Sources |
 | --- | --- | --- | --- | --- |
 | 16 Nov | GitHub Copilot | Claude Opus 4.8, Claude Opus 5 and GPT-5.6 Terra deprecated | Claude Opus 5.5; GPT-6.1 Sol or GPT-6 Luna. Opus 4.8 stays for individual subscribers on annual plans. Opus 5 stays only "for runtime refusal fallback" | 26 |
-| 19 Nov | xAI API | `grok-build-0.1` "reached end of life on November 19, 2026 and is no longer served on the API" | None named | 24 |
+| 19 Nov | Grok API (SpaceXSI) | `grok-build-0.1` "reached end of life on November 19, 2026 and is no longer served on the API" | None named | 24 |
 | 19 Nov | Google Cloud | Gemini 3.6 Flash blocked for new and inactive projects. Existing active projects keep it until 28 January 2027 | Gemini Hydrogen | 18 |
 | 26 to 30 Nov | Amazon Bedrock | End-of-life dates passed for AI21 Jamba 1.5 Large and Mini (26 Nov, us-east-1), Claude 3 Haiku and Claude 3 Sonnet in ca-central-1 (27 Nov) and TwelveLabs Marengo Embed v2.7 (30 Nov) | None listed. See Caveats on Marengo Embed 3.0 | 4 |
 | 30 Nov | Claude API and the other Anthropic-operated platforms | Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929` and `claude-sonnet-4-5`). On the Claude API, calls return a 404 `not_found_error` | `claude-sonnet-5-6`, according to the deprecations page. The 30 November release note recommended Sonnet 5.5. Sonnet 4.5 is still served as a deprecated model on Amazon Bedrock (`bedrock-runtime`) | 1, 2 |
@@ -92,7 +92,7 @@ See also [Model retirements and price changes, January 2027](/news/model-retirem
 
 **Search for the IDs that now fail.** Anthropic says a request to a retired model on the Claude API returns a 404 `not_found_error`. Look for `claude-sonnet-4-5`, `speed: "fast"` on `claude-opus-4-8`, `gpt-5`, `o3`, `gpt-image-1.5`, `codestral-latest` and `grok-build-0.1` in code, prompt templates, configuration files, evaluation harnesses and fallback chains. Anthropic's 30 November note adds that each Claude Managed Agents agent that sets `speed: "fast"` on Opus 4.8 must be updated, and that the update creates a new agent version.
 
-**Routed calls do not fail, so test them.** Calls to `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-4-argon` and `gemini-omni-1.1-flash` still return answers, from a different model. `gemini-2.5-flash` now lands on a Flash-Lite model, a smaller tier. Requests to xAI's `grok-imagine-image-quality` and `grok-imagine-image-pro` "are now served by `grok-imagine-image-2.0-low`" [24]. xAI dates the `grok-imagine-image-quality` retirement 2 November 2026, before this window, so it is not in the table. Run your evaluation set against the routed model before you trust the output. Google's 2 November note lists breaking API changes for the 2.5 move, among them "`thinking_level` replacing `thinking_budget`" [16]. Check the bill as well: routed 2.5 Pro traffic is charged at 3.8 Flash rates, which double on 1 January, and grounded calls are now billed per query.
+**Routed calls do not fail, so test them.** Calls to `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-4-argon` and `gemini-omni-1.1-flash` still return answers, from a different model. `gemini-2.5-flash` now lands on a Flash-Lite model, a smaller tier. Requests to SpaceXSI's `grok-imagine-image-quality` and `grok-imagine-image-pro` "are now served by `grok-imagine-image-2.0-low`" [24]. SpaceXSI dates the `grok-imagine-image-quality` retirement 2 November 2026, before this window, so it is not in the table. Run your evaluation set against the routed model before you trust the output. Google's 2 November note lists breaking API changes for the 2.5 move, among them "`thinking_level` replacing `thinking_budget`" [16]. Check the bill as well: routed 2.5 Pro traffic is charged at 3.8 Flash rates, which double on 1 January, and grounded calls are now billed per query.
 
 **Opus 4.5 has three weeks.** It retires on 22 January (22 days from today, our arithmetic). Anthropic names two replacements. Claude Opus 5.6 "requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)", and on the Claude API a request that does not meet the requirement returns a 400 error [3]. If your organisation cannot meet it, the deprecations page says to move to Opus 5.5 instead [1]. The Opus 5.6 migration guide lists breaks from Opus 4.5 that also return 400 errors: thinking budgets and prefill do, and sampling parameters "can return a 400 error, even at the default value" [3].
 
@@ -123,7 +123,7 @@ See also [Model retirements and price changes, January 2027](/news/model-retirem
 
 **Inconsistent vendor pages.** Anthropic's 23 November release note recommends Opus 5.5 for Opus 4.5 users, and its 30 November note recommends Sonnet 5.5 for Sonnet 4.5 users. The deprecations page now lists `claude-opus-5-6` first and `claude-sonnet-5-6` alone [1, 2]. OpenAI's `o3` page says it was "succeeded by GPT-5", which is also shut down [10]. The `gpt-5` page recommends GPT-6.3 Astra, while the deprecations table names `gpt-6.2-sol` [9, 11]. OpenAI's table lists "Fine-tuning" as a replacement for the Evals API, although self-serve fine-tuning shut down on 15 December [9, 14]. It also names `gpt-4o-mini-transcribe-2025-12-15` as the replacement for the `2025-03-20` snapshot on 20 January, then lists that same `2025-12-15` snapshot for shutdown on 26 February [9].
 
-**What "retired" rests on.** AWS still lists Jamba 1.5, Claude 3 Haiku and Claude 3 Sonnet in ca-central-1, and Marengo Embed v2.7 under "Models with a scheduled EOL date", not under "Models that have reached EOL" [4]. We did not test calls to them. The past-deprecations table on OpenAI's page has no status column. For the 30 November endpoints (prompts, Evals, Agent Builder) we confirmed only that they are listed under past deprecations, while the `gpt-5`, `o3` and `gpt-image-1.5` model pages do read "Shut down". GitHub uses "deprecated" for models it has removed from Copilot. xAI's release-note headings carry no year; we read the November section as 2026 because the `grok-build-0.1` entry gives the full date. For the 2027 dates on the Gemini API, Google says the shutdown dates in its table "indicate the earliest possible dates on which a model might be retired" [15].
+**What "retired" rests on.** AWS still lists Jamba 1.5, Claude 3 Haiku and Claude 3 Sonnet in ca-central-1, and Marengo Embed v2.7 under "Models with a scheduled EOL date", not under "Models that have reached EOL" [4]. We did not test calls to them. The past-deprecations table on OpenAI's page has no status column. For the 30 November endpoints (prompts, Evals, Agent Builder) we confirmed only that they are listed under past deprecations, while the `gpt-5`, `o3` and `gpt-image-1.5` model pages do read "Shut down". GitHub uses "deprecated" for models it has removed from Copilot. SpaceXSI's release-note headings carry no year; we read the November section as 2026 because the `grok-build-0.1` entry gives the full date. For the 2027 dates on the Gemini API, Google says the shutdown dates in its table "indicate the earliest possible dates on which a model might be retired" [15].
 
 ## What is not known yet
 
@@ -133,7 +133,7 @@ See also [Model retirements and price changes, January 2027](/news/model-retirem
 - **Claude Design deletion date:** not published. Anthropic says only "some time after it closes".
 - **Jules refunds or subscription changes:** not published in the changelog entry.
 - **Kiro:** the changelog gives no reason for retiring Tab Autocomplete. We read only the entries from 17 to 24 December.
-- **The price of `grok-imagine-image-2.0-low`:** not listed on xAI's models page, which shows only `grok-imagine-image` and `grok-imagine-image-2.0`. The release notes say only "at a lower per-image price".
+- **The price of `grok-imagine-image-2.0-low`:** not listed on SpaceXSI's models page, which shows only `grok-imagine-image` and `grok-imagine-image-2.0`. The release notes say only "at a lower per-image price".
 - **The day in February** when VS Code removes the Local harness: not published.
 - **Gemini 2.5 Pro and 2.5 Flash on Google Cloud:** the lifecycle table lists retirement on 20 October 2026, before this window. We did not check what calls there return.
 
@@ -162,8 +162,8 @@ See also [Model retirements and price changes, January 2027](/news/model-retirem
 21. Mistral AI, "Models" overview with the deprecation table (fetched 2026-12-31): [https://docs.mistral.ai/getting-started/models/](https://docs.mistral.ai/getting-started/models/)
 22. Mistral AI, "Codestral 25.08" model page (fetched 2026-12-31): [https://docs.mistral.ai/models/codestral-25-08](https://docs.mistral.ai/models/codestral-25-08)
 23. Mistral AI, "Mistral Large 4 (Le Chonk) is now open weight" (no date on the page; fetched 2026-12-31): [https://mistral.ai/news/mistral-large-4-oss/](https://mistral.ai/news/mistral-large-4-oss/)
-24. xAI, "Release notes" (fetched 2026-12-31): [https://docs.grok.com/developers/release-notes](https://docs.grok.com/developers/release-notes)
-25. xAI, "Models and pricing" (fetched 2026-12-31): [https://docs.grok.com/developers/models](https://docs.grok.com/developers/models)
+24. SpaceXSI, "Release notes" (fetched 2026-12-31): [https://docs.grok.com/developers/release-notes](https://docs.grok.com/developers/release-notes)
+25. SpaceXSI, "Models and pricing" (fetched 2026-12-31): [https://docs.grok.com/developers/models](https://docs.grok.com/developers/models)
 26. GitHub, "GitHub Copilot models deprecated on November 16, 2026" (16 November 2026): [https://blog.github.com/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/](https://blog.github.com/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/)
 27. GitHub, "GitHub Copilot models deprecated on December 14, 2026" (15 December 2026): [https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)
 28. GitHub, "GitHub Copilot models deprecated on December 18, 2026" (18 December 2026): [https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)

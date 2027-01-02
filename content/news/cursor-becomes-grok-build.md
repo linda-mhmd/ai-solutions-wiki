@@ -2,8 +2,8 @@
 title: "Cursor is now Grok Build: SpaceX moves the editor, plans and docs under the Grok brand"
 description: "On 30 November 2026 Cursor became the Grok Build desktop app, after SpaceX completed its Cursor acquisition in August. New seats are Grok plans at $0 to $200 a month, with one weekly pool on paid plans. Pro, Pro+, Ultra and Teams become legacy plans that keep working."
 date: 2026-11-30
-lastmod: 2026-12-31
-last_updated: 2026-12-31
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 last_verified: 2026-12-31
 categories: [News]
 tags: [cursor, grok-build, spacex, spacexsi, acquisition, ai-coding, pricing, developer-tools, data-privacy, vendor-risk]
@@ -83,7 +83,7 @@ Source: Grok Build docs, "Legacy Grok Build plans" and "Models & pricing".
 
 ## Why it matters for builders
 
-1. **Re-run vendor due diligence.** Your coding tool is now owned by SpaceX, according to the post. Check which legal entity your order form, master agreement and DPA name. The public DPA still names Anysphere, Inc. and predates the deal. Ask for the current sub-processor list: the docs already name SpaceXAI as a subprocessor for voice chat. If your rules weigh the ultimate parent or concentration with Grok and X, treat this as a fresh review. See [xAI Grok](/tools/xai-grok/) for SpaceX's ownership of xAI.
+1. **Re-run vendor due diligence.** Your coding tool is now owned by SpaceX, according to the post. Check which legal entity your order form, master agreement and DPA name. The public DPA still names Anysphere, Inc. and predates the deal. Ask for the current sub-processor list: the docs already name "SpaceXAI" as a subprocessor for voice chat. If your rules weigh the ultimate parent or concentration with Grok and X, treat this as a fresh review. See [xAI Grok](/tools/xai-grok/) for SpaceX's ownership of xAI.
 2. **Do not switch plans by default.** The switch is optional and cannot be undone. If your team uses Claude, GPT or Gemini models inside the editor, the legacy Other Models pool covers part of that today. On the new plans all of it is billed at API list price from prepaid credit, plus $0.25 per million tokens on eligible models on Teams and Enterprise. Export a month of usage by model and price it both ways before you switch.
 3. **Check what Plus leaves out.** Plus has no third-party models, no Cloud Agents, no Auto, no Fast mode and fixed medium effort.
 4. **Plan for weekly resets and prepaid credit.** Usage on new plans resets weekly, and extra usage comes from prepaid top-ups instead of on-demand usage billed monthly in arrears. Set the monthly additional usage limit and any Auto Top-up threshold on purpose.
@@ -95,7 +95,7 @@ Source: Grok Build docs, "Legacy Grok Build plans" and "Models & pricing".
 ## Caveats
 
 - **GitHub mentions.** The 30 November post lists GitHub among the apps where users should switch to `@Build`. Cursor's 7 December changelog says: "Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs". The two vendor pages do not match.
-- **Company names.** The post and the docs say SpaceXSI. The page footers say SpaceX Super Intelligence LLC. The docs' voice chat section and Cursor's Data Use page say SpaceXAI, the name this wiki uses elsewhere. All three appear on the vendor's own pages.
+- **Company names.** The post and the docs say SpaceXSI. The page footers say SpaceX Super Intelligence LLC. The docs' voice chat section and Cursor's Data Use page say SpaceXAI. All three appear on the vendor's own pages. This wiki now uses SpaceXSI for the company and SpaceX Super Intelligence LLC where a contract or another legal act is meant, and keeps SpaceXAI only in quotes; until 1 January 2027 some of its pages used SpaceXAI.
 - **Date stamps.** The "Models & pricing" page carries a "last updated November 23, 2026" stamp, but it lists Claude Opus 5.6, which Anthropic announced on 21 December 2026. Treat the stamp as unreliable and re-check prices before you rely on them.
 
 ## What is not known yet

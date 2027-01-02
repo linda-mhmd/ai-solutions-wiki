@@ -1,5 +1,5 @@
 ---
-title: "CrewAI - Multi-Agent Orchestration Framework"
+title: "CrewAI: Multi-Agent Orchestration Framework"
 description: "What CrewAI is, how it models multi-agent systems as crews with roles and tasks, integration with LLM backends, and when to use it versus alternatives."
 date: 2026-03-24
 categories: [Tools]

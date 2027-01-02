@@ -2,8 +2,8 @@
 title: "AI statistics to cite at the end of 2026: agent horizons, bots, job cuts, opinion, benchmarks"
 description: "METR puts frontier 50% time horizons near 40 hours, with intervals up to 2,645 hours. Bots sent about 60% of HTML requests on Cloudflare. AI was cited in about 21% of announced US job cuts through November. Laptop-sized open models trail the frontier by 11.2 months, per Epoch."
 date: 2026-12-22
-lastmod: 2026-12-31
-last_updated: 2026-12-31
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 last_verified: 2026-12-31
 categories: [News]
 tags: [statistics, ai-research, metr, time-horizon, reward-hacking, arc-prize, arc-agi, benchmarks, cloudflare, bot-traffic, ai-agents, job-cuts, public-opinion, pew-research, epoch-ai, open-weight-models, distillation, benchmark-gag-clauses, data-centers]
@@ -14,6 +14,9 @@ related:
   - guides/how-ai-models-are-evaluated
   - glossary/ai-benchmark
   - glossary/agent-evaluation
+  - glossary/time-horizon
+  - glossary/reward-hacking
+  - glossary/benchmark-gag-clause
   - glossary/llm-as-a-judge
   - glossary/knowledge-distillation
   - glossary/quantization
@@ -41,7 +44,7 @@ The headline figures, each as its publisher reports it:
 | US adults who say AI is advancing too quickly | 72% (63% in February 2026) | Pew, 9 Dec [10] | 5,273 adults, 12 to 18 Oct, American Trends Panel |
 | Chatbot users who say their use is positive for them | 83% | Stanford HAI, 17 Dec [13] | 1,853 current users recruited on Prolific with census quotas |
 | Lag of laptop-sized open models behind the frontier | 11.2 months (90% CI 9.8 to 12.2) | Epoch AI, 22 Dec [19] | Open models under 40B parameters, on Epoch's Capabilities Index |
-| Documents with benchmark gag clauses | Over 1,500 of nearly 100,000 | Stanford HAI on a paper by RegLab researchers, 8 Dec [21] | Terms of service and related documents, LLM-based classifier |
+| Documents with benchmark gag clauses | 1,538 of 30,003 (5.13%) | Paper by RegLab and other researchers, and Stanford HAI's article on it, 8 Dec [21][25] | Terms of service and licence agreements, latest versions as of 22 Sep 2026, LLM-based classifier |
 | Median time for a large AI data centre to reach 100 MW | 31 months (90% CI 28 to 33) | Epoch AI, 14 Dec [22] | 65 sites that began construction in 2022 or later |
 
 ### 1. Agent time horizons: METR
@@ -51,7 +54,7 @@ METR's Q4 2026 capability update, published on 20 November, covers public models
 - **Pooled 50% time horizon.** Appendix B gives 40 hours for GPT-6 Astra (95% CI 13 to 2,645 hours) and 39 hours for Claude Opus 5.5 (12 to 1,253 hours). Under the two alternative assumptions METR also reports, both models fall between 29 and 32 hours.
 - **Verifiable tasks only.** On the verifiable subset of TH2, METR says frontier models reach "up to 27 hours".
 - **Trend.** "On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months": 3.61 months, 95% CI 2.08 to 4.94, or about 110 days.
-- **METR's own verdict.** "Overall, we consider these estimates quite speculative." Human baselines "are directly used for only 9% of our estimates for how long it takes a human to complete the task."
+- **METR's own caveats.** Human baselines "are directly used for only 9% of our estimates for how long it takes a human to complete the task." For two of the new task families, where METR extrapolated human times beyond its baseline data, it writes: "Overall, we consider these estimates quite speculative." It adds that its time horizon trends are "fairly robust" to changes in those estimates.
 - **Projection.** METR writes that "naive extrapolation" would bring models to a 200-hour horizon, the longest threshold on its task set, in July 2027. That is an extrapolation, not a measurement.
 - **Not published.** The post shows 80% time horizons in a figure but gives no 80% values in the text.
 
@@ -160,7 +163,7 @@ On 8 December Stanford HAI reported on a paper by researchers at Stanford's RegL
 - **Examples, as the article describes them.** NVIDIA prohibits disclosure of GPU benchmarks. OpenAI's terms bar automatic capture of output from the ChatGPT interface, but not from the API. The article dates the first benchmark gag clause to 1982: after a university benchmark showed Oracle's database to be slow, Oracle added a ban on benchmarking its database to its terms.
 - **Legal view.** The authors find the clauses "particularly suspect in the consumer protection context", citing the Consumer Review Fairness Act and state laws such as California's "Yelp Law". According to the article, federal policy bans such clauses in government procurement. The authors propose a model state statute that protects benchmarking.
 
-We read the HAI article, not the paper. The paper's venue and date are not published.
+**Update, 1 January 2027:** we have since read the paper itself [25]. Its count of 1,538 documents is out of 30,003 terms of service and licence agreements from 28,843 companies (5.13%), a subset of the corpus of nearly 100,000 documents; this entry's summary table had paired the count with the whole corpus. The 70% is the rise from 4.2% to 7.0% among 5,731 product-term documents with versions in both 2019 and 2026. The paper's venue is not published; its PDF metadata gives 8 December 2026. See [benchmark gag clause](/glossary/benchmark-gag-clause/).
 
 ### 10. Data-centre build times: Epoch AI and the IEA
 
@@ -197,12 +200,12 @@ On energy, the IEA's April 2026 release on its report Key Questions on Energy an
 
 ## Caveats
 
-- Several publishers state the limits of their own figures. METR calls its estimates "quite speculative". Pew says detectors misclassify pages. The Stanford Digital Economy Lab and the CPS preprint say their results are not causal. Epoch says its survey respondents "were not selected at random", and Stanford HAI says its sample overrepresents frequent and experienced chatbot users.
+- Several publishers state the limits of their own figures. METR calls its extrapolated human-time estimates for two task families "quite speculative". Pew says detectors misclassify pages. The Stanford Digital Economy Lab and the CPS preprint say their results are not causal. Epoch says its survey respondents "were not selected at random", and Stanford HAI says its sample overrepresents frequent and experienced chatbot users.
 - METR's figures stop at Opus 5.5 and GPT-6 Astra. Models released since, such as Claude Opus 5.6 and GPT-6.3, are not in them.
 - Challenger's figures here run through November. The December and full-year figures are not in this entry.
 - Cloudflare gives no exact date range, and we did not read the full report its post points to.
 - ARC Prize does not say whether it verified the GPT-6.2 Astra results, or on which game set they were run.
-- We read Stanford HAI's article on gag clauses, not the paper itself.
+- On gag clauses we first read Stanford HAI's article, and on 1 January 2027 the paper itself.
 - The CPS preprint's arXiv identifier, 2612.08082, has the prefix arXiv uses for December 2026, while the page shows v1 submitted on 16 November 2026. We use the date the page shows.
 - Pew's margin of sampling error for the 9 December report is on a methodology page we did not read.
 
@@ -232,6 +235,7 @@ On energy, the IEA's April 2026 release on its report Key Questions on Energy an
 22. Epoch AI, "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely" (14 December 2026; fetched 2026-12-31): [https://epoch.ai/data-insights/ai-data-center-build-times](https://epoch.ai/data-insights/ai-data-center-build-times)
 23. IEA, "Data centre electricity use surged in 2025, even with tightening bottlenecks driving a scramble for solutions" (16 April 2026; fetched 2026-12-31): [https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions](https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions)
 24. IEA, "IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI" (10 December 2026; fetched 2026-12-31): [https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai](https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai)
+25. Alessia Welch, Danielle Sutton, Evelyn Smith, Andrew Leahey, Jacob Goldin and Daniel E. Ho, "The Rise of Benchmark Gag Clauses: An Empirical and Legal Analysis of Terms of Service that Chill Evaluation" (PDF, file metadata 8 December 2026; read 2027-01-01): [https://dho.stanford.edu/wp-content/uploads/Benchmark_Gags.pdf](https://dho.stanford.edu/wp-content/uploads/Benchmark_Gags.pdf)
 
 ## Further reading
 
@@ -240,6 +244,7 @@ On energy, the IEA's April 2026 release on its report Key Questions on Energy an
 - [AI Was the Leading Reason for US Job Cuts in May 2026](/news/ai-layoffs-challenger-may-2026/): the May Challenger report, before Market/Economic Conditions took the lead.
 - [How AI Models Are Evaluated](/guides/how-ai-models-are-evaluated/): how benchmarks are built and where they break.
 - [LLM-as-a-Judge](/glossary/llm-as-a-judge/): the scoring method METR and Arena use, and its limits.
+- [Time horizon](/glossary/time-horizon/), [reward hacking](/glossary/reward-hacking/) and [benchmark gag clause](/glossary/benchmark-gag-clause/): the terms behind three of these figures.
 - [Agent Harness](/glossary/agent-harness/): the code around a model that moved GPT-6.2 Astra from 56% to 100%.
 - [OpenAI GPT-6.2 and GPT-6.3](/news/openai-gpt-6-2-gpt-6-3/): the releases METR has not yet measured.
 - [Open-weight models, December 2026](/news/open-weight-models-december-2026/): this month's open releases.

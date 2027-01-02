@@ -56,8 +56,9 @@ Benchmarks for Helium against Hydrogen, as Google reports them:
 | Artificial Analysis Intelligence Index v5.1, xhigh | 55 | 50 |
 | HLE-Diamond, xhigh | 64.7% | 58.8% |
 | GraphWalks, 256K to 1M tokens | 86.8% | 58.5% |
+| Agents' Last Exam v1.1, ALE-Claw harness | 74.3% | 67.3% |
 
-None of these has been reproduced independently. The GraphWalks gain is 28.3 points (our arithmetic) in the 36 days between Hydrogen's release and Helium's, which is a large jump for a same-priced successor, and only Google reports it.
+(**Update, 1 January 2027:** the Agents' Last Exam row is new, from the Helium model card. Google's evaluation notes say all models in that row were self-computed "using the default ALE-Claw harness". Hydrogen's own model card gives it 71.6% on the same v1.1 benchmark, measured with Google's Antigravity CLI harness, so the two Hydrogen figures are not comparable; see [Gemini 4 Hydrogen](/news/gemini-4-hydrogen/).) None of these has been reproduced independently. The GraphWalks gain is 28.3 points (our arithmetic) in the 36 days between Hydrogen's release and Helium's, which is a large jump for a same-priced successor, and only Google reports it.
 
 "Succeeding" is not a retirement. The deprecations page, fetched on 31 December, still lists `gemini-4-hydrogen` with "No shutdown date announced". On Google Cloud, the 18 December release notes say Helium "is generally available (GA) on the Gemini platform to verified enterprise customers in select regions". We did not check Helium's Google Cloud price for this entry.
 
@@ -180,6 +181,7 @@ Three facts sit beside this post. Argon, one of the routed models, had been mark
 13. Google Cloud, "Gemini platform release notes" (entries of 16 November to 23 December 2026; fetched 31 December 2026): [https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)
 14. Google Cloud, "Model versions and lifecycle" (fetched 31 December 2026): [https://docs.cloud.google.com/gemini/platform/models/model-versions](https://docs.cloud.google.com/gemini/platform/models/model-versions)
 15. Google AI Studio, "Gemini models" (fetched 1 January 2027), for Helium under "All Gemini 4 models": [https://aistudio.google.com/docs/models](https://aistudio.google.com/docs/models)
+16. Google DeepMind, Gemini Helium model card (published 18 December 2026; fetched 1 January 2027, Agents' Last Exam v1.1 "ALE Claw" row) and the Helium evaluation notes (fetched 1 January 2027): [https://deepmind.google/models/model-cards/gemini-helium/](https://deepmind.google/models/model-cards/gemini-helium/) and [https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf)
 
 ## Further reading
 

@@ -1,5 +1,5 @@
 ---
-title: "Fine-Tuning LLMs - A Practical Guide"
+title: "Fine-Tuning LLMs: A Practical Guide"
 description: "When and how to fine-tune large language models, covering data preparation, training approaches (full fine-tuning, LoRA, QLoRA), evaluation, and cost considerations."
 date: 2026-03-28
 categories: [Guides]

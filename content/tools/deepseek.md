@@ -101,7 +101,7 @@ The weights are on Hugging Face as `deepseek-ai/DeepSeek-V4.1-Flash-1017`, ungat
 
 DeepSeek's reported scores for 1017 include HLE without tools 42.6, Terminal-Bench 4.0 42.3, DeepSWE v1.1 77.0 and ProgramBench 29.1, against 36.8, 31.2, 74.2 and 20.3 for the September checkpoint. All are DeepSeek's own figures. One caution: the 1017 note says Terminal-Bench 4.0 "was tested with the Claude Code framework" and DeepSWE with Mini-SWE-V2, while the September note states no harness, so an 11-point Terminal-Bench gain in five weeks may partly be a harness change rather than a model change.
 
-**Search & Fetch API.** Also on 17 October DeepSeek opened its in-house search engine as two endpoints, `POST /v1/tools/search` and `POST /v1/tools/fetch`. The guide prices each at **$0.75 per 1,000 successful requests**; failed requests, empty results and timeouts are not billed. Server-side search and fetch calls made through DeepSeek Harness, Claude Code or Codex "are currently free of charge; per-request billing starts at 00:00 Beijing time on November 1, 2026" (16:00 UTC on 31 October). **That changed again:** the pricing page now says that from 12:00 Beijing time on 18 November 2026, server-side search and web fetch tool calls triggered by model calls are no longer billed separately; their results are billed as model token usage. Calls to the Search API made directly from your own client still cost $0.75 per 1,000 successful requests. On 25 December 2026 the Search API added image search (text-to-image and image-to-image), and "image search is billed at the same rate as text search".
+**Search & Fetch API.** Also on 17 October DeepSeek opened its in-house search engine as two endpoints, `POST /v1/tools/search` and `POST /v1/tools/fetch`. The guide prices each at **$0.75 per 1,000 successful requests**; failed requests, empty results and timeouts are not billed. Server-side search and fetch calls made through DeepSeek Harness, Claude Code or Codex "are currently free of charge; per-request billing starts at 00:00 Beijing time on November 1, 2026" (4 pm UTC on 31 October). **That changed again:** the pricing page now says that from 12 pm Beijing time on 18 November 2026, server-side search and web fetch tool calls triggered by model calls are no longer billed separately; their results are billed as model token usage. Calls to the Search API made directly from your own client still cost $0.75 per 1,000 successful requests. On 25 December 2026 the Search API added image search (text-to-image and image-to-image), and "image search is billed at the same rate as text search".
 
 ### Application APIs (13 November 2026)
 
@@ -121,7 +121,7 @@ With the V4.1-Flash launch, **V4-Flash (0731) and V4-Flash-Vision-Exp were retir
 
 **V4-Pro is not affected.** DeepSeek's changelog says that "in response to user demand" it will continue providing API services for DeepSeek V4 Pro after 14 September 2026, with billing unchanged. `deepseek-v4-pro` still serves V4-Pro-0813. Some secondary outlets reported before the launch that V4-Pro requests would be routed to V4.1-Flash; that did not happen. Note that V4-Pro has **no image input**, so image work must go to `deepseek-flash`.
 
-Hugging Face lists the V4-Pro-0813 repository at 1.7 trillion parameters, roughly 893 GB of weights. The model card does not state an active-parameter count, and secondary sources disagree (48B to 49B), so treat any active figure you see as unconfirmed.
+Hugging Face lists the V4-Pro-0813 repository at 1.7 trillion parameters (1,650,497,936,906 in its Safetensors data), roughly 893 GB of weights. DeepSeek's own card for the 0813 checkpoint, and its 13 August release note, state no total or active parameter count. The 1.6 trillion figure you will also see is DeepSeek's figure for the April preview: its 24 April release note gives "1.6T total / 49B active params" for DeepSeek-V4-Pro, the model card says the same, and Hugging Face lists that repository at 1.6 trillion (1,598,839,674,782). So 49B active is DeepSeek's figure for the April model; for 0813 no active count is published. (**Correction, 1 January 2027:** this paragraph said secondary sources disagree on the active count, 48B to 49B, without naming DeepSeek's own figure or the checkpoint the 1.6 trillion figure belongs to.)
 
 Two changes are worth internalising if you last looked at DeepSeek in 2025:
 
@@ -198,7 +198,7 @@ Typical use cases include self-hosted chat assistants where data cannot leave yo
 
 ## Pricing and the peak/off-peak model
 
-DeepSeek's reputation was built on very low flat rates, and that is no longer how it bills. On 16 August 2026 at 16:00 UTC DeepSeek raised prices and moved to **peak/off-peak billing**. Peak hours are **01:00-04:00 and 06:00-10:00 UTC, Monday to Friday**; everything else is off-peak, charged at half the peak rate. Since the V4.1-Flash launch the pricing page also states that **Chinese public holidays are off-peak in full**, including hours that would otherwise fall in a peak window.
+DeepSeek's reputation was built on very low flat rates, and that is no longer how it bills. On 16 August 2026 at 4 pm UTC DeepSeek raised prices and moved to **peak/off-peak billing**. Peak hours are **1 am to 4 am and 6 am to 10 am UTC, Monday to Friday**; everything else is off-peak, charged at half the peak rate. Since the V4.1-Flash launch the pricing page also states that **Chinese public holidays are off-peak in full**, including hours that would otherwise fall in a peak window.
 
 With V4.1-Flash, DeepSeek cut Flash prices on 10 September 2026. V4-Pro prices did not change.
 
@@ -271,8 +271,11 @@ DeepSeek is not the right pick for every team.
 - DeepSeek-V4.1-Flash model card (10 September 2026; MIT licence, 552B backbone, 8B/16B active, Engram memory, CSA2, FP4 KV cache, 45T tokens, reasoning effort 1-100, deepseek-recipe): https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
 - Alibaba Cloud Model Studio, newly released models (`deepseek-v4.1-flash`, 13 September 2026; `deepseek-v4.1-flash-1017`, 17 October; `deepseek-v4.1-flash-1214`, 15 December 2026; updated 31 December 2026): https://www.alibabacloud.com/help/en/model-studio/newly-released-models
 - NVIDIA DeepSeek-V4.1-Flash-NVFP4 (16 September 2026): https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-NVFP4
-- DeepSeek V4-Pro release note (GA 2026-08-13, reasoning-effort levels, pricing effective 16:00 UTC 2026-08-16): https://api-docs.deepseek.com/news/news260813
-- DeepSeek-V4-Pro-0813 model card (MIT licence, `reasoning_effort`, 384K recommended max output): https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+- DeepSeek V4-Pro release note (GA 2026-08-13, reasoning-effort levels, pricing effective 4 pm UTC 2026-08-16; fetched 1 January 2027, gives no parameter count): https://api-docs.deepseek.com/news/news260813
+- DeepSeek-V4-Pro-0813 model card (MIT licence, `reasoning_effort`, 384K recommended max output; fetched 1 January 2027, no parameter count on the card, "Model size 1.7T params" in Hugging Face's Safetensors listing): https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+- DeepSeek, "DeepSeek-V4 Preview Release" (24 April 2026; fetched 1 January 2027, "1.6T total / 49B active params" for V4-Pro): https://api-docs.deepseek.com/news/news260424
+- DeepSeek-V4-Pro model card (April 2026 preview; fetched 1 January 2027, 1.6T total and 49B activated, "Model size 1.6T params" in Hugging Face's Safetensors listing): https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+- Hugging Face Hub API, model records for DeepSeek-V4-Pro and DeepSeek-V4-Pro-0813 (fetched 1 January 2027, Safetensors totals 1,598,839,674,782 and 1,650,497,936,906): https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro-0813
 - DeepSeek-V4-Flash-Vision-Exp model card (MIT licence, image-text-to-text): https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
 - DeepSeek on Hugging Face (checkpoint sizes and dates): https://huggingface.co/deepseek-ai
 - Engadget on the August 2026 price rise (previous flat rates and promotional history, secondary source): https://www.engadget.com/2236912/deepseek-ai-models-get-four-times-pricier/

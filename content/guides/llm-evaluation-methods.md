@@ -1,5 +1,5 @@
 ---
-title: "LLM Evaluation Methods - Measuring Language Model Quality"
+title: "LLM Evaluation Methods: Measuring Language Model Quality"
 description: "A comprehensive guide to evaluating large language models, covering automated metrics (BLEU, ROUGE, BERTScore), LLM-as-judge, human evaluation protocols, benchmark suites (MMLU, HumanEval, MT-Bench), and practical evaluation frameworks."
 date: 2026-03-28
 categories: [Guides]

@@ -1,6 +1,6 @@
 ---
 title: "LLM Landscape 2026: Every Major Model Compared"
-description: "A comprehensive reference for every major large language model available in 2026. Covers OpenAI GPT, Anthropic Claude, Google Gemini and Gemma, Meta Muse Spark and Llama, Mistral, DeepSeek, Qwen, Kimi, GLM, MiniMax, Xiaomi MiMo, Tencent Hy, Baidu ERNIE, ByteDance Seed, xAI Grok, Cohere, Amazon Nova, Ergo and Chronos, Microsoft Phi and MAI, NVIDIA Nemotron, IBM Granite, OLMo, Falcon, StarCoder2, DBRX, plus inference providers Groq, Together AI, Fireworks AI, Hugging Face, Ollama, vLLM, and hyperscaler platforms Azure AI, Vertex AI, and OCI Generative AI."
+description: "A comprehensive reference for every major large language model available in 2026. Covers OpenAI GPT, Anthropic Claude, Google Gemini and Gemma, Meta Muse Spark and Llama, Mistral, DeepSeek, Qwen, Kimi, GLM, MiniMax, Xiaomi MiMo, Tencent Hy, Baidu ERNIE, ByteDance Seed, SpaceXSI Grok, Cohere, Amazon Nova, Ergo and Chronos, Microsoft Phi and MAI, NVIDIA Nemotron, IBM Granite, OLMo, Falcon, StarCoder2, DBRX, plus inference providers Groq, Together AI, Fireworks AI, Hugging Face, Ollama, vLLM, and hyperscaler platforms Azure AI, Vertex AI, and OCI Generative AI."
 date: 2026-06-01
 last_verified: 2026-09-25
 categories: [Comparisons]
@@ -673,7 +673,9 @@ Meta's flagship until Muse Wonder (12 October 2026) and still the model behind t
 
 ### Muse Glimmer 1.5 and Muse Glimmer 1.0
 
-**Update, 1 January 2027:** Meta released **Muse Glimmer 1.5** (`meta-models/Muse-Glimmer-1.5-30B`) in December 2026. Its model card gives "Model Release Date: December 2026", and Meta's research post is dated 18 December. The card lists 29.6B parameters including the vision encoder in a dense transformer, "Support for 1M+ tokens", and text, image and video input with text output; audio is not supported. All artifacts are under Apache 2.0, and the weights are ungated on Hugging Face. Meta ships 4-bit NVFP4 and INT4 weights that it says are optimised for 24 GB and 32 GB consumer hardware, plus DFlash-2 drafters. Meta's benchmark table shows DeepSWE v1.1 rising from 4.4 to 74.1, with the two versions run at different effort settings: treat that as a vendor claim, as our [December open-weight roundup](/news/open-weight-models-december-2026/) explains. The rest of this entry describes version 1.0.
+**Update, 1 January 2027: Muse Glimmer 1.5** (`meta-models/Muse-Glimmer-1.5-30B`). **Released:** 18 December 2026 (Meta's research post; the model card gives "Model Release Date: December 2026", and the repository was created on 10 December). **Context:** "1M+" tokens (model card). **Max output:** not published. **Parameters:** 29.6B including the vision encoder, dense. **License:** Apache 2.0, ungated on Hugging Face.
+
+The card lists text, image and video input with text output; audio is not supported. Its knowledge cutoff is 28 February 2026. Meta's post says the model "is available now on dev.meta.ai and Hugging Face in full precision" and names no API model ID or price. All artifacts are under Apache 2.0. Meta ships 4-bit NVFP4 and INT4 weights that it says are optimised for 24 GB and 32 GB consumer hardware, plus DFlash-2 drafters. Meta's benchmark table shows DeepSWE v1.1 rising from 4.4 to 74.1, with the two versions run at different effort settings: treat that as a vendor claim, as our [December open-weight roundup](/news/open-weight-models-december-2026/) explains. The rest of this entry describes version 1.0.
 
 **Muse Glimmer 1.0 released:** 10 August 2026. **Context:** 128,000 tokens (with extension). **Parameters:** 30B dense, multimodal. **License:** Apache 2.0.
 
@@ -853,7 +855,7 @@ DeepSeek is a Chinese AI lab that released several models with benchmark perform
 
 Three things about DeepSeek changed in 2026 and all three affect how you would use it. First, the API catalogue is now **V4.1-Flash plus V4-Pro only** - `deepseek-chat` and `deepseek-reasoner`, and the V3 and R1 models behind them, were discontinued on 24 July 2026. Second, **there is no separate reasoning model any more**: reasoning is a `reasoning_effort` request parameter on the V4 models (low / high / max on V4-Pro; V4.1-Flash's model card describes a continuous 1-100 scale), not a model choice. There is no R2, and no R2 model ID, model card or technical report exists - Reuters and The Information reported it was held back over performance and a failed Huawei Ascend training run. Third, DeepSeek's flat promotional pricing ended on 16 August 2026 and was replaced with **peak/off-peak billing**, which makes scheduling a first-class cost lever for the first time.
 
-**Peak/off-peak, and why it matters.** Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday; off-peak is 50% of peak. Output pricing roughly quadrupled at peak against the prior flat rate - V4-Flash output went from a flat $0.28 to $1.32 per MTok at peak, and V4-Pro from $0.87 to $3.96 - before the V4.1-Flash release cut the Flash tier again (below). If your workload is batch-shaped, moving it out of those windows halves the bill.
+**Peak/off-peak, and why it matters.** Peak hours are 1 am to 4 am and 6 am to 10 am UTC, Monday to Friday; off-peak is 50% of peak. Output pricing roughly quadrupled at peak against the prior flat rate - V4-Flash output went from a flat $0.28 to $1.32 per MTok at peak, and V4-Pro from $0.87 to $3.96 - before the V4.1-Flash release cut the Flash tier again (below). If your workload is batch-shaped, moving it out of those windows halves the bill.
 
 **The 10 September 2026 V4.1-Flash release, and what it did and did not change.** DeepSeek released **DeepSeek-V4.1-Flash** on 10 September 2026, called as `deepseek-flash`. The previous Flash models, **V4-Flash (0731) and V4-Flash-Vision-Exp, are retired**: the `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp` names are still accepted but are **temporarily routed to V4.1-Flash** and billed at the Flash price. **V4-Pro is not affected.** Earlier secondary reports that V4-Pro requests would be routed to V4.1-Flash were wrong: DeepSeek's changelog says it will "continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged", and `deepseek-v4-pro` still serves V4-Pro-0813 at the prices below. Peak hours still exclude Chinese public holidays, which are now fully off-peak.
 
@@ -861,7 +863,7 @@ Three things about DeepSeek changed in 2026 and all three affect how you would u
 
 **GA:** 13 August 2026. **Context:** 1,000,000 tokens. **Max output:** 384,000 tokens. **License:** MIT.
 
-DeepSeek's current flagship, and still fully open-weight at the top tier - the weights are on Hugging Face as `deepseek-ai/DeepSeek-V4-Pro-0813`, listed at 1.7T parameters and roughly 893 GB. Secondary sources put the active parameter count at 48-49B, which is not confirmed on the model card. Text only. Native support for the OpenAI Responses API.
+DeepSeek's current flagship, and still fully open-weight at the top tier - the weights are on Hugging Face as `deepseek-ai/DeepSeek-V4-Pro-0813`, listed by Hugging Face at 1.7T parameters and roughly 893 GB. DeepSeek states no total or active parameter count for this checkpoint. Its 1.6T total and 49B active figures are for the April preview, DeepSeek-V4-Pro, which Hugging Face lists at 1.6T. (**Correction, 1 January 2027:** this paragraph put the active count at 48-49B on secondary sources; DeepSeek's own 49B figure is for the April model.) Text only. Native support for the OpenAI Responses API.
 
 **Pricing per MTok, peak / off-peak:** cache-hit input $0.044 / $0.022; cache-miss input $1.32 / $0.66; output $3.96 / $1.98 - **unchanged** by the September V4.1-Flash release. V4-Pro does not take image input; the Flash tier does.
 
@@ -871,13 +873,15 @@ DeepSeek's current flagship, and still fully open-weight at the top tier - the w
 
 ### DeepSeek-V4.1-Flash (`deepseek-flash`)
 
-**Update, 14 December 2026:** `deepseek-flash` now serves **DeepSeek-V4.1-Flash-1214**. DeepSeek's change log says the API calling method and pricing are unchanged, and that the model was jointly trained on NVIDIA and Ascend 950DT GPUs. The MIT weights are at `deepseek-ai/DeepSeek-V4.1-Flash-1214` (repository created 12 December 2026). DeepSeek reports 61.1 on Terminal Bench 4.1 and 83.3 on OSWorld V2.1, on an offline subset of 82 tasks, with coding-agent runs in the Claude Code harness; these are vendor figures. On 25 December DeepSeek added image search to its Search API, billed at the text-search rate. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
+**Update, 14 December 2026: DeepSeek-V4.1-Flash-1214.** **Released:** 14 December 2026 on the web, the app and the API (DeepSeek's change log); the weights repository was created on 12 December 2026. **Context:** 1M tokens (model card and pricing page). **Max output:** 384K tokens (pricing page). **Parameters:** not published on the 1214 card, which calls it "an upgraded release building on" DeepSeek-V4.1-Flash and V4.1-Flash-1017. **License:** MIT, weights at `deepseek-ai/DeepSeek-V4.1-Flash-1214`.
+
+`deepseek-flash` now serves this checkpoint, and so do the legacy names `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp`, at the Flash price. DeepSeek's change log says the API calling method and pricing are unchanged, and that the model was jointly trained on NVIDIA and Ascend 950DT GPUs. DeepSeek reports 61.1 on Terminal Bench 4.1, against 39.2 for 1017, and 83.3 on OSWorld V2.1, on an offline subset of 82 tasks, with coding-agent runs in the Claude Code harness. These are vendor figures, and a gain of 21.9 points between two checkpoints two months apart (our arithmetic) is too large to read as model improvement alone. The 1214 repository includes a Jinja chat template "for reference only"; DeepSeek says its `encoding` reference implementation is authoritative where the two differ. On 25 December DeepSeek added image search to its Search API, billed at the text-search rate. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
 
 **Update, 17 October 2026:** `deepseek-flash` served **DeepSeek-V4.1-Flash-1017**, a "minor update" with MIT weights at `deepseek-ai/DeepSeek-V4.1-Flash-1017`; DeepSeek says "The API calling method and pricing remain unchanged", and the Models & Pricing page (25 October) confirms the same prices. Its reported scores include Terminal-Bench 4.0 42.3 (with the Claude Code harness, which the September note did not state for its 31.2) and DeepSWE v1.1 77.0. DeepSeek also opened a Search & Fetch API at $0.75 per 1,000 successful requests. See [DeepSeek](/tools/deepseek/).
 
 **Released:** 10 September 2026 (first checkpoint). **Context:** 1,000,000 tokens. **Max output:** 384,000 tokens. **Parameters:** 552B MoE backbone, activating **8B per token in prefill and 16B in decode**, plus a 196B "Engram" conditional-memory table accessed by token lookup; 1 shared and 384 routed experts per layer, 6 routed experts active. **License:** MIT, weights on Hugging Face as `deepseek-ai/DeepSeek-V4.1-Flash`.
 
-The volume tier, and DeepSeek's first model on a new architecture family it says is built for "a higher capability ceiling, faster inference, higher throughput, and scaling to larger models". It is **natively multimodal** - image and text in, text out - which folds the experimental vision model into the mainline Flash tier. Architecturally it is a Causal Encoder-Decoder (a 20-layer causal encoder feeding a 20-layer decoder) with CSA2 sparse attention and an FP4 KV cache that DeepSeek puts at roughly **a quarter of V4-Flash's KV footprint** (890 bytes per token). Trained on 45T tokens. Thinking and non-thinking modes are both supported (thinking by default), with a continuous `reasoning_effort` from 1 to 100 per the model card. There is no Jinja chat template; DeepSeek ships a reference encoder and the **`deepseek-recipe`** toolkit for the prompt format instead, which matters if you self-host.
+The volume tier, and DeepSeek's first model on a new architecture family it says is built for "a higher capability ceiling, faster inference, higher throughput, and scaling to larger models". It is **natively multimodal** - image and text in, text out - which folds the experimental vision model into the mainline Flash tier. Architecturally it is a Causal Encoder-Decoder (a 20-layer causal encoder feeding a 20-layer decoder) with CSA2 sparse attention and an FP4 KV cache that DeepSeek puts at roughly **a quarter of V4-Flash's KV footprint** (890 bytes per token). Trained on 45T tokens. Thinking and non-thinking modes are both supported (thinking by default), with a continuous `reasoning_effort` from 1 to 100 per the model card. The September release shipped without a Jinja chat template, and its README still says so; a commit of 1 October 2026 added one to that repository, and the 1017 and 1214 repositories include one. DeepSeek treats its reference encoder as the authority on the prompt format and also ships the **`deepseek-recipe`** toolkit for it, which matters if you self-host.
 
 **Pricing per MTok, peak / off-peak:** cache-hit input **$0.006 / $0.003**; cache-miss input **$0.30 / $0.15**; output **$1.20 / $0.60**. Against V4-Flash that is a 57% cut on cache hits, 32% on cache misses and 9% on output.
 
@@ -1059,7 +1063,7 @@ Native text, image and video. Weights are on Hugging Face as `moonshotai/Kimi-K3
 
 Z.ai's newest GLM model. Its docs say it "reuses 28 layers of the GLM-5 base model across two iterations", a Loop Transformer, and claim it reaches "intelligence levels comparable to 2T-3T parameter models". That claim is Z.ai's own, with no benchmark figures in the text of the docs, and has not been reproduced. Video, image, text and file in; text out. **Pricing per 1M tokens (Z.ai):** $1.4 input / $0.26 cached input / $4.4 output, with cached-input storage "Limited-time Free", the same as GLM-5.3.
 
-**The licence moved within hours.** The first LICENSE commit (23 December, 11:21 UTC) set the Model-as-a-Service security-review trigger at US$10 billion revenue, as GLM-5.3's licence still does. An "Update LICENSE" commit at 15:32 UTC the same day lowered it to US$1 billion: an operator whose group revenue "exceeds 1 billion US dollars ... in total over any consecutive 12 months" must now pass Z.ai's security review before commercial use. Read the licence at the commit you download, not the GLM-5.3 terms. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
+**The licence moved within hours.** The first LICENSE commit (23 December, 11:21 am UTC) set the Model-as-a-Service security-review trigger at US$10 billion revenue, as GLM-5.3's licence still does. An "Update LICENSE" commit at 3:32 pm UTC the same day lowered it to US$1 billion: an operator whose group revenue "exceeds 1 billion US dollars ... in total over any consecutive 12 months" must now pass Z.ai's security review before commercial use. Read the licence at the commit you download, not the GLM-5.3 terms. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
 
 ### GLM-5.3 and GLM-5.3-Flash (Z.ai / Zhipu)
 
@@ -1073,9 +1077,15 @@ A post-training-only upgrade over GLM-5.2 - the base model was not retrained. Th
 
 Z.ai also ships **ZCode**, a GLM-coupled agentic coding environment first released 2 July 2026, and keeps GLM-4.7-Flash and GLM-4.5-Flash free on its API. GLM-5.2 remains listed and priced at $1.40/$4.40, and is the model Mistral resells on la Plateforme.
 
-### MiniMax M4, MiniMax-M3, MiniMax-M3.1-Flash and MiniMax-H3
+### MiniMax M4 (`MiniMax-M4`, API only so far)
 
-**MiniMax M4:** MiniMax's release notes list it on 3 December 2026 as a "New Open-Weight Flagship". MiniMax's post gives 2.74 trillion total and 66 billion active parameters and a 1-million-token context. It is on MiniMax's API at $0.80 input / $0.05 cache read / $3.10 output per MTok on Standard hosting, and $1.60 / $0.10 / $6.20 for MiniMax-M4-Highspeed, per MiniMax's pricing page as read for our [December roundup](/news/open-weight-models-december-2026/) on 31 December 2026. On 1 January 2027 there were still no weights and no licence: the newest repository in MiniMax's Hugging Face organisation was MiniMax-H3-Image-PE, created 8 November 2026. MiniMax says "We hope to complete this within the next few weeks." MiniMax-M3 now sits under "Legacy Models" on MiniMax's pricing page.
+**Released:** 3 December 2026 (MiniMax's release notes: "New Open-Weight Flagship"). **Context:** 1-million-token context window (MiniMax's post). **Max output:** not published. **Parameters:** 2.74 trillion total, 66 billion active per token (MiniMax's post, which is undated). **License:** not published. **Weights:** not published.
+
+MiniMax's new flagship, which its post calls "natively multimodal" and "the most intelligent model we have ever trained". All 68 attention layers use a new sparse attention mechanism, MSA2. It is on MiniMax's API at **$0.80 input / $0.05 cache read / $3.10 output per MTok** on Standard hosting and $1.60 / $0.10 / $6.20 for **MiniMax-M4-Highspeed**; US hosting by partners costs $1.20 / $0.075 / $4.65 for M4 and $2.40 / $0.15 / $9.30 for Highspeed. No cache-write price is published (pricing page, fetched 1 January 2027). On the weights, the post says that after internal and third-party safety evaluations "we will continue to open-source the model weights", and "We hope to complete this within the next few weeks." On 1 January 2027 there were still no weights and no licence: the newest repository in MiniMax's Hugging Face organisation was MiniMax-H3-Image-PE, created 8 November 2026, and the `MiniMax-AI/MiniMax-M4` GitHub repository holds a README, docs and figures but no licence. MiniMax's one benchmark figure in the text, 38.2 on Posttrain Bench v1.2, and its claim that M4 on Huawei's 950DT delivers three times the throughput of Kimi K3.1 on NVIDIA's GB300, are MiniMax's own; the Kimi figure is a third-party number MiniMax cites. MiniMax-M3 now sits under "Legacy Models" on MiniMax's pricing page.
+
+**When to use it:** API evaluation only. Do not plan self-hosting or a licence review until MiniMax publishes the weights and the licence. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
+
+### MiniMax-M3, MiniMax-M3.1-Flash and MiniMax-H3
 
 **MiniMax-M3:** released 1 June 2026 per MiniMax's own release notes (some sources say 31 May). **Context:** 1,048,576 tokens, max output reported at 262,144. **Parameters:** ~428B total / ~23B active MoE, using MiniMax Sparse Attention. Native text, image and video input.
 
@@ -1111,7 +1121,7 @@ Xiaomi's MiMo team published three checkpoints: **MiMo-V2.6-Pro-RL** at **1.02T 
 
 **A Hy4 update without a date.** The Hy4.1-flash card also says: "We're also shipping an update to Hy4 (our flagship) that reduces overthinking and improves token efficiency." It gives no date for that update. The Hy4.1-flash repository was created on 22 December 2026 (Hugging Face Hub API). Chinese press (Sina Finance, 24 December 2026) dates the Hy4.1 flash release to 24 December, at the Hy4 flash price of RMB 0.5 input, RMB 2 output and RMB 0.02 cached input per million tokens, on Tencent Cloud TokenHub and OpenRouter. We read no Tencent announcement, and Tencent's update log page showed no content when we opened it on 1 January 2027.
 
-**Licence terms that matter** (`LICENSE` in the Hy4, Hy4-flash and Hy4.1-flash repositories, "Tencent Hy License, Version 1.0", read 1 January 2027): the text is derived from Apache 2.0 but is not Apache 2.0. If you operate a Model-as-a-Service business, you need a separate written licence from Tencent when your aggregate worldwide gross revenue exceeds "US$50 million" in any consecutive 12-month period, or before using the model in a product or service with more than 100 million monthly active users (section 10.2). Solely internal use, with no outputs made available to third parties, is exempt (section 10.3).
+**Licence terms that matter** (`LICENSE` in the Hy4, Hy4-flash and Hy4.1-flash repositories, "Tencent Hy License, Version 1.0", read 1 January 2027): the text is derived from Apache 2.0 but is not Apache 2.0. If you operate a Model-as-a-Service business, you need a separate written licence from Tencent when your aggregate worldwide gross revenue exceeds "US$50 million" in any consecutive 12-month period, "whether or not such revenue is derived from the Work", or before using the model in a product or service with more than 100 million monthly active users (section 10.2). Both triggers apply only to MaaS businesses. The licence defines MaaS as giving third parties remote access to model inference or fine-tuning, for example through an API, and excludes end-user products whose model capabilities are confined to specific features, and services that only relay requests to an independently operated third-party model service (section 10.1). Solely internal use, with no outputs made available to third parties, is exempt (section 10.3). The licence has no territory exclusion. (The three `LICENSE` files are byte-for-byte identical, checked 1 January 2027.)
 
 **Hy4-preview** (27 August 2026, Hugging Face) stays under **Apache 2.0**, with 770B total / 49B active MoE parameters (256 routed experts plus 1 shared, 8 active), a built-in multi-token-prediction layer for speculative decoding, and 1,000,000 tokens of context. Tencent's model card calls it "an early version of Hy4". Tencent's Hy team positioned the preview at the open-source frontier and was candid that it shipped "with known issues", including reasoning longer than necessary and over-verifying its own work. Text generation, with reasoning on by default (`high`) and a `no_think` option. In August and September 2026 it was, with MiMo-V2.6, one of the two large new open-weight releases under a standard permissive licence. See [open-weight models, September 2026](/news/open-weight-models-september-2026/) for the wider round-up.
 
@@ -1121,15 +1131,15 @@ Xiaomi's MiMo team published three checkpoints: **MiMo-V2.6-Pro-RL** at **1.02T 
 
 ### Baidu ERNIE 5.5 Flash Preview
 
-**Repository created:** 23 November 2026 (Hugging Face). **Parameters:** 280B total, 14B active per token. **Context:** 1M tokens (the card's deployment notes accept up to 1,048,576). **License:** Apache 2.0, for the Preview weights only.
+**Announced:** 11 November 2026 (Baidu's release post); **weights repository created:** 23 November 2026 (Hugging Face). **Parameters:** 280B total, 14B active per token. **Context:** 1,048,576 tokens (the card's specification table; the text says "1M-token"). **Max output:** not published. **License:** Apache 2.0, for the Preview weights only.
 
-Text in, text out, with thinking on by default. Baidu calls it "an intermediate checkpoint from post-training" and says "Post-training is ongoing". It promises an official release and gives no date. The card has a Qianfan badge but no Qianfan model ID and no price.
+Text in, text out, with thinking on by default (`reasoning_effort` low, medium or high, default high). Baidu calls it "an intermediate checkpoint from post-training" and says "Post-training is ongoing". It promises an official release of ERNIE 5.5 Flash and gives no date; on 1 January 2027 Baidu's Hugging Face organisation had no non-Preview ERNIE 5.5 Flash. Baidu's release post of 11 November says "The API is now available on the Qianfan platform" and that the weights "will be open-sourced under Apache 2.0 soon"; the weights repository was created twelve days later. Neither the post nor the card gives a Qianfan model ID or a price.
 
 Read the licence twice. The Preview is fine-tuned from **ERNIE 5.5 Flash Base**, which has its own "ERNIE 5.5 Flash Base Model License Agreement v1.0" (release date 5 November 2026). That licence defines its Territory as all areas worldwide "other than the European Union, the United Kingdom and South Korea". For commercial use it asks for a one-time notice to Baidu at or below US$50 million of annual revenue from related products or services, and separate written authorisation above that. It requires "Powered by ERNIE" on commercial products and forbids using the materials or their outputs to improve other AI models. The Preview card says its Apache 2.0 licence "covers the ERNIE 5.5 Flash Preview weights only". Baidu does not say whether the Base terms reach the Preview, so get legal advice before you ship it, above all in the EU, the UK or South Korea. See [open-weight models, December 2026](/news/open-weight-models-december-2026/).
 
 **When to use it:** Evaluation of a large, low-active-parameter open model, once your lawyers have read both licences.
 
-**API access:** Hugging Face (`baidu/ERNIE-5.5-Flash-Preview`), self-hosted; Baidu's Qianfan platform per the card's badge.
+**API access:** Baidu's Qianfan platform (per Baidu's release post; no model ID or price published); Hugging Face (`baidu/ERNIE-5.5-Flash-Preview`, with FP8 and BF16 repositories), self-hosted.
 
 ### ByteDance Seed
 
@@ -1145,19 +1155,19 @@ The open-weight frontier has moved beyond what most teams can self-host. GLM-5.3
 
 ---
 
-## xAI / SpaceXAI: Grok
+## SpaceXSI (formerly xAI): Grok
 
-Grok is developed by the company formerly known as xAI. **SpaceX acquired xAI in an all-stock deal that closed on 2 February 2026** - xAI valued at roughly $250bn against SpaceX's roughly $1tn, for a combined ~$1.25tn - making it a wholly owned subsidiary, and the entity rebranded to **SpaceXAI** in July 2026. SpaceX itself listed on Nasdaq in June 2026. Product naming is unchanged: Grok is still Grok and the API endpoint is still `api.x.ai/v1`. The company name is not consistent across sources: `x.ai` pages carried "© 2026 SpaceXAI LLC" in September, AWS's 19 October 2026 Bedrock announcement says "SpaceXAI", but xAI's own developer documentation, read 25 October 2026, is titled "SpaceXSI Docs" and calls the company "SpaceXSI". For contracting and due diligence, the counterparty is a SpaceX subsidiary, not an independent company.
+Grok is developed by SpaceX Super Intelligence (SpaceXSI), the company formerly known as xAI. **SpaceX acquired xAI in an all-stock deal that closed on 2 February 2026** - xAI valued at roughly $250bn against SpaceX's roughly $1tn, for a combined ~$1.25tn, in press figures rather than a filing - making it a wholly owned subsidiary, and the business was rebranded in July 2026, reported at the time as **SpaceXAI**. SpaceX itself listed on Nasdaq in June 2026. The models are still called Grok, and the docs call the developer API the Grok API; their examples use `https://api.grok.com/v1`, where this page gave `api.x.ai/v1` until 1 January 2027. **The company name differs across sources.** `x.ai` pages carried "© 2026 SpaceXAI LLC" in September, and AWS's 19 October 2026 Bedrock announcement says "SpaceXAI". The vendor's own pages, read 1 January 2027, say SpaceX Super Intelligence: the spacexsi.com footer reads "© 2026 SpaceX Super Intelligence LLC", the privacy policy (last updated 11 December 2026) begins "At SpaceX Super Intelligence LLC ("SpaceXSI", "our", "us" or "we")", and the developer docs are titled "SpaceXSI Docs". This page calls the company SpaceXSI, names SpaceX Super Intelligence LLC where a contract is meant, and keeps xAI for the company before the rebrand; whether SpaceXAI LLC and SpaceX Super Intelligence LLC are one entity is not published. For contracting and due diligence, the counterparty is a SpaceX subsidiary, not an independent company, so check which legal entity your contract names.
 
-Grok remains integrated into X and available via API. Grok 5 has not shipped as of 1 January 2027, and xAI's release notes list no new model in December 2026.
+Grok remains integrated into X and available via API. **Grok 5 Beta (`grok-5-beta`) was announced on 31 December 2026**, with API access "limited to selected enterprise teams during the beta"; until 1 January 2027 this page said Grok 5 had not shipped. SpaceXSI's docs give a 576,000-token context window covering input and output, a default output limit of 128,000 tokens, reasoning effort low, medium (default), high or max, and list prices of $2.00 input / $0.20 cached / $6.00 output per MTok below 256,000 prompt tokens and $4.00 / $0.40 / $12.00 from 256,000, at 50% off during the beta. The post says "Long context (1M) will be available at 3x the standard price after the beta period" and calls Grok 5 "a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens". Not published: a knowledge cutoff, a date for general availability and the model card, which the post calls "upcoming". The post's benchmarks are SpaceXSI's own: 60 on the Artificial Analysis Intelligence Index v5.1.1 against 65 for Claude Opus 5.6 and 61 for GPT-6.3 Astra. The release notes, read 1 January 2027, have no Grok 5 entry. Details: [xAI Grok](/tools/xai-grok/).
 
 ### Grok 4.7 (`grok-4.7`)
 
 **Released:** 21 September 2026 (reaching GitHub Copilot the same day). **Context:** 500,000 tokens. **Knowledge cutoff:** May 2026. **Weights:** proprietary.
 
-The current flagship, described in xAI's release notes (as read 25 October 2026) as "SpaceXSI's frontier model for coding, agentic tasks, and knowledge work". It reached Amazon Bedrock in AWS GovCloud (US) on 19 October 2026. On the voice side, `grok-voice-3.0` replaced Grok Voice 2.0 on 14 October 2026 at the same price, and `grok-voice-transcribe-1.0` reached end of life on 2 October. Text and image in, text out, with no fixed text output limit. Reasoning effort is low, medium, high (default) or xhigh, and the Responses API returns reasoning in encrypted form. Tools: function calling, web search, X search and code execution.
+The generally available flagship, described in SpaceXSI's release notes (as read 25 October 2026) as "SpaceXSI's frontier model for coding, agentic tasks, and knowledge work". It reached Amazon Bedrock in AWS GovCloud (US) on 19 October 2026. On the voice side, `grok-voice-3.0` replaced Grok Voice 2.0 on 14 October 2026 at the same price, and `grok-voice-transcribe-1.0` reached end of life on 2 October. Text and image in, text out, with no fixed text output limit. Reasoning effort is low, medium, high (default) or xhigh, and the Responses API returns reasoning in encrypted form. Tools: function calling, web search, X search and code execution.
 
-**Pricing:** $2.00 input / $0.50 cached / $6.00 output per MTok below 200,000 prompt tokens; $4.00 / $1.00 / $12.00 at or above 200,000 - the same structure and rates as Grok 4.6, so the upgrade is price-neutral. xAI strongly recommends setting a `prompt_cache_key` (or the `x-grok-conv-id` header on Chat Completions): without it, requests often land on a cache-cold server and pay full input price. A faster **Grok 4.7 Fast** (the same model on faster infrastructure, at 2x rates: $4.00 / $1.00 cached / $12.00 below 200,000 prompt tokens and $6.00 / $1.50 / $18.00 above) is available only in Cursor and Grok Build, not on the public xAI API. The US regional endpoint adds 10%.
+**Pricing:** $2.00 input / $0.50 cached / $6.00 output per MTok below 200,000 prompt tokens; $4.00 / $1.00 / $12.00 at or above 200,000 - the same structure and rates as Grok 4.6, so the upgrade is price-neutral. SpaceXSI strongly recommends setting a `prompt_cache_key` (or the `x-grok-conv-id` header on Chat Completions): without it, requests often land on a cache-cold server and pay full input price. A faster **Grok 4.7 Fast** (the same model on faster infrastructure, at 2x rates: $4.00 / $1.00 cached / $12.00 below 200,000 prompt tokens and $6.00 / $1.50 / $18.00 above) is available only in Grok Build (Cursor became the Grok Build desktop app on 30 November 2026), not on the public Grok API. The US regional endpoint adds 10%.
 
 **Strengths:** Access to X real-time data when integrated with the X platform. Strong STEM reasoning. Competitive coding and agentic performance. Less restricted content filtering than some competitors.
 
@@ -1165,27 +1175,27 @@ The current flagship, described in xAI's release notes (as read 25 October 2026)
 
 **When to use it:** Applications integrated with X data or real-time social content. Long-horizon coding and agent work. Less filtered content generation for appropriate use cases.
 
-**API access:** xAI/SpaceXAI API (`grok-4.7`, Responses API and Chat Completions), OpenRouter, Vercel, Cloudflare, GitHub Copilot. See [Grok 4.7](/news/grok-4-7/).
+**API access:** Grok API (`grok-4.7`, Responses API and Chat Completions), OpenRouter, Vercel, Cloudflare, GitHub Copilot. See [Grok 4.7](/news/grok-4-7/).
 
 ### Grok 4.6 (`grok-4.6`) (previous generation, superseded by Grok 4.7)
 
 **Released:** 12 August 2026. **Context:** 500,000 tokens. **Knowledge cutoff:** reported as 1 February 2026, from secondary sources only.
 
-The flagship from August to September 2026, targeting long-horizon agents, multi-step coding and self-verification, at the same $2/$6 and $4/$12 tiered pricing as Grok 4.7. Still listed and served, and it reached GA in Google's Vertex AI Model Garden on 18 September 2026 - so on Google Cloud it is the Grok you can actually buy today. GitHub Copilot is moving Grok 4.5 users onto Grok 4.6 on 19 October 2026.
+The flagship from August to September 2026, targeting long-horizon agents, multi-step coding and self-verification, at the same $2/$6 and $4/$12 tiered pricing as Grok 4.7. Still listed and served, and it reached GA in Google's Vertex AI Model Garden on 18 September 2026 - so on Google Cloud it is the Grok you can actually buy today. GitHub deprecated Grok 4.5 across most Copilot experiences on 19 October 2026, with Grok 4.7 as the suggested alternative.
 
-**API access:** xAI/SpaceXAI API (`grok-4.6`), Vertex AI Model Garden.
+**API access:** Grok API (`grok-4.6`), Vertex AI Model Garden.
 
 ### Grok 4.5 and Grok 4.3
 
 **Grok 4.5** (`grok-4.5`) is the flagship before 4.6, at the same 500,000-token context and the same $2/$6 and $4/$12 tiered pricing. Its release date is disputed: x.ai's own page for it is stamped 16 July 2026, while some reporting - including this site's own earlier news coverage - gives 8 July 2026.
 
-**Grok 4.3** (`grok-4.3`) is the counter-intuitive one and worth knowing about: it is *older* than 4.5, 4.6 and 4.7 but has a **larger 1,000,000-token context window**, and it is cheaper, at $1.25 / $2.50 per MTok below 200K prompt tokens and $2.50 / $5.00 above. If context size is your binding constraint rather than raw capability, the newest Grok is not the right Grok. The catalogue also lists `grok-4.20-0309` reasoning, non-reasoning and multi-agent variants at 1M context, and `grok-build-0.1` for coding at 256K context and $1.00 / $2.00. Outside text, xAI shipped `grok-voice-transcribe-2.0` in September 2026, and `grok-imagine-image-quality` was retired in November 2026, as announced for 2 November: xAI's release notes say requests to it and to `grok-imagine-image-pro` "are now served by `grok-imagine-image-2.0-low`".
+**Grok 4.3** (`grok-4.3`) is the counter-intuitive one and worth knowing about: it is *older* than 4.5, 4.6 and 4.7 but has a **larger 1,000,000-token context window**, and it is cheaper, at $1.25 / $2.50 per MTok below 200K prompt tokens and $2.50 / $5.00 above. If context size is your binding constraint rather than raw capability, the newest Grok is not the right Grok. The catalogue also lists `grok-4.20-0309` reasoning, non-reasoning and multi-agent variants at 1M context, and `grok-build-0.1` for coding at 256K context and $1.00 / $2.00. Outside text, SpaceXSI shipped `grok-voice-transcribe-2.0` in September 2026, and `grok-imagine-image-quality` was retired in November 2026, as announced for 2 November: SpaceXSI's release notes say requests to it and to `grok-imagine-image-pro` "are now served by `grok-imagine-image-2.0-low`".
 
 ### Grok 3 and Grok 3 mini (previous generation, superseded by Grok 4.7)
 
 **Context:** 131,072 tokens. Grok 3 was xAI's flagship through 2025, with Grok 3 mini as the cost-sensitive variant.
 
-**When to use them today:** neither is listed in the current xAI/SpaceXAI model catalogue. The current equivalents are Grok 4.7 for capability and Grok 4.3 where a larger context window or lower price matters more. This entry is kept for comparison against older evaluations.
+**When to use them today:** neither is listed in the current SpaceXSI model catalogue. The current equivalents are Grok 4.7 for capability and Grok 4.3 where a larger context window or lower price matters more. This entry is kept for comparison against older evaluations.
 
 ---
 
@@ -1808,7 +1818,7 @@ Current models only. Where a model's max output ceiling is materially lower than
 | Qwen4-35B-A3B (Alibaba, open weights) | 1,048,576 tokens native | - |
 | MiniMax-M3 | 1,048,576 tokens | 262,144 |
 | MiniMax-M3.1-Flash | 1,000,000 tokens | not published |
-| MiniMax M4 (API; no weights on 1 January 2027) | 1M tokens | not published |
+| MiniMax M4 (API; no weights on 1 January 2027) | 1M tokens (MiniMax's post) | not published |
 | Mistral Large 4 | 1,000,000 tokens | not published |
 | Mistral 5 Flash (preview) | 1M tokens | 256K |
 | Amazon Ergo (open weights) | 1M tokens | 128K |
@@ -1816,7 +1826,7 @@ Current models only. Where a model's max output ceiling is materially lower than
 | Qwen4-Max (Alibaba, API) | 1,000,000 tokens | 131,072 (262,144 in thinking mode) |
 | Muse Wonder / Wonder Full (Meta) | 1,000,000 tokens | not published |
 | Muse Spark Open (Meta) | 1,000,000 tokens | - |
-| Muse Glimmer 1.5 (Meta, open weights) | 1M+ tokens (model card) | - |
+| Muse Glimmer 1.5 (Meta, open weights) | 1M+ tokens (model card) | not published |
 | Reflection Beam | 1,000,000 tokens | - |
 | Nemotron 3.5 Super VL (NVIDIA) | up to 1,000,000 tokens | - |
 | Claude Fable 5.2 / Mythos 5.2 / Opus 5.6 / Sonnet 5.6 / Haiku 5.5, and Fable 5.1 / Mythos 5.1 / Opus 5.5 / Sonnet 5.5 / Opus 5 / Sonnet 5 (Anthropic) | 1,000,000 tokens | 128,000 (300,000 on the Message Batches API beta, among the models in this row, for Opus 5.5, Opus 5, Sonnet 5.5, Sonnet 5 and Haiku 5.5 only; Anthropic's models overview does not list Opus 5.6, Sonnet 5.6 or the Fable and Mythos models) |
@@ -1824,16 +1834,17 @@ Current models only. Where a model's max output ceiling is materially lower than
 | Nova 2 Lite / 2 Sonic / 2 Pro / 2 Omni (Amazon) | 1,000,000 tokens | 64,000 |
 | Nova 2.5 Sonic (Amazon) | 256,000 tokens | - |
 | Muse Spark 1.3 (Meta) | 1,000,000 tokens | - |
-| DeepSeek V4-Pro / V4.1-Flash | 1,000,000 tokens | 384,000 |
+| DeepSeek V4-Pro / V4.1-Flash (`deepseek-flash` serves V4.1-Flash-1214 since 14 December 2026) | 1,000,000 tokens | 384,000 (DeepSeek's pricing page) |
 | Xiaomi MiMo-V2.6 Pro / Flash | 1,000,000 tokens | - |
 | Tencent Hy4 / Hy4-flash / Hy4.1-flash | 1,048,576 tokens | - |
 | Tencent Hy4-preview | 1,000,000 tokens | - |
-| Baidu ERNIE 5.5 Flash Preview (open weights) | 1M tokens (up to 1,048,576 per the card) | - |
+| Baidu ERNIE 5.5 Flash Preview (open weights) | 1,048,576 tokens (model card) | not published |
 | GLM-5.3 (Z.ai) | 1,000,000 tokens | - |
 | Qwen3.8-Max (Alibaba, API) | 1,000,000 tokens | - |
 | Nemotron 3 / 3.5 family (NVIDIA) | 1,000,000 tokens | - |
-| Grok 4.3 (xAI/SpaceXAI) | 1,000,000 tokens | - |
-| Grok 4.7 / 4.6 / 4.5 (xAI/SpaceXAI) | 500,000 tokens | - (no fixed text output limit on 4.7) |
+| Grok 5 Beta (SpaceXSI, selected enterprise teams only) | 576,000 tokens, input and output together | 128,000 by default |
+| Grok 4.3 (SpaceXSI) | 1,000,000 tokens | - |
+| Grok 4.7 / 4.6 / 4.5 (SpaceXSI) | 500,000 tokens | - (no fixed text output limit on 4.7) |
 | Granite 4.1 / 4.2 (IBM) | 128,000 native, 512,000 extended | - |
 | GLM-5.3-Flash (Z.ai) | ~300,000 tokens | - |
 | Nova Pro / Nova Lite (Amazon, Nova 1) | 300,000 tokens | 5,000 |
@@ -1873,7 +1884,7 @@ Two cautions on reading this table. **Token counts are not comparable across tok
 | DeepSeek V4-Pro / V4.1-Flash | MIT | Yes | No |
 | Xiaomi MiMo-V2.6 | MIT | Yes | No |
 | Tencent Hy4-preview | Apache 2.0 | Yes | No |
-| Tencent Hy4 / Hy4-flash / Hy4.1-flash | Tencent Hy License 1.0 (MaaS above US$50M revenue or 100M monthly active users needs a Tencent licence) | Yes | No |
+| Tencent Hy4 / Hy4-flash / Hy4.1-flash | Tencent Hy License, Version 1.0 (derived from Apache 2.0, not Apache 2.0; a MaaS business needs a separate Tencent licence if its worldwide gross revenue from any source exceeds US$50M in 12 months, or before use in a product with more than 100M monthly active users; solely internal use is exempt; no territory exclusion) | Yes | No |
 | GLM-5.3-Flash | MIT | Yes | No |
 | Baidu ERNIE 5.5 Flash Preview | Apache 2.0 for the Preview weights only (the Base model's own licence excludes the EU, the UK and South Korea and needs Baidu's written authorisation above US$50M related revenue) | Yes | No |
 | Phi-4 / Phi-4-reasoning-vision-15B | MIT | Yes | No |
@@ -1946,7 +1957,7 @@ Two cautions on reading this table. **Token counts are not comparable across tok
 | High volume, low cost | GPT-6 Luna ($0.10/$0.50) | DeepSeek V4.1-Flash, Gemini 3.1 Flash-Lite, Claude Haiku 5.5 ($0.10/$0.50 up to 100,000 prompt tokens), Meta Muse Ember 1.1, Amazon Nova 2 Lite |
 | Lowest token price | Amazon Nova Micro ($0.035/$0.14; Nova 1, 128K, text only) | Meta Muse Ember 1.1 ($0.07/$0.35, cached $0.002); GPT-6 Luna ($0.10/$0.50, 1M context); Mistral 5 Nano preview ($0.105/$0.30, licence conditions); DeepSeek V4.1-Flash off-peak |
 
-Two rows deserve a caveat rather than a footnote. The **Muse Spark Contributor tier**, this table's lowest-price pick until December 2026, is gone: Meta removed it on 16 December 2026, and requests to it fail. The row now names Amazon's older Nova Micro, the lowest list price of the models in the row, with a much smaller context (128K, text only). Muse Ember 1.1 has no data trade and lists cached input at $0.002, and Mistral 5 Nano is cheaper than Ember on output, so compare prices on your own token mix. And the **DeepSeek off-peak** option depends on your workload being schedulable outside 01:00-04:00 and 06:00-10:00 UTC on weekdays; if it is not, use the peak column. Note too that **DeepSeek is not the cheapest at every tier any more**: GPT-6 Luna's $0.10 input and $0.50 output undercut V4.1-Flash's off-peak cache-miss input ($0.15) and output ($0.60); DeepSeek's cache-hit input ($0.003 off-peak) still beats Luna's $0.01 cached, but Muse Ember 1.1 lists cached input at $0.002.
+Two rows deserve a caveat rather than a footnote. The **Muse Spark Contributor tier**, this table's lowest-price pick until December 2026, is gone: Meta removed it on 16 December 2026, and requests to it fail. The row now names Amazon's older Nova Micro, the lowest list price of the models in the row, with a much smaller context (128K, text only). Muse Ember 1.1 has no data trade and lists cached input at $0.002, and Mistral 5 Nano is cheaper than Ember on output, so compare prices on your own token mix. And the **DeepSeek off-peak** option depends on your workload being schedulable outside 1 am to 4 am and 6 am to 10 am UTC on weekdays; if it is not, use the peak column. Note too that **DeepSeek is not the cheapest at every tier any more**: GPT-6 Luna's $0.10 input and $0.50 output undercut V4.1-Flash's off-peak cache-miss input ($0.15) and output ($0.60); DeepSeek's cache-hit input ($0.003 off-peak) still beats Luna's $0.01 cached, but Muse Ember 1.1 lists cached input at $0.002.
 
 ---
 
@@ -1956,7 +1967,7 @@ Two rows deserve a caveat rather than a footnote. The **Muse Spark Contributor t
 
 Most LLMs are **dense models**: every parameter is active for every forward pass. **Mixture-of-Experts (MoE)** models route each token through a subset of specialist sub-networks, reducing active parameter count while maintaining total model capacity.
 
-MoE is now the dominant architecture at the open-weight frontier, and the sparsity ratios have become extreme. Current examples: DeepSeek-V4-Pro (roughly 1.7T total, reportedly 48-49B active), Kimi K3 (2.8T total / 104B active, 16 of 896 experts per token), Qwen3.8-Max (2.4T / ~95B active), Qwen4-Max (2.4T / 71B), Amazon Ergo (1.1T / 55B), GLM-5.4 (744B / 40B), Mistral 5 Flash (422B / 24B), Mistral Large 3 (675B / 41B), Cohere Command A+ (218B / 25B), MiniMax-M3 (~428B / ~23B), GLM-5.3-Flash (320B / 18B), NVIDIA Nemotron 3 Ultra (550B / 55B), Qwen3.8-Flash-Next (180B repo, ~6B active), Xiaomi MiMo-V2.6-Pro (1.02T / 42B), Tencent Hy4 and Hy4-preview (770B / 49B), Tencent Hy4-flash and Hy4.1-flash (220B including 64B Engram / 12B) and DeepSeek-V4.1-Flash (552B backbone, 8B active in prefill and 16B in decode, plus a 196B lookup memory - a sign that "active parameters" is becoming a less meaningful single number). Historic examples: Mixtral 8x22B (141B / 39B) and DeepSeek V3 (671B / 37B); GPT-4 was widely believed to be MoE but never confirmed.
+MoE is now the dominant architecture at the open-weight frontier, and the sparsity ratios have become extreme. Current examples: DeepSeek-V4-Pro (1.6T total / 49B active in DeepSeek's April release; Hugging Face lists the 0813 checkpoint the API serves at 1.7T, for which DeepSeek gives no count), Kimi K3 (2.8T total / 104B active, 16 of 896 experts per token), Qwen3.8-Max (2.4T / ~95B active), Qwen4-Max (2.4T / 71B), Amazon Ergo (1.1T / 55B), GLM-5.4 (744B / 40B), Mistral 5 Flash (422B / 24B), Mistral Large 3 (675B / 41B), Cohere Command A+ (218B / 25B), MiniMax-M3 (~428B / ~23B), GLM-5.3-Flash (320B / 18B), NVIDIA Nemotron 3 Ultra (550B / 55B), Qwen3.8-Flash-Next (180B repo, ~6B active), Xiaomi MiMo-V2.6-Pro (1.02T / 42B), Tencent Hy4 and Hy4-preview (770B / 49B), Tencent Hy4-flash and Hy4.1-flash (220B including 64B Engram / 12B) and DeepSeek-V4.1-Flash (552B backbone, 8B active in prefill and 16B in decode, plus a 196B lookup memory - a sign that "active parameters" is becoming a less meaningful single number). Historic examples: Mixtral 8x22B (141B / 39B) and DeepSeek V3 (671B / 37B); GPT-4 was widely believed to be MoE but never confirmed.
 
 The practical implication: MoE models at a given quality level require less compute per inference call, but need to load the full model into memory. **That second half is now the binding constraint** - GLM-5.3 at 753B is roughly 756 GB in FP8 and exceeds an 8x80GB node, and DeepSeek-V4-Pro is roughly 893 GB. The models a team can realistically self-host are in the 27B-to-320B band, regardless of how favourable the active-parameter count looks.
 
@@ -2023,6 +2034,7 @@ Two practical consequences. First, **published benchmark results for these confi
 - [DeepSeek API Pricing](https://api-docs.deepseek.com/quick_start/pricing): the current V4 model list and the peak/off-peak price table
 - [DeepSeek API Updates](https://api-docs.deepseek.com/updates): the full changelog, including the July 2026 alias discontinuation, the V4-Pro GA, and the 10 September 2026 V4.1-Flash release with the V4-Flash retirement and V4-Pro continuation notice
 - [DeepSeek-V4.1-Flash on Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash): architecture, parameter counts, reasoning-effort scale and the MIT licence (10 September 2026)
+- [DeepSeek-V4 Preview Release](https://api-docs.deepseek.com/news/news260424) (24 April 2026), [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) and [DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) on Hugging Face, fetched 1 January 2027: 1.6T total and 49B active for the April model; Hugging Face's listing gives 1.6T and 1.7T for the two repositories, and the 0813 card states no count
 - [Alibaba Cloud Model Studio models](https://www.alibabacloud.com/help/en/model-studio/models): the current Qwen text-generation line-up and model IDs
 - [Alibaba Cloud Model Studio: newly released models](https://www.alibabacloud.com/help/en/model-studio/newly-released-models): `qwen3.8-max-0902`, Qwen3.8-Omni-Flash and the other September 2026 releases
 - [Qwen-Image-2.1](https://qwen.ai/blog?id=qwen-image-2.1): Qwen's 14 September 2026 release post
@@ -2037,9 +2049,9 @@ Two practical consequences. First, **published benchmark results for these confi
 - [Xiaomi MiMo-V2.6-Pro-RL on Hugging Face](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL): specifications and MIT licence (21 September 2026)
 - [Tencent Hy4-preview on Hugging Face](https://huggingface.co/tencent/Hy4-preview): specifications, known issues and Apache 2.0 licence (27 August 2026)
 - [Tencent Hy4](https://huggingface.co/tencent/Hy4), [Hy4-flash](https://huggingface.co/tencent/Hy4-flash) and [Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) on Hugging Face, their `LICENSE` files (Tencent Hy License, Version 1.0), commit histories and the [Hy4 GitHub README](https://github.com/Tencent-Hunyuan/Hy4), read 1 January 2027
-- [xAI Model Catalogue](https://docs.x.ai/developers/models): current Grok models, context windows, and tiered pricing
-- [Grok 4.7 developer guide](https://docs.x.ai/developers/grok-4-7.md): Grok 4.7's context, cutoff, reasoning levels, pricing and prompt-caching advice (September 2026)
-- [xAI release notes](https://docs.x.ai/docs/release-notes.md): Grok 4.7, `grok-voice-transcribe-2.0` and the `grok-imagine-image-quality` retirement
+- [SpaceXSI models list](https://docs.grok.com/developers/models) (formerly at docs.x.ai): current Grok models, context windows, and tiered pricing
+- [Grok 4.7 developer guide](https://docs.x.ai/developers/grok-4-7.md): Grok 4.7's context, cutoff, reasoning levels, pricing and prompt-caching advice (September 2026); on 1 January 2027 the address redirects to the Grok 5 Beta page
+- [SpaceXSI release notes](https://docs.x.ai/docs/release-notes.md): Grok 4.7, `grok-voice-transcribe-2.0` and the `grok-imagine-image-quality` retirement
 - [Cohere Models](https://docs.cohere.com/docs/models): full current catalogue with context windows, deprecations, and retirements
 - [Introducing Command A+](https://cohere.com/blog/command-a-plus): the 20 May 2026 announcement and Apache 2.0 release
 - [Cohere changelog](https://docs.cohere.com/changelog): North Small Translate (9 September 2026), Cohere Parse (27 August 2026) and the tiny-aya releases
@@ -2083,7 +2095,7 @@ Two practical consequences. First, **published benchmark results for these confi
 - [Reflection, "Introducing Beam"](https://reflection.ai/blog/introducing-beam) (5 October 2026) and [Beam-1.0-501B-A23B on Hugging Face](https://huggingface.co/reflection/Beam-1.0-501B-A23B) (Apache 2.0)
 - [NVIDIA, Nemotron 3.5 Super VL and Bolt](https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/) (15 October 2026)
 - [Cohere changelog](https://docs.cohere.com/changelog): Embed 5 (30 September 2026) and Rerank 5 (21 October 2026)
-- [xAI release notes](https://docs.x.ai/developers/release-notes), fetched 25 October 2026: Grok Voice 3.0 and the "SpaceXSI" name
+- [SpaceXSI release notes](https://docs.x.ai/developers/release-notes), fetched 25 October 2026: Grok Voice 3.0 and the "SpaceXSI" name
 - [AWS, "Announcing Amazon Nova 2.5 Sonic"](https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-nova-2.5-sonic/) (5 October 2026)
 - [Anthropic, "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (21 December 2026)
 - [What's new in Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6) and [What's new in Claude Sonnet 5.6](https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6), fetched 31 December 2026: breaking changes, pricing and platform availability
@@ -2115,7 +2127,10 @@ Two practical consequences. First, **published benchmark results for these confi
 - [Gemini API release notes](https://aistudio.google.com/docs/changelog), [pricing](https://aistudio.google.com/docs/pricing), [deprecations](https://aistudio.google.com/docs/deprecations) and the [Gemini 4 Hydrogen model page](https://aistudio.google.com/docs/models/gemini-4-hydrogen), fetched 1 January 2027: Omni 1.2 Flash (5 November), the Gemini 2.5 routing (1 December), the Omni 1.1 Flash deprecation and Gemini Transcribe 1 (10 December), Gemini Live 1 (16 December), the Gemini 3.x Flash rates from 1 January 2027 and Hydrogen's context
 - [Artificial Analysis, Gemini 4 Carbon model page](https://artificialanalysis.ai/models/gemini-4-carbon), fetched 1 January 2027: Intelligence Index v5.1.1 scores and rank
 - [Amazon Bedrock model lifecycle (Legacy)](https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html), fetched 1 January 2027: the Nova Canvas and Nova Reel End-of-Life and the Stability AI Legacy dates
-- [xAI release notes](https://docs.grok.com/developers/release-notes) (now at `docs.grok.com`; `docs.x.ai` answers with a 301 redirect), fetched 1 January 2027: the `grok-imagine-image-quality` retirement, and no new model in December 2026
+- [SpaceXSI release notes](https://docs.grok.com/developers/release-notes) (now at `docs.grok.com`; `docs.x.ai` answers with a 301 redirect), fetched 1 January 2027: the `grok-imagine-image-quality` retirement, and no Grok 5 entry
+- [Introducing Grok 5, SpaceXSI news](https://spacexsi.com/news/grok-5) (31 December 2026) and the [Grok 5 Beta docs page](https://docs.grok.com/developers/grok-5-beta) (last updated 31 December 2026), both fetched 1 January 2027: beta access, context, output limit, prices, the 1.8 trillion parameter figure and SpaceXSI's own benchmark table
+- [SpaceX Super Intelligence](https://spacexsi.com/) and its [privacy policy](https://spacexsi.com/legal/privacy-policy) (last updated 11 December 2026), fetched 1 January 2027: the name SpaceX Super Intelligence LLC and the short form SpaceXSI
+- [GitHub Copilot models deprecated on October 19, 2026, GitHub Changelog](https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026/), read 1 January 2027: Grok 4.5 deprecated with Grok 4.7 as the suggested alternative
 - [Meta Model API pricing and rate limits](https://dev.meta.ai/docs/pricing-rate-limits), fetched 1 January 2027: the removal of the Contributor variants on 16 December 2026, and the Muse Spark, Muse Ember, Muse Image 2 and Muse Video 2 prices
 - [Muse-Glimmer-1.5-30B on Hugging Face](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B), fetched 1 January 2027, and Meta's [Muse Glimmer 1.5 post](https://research.meta.ai/blog/muse-glimmer-1-5) (18 December 2026)
 - [DeepSeek API change log](https://api-docs.deepseek.com/updates), fetched 1 January 2027: the V4.1-Flash-1214 update (14 December 2026) and image search (25 December 2026)
@@ -2130,3 +2145,7 @@ Two practical consequences. First, **published benchmark results for these confi
 - [Amazon Science, Introducing Chronos-3](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language) (4 December 2026), fetched 1 January 2027
 - [Alibaba Cloud Model Studio, newly released models](https://www.alibabacloud.com/help/en/model-studio/newly-released-models), fetched 1 January 2027: the December Qwen, Wan and HappyWan releases
 - [Ai2, Training the next Olmo with Google Cloud TPUs](https://allenai.org/blog/google-cloud-neurips) (10 December 2026), and the [allenai models on Hugging Face](https://huggingface.co/allenai), checked 1 January 2027
+- [DeepSeek-V4.1-Flash-1214 on Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (model card, MIT licence, 1M context window, Jinja template "for reference only"; repository created 12 December 2026) and [DeepSeek Models & Pricing](https://api-docs.deepseek.com/quick_start/pricing) (`deepseek-flash` served by 1214, 1M context, 384K maximum output), both fetched 1 January 2027
+- [MiniMax, "MiniMax M4: The Intelligence Frontier Under Compute Constraints"](https://www.minimax.io/blog/m4) (undated post, linked from the 3 December 2026 release note), the [MiniMax pricing overview](https://platform.minimax.io/docs/guides/pricing-paygo) and the [MiniMax-M4 GitHub repository](https://github.com/MiniMax-AI/MiniMax-M4) (no licence file), all fetched 1 January 2027
+- [Baidu, "Introducing ERNIE 5.5 Flash Preview"](https://ernie.baidu.com/release/ernie-5-5-flash-preview/) (11 November 2026), fetched 1 January 2027: the announcement, the Qianfan API and the Apache 2.0 plan for the weights
+- [Tencent Hy License, Version 1.0](https://huggingface.co/tencent/Hy4/blob/main/LICENSE), the `LICENSE` file in the Hy4, Hy4-flash and Hy4.1-flash repositories (identical in all three), read in full on 1 January 2027: sections 10.1 to 10.3
