@@ -1,5 +1,5 @@
 ---
-title: "Media CDN - Content Delivery for Streaming and Media"
+title: "Media CDN: Content Delivery for Streaming and Media"
 description: "Google Media CDN is a high-performance content delivery network optimized for streaming video, large file delivery, and media-rich applications using Google's global edge network."
 date: 2026-03-28
 categories: [Tools]
@@ -11,7 +11,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-Google Media CDN is a content delivery network purpose-built for media and large-scale content delivery. It runs on the same global edge infrastructure that delivers YouTube, serving content from over 1,300 edge locations in more than 200 countries and territories. Media CDN is designed for streaming video (live and on-demand), large file downloads, game updates, and other media-heavy workloads that require high throughput, low latency, and massive scale. It is distinct from Cloud CDN, Google's general-purpose CDN -- Media CDN is optimized specifically for media delivery with higher throughput guarantees and advanced media-specific features.
+Google Media CDN is a content delivery network purpose-built for media and large-scale content delivery. It runs on the same global edge infrastructure that delivers YouTube, serving content from over 1,300 edge locations in more than 200 countries and territories. Media CDN is designed for streaming video (live and on-demand), large file downloads, game updates, and other media-heavy workloads that require high throughput, low latency, and massive scale. It is distinct from Cloud CDN, Google's general-purpose CDN: Media CDN is optimized specifically for media delivery with higher throughput guarantees and advanced media-specific features.
 
 Media CDN integrates with Google Cloud's media processing services to form a complete media pipeline. Video content stored in Cloud Storage can be transcoded using the Transcoder API (for adaptive bitrate encoding in HLS and DASH formats), protected with DRM, and delivered through Media CDN to global audiences. For AI-enhanced media pipelines, upstream services like Video Intelligence API, Speech-to-Text (for subtitle generation), and Translation API (for subtitle localization) process content before it reaches the delivery layer. Media CDN handles the last mile, ensuring that processed content reaches viewers with minimal buffering and startup latency.
 

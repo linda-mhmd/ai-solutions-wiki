@@ -1,5 +1,5 @@
 ---
-title: "Feature Stores for Machine Learning - A Practical Guide"
+title: "Feature Stores for Machine Learning: A Practical Guide"
 description: "What feature stores are, why they matter, how to choose one, and practical implementation guidance for ML feature management."
 date: 2026-03-28
 categories: [Guides]

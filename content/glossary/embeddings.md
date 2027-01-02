@@ -1,5 +1,5 @@
 ---
-title: "Embeddings - Vector Representations for AI Search"
+title: "Embeddings: Vector Representations for AI Search"
 description: "What embeddings are, how they enable semantic search, which embedding models to use, and how to choose vector database infrastructure."
 date: 2026-03-24
 categories: [Glossary]

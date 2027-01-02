@@ -1,5 +1,5 @@
 ---
-title: "AI Tenant Support - Repairs, Scheduling, and Vendor Coordination"
+title: "AI Tenant Support: Repairs, Scheduling, and Vendor Coordination"
 description: "Automated repair request intake, vendor scheduling, and tenant communication for property management operations."
 date: 2026-03-24
 categories: [Solutions]

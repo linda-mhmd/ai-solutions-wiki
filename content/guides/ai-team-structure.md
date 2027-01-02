@@ -1,5 +1,5 @@
 ---
-title: "AI Team Structure - Building Effective AI Organizations"
+title: "AI Team Structure: Building Effective AI Organizations"
 description: "How to structure AI teams within an organization, covering centralized vs embedded models, role definitions, reporting structures, and scaling patterns."
 date: 2026-03-28
 categories: [Guides]

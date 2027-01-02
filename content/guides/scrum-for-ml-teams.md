@@ -1,5 +1,5 @@
 ---
-title: "Scrum for Machine Learning Teams - A Practical Guide"
+title: "Scrum for Machine Learning Teams: A Practical Guide"
 description: "How to implement Scrum in ML teams, covering sprint cadence, role adaptations, backlog structure, and ceremony modifications for data science workflows."
 date: 2026-03-28
 categories: [Guides]

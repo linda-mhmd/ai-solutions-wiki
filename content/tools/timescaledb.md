@@ -1,5 +1,5 @@
 ---
-title: "TimescaleDB - Time-Series Database on PostgreSQL"
+title: "TimescaleDB: Time-Series Database on PostgreSQL"
 description: "TimescaleDB is an open-source time-series database built as a PostgreSQL extension, optimized for fast ingest and complex queries on time-stamped data."
 date: 2026-03-28
 categories: [Tools]

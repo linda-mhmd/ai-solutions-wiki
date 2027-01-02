@@ -1,5 +1,5 @@
 ---
-title: "AWS IoT Core - IoT Platform for AI Applications"
+title: "AWS IoT Core: IoT Platform for AI Applications"
 description: "A comprehensive reference for AWS IoT Core: device connectivity, message routing, rules engine, and integration patterns for IoT-driven AI and ML workloads."
 date: 2026-03-28
 categories: [Tools]

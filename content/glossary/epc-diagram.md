@@ -1,5 +1,5 @@
 ---
-title: "EPC Diagram - Event-driven Process Chain"
+title: "EPC Diagram: Event-driven Process Chain"
 description: "A flowchart-based modeling notation for business processes, originating from the ARIS framework."
 date: 2026-03-28
 categories: [Glossary]

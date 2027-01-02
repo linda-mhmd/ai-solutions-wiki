@@ -1,5 +1,5 @@
 ---
-title: "CI/CD - Continuous Integration and Continuous Delivery"
+title: "CI/CD: Continuous Integration and Continuous Delivery"
 description: "What CI/CD is, why it matters for AI projects, the tools involved, and the AI-specific considerations that extend standard pipelines."
 date: 2026-03-25
 categories: [Glossary]

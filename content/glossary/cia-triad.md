@@ -1,5 +1,5 @@
 ---
-title: "CIA Triad - Confidentiality, Integrity, Availability"
+title: "CIA Triad: Confidentiality, Integrity, Availability"
 description: "The three fundamental objectives of information security that guide the design and evaluation of security controls."
 date: 2026-03-28
 categories: [Glossary]

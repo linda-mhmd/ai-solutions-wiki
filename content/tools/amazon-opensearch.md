@@ -1,5 +1,5 @@
 ---
-title: "Amazon OpenSearch Service - Search and Analytics for AI"
+title: "Amazon OpenSearch Service: Search and Analytics for AI"
 description: "Using Amazon OpenSearch Service for vector search, full-text search, and log analytics in AI-powered applications."
 date: 2026-03-25
 categories: [Tools]

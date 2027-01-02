@@ -1,5 +1,5 @@
 ---
-title: "Amazon Bedrock vs Google Vertex AI - Cloud AI Platforms Compared"
+title: "Amazon Bedrock vs Google Vertex AI: Cloud AI Platforms Compared"
 description: "Comparing Amazon Bedrock and Google Vertex AI (now Gemini Enterprise Agent Platform) for models, fine-tuning, RAG, and agents."
 date: 2026-03-28
 last_verified: 2026-09-25

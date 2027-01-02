@@ -1,5 +1,5 @@
 ---
-title: "VPC - Virtual Private Cloud"
+title: "VPC: Virtual Private Cloud"
 description: "What a VPC is, how it provides network isolation on AWS, and essential VPC design considerations for AI workloads."
 date: 2026-03-28
 categories: [Glossary]

@@ -1,5 +1,5 @@
 ---
-title: "AI for Document Workflows - From Intake to Archive"
+title: "AI for Document Workflows: From Intake to Archive"
 description: "End-to-end document automation covering intake, classification, extraction, validation, routing, and archive. AWS services at each stage."
 date: 2026-03-24
 categories: [Guides]

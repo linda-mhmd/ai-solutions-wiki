@@ -1,0 +1,83 @@
+{{- /* One entry of the community programs list (/community-programs/).
+       Input: dict "p" (the entry from data/programs/programs.yaml) and "d" (the whole data file,
+       for its labels). Facts from the program's own pages, each with the page it came from.
+       No names of members or staff. The data-* attributes feed the filters in static/js/programs.js. */ -}}
+{{- $p := .p -}}
+{{- $d := .d -}}
+{{- $kindLabel := index $d.kinds $p.kind | default $p.kind -}}
+{{- $st := index $d.statuses $p.status -}}
+{{- $topics := slice -}}{{- range $p.topics -}}{{- $topics = $topics | append (index $d.topics . | default .) -}}{{- end -}}
+{{- $text := lower (printf "%s %s %s %s %s" $p.name $p.owner $kindLabel (delimit $topics " ") $p.audience) -}}
+{{- $apply := "" -}}{{- with $p.apply -}}{{- with .url -}}{{- $apply = . -}}{{- end -}}{{- end -}}
+<li class="ev-row pg-row" data-pg data-id="{{ $p.id }}" data-kind="{{ $p.kind }}" data-status="{{ $p.status }}" data-topics="{{ delimit $p.topics " " }}" data-for="{{ delimit ($p.for | default slice) " " }}" data-cost="{{ $p.cost }}" data-text="{{ $text }}">
+  <div class="ev-when">
+    <span class="pg-owner">{{ $p.owner }}</span>
+  </div>
+  <div class="ev-main">
+    <a class="ev-name" href="{{ $p.url }}" rel="noopener external">{{ $p.name }}</a>
+    <div class="ev-meta">
+      {{- with $p.audience }}{{ $la := lower . }}
+        {{- if or (hasPrefix $la "not stated") (hasPrefix $la "not confirmed") }}
+        {{- else if hasPrefix $la "open to" }}<span>{{ . | strings.FirstUpper }}</span>
+        {{- else if or (hasPrefix $la "anyone") (hasPrefix $la "everyone") }}<span>Open to {{ . }}</span>
+        {{- else }}<span>For {{ . }}</span>{{ end }}
+      {{- end -}}
+      {{- with $p.regions }}{{ if ne . "not stated" }}<span>{{ . | strings.FirstUpper }}</span>{{ end }}{{ end -}}
+      {{- with index $d.costs $p.cost }}<span>{{ . }}</span>{{ end -}}
+    </div>
+    <p class="pg-what">{{ $p.what }}</p>
+    {{- with $p.status_note }}<p class="pg-status-note"><b>{{ $st.label }}.</b> {{ . }}</p>{{ end }}
+    <details class="pg-more">
+      <summary>Benefits, who can join, how people are chosen, how to apply</summary>
+      <div class="pg-more-body">
+        {{- with $p.offers }}
+        <h4>What members get</h4>
+        <ul>{{ range . }}{{ partial "programs-fact.html" . }}{{ end }}</ul>
+        {{- end }}
+        {{- with $p.criteria }}
+        <h4>Who can join</h4>
+        <ul>{{ range . }}{{ partial "programs-fact.html" . }}{{ end }}</ul>
+        {{- end }}
+        {{- with $p.selection }}
+        <h4>How people are chosen, in the program's own words</h4>
+        <ul>{{ range . }}{{ partial "programs-fact.html" . }}{{ end }}</ul>
+        {{- end }}
+        <dl class="pg-facts">
+          {{- with $p.apply }}
+          <dt>How to join</dt>
+          <dd>{{ with .how }}{{ . | strings.FirstUpper }}{{ end }}{{ with .url }}: <a href="{{ . }}" rel="noopener external">{{ if eq $p.status "open" }}apply here{{ else }}the program's join page{{ end }}</a>{{ end }}{{ with .quote }} <q class="pg-q">{{ . }}</q>{{ end }}{{ with .quote_url }} <a class="pg-src" href="{{ . }}" rel="noopener external">Source</a>{{ end }}</dd>
+          {{- end }}
+          {{- with $p.when }}
+          <dt>When</dt>
+          <dd>{{ .text }}{{ with .url }} <a class="pg-src" href="{{ . }}" rel="noopener external">Source</a>{{ end }}</dd>
+          {{- end }}
+          {{- with $p.cost_note }}<dt>Cost</dt><dd>{{ . | strings.FirstUpper }}</dd>{{ end }}
+          {{- with $p.term }}{{ if ne . "not stated" }}<dt>Term</dt><dd>{{ . | strings.FirstUpper }}</dd>{{ end }}{{ end }}
+          {{- with $p.size }}{{ if ne . "not stated" }}<dt>Size</dt><dd>{{ . | strings.FirstUpper }}</dd>{{ end }}{{ end }}
+        </dl>
+        {{- /* Each link is named by its site, numbered when one site has several pages. Paths are not
+               shown: some carry the name of the person who wrote the post, and names stay off this list.
+               A source is "read" when its saved copy held the page's own text; a page that answered
+               with only its title (it needs JavaScript) or with an error is listed apart. */ -}}
+        {{- $hosts := slice }}{{ range $p.sources }}{{ $hosts = $hosts | append ((urls.Parse .url).Host | strings.TrimPrefix "www.") }}{{ end }}
+        {{- $links := dict "read" slice "unread" slice }}
+        {{- range $i, $s := $p.sources }}{{ $h := index $hosts $i }}{{ $n := 0 }}{{ $k := 0 }}{{ range $j, $x := $hosts }}{{ if eq $x $h }}{{ $n = add $n 1 }}{{ if le $j $i }}{{ $k = add $k 1 }}{{ end }}{{ end }}{{ end }}
+          {{- $a := printf "<a href=\"%s\" rel=\"noopener external\">%s%s</a>" $s.url $h (cond (gt $n 1) (printf ", page %d" $k) "") }}
+          {{- $g := cond (ne $s.read false) "read" "unread" }}
+          {{- $links = merge $links (dict $g ((index $links $g) | append $a)) }}
+        {{- end }}
+        {{- with index $links "read" }}
+        <p class="pg-sources">Checked against the program's own pages on {{ (time.AsTime $p.checked_on).Format "2 January 2006" }}: {{ delimit . " · " | safeHTML }}</p>
+        {{- end }}
+        {{- with index $links "unread" }}
+        <p class="pg-sources pg-sources--unread">Could not be read as text: {{ delimit . " · " | safeHTML }}</p>
+        {{- end }}
+      </div>
+    </details>
+    <div class="ev-topics">{{ range $p.topics }}<a class="ev-topic" href="?topic={{ . }}#pg-app" data-pg-topic="{{ . }}" title="Show only this topic">{{ index $d.topics . | default . }}</a>{{ end }}<span class="ev-checked">Checked {{ (time.AsTime $p.checked_on).Format "2 Jan 2006" }}</span></div>
+  </div>
+  <div class="ev-tags">
+    <span class="ev-badge pg-badge pg-badge--{{ $p.status }}" title="{{ $st.title }}">{{ $st.label }}</span>
+    {{- if and $apply (in (slice "open" "periodic") $p.status) }}<a class="ev-badge ev-badge--cfp" href="{{ $apply }}" rel="noopener external">{{ if eq $p.status "open" }}Apply{{ else }}Join page{{ end }}</a>{{ end -}}
+  </div>
+</li>

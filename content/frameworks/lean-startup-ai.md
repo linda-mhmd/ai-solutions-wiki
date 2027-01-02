@@ -1,5 +1,5 @@
 ---
-title: "Lean Startup for AI - Validated Learning with AI Products"
+title: "Lean Startup for AI: Validated Learning with AI Products"
 description: "Applying Lean Startup methodology to AI product development: hypothesis-driven experiments, MVPs with AI, and pivoting based on evidence."
 date: 2026-03-28
 categories: [Frameworks]

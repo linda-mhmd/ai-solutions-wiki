@@ -1,5 +1,5 @@
 ---
-title: "PRINCE2 - Projects IN Controlled Environments"
+title: "PRINCE2: Projects IN Controlled Environments"
 description: "A structured, process-based project management methodology originally developed by the UK government."
 date: 2026-03-28
 categories: [Glossary]

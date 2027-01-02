@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Whisper - Open-Source Speech Recognition"
+title: "OpenAI Whisper: Open-Source Speech Recognition"
 description: "Whisper is an open-source automatic speech recognition model by OpenAI that provides robust, multilingual speech-to-text transcription."
 date: 2026-03-28
 categories: [Tools]

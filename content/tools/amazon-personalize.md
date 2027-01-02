@@ -1,5 +1,5 @@
 ---
-title: "Amazon Personalize - ML-Powered Recommendations"
+title: "Amazon Personalize: ML-Powered Recommendations"
 description: "A comprehensive reference for Amazon Personalize: building recommendation engines, real-time personalization, and campaign management for enterprise applications."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "ReAct Pattern - Reasoning and Acting in AI Agents"
+title: "ReAct Pattern: Reasoning and Acting in AI Agents"
 description: "The ReAct pattern interleaves chain-of-thought reasoning with tool actions, enabling AI agents to think before they act and adjust based on observations."
 date: 2026-03-28
 categories: [Patterns]

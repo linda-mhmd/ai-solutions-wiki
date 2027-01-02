@@ -1,5 +1,5 @@
 ---
-title: "Cloud Armor - Web Application Firewall and DDoS Protection"
+title: "Cloud Armor: Web Application Firewall and DDoS Protection"
 description: "Google Cloud Armor provides web application firewall (WAF), DDoS protection, and adaptive security policies for applications deployed on Google Cloud."
 date: 2026-03-28
 categories: [Tools]
@@ -15,7 +15,7 @@ Google Cloud Armor is a web application firewall (WAF) and DDoS protection servi
 
 Cloud Armor's security policies consist of rules that evaluate incoming requests against configurable conditions and take actions (allow, deny, rate-limit, redirect, or throttle). Rules can match on IP addresses, IP ranges, geographic regions, HTTP headers, request paths, query parameters, and custom expressions using the Common Expression Language (CEL). Pre-configured WAF rules based on the OWASP ModSecurity Core Rule Set protect against common web vulnerabilities including SQL injection, cross-site scripting (XSS), remote code execution, and local file inclusion. Adaptive Protection uses machine learning to detect and mitigate Layer 7 DDoS attacks by analyzing traffic patterns and automatically suggesting rules to block anomalous traffic.
 
-For AI-powered applications, Cloud Armor is essential for protecting public-facing inference endpoints and APIs. As organizations expose AI capabilities through APIs -- chatbots, document processing endpoints, recommendation services -- they become targets for abuse, scraping, and DDoS attacks. Cloud Armor's rate limiting prevents individual clients from overwhelming AI inference endpoints, while bot management features distinguish legitimate users from automated scrapers. Named IP address lists allow quick blocking of known malicious networks, and the preview mode lets teams evaluate rule impact before enforcement.
+For AI-powered applications, Cloud Armor is essential for protecting public-facing inference endpoints and APIs. As organizations expose AI capabilities through APIs (chatbots, document processing endpoints, recommendation services), they become targets for abuse, scraping, and DDoS attacks. Cloud Armor's rate limiting prevents individual clients from overwhelming AI inference endpoints, while bot management features distinguish legitimate users from automated scrapers. Named IP address lists allow quick blocking of known malicious networks, and the preview mode lets teams evaluate rule impact before enforcement.
 
 ## Key Capabilities
 

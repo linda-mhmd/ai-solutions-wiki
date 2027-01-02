@@ -4,8 +4,8 @@ description: "How to build voice-enabled AI applications, covering speech-to-tex
 date: 2026-03-28
 categories: [Guides]
 tags: [voice-AI, speech, NLP, conversational-AI, AI-development]
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -27,7 +27,7 @@ Total latency is the sum of all four stages plus network overhead. Each stage mu
 
 ### Speech-to-speech models: the alternative to the four-stage cascade
 
-Native audio-to-audio models collapse STT, response generation, and TTS into one real-time session, which removes the hand-offs between stages and handles interruptions natively. As of September 2026 two are generally available: OpenAI's **GPT-Live 1** (`gpt-live-1`, GA 10 September 2026 on the `v1/live/sessions` endpoint; full duplex, delegates reasoning and tool use to a backend model or your own agent; $0.05 per minute billed per second, plus backend model usage) [1] and Google's **Gemini 3.8 Live** (`gemini-3.8-live`, GA 15 September 2026 on the Live API, with a `gemini-3.8-live-extended-thinking` variant for heavier background reasoning) [2]. The cascade in this guide is still the better fit when you need a specific STT or TTS vendor, custom vocabulary, per-stage logging for compliance, or SSML-level control over the voice; speech-to-speech is the faster path to natural turn-taking.
+Native audio-to-audio models collapse STT, response generation, and TTS into one real-time session, which removes the hand-offs between stages and handles interruptions natively. In September 2026 two were generally available: OpenAI's **GPT-Live 1** (`gpt-live-1`, GA 10 September 2026 on the `v1/live/sessions` endpoint; full duplex, delegates reasoning and tool use to a backend model or your own agent; $0.05 per minute billed per second, plus backend model usage) [1] and Google's **Gemini 3.8 Live** (`gemini-3.8-live`, GA 15 September 2026 on the Live API, with a `gemini-3.8-live-extended-thinking` variant for heavier background reasoning) [2]. The Gemini entry has not been re-checked since. OpenAI has shipped two point releases on the same endpoint. **GPT-Live-1.1** (19 November 2026) "improves pronunciation, accent consistency, and transcription in multilingual voice conversations" [3]. **GPT-Live-1.2** (18 December 2026) "accepts live video input during a voice conversation" [3]. The `gpt-live-1.2` model page prices an active session at $0.05 per minute for audio, $0.07 per minute while sharing video and $0.02 per minute on standby, and backend model and tool usage is billed separately [4]. The 1.2 release also added a `speech_eagerness` parameter that sets how quickly the model responds, and OpenAI says it brings the number of API voices to 40 [5]. `gpt-live-1` is now deprecated: it shuts down on **1 June 2027**, and OpenAI names `gpt-live-1.1` as the replacement [1][6]. The cascade in this guide is still the better fit when you need a specific STT or TTS vendor, custom vocabulary, per-stage logging for compliance, or SSML-level control over the voice; speech-to-speech is the faster path to natural turn-taking.
 
 ## Speech-to-Text Options
 
@@ -127,5 +127,9 @@ Voice AI is technically complex but produces highly natural user experiences whe
 
 ## Sources
 
-1. OpenAI. "GPT-Live 1" model page and API changelog (10 September 2026). https://developers.openai.com/api/docs/models/gpt-live-1 ; https://developers.openai.com/api/docs/changelog
+1. OpenAI. "GPT-Live 1" model page and API changelog (10 September 2026; model page fetched again 31 December 2026: "Status: Deprecated", shuts down 1 June 2027). https://developers.openai.com/api/docs/models/gpt-live-1 ; https://developers.openai.com/api/docs/changelog
 2. Google. Gemini API changelog, "Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking generally available" (15 September 2026). https://ai.google.dev/gemini-api/docs/changelog
+3. OpenAI. API changelog, entries of 19 November 2026 (GPT-Live-1.1) and 18 December 2026 (GPT-Live-1.2), fetched 31 December 2026. https://developers.openai.com/api/docs/changelog
+4. OpenAI. "GPT-Live-1.2" model page (active, video and standby per-minute rates; fetched 31 December 2026). https://developers.openai.com/api/docs/models/gpt-live-1.2
+5. OpenAI. "Introducing GPT-Live-1.2" (18 December 2026; `speech_eagerness`, 40 API voices; fetched 31 December 2026). https://openai.com/index/introducing-gpt-live-1-2
+6. OpenAI. Deprecations, `gpt-live-1` row (notice 1 December 2026, shutdown 1 June 2027, replacement `gpt-live-1.1`; fetched 31 December 2026). https://developers.openai.com/api/docs/deprecations

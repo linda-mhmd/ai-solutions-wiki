@@ -1,5 +1,5 @@
 ---
-title: "Azure Event Hubs - Big Data Streaming Ingestion"
+title: "Azure Event Hubs: Big Data Streaming Ingestion"
 description: "Azure Event Hubs is a fully managed real-time data streaming platform capable of ingesting millions of events per second for big data and AI analytics pipelines."
 date: 2026-03-28
 categories: [Tools]

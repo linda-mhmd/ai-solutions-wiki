@@ -1,5 +1,5 @@
 ---
-title: "Build-Measure-Learn - The Scientific Method for Product Development"
+title: "Build-Measure-Learn: The Scientific Method for Product Development"
 description: "A complete guide to the Build-Measure-Learn loop from Eric Ries' Lean Startup methodology, covering how to run each sprint as a validated learning experiment, choose the right metrics, and make the pivot-or-persevere decision."
 date: 2026-05-28
 categories: [Guides]

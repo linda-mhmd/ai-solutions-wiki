@@ -1,5 +1,5 @@
 ---
-title: "PMBOK - Project Management Body of Knowledge"
+title: "PMBOK: Project Management Body of Knowledge"
 description: "A comprehensive standard published by PMI that defines project management processes, knowledge areas, and best practices."
 date: 2026-03-28
 categories: [Glossary]

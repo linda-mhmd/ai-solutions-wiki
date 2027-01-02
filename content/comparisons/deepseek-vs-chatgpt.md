@@ -38,7 +38,7 @@ That third option matters more here than in almost any other comparison this wik
 
 Until September 2026 this section could say DeepSeek was cheaper at every tier. That is no longer true. At the top of the range DeepSeek is still far cheaper; at the bottom, OpenAI's new GPT-6 Luna is cheaper than DeepSeek-V4.1-Flash on fresh input and output tokens [1][3].
 
-**DeepSeek API**, per million tokens, current since 10 September 2026. DeepSeek bills peak/off-peak: peak is 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday, and every other hour (weekends, and Chinese public holidays in full) is off-peak at 50% of the peak rate. Ranges below are off-peak - peak [1]:
+**DeepSeek API**, per million tokens, current since 10 September 2026. DeepSeek bills peak/off-peak: peak is 1 am to 4 am and 6 am to 10 am UTC, Monday to Friday, and every other hour (weekends, and Chinese public holidays in full) is off-peak at 50% of the peak rate. Ranges below are off-peak - peak [1]:
 
 | Model | API id | Cache hit (input) | Cache miss (input) | Output | Context |
 |---|---|---|---|---|---|

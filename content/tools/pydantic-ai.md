@@ -1,17 +1,17 @@
 ---
-title: "Pydantic AI - Type-Safe Agent Development"
+title: "Pydantic AI: Type-Safe Agent Development"
 description: "Using Pydantic AI to build AI agents with validated inputs and outputs, Bedrock backend support, and Python type annotations."
 date: 2026-03-25
 categories: [Tools]
 tags: ["ai-agents", "intermediate", "pydantic-ai", "agents", "python", "type-safety", "framework"]
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
 Pydantic AI is a Python agent framework built by the team behind Pydantic, the data validation library used in FastAPI and LangChain. Its core differentiator is type safety: agent inputs, tool parameters, and model outputs are defined with Python type annotations and validated by Pydantic models at runtime. This makes agent code more maintainable and catches integration errors early.
 
-Official documentation: https://pydantic.dev/docs/ai/ (formerly ai.pydantic.dev). The framework reached 1.0 in 2025 and is on the 2.x line as of September 2026 (2.50.0 on PyPI).
+Official documentation: https://pydantic.dev/docs/ai/ (formerly ai.pydantic.dev). The framework reached 1.0 in 2025 and is on the 2.x line: v2.85.0 (28 December 2026) is the latest release on PyPI on 31 December 2026, and PyPI lists Python 3.11 or later as the requirement.
 
 ## Type-Safe Agent Design
 
@@ -91,6 +91,7 @@ LangGraph and Strands may be better fits for complex multi-agent orchestration o
 ## Sources
 
 1. Pydantic AI documentation, "Output" (`output_type`): https://pydantic.dev/docs/ai/ (accessed 25 September 2026)
-2. Pydantic AI documentation, "Bedrock" (`bedrock:` and `bedrock-mantle:` routes): https://ai.pydantic.dev/models/bedrock/
-3. pydantic-ai on PyPI: https://pypi.org/project/pydantic-ai/
+2. Pydantic AI documentation, "Bedrock" (`bedrock:` and `bedrock-mantle:` routes); the old ai.pydantic.dev address redirects here: https://pydantic.dev/docs/ai/models/bedrock/
+3. pydantic-ai on PyPI (v2.85.0, uploaded 28 December 2026; checked 31 December 2026): https://pypi.org/project/pydantic-ai/
 4. Anthropic, "Models overview" (Sonnet 5 on Bedrock is called through an inference profile such as `us.anthropic.claude-sonnet-5`; see the Bedrock model card): https://platform.claude.com/docs/en/about-claude/models/overview
+5. Pydantic AI v2.85.0 release on GitHub (28 December 2026): https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0

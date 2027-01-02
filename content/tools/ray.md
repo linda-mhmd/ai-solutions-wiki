@@ -1,5 +1,5 @@
 ---
-title: "Ray - Distributed AI Compute Framework"
+title: "Ray: Distributed AI Compute Framework"
 description: "A comprehensive reference for Ray: distributed Python computing, Ray Train for ML training, Ray Serve for inference, and scaling AI workloads across clusters."
 date: 2026-03-28
 categories: [Tools]

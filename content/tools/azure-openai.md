@@ -1,5 +1,5 @@
 ---
-title: "Azure OpenAI - Enterprise GPT on Microsoft Cloud"
+title: "Azure OpenAI: Enterprise GPT on Microsoft Cloud"
 description: "A comprehensive reference for Azure OpenAI in Microsoft Foundry: the GPT-6 Astra/Sol/Luna lineup, deployment types and pricing, content filtering, data residency, security advisories, and integration with the Microsoft ecosystem."
 date: 2026-03-28
 categories: [Tools]

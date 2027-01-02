@@ -1,5 +1,5 @@
 ---
-title: "MVVM - Model-View-ViewModel"
+title: "MVVM: Model-View-ViewModel"
 description: "An architectural pattern that uses data binding to connect the View to a ViewModel, enabling separation of UI from business logic."
 date: 2026-03-28
 categories: [Glossary]

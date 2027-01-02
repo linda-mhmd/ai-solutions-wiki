@@ -1,5 +1,5 @@
 ---
-title: "Smart Documentation - AI Keeps Docs in Sync with Code"
+title: "Smart Documentation: AI Keeps Docs in Sync with Code"
 description: "AI monitors code changes and automatically updates or flags outdated documentation, reducing documentation drift."
 date: 2026-03-28
 categories: [Ideas]

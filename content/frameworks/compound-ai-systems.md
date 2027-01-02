@@ -1,5 +1,5 @@
 ---
-title: "Compound AI Systems - Architecture Framework for Multi-Model Coordination"
+title: "Compound AI Systems: Architecture Framework for Multi-Model Coordination"
 description: "How compound AI systems combine multiple models, retrievers, tools, and control logic to achieve capabilities beyond what single models can deliver."
 date: 2026-03-28
 categories: [Frameworks]
@@ -12,7 +12,7 @@ related:
 last_updated: 2026-05-30
 ---
 
-The term "compound AI system" describes an AI system that combines multiple components -- language models, retrievers, code executors, tools, and programmatic control logic -- to accomplish tasks that no single model can handle reliably on its own. The concept was formalized by researchers at Berkeley AI Research (BAIR) in 2024, reflecting a shift in how production AI systems are built: away from monolithic models and toward systems of interacting components.
+The term "compound AI system" describes an AI system that combines multiple components (language models, retrievers, code executors, tools, and programmatic control logic) to accomplish tasks that no single model can handle reliably on its own. The concept was formalized by researchers at Berkeley AI Research (BAIR) in 2024, reflecting a shift in how production AI systems are built: away from monolithic models and toward systems of interacting components.
 
 ## Why Single Models Are Not Enough
 
@@ -48,4 +48,4 @@ Several patterns have emerged for structuring compound AI systems:
 
 ## Why This Framework Matters
 
-The compound AI systems framework shifts the optimization target from model quality to system quality. Improving a production AI system may involve better prompting, better retrieval, better tool integration, or better control logic -- not necessarily a better model. This insight has practical implications for how teams allocate engineering effort and how organizations think about their AI architecture. It also means that AI system development requires software engineering skills alongside ML expertise, because much of the system's behavior is determined by code rather than model weights.
+The compound AI systems framework shifts the optimization target from model quality to system quality. Improving a production AI system may involve better prompting, better retrieval, better tool integration, or better control logic, not necessarily a better model. This insight has practical implications for how teams allocate engineering effort and how organizations think about their AI architecture. It also means that AI system development requires software engineering skills alongside ML expertise, because much of the system's behavior is determined by code rather than model weights.

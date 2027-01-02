@@ -15,7 +15,7 @@ Recursion as a mathematical concept predates computing, with recursive definitio
 
 ## How It Works
 
-**Recursion** requires a base case (the simplest instance that can be solved directly) and a recursive case (where the function reduces the problem and calls itself). The call stack tracks each invocation's state. **Backtracking** explores a solution space as a tree: at each node, it makes a choice, recurses to explore that path, and if the path fails to produce a valid solution (violates constraints), it undoes the choice (backtracks) and tries the next alternative. Pruning -- detecting invalid partial solutions early -- is what makes backtracking dramatically faster than exhaustive brute-force enumeration.
+**Recursion** requires a base case (the simplest instance that can be solved directly) and a recursive case (where the function reduces the problem and calls itself). The call stack tracks each invocation's state. **Backtracking** explores a solution space as a tree: at each node, it makes a choice, recurses to explore that path, and if the path fails to produce a valid solution (violates constraints), it undoes the choice (backtracks) and tries the next alternative. Pruning (detecting invalid partial solutions early) is what makes backtracking dramatically faster than exhaustive brute-force enumeration.
 
 ## Classic Examples
 

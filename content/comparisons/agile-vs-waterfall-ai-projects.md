@@ -1,5 +1,5 @@
 ---
-title: "Agile vs Waterfall for AI Projects - A Structured Comparison"
+title: "Agile vs Waterfall for AI Projects: A Structured Comparison"
 description: "A side-by-side comparison of Agile and Waterfall methodologies for AI projects, with decision criteria and hybrid approach recommendations."
 date: 2026-03-28
 last_verified: 2026-06-14

@@ -1,5 +1,5 @@
 ---
-title: "Amazon Redshift - Cloud Data Warehouse"
+title: "Amazon Redshift: Cloud Data Warehouse"
 description: "A comprehensive reference for Amazon Redshift: columnar data warehousing, ML integration, and analytics patterns for AI-driven enterprise data platforms."
 date: 2026-03-28
 categories: [Tools]

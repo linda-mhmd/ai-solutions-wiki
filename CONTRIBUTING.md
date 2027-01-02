@@ -6,7 +6,7 @@ Thank you for your interest in AI Solutions Wiki. Before anything else, the impo
 
 The best thing you can do is reach out and talk to me. Ask a question, tell me what is wrong, suggest a topic, share how you are using the wiki, or just say hello. I genuinely want the conversation, and it is the way I most enjoy people getting involved.
 
-- **[Book a free call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/)** - the easiest way to talk to me directly
+- **[Book a free call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/)** - the easiest way to talk to me directly
 - **[Message me on LinkedIn](https://www.linkedin.com/in/linda-mohamed/)** - questions, ideas, or feedback
 - **[lindamohamed.com](https://www.lindamohamed.com)** - consulting, speaking, workshops, and advisory
 

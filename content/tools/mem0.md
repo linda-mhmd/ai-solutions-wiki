@@ -1,5 +1,5 @@
 ---
-title: "Mem0 - Persistent Memory for AI Agents"
+title: "Mem0: Persistent Memory for AI Agents"
 description: "What Mem0 is, how it adds a drop-in persistent memory layer between an LLM and a vector store, how it extracts and recalls facts, and when it fits versus a full agent runtime or a graph memory."
 date: 2026-06-14
 lastmod: 2026-10-25

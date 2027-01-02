@@ -1,5 +1,5 @@
 ---
-title: "Async Job Queues - A Production Pattern for AI Applications"
+title: "Async Job Queues: A Production Pattern for AI Applications"
 description: "How to offload slow operations: AI inference, video processing, file handling: from HTTP request cycles using job queues. Covers BullMQ, Celery, pg-boss, SQS, retry logic, dead letter queues, and monitoring."
 date: 2026-05-28
 categories: [Guides]

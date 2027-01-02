@@ -1,5 +1,5 @@
 ---
-title: "BPMN - Business Process Model and Notation"
+title: "BPMN: Business Process Model and Notation"
 description: "A standardized graphical notation for specifying business processes in workflow and process diagrams."
 date: 2026-03-28
 categories: [Glossary]

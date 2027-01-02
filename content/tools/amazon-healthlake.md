@@ -1,5 +1,5 @@
 ---
-title: "Amazon HealthLake - Healthcare Data Store"
+title: "Amazon HealthLake: Healthcare Data Store"
 description: "AWS HealthLake reference: FHIR R4 healthcare data store with built-in medical NLP and SQL-on-FHIR analytics for health AI."
 date: 2026-03-28
 categories: [Tools]

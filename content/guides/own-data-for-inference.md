@@ -1,5 +1,5 @@
 ---
-title: "Why Your AI Output Sounds Generic - And How to Fix It With Your Own Data"
+title: "Why Your AI Output Sounds Generic: And How to Fix It With Your Own Data"
 description: "The difference between prompting and grounding. Five stages from zero context to production-ready assets. The Personal Inference Pack concept."
 date: 2026-03-24
 categories: [Guides]

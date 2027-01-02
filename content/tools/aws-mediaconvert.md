@@ -1,5 +1,5 @@
 ---
-title: "AWS Elemental MediaConvert - Video Processing at Scale"
+title: "AWS Elemental MediaConvert: Video Processing at Scale"
 description: "Using AWS Elemental MediaConvert for transcoding, format conversion, and video processing in AI media pipelines."
 date: 2026-03-25
 categories: [Tools]

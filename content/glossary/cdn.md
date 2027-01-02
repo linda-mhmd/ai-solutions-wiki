@@ -1,5 +1,5 @@
 ---
-title: "CDN - Content Delivery Network"
+title: "CDN: Content Delivery Network"
 description: "What CDNs do, how CloudFront accelerates content delivery, and when to use a CDN for AI application frontends."
 date: 2026-03-28
 categories: [Glossary]

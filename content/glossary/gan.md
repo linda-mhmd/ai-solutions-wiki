@@ -1,5 +1,5 @@
 ---
-title: "GAN - Generative Adversarial Network"
+title: "GAN: Generative Adversarial Network"
 description: "What GANs are, how generator-discriminator training works, and where GANs remain relevant alongside diffusion models."
 date: 2026-03-28
 categories: [Glossary]

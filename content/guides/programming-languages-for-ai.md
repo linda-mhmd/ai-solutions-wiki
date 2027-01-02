@@ -1,5 +1,5 @@
 ---
-title: "Programming Languages for AI - Python, TypeScript, HCL"
+title: "Programming Languages for AI: Python, TypeScript, HCL"
 description: "A practical guide to the three languages used across a modern AI stack: Python for agents and models, TypeScript for frontends and video rendering, and HCL for infrastructure."
 date: 2026-03-26
 categories: [Guides]

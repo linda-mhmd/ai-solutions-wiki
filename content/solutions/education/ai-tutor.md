@@ -1,5 +1,5 @@
 ---
-title: "AI Tutoring Systems - Personalized Study Plans and Feedback Loops"
+title: "AI Tutoring Systems: Personalized Study Plans and Feedback Loops"
 description: "Adaptive AI tutoring that generates personalized study plans, creates targeted practice, delivers structured feedback, and tracks progress to adjust difficulty over time."
 date: 2026-03-24
 categories: [Solutions]

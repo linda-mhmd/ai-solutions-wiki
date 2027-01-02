@@ -34,7 +34,7 @@ The release notes for 21 October list the SDK and CLI versions that are the firs
 | Ruby (`anthropic` gem) | 2.0.0 | |
 | `ant` CLI | 2.0.0 | Module path is now `github.com/anthropics/anthropic-cli/v2` |
 
-The package registries agree on the date: npm records `@anthropic-ai/sdk` 1.0.0 as published at 16:00 UTC on 21 October, and PyPI records `anthropic` 2.0.0 as uploaded at 15:51 UTC the same day.
+The package registries agree on the date: npm records `@anthropic-ai/sdk` 1.0.0 as published at 4 pm UTC on 21 October, and PyPI records `anthropic` 2.0.0 as uploaded at 3:51 pm UTC the same day.
 
 If you call the API without an SDK, nothing changes until you set the header to `2026-10-21` yourself. If you use an SDK, the guide explains that "your requests use the API version that was current when your SDK's major version was released", so the version changes when you take the new major release.
 
@@ -96,7 +96,7 @@ The new major versions carry breaks of their own, listed in the guide's "SDK and
 
 ### Claude Code can do the migration
 
-Claude Code 2.1.307, published to npm at 20:47 UTC on 21 October, added the command. Its changelog entry reads: "Added `/claude-api api-version` to move Claude API code to API version `2026-10-21`".
+Claude Code 2.1.307, published to npm at 8:47 pm UTC on 21 October, added the command. Its changelog entry reads: "Added `/claude-api api-version` to move Claude API code to API version `2026-10-21`".
 
 ### The licence change
 

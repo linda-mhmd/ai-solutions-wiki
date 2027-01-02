@@ -1,5 +1,5 @@
 ---
-title: "Cloud Vision AI - Image Analysis and Recognition"
+title: "Cloud Vision AI: Image Analysis and Recognition"
 description: "Google Cloud Vision AI provides pre-trained models for image labeling, object detection, OCR, face detection, and explicit content moderation."
 date: 2026-03-28
 categories: [Tools]

@@ -84,7 +84,7 @@ That matters because the large open-weight releases around Beam mostly carry con
 | Date (2026) | What happened |
 |---|---|
 | 5 October | Reflection announces Beam as a preview with a waitlist and says it will "release the weights, technical report, model card, and developer artifacts later this month" |
-| 7 October | The Hugging Face repository is created (repository metadata, 19:52 UTC); creation is not the same as public availability |
+| 7 October | The Hugging Face repository is created (repository metadata, 7:52 pm UTC); creation is not the same as public availability |
 | 8 October | Reflection updates the launch post's benchmark table |
 | 16 October | Reflection's "Beam is now available" post: "Today, we have released Beam's model weights on Hugging Face under an Apache 2.0 license." The same day: the Hugging Face welcome post, the Reflection API public beta, the Mirror CLI coding agent, and the Beam Safety Technical Report |
 | 19 October | The AWS Weekly Roundup lists Beam on SageMaker JumpStart |

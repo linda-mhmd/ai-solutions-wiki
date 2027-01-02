@@ -1,5 +1,5 @@
 ---
-title: "Pub/Sub - Publish-Subscribe Pattern"
+title: "Pub/Sub: Publish-Subscribe Pattern"
 description: "What the pub/sub pattern is, how it enables event-driven architectures, and when to use SNS versus direct messaging."
 date: 2026-03-28
 categories: [Glossary]

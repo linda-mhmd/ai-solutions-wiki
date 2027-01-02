@@ -1,5 +1,5 @@
 ---
-title: "AI Product Metrics - Dual Tracking Product and Model Performance"
+title: "AI Product Metrics: Dual Tracking Product and Model Performance"
 description: "How to track both product metrics and model metrics for AI products, bridging the gap between business outcomes and technical performance."
 date: 2026-03-28
 categories: [Guides]

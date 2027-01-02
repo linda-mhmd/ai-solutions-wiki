@@ -1,5 +1,5 @@
 ---
-title: "CQRS - Command Query Responsibility Segregation"
+title: "CQRS: Command Query Responsibility Segregation"
 description: "What CQRS is, how it separates read and write models, and when this pattern improves AI application architecture."
 date: 2026-03-28
 categories: [Glossary]

@@ -1,5 +1,5 @@
 ---
-title: "Agentic Workflow Patterns - From Simple Chains to Complex Orchestration"
+title: "Agentic Workflow Patterns: From Simple Chains to Complex Orchestration"
 description: "Chain, router, parallel, hierarchical, and loop patterns for AI agents. When to use each, error handling, and fallback strategies."
 date: 2026-03-24
 categories: [Patterns]

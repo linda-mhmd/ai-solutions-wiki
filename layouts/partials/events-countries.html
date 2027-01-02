@@ -1,0 +1,5 @@
+{{- /* ISO 3166-1 alpha-2 code to English name, from data/events/countries.yaml
+       (the same file ci/check_events.py reads for valid codes). Returns a dict. */ -}}
+{{- $names := dict -}}
+{{- range $code, $c := hugo.Data.events.countries -}}{{- $names = merge $names (dict $code $c.name) -}}{{- end -}}
+{{- return $names -}}

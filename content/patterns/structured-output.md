@@ -1,5 +1,5 @@
 ---
-title: "Structured Output - Enforcing JSON and Schema Compliance from LLMs"
+title: "Structured Output: Enforcing JSON and Schema Compliance from LLMs"
 description: "Techniques for getting reliable, machine-parseable structured output from LLMs: JSON mode, schema enforcement, constrained decoding, and validation patterns."
 date: 2026-03-28
 categories: [Patterns]

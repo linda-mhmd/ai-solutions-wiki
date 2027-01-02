@@ -16,11 +16,11 @@ Node.js is a server-side JavaScript runtime built on Google's V8 JavaScript engi
 
 ## Origins and History
 
-On November 8, 2009, Ryan Dahl presented "Node.js, Evented I/O for V8 Javascript" at the inaugural JSConf EU in Berlin to an audience of approximately 150 developers [1]. The presentation earned a standing ovation --- a first for the conference.
+On November 8, 2009, Ryan Dahl presented "Node.js, Evented I/O for V8 Javascript" at the inaugural JSConf EU in Berlin to an audience of approximately 150 developers [1]. The presentation earned a standing ovation: a first for the conference.
 
 Dahl's argument was architectural. Traditional web servers like Apache used a thread-per-connection model: each incoming connection spawned a thread that blocked while waiting for I/O operations (database queries, file reads, network calls). Under high concurrency, this model consumed enormous memory and CPU for context switching between thousands of blocked threads. Dahl argued that event loops, not threads, were the correct abstraction for I/O-bound network servers [2].
 
-Dahl chose JavaScript deliberately. JavaScript was the only mainstream language that had no existing server-side I/O paradigm to conflict with. It was single-threaded by design (browsers enforced this), had first-class functions for callbacks, and its event loop model (familiar from browser DOM event handling) mapped naturally to network event processing. Google's V8 engine, released open-source in 2008 with Chrome, provided the high-performance compilation layer --- V8 compiled JavaScript directly to machine code rather than interpreting it.
+Dahl chose JavaScript deliberately. JavaScript was the only mainstream language that had no existing server-side I/O paradigm to conflict with. It was single-threaded by design (browsers enforced this), had first-class functions for callbacks, and its event loop model (familiar from browser DOM event handling) mapped naturally to network event processing. Google's V8 engine, released open-source in 2008 with Chrome, provided the high-performance compilation layer: V8 compiled JavaScript directly to machine code rather than interpreting it.
 
 Before Node.js, Dahl had built Ebb, a lightweight web server in C, and contributed an event-driven module to Nginx. His experience with these systems informed Node.js's design: a single-threaded event loop for orchestrating I/O, with a thread pool (via libuv) handling operations that could not be made non-blocking (DNS resolution, file system access on some platforms).
 

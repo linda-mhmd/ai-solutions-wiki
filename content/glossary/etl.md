@@ -1,5 +1,5 @@
 ---
-title: "ETL - Extract, Transform, Load"
+title: "ETL: Extract, Transform, Load"
 description: "What ETL is, how it powers data pipelines, and how it compares to ELT for modern data architectures."
 date: 2026-03-28
 categories: [Glossary]

@@ -1,5 +1,5 @@
 ---
-title: "Azure Functions - Serverless Compute for Event-Driven AI Pipelines"
+title: "Azure Functions: Serverless Compute for Event-Driven AI Pipelines"
 description: "Azure Functions is Microsoft's serverless compute platform that executes event-driven code without managing infrastructure, commonly used to orchestrate AI processing steps."
 date: 2026-03-28
 categories: [Tools]

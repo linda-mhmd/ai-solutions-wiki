@@ -1,5 +1,5 @@
 ---
-title: "Kubeflow - Machine Learning Platform for Kubernetes"
+title: "Kubeflow: Machine Learning Platform for Kubernetes"
 description: "Kubeflow is an open-source machine learning platform that makes deploying, scaling, and managing ML workflows on Kubernetes simple and portable."
 date: 2026-03-28
 categories: [Tools]

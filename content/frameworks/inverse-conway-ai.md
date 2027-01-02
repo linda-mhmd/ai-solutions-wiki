@@ -1,5 +1,5 @@
 ---
-title: "Inverse Conway Maneuver for AI - Designing Teams to Shape Systems"
+title: "Inverse Conway Maneuver for AI: Designing Teams to Shape Systems"
 description: "Using Conway's Law strategically to design AI team structures that produce the desired system architecture, avoiding accidental complexity."
 date: 2026-03-28
 categories: [Frameworks]

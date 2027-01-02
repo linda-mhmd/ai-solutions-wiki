@@ -1,5 +1,5 @@
 ---
-title: "Prompt Chaining - Breaking Complex Tasks into Steps"
+title: "Prompt Chaining: Breaking Complex Tasks into Steps"
 description: "How to design and implement prompt chains for complex AI tasks, covering chain architecture, error handling, optimization, and practical patterns."
 date: 2026-03-28
 categories: [Guides]

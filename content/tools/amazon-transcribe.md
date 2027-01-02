@@ -1,5 +1,5 @@
 ---
-title: "Amazon Transcribe - Speech-to-Text for Enterprise"
+title: "Amazon Transcribe: Speech-to-Text for Enterprise"
 description: "Amazon Transcribe capabilities, accuracy characteristics, pricing, and the integration patterns that work well for enterprise transcription workloads."
 date: 2026-03-24
 categories: [Tools]

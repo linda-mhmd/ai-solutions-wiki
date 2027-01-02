@@ -1,5 +1,5 @@
 ---
-title: "Hugging Face Transformers - Open-Source Model Library"
+title: "Hugging Face Transformers: Open-Source Model Library"
 description: "Hugging Face Transformers is an open-source library providing thousands of pretrained models for NLP, computer vision, audio, and multimodal tasks."
 date: 2026-03-28
 categories: [Tools]

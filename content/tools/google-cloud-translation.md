@@ -1,5 +1,5 @@
 ---
-title: "Cloud Translation API - Neural Machine Translation"
+title: "Cloud Translation API: Neural Machine Translation"
 description: "Google Cloud Translation API provides neural machine translation between over 130 languages with support for custom glossaries and model adaptation."
 date: 2026-03-28
 categories: [Tools]
@@ -13,7 +13,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Google Cloud Translation API is a neural machine translation service that translates text between over 130 languages. It offers two editions: the Basic edition (v2) provides simple text translation with automatic language detection, while the Advanced edition (v3) adds batch translation, custom glossaries, a choice between the standard Neural Machine Translation (NMT) model and Google's **Translation LLM (TLLM)**, Adaptive Translation, and custom models (NMT custom models, the successor to AutoML Translation, and supervised fine-tuning of the Translation LLM). The service powers translation at Google scale -- the same underlying technology drives Google Translate, which processes over 100 billion words per day.
+Google Cloud Translation API is a neural machine translation service that translates text between over 130 languages. It offers two editions: the Basic edition (v2) provides simple text translation with automatic language detection, while the Advanced edition (v3) adds batch translation, custom glossaries, a choice between the standard Neural Machine Translation (NMT) model and Google's **Translation LLM (TLLM)**, Adaptive Translation, and custom models (NMT custom models, the successor to AutoML Translation, and supervised fine-tuning of the Translation LLM). The service powers translation at Google scale: the same underlying technology drives Google Translate, which processes over 100 billion words per day.
 
 The Translation API is commonly used in AI pipelines that process multilingual content. A media pipeline might use it to translate subtitles or article text as part of a content localization workflow. Customer service applications use it to translate incoming support tickets before sentiment analysis or classification. E-commerce platforms translate product descriptions and reviews for international markets. The API supports both real-time synchronous translation for interactive applications and batch translation for processing large document collections stored in Cloud Storage.
 
@@ -32,7 +32,7 @@ Cloud Translation API is Google Cloud's counterpart to Amazon Translate. Both pr
 
 ## Origins and History
 
-Google launched its first Translation API in 2011 as part of the Google APIs ecosystem, predating the formal Google Cloud Platform. The API initially used statistical machine translation (phrase-based models). In November 2016, Google transitioned to neural machine translation (GNMT), dramatically improving translation quality -- a milestone published in the paper "Google's Neural Machine Translation System" by Wu et al. The Advanced edition (v3) was launched in general availability in March 2020, adding batch translation, glossaries, and AutoML Translation. Adaptive Translation, which uses Google LLMs to tailor translations, entered preview in December 2023 and became generally available in February 2024, providing a middle ground between the pre-trained API and fully custom models.
+Google launched its first Translation API in 2011 as part of the Google APIs ecosystem, predating the formal Google Cloud Platform. The API initially used statistical machine translation (phrase-based models). In November 2016, Google transitioned to neural machine translation (GNMT), dramatically improving translation quality: a milestone published in the paper "Google's Neural Machine Translation System" by Wu et al. The Advanced edition (v3) was launched in general availability in March 2020, adding batch translation, glossaries, and AutoML Translation. Adaptive Translation, which uses Google LLMs to tailor translations, entered preview in December 2023 and became generally available in February 2024, providing a middle ground between the pre-trained API and fully custom models.
 
 ## Sources
 

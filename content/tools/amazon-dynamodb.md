@@ -1,5 +1,5 @@
 ---
-title: "Amazon DynamoDB - Fully Managed NoSQL Database"
+title: "Amazon DynamoDB: Fully Managed NoSQL Database"
 description: "Amazon DynamoDB is a fully managed, serverless NoSQL database that delivers single-digit millisecond performance at any scale for key-value and document workloads."
 date: 2026-03-28
 categories: [Tools]

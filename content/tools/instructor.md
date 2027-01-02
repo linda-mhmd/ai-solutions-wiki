@@ -1,5 +1,5 @@
 ---
-title: "Instructor - Structured Output from LLMs"
+title: "Instructor: Structured Output from LLMs"
 description: "A comprehensive reference for Instructor: extracting structured, validated data from LLM responses using Pydantic models, retry logic, and streaming."
 date: 2026-03-28
 categories: [Tools]

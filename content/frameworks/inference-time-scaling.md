@@ -1,5 +1,5 @@
 ---
-title: "Inference-Time Scaling - Optimizing Reasoning at Inference Rather Than Training"
+title: "Inference-Time Scaling: Optimizing Reasoning at Inference Rather Than Training"
 description: "How inference-time compute scaling enables AI models to improve performance by thinking longer on hard problems, shifting optimization from training to serving."
 date: 2026-03-28
 categories: [Frameworks]
@@ -14,7 +14,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Inference-time scaling refers to techniques that improve AI model performance by allocating more computation during inference (when the model processes a query) rather than during training. The core insight, demonstrated by research from OpenAI, Google DeepMind, and others in 2024-2025, is that for many tasks, spending more compute at inference time -- allowing the model to "think longer" -- can produce better results than training a larger model. This represents a fundamental shift in how AI capabilities are scaled.
+Inference-time scaling refers to techniques that improve AI model performance by allocating more computation during inference (when the model processes a query) rather than during training. The core insight, demonstrated by research from OpenAI, Google DeepMind, and others in 2024-2025, is that for many tasks, spending more compute at inference time (allowing the model to "think longer") can produce better results than training a larger model. This represents a fundamental shift in how AI capabilities are scaled.
 
 ## The Traditional Scaling Paradigm
 
@@ -28,7 +28,7 @@ Research beginning with chain-of-thought prompting, and brought into production 
 
 ### Chain-of-Thought and Extended Reasoning
 
-The simplest form of inference-time scaling is allowing the model to produce a longer chain of reasoning before answering. Rather than generating a direct answer, the model generates a sequence of intermediate steps -- decomposing the problem, considering alternatives, checking its work -- and uses these steps to arrive at a more accurate final answer. The additional tokens generated represent additional compute, and the quality improvement is roughly proportional to the amount of reasoning performed.
+The simplest form of inference-time scaling is allowing the model to produce a longer chain of reasoning before answering. Rather than generating a direct answer, the model generates a sequence of intermediate steps (decomposing the problem, considering alternatives, checking its work) and uses these steps to arrive at a more accurate final answer. The additional tokens generated represent additional compute, and the quality improvement is roughly proportional to the amount of reasoning performed.
 
 ### Search and Verification
 
@@ -36,7 +36,7 @@ More sophisticated approaches use the model to generate multiple candidate solut
 
 ### Iterative Refinement
 
-The model generates an initial response, evaluates it for errors or weaknesses, and then produces an improved version. This cycle can repeat multiple times, with each iteration consuming additional compute and potentially improving quality. This approach is particularly effective for tasks where errors are detectable -- such as code that can be tested or mathematical proofs that can be checked.
+The model generates an initial response, evaluates it for errors or weaknesses, and then produces an improved version. This cycle can repeat multiple times, with each iteration consuming additional compute and potentially improving quality. This approach is particularly effective for tasks where errors are detectable, such as code that can be tested or mathematical proofs that can be checked.
 
 ### Adaptive Compute Allocation
 

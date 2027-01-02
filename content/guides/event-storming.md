@@ -1,5 +1,5 @@
 ---
-title: "Event Storming - Collaborative Domain Exploration"
+title: "Event Storming: Collaborative Domain Exploration"
 description: "A complete guide to Event Storming, Alberto Brandolini's technique for exploring complex business domains using colour-coded sticky notes to build a shared model that engineers and domain experts can both read."
 date: 2026-05-28
 categories: [Guides]

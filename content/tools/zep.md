@@ -1,5 +1,5 @@
 ---
-title: "Zep - Temporal Knowledge-Graph Memory for Agents"
+title: "Zep: Temporal Knowledge-Graph Memory for Agents"
 description: "What Zep is, how it builds a temporal knowledge graph of agent memory with Graphiti to track how facts change over time, and when graph memory beats a simple vector store."
 date: 2026-06-14
 lastmod: 2026-09-25

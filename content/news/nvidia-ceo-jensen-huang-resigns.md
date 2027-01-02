@@ -1,13 +1,14 @@
 ---
-title: "Jensen Huang Resigns as NVIDIA CEO After 33 Years; Colette Kress Is Interim CEO"
-description: "NVIDIA said on 12 November 2026 that co-founder Jensen Huang resigned as president, CEO and director with immediate effect, after a week of reports about his personal conduct. CFO Colette Kress is interim CEO. The stock reaction, the research on sudden CEO exits, and what it means for builders."
+title: "Jensen Huang Resigns as NVIDIA CEO After 33 Years; Colette Kress Named Interim CEO"
+description: "NVIDIA said on 12 November 2026 that co-founder Jensen Huang had resigned as president, CEO and director, after a week of reports about his personal conduct, with CFO Colette Kress as interim CEO. The board reinstated him on 23 November. The stock reaction, CEO-exit research, and what it means for builders."
 date: 2026-11-12
-lastmod: 2026-11-13
-last_updated: 2026-11-13
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 last_verified: 2026-11-13
 categories: [News]
 tags: [nvidia, leadership, corporate-governance, stock-market, key-person-risk, ai-infrastructure, gpu]
 related:
+  - news/nvidia-ceo-reinstated
   - tools/nvidia-ai
   - news/ai-compute-buildout-2026
   - news/ai-infrastructure-bubble-concerns-2026
@@ -16,10 +17,14 @@ related:
 
 <figure class="bz-figure">
   <img src="/img/enterprise-dark/boardroom-empty-city-notext.png" alt="An empty boardroom overlooking a city at night, suggesting a company between leaders." loading="lazy">
-  <figcaption>For the first time since it was founded in 1993, NVIDIA has no Jensen Huang at the top: an interim CEO, a first-ever board chair, and a search under way.</figcaption>
+  <figcaption>On 12 November 2026, for the first time since it was founded in 1993, NVIDIA had no Jensen Huang at the top: an interim CEO, a first-ever board chair, and a search under way. The board reinstated him on 23 November.</figcaption>
 </figure>
 
-NVIDIA announced on 12 November 2026 that **Jensen Huang**, who co-founded the company in 1993 and ran it for 33 years, has resigned as president, chief executive officer and member of the board, **effective immediately**. **Colette Kress**, executive vice president and chief financial officer since 2013, is **interim CEO** and keeps the CFO role. Director **Harvey C. Jones**, a former CEO of Synopsys, becomes NVIDIA's **first-ever chair of the board**. The board is searching for a permanent CEO and says it will consider internal and external candidates.
+NVIDIA announced on 12 November 2026 that **Jensen Huang**, who co-founded the company in 1993 and ran it for 33 years, had resigned as president, chief executive officer and member of the board, **effective immediately**. **Colette Kress**, executive vice president and chief financial officer since 2013, became **interim CEO** and kept the CFO role. Director **Harvey C. Jones**, a former CEO of Synopsys, became NVIDIA's **first-ever chair of the board**. The board began a search for a permanent CEO and said it would consider internal and external candidates.
+
+**Update, 31 December 2026:** NVIDIA announced on 23 November 2026 that the board had reinstated Huang as president, CEO and member of the board, effective immediately, 11 days after the resignation was announced (our arithmetic). NVIDIA says the board "received input from senior levels of the United States government" and is "confident that Mr. Huang's reinstatement poses no national security risk". The independent directors' investigation "will proceed to conclusion", and the board has formed a National Security and Export Control Committee of independent directors. In the release, chair Harvey Jones thanks Kress "for her outstanding service as interim CEO"; she continues as CFO, and Jones remains chair. The 23 November release does not mention a CEO search. See [NVIDIA reinstates Jensen Huang](/news/nvidia-ceo-reinstated/).
+
+**Update, 1 January 2027:** The title now says Kress was named interim CEO, and the opening paragraph and the list under "What NVIDIA has said" now use the past tense, because the interim arrangement ended with the reinstatement.
 
 This entry separates what NVIDIA has stated, what has been reported, and what can be measured, because the week produced a great deal of all three.
 
@@ -28,10 +33,10 @@ This entry separates what NVIDIA has stated, what has been reported, and what ca
 From NVIDIA's press release of 12 November and its Form 8-K filed with the US Securities and Exchange Commission:
 
 - Huang resigned from all three roles with immediate effect. The 8-K gives **11 November 2026** as the date of the earliest event reported, which matches reporting that the board accepted the resignation on Wednesday evening; the announcement came the next morning.
-- Kress, 59, serves as interim CEO while the board runs the search.
-- Jones becomes chair. NVIDIA has not had a separate chair before.
+- Kress, 59, was to serve as interim CEO while the board ran the search.
+- Jones became chair. NVIDIA had not had a separate chair before.
 
-NVIDIA's announcement does **not** give a reason for the resignation and, as reported, does not say what has happened to the board's independent investigation into Huang. NVIDIA is still scheduled to report fiscal third-quarter 2027 results on **17 November 2026**, Kress's first test in the role.
+NVIDIA's announcement does **not** give a reason for the resignation and, as reported, does not say what has happened to the board's independent investigation into Huang. NVIDIA was still scheduled to report fiscal third-quarter 2027 results on **17 November 2026**, Kress's first test in the role; the update under "What it means for builders" gives the results.
 
 ## What led up to it
 
@@ -80,7 +85,7 @@ A few points of method, because a headline percentage is not a measurement of wh
 - **Personal scandals cost firms money, beyond the individual.** Cline, Walkling and Yore (2018, *Journal of Financial Economics*), studying roughly 35 years of managerial indiscretions, found an average firm-value loss of about 4.1% when the indiscretion involved the CEO and 1.6% for other managers, with continued underperformance and lost partnerships and customers afterwards. NVIDIA's cumulative move this week was well above that average, which is what you would expect if the market was pricing the loss of the founder and the China-policy risk rather than the scandal alone.
 - **Boards act faster on personal misconduct than on financial misconduct.** Research by Aaron Hill and colleagues at the University of Florida, comparing 59 personal-misconduct cases with more than 300 financial scandals from 1997 to 2020, found CEOs were about five times more likely to be dismissed for personal misconduct than for overseeing financial fraud. NVIDIA's board moved within four days of the first report.
 
-The honest conclusion is that the market treated Huang as a large part of NVIDIA's value, as founder-CEO research would predict, and that the week's moves bundle together the loss of the founder, uncertainty about succession, the investigation, and the policy risk around China. Separating those requires the earnings call on 17 November and a proper event study after the dust settles.
+The honest conclusion is that the market treated Huang as a large part of NVIDIA's value, as founder-CEO research would predict, and that the week's moves bundle together the loss of the founder, uncertainty about succession, the investigation, and the policy risk around China. Separating those needed the earnings call on 17 November and a proper event study after the dust settled.
 
 ## And the internet
 
@@ -90,13 +95,17 @@ Away from the trading floor, the whole internet reacted with memes, riffing on t
 
 - **Nothing you have bought changes today.** GPUs, DGX systems, CUDA, NIM and NeMo, and existing supply and cloud contracts are unaffected by a change of CEO. Roadmaps such as Vera Rubin were set long before this week. See [NVIDIA AI platform](/tools/nvidia-ai/).
 - **Watch three dates and decisions.** The 17 November results and guidance; who is named permanent CEO, and whether it is an insider who keeps the roadmap or an outsider who changes priorities; and any shift in US export policy towards China, where NVIDIA has lost its most effective advocate.
+
+  **Update, 31 December 2026:** Two of the three have resolved. On 17 November NVIDIA, in a release that quotes Kress as interim CEO, reported third-quarter fiscal 2027 revenue of $115.8 billion, up 103% on a year ago, and guided to $130.0 billion, plus or minus 3%, for the fourth quarter, saying it "is not assuming any Data Center compute revenue from China in its outlook". No permanent CEO was named, because the board reinstated Huang on 23 November. On China, the outlook assumes no data-centre compute revenue from there, and the board's new National Security and Export Control Committee is to oversee trade compliance and national security risks.
 - **Treat it as a vendor-concentration reminder.** Most AI infrastructure still runs on one vendor's hardware and software stack. A leadership crisis at that vendor is a good prompt to check how hard it would be for you to run on other accelerators, or to buy compute through a cloud provider that can switch underneath you. The [AI compute build-out](/news/ai-compute-buildout-2026/) and [bubble concerns](/news/ai-infrastructure-bubble-concerns-2026/) entries cover the wider exposure.
 
 ## Sources
 
 Primary:
 
-- NVIDIA, "NVIDIA Announces CEO Transition" (12 November 2026): https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+- NVIDIA, "NVIDIA Announces CEO Transition" (12 November 2026; fetched 1 January 2027): https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+- NVIDIA, "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director" (23 November 2026; fetched 31 December 2026 and 1 January 2027): https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+- NVIDIA, "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027" (17 November 2026; fetched 31 December 2026 and 1 January 2027; quotes Kress as interim CEO): https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
 - NVIDIA Corporation, Form 8-K, date of earliest event reported 11 November 2026, filed with the SEC: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm
 - NVIDIA Corporation, Form 10-K for fiscal 2018, for Colette Kress's background (EVP and CFO since 2013; previously Cisco, Microsoft and Texas Instruments): https://www.sec.gov/Archives/edgar/data/0001045810/000104581018000010/nvda-2018x10k.htm
 
@@ -134,6 +143,7 @@ Research:
 
 ## Further reading
 
+- [NVIDIA reinstates Jensen Huang as CEO](/news/nvidia-ceo-reinstated/): the 23 November 2026 reinstatement and the oversight changes that came with it.
 - [NVIDIA AI platform](/tools/nvidia-ai/): what NVIDIA sells to builders, and how to access it.
 - [The AI compute build-out](/news/ai-compute-buildout-2026/): how much of the industry runs on NVIDIA's supply chain.
 - [AI infrastructure bubble concerns](/news/ai-infrastructure-bubble-concerns-2026/): concentration risk in AI-heavy markets.

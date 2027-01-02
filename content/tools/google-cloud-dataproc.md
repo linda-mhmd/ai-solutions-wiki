@@ -1,5 +1,5 @@
 ---
-title: "Cloud Dataproc - Managed Spark and Hadoop Service"
+title: "Cloud Dataproc: Managed Spark and Hadoop Service"
 description: "Google Cloud Dataproc is a fully managed service for running Apache Spark, Hadoop, Flink, and Presto clusters for big data processing and ML workloads."
 date: 2026-03-28
 categories: [Tools]
@@ -18,7 +18,7 @@ Google Cloud Dataproc is a fully managed service for running Apache Spark, Hadoo
 
 In AI and ML workflows, Dataproc is commonly used for large-scale data preparation, feature engineering, and distributed model training with Spark MLlib or PySpark. Teams migrating existing Hadoop or Spark workloads to the cloud can lift and shift their jobs to Dataproc with minimal code changes. Dataproc integrates with Cloud Storage as the default file system (replacing HDFS), BigQuery for reading and writing analytical data, and Vertex AI (rebranded Gemini Enterprise Agent Platform in April 2026 - see [Google Vertex AI](/tools/google-vertex-ai/) for the full story) for downstream model training and deployment. The Cloud Storage connector allows Spark jobs to read from and write to GCS buckets as if they were local storage, enabling data persistence beyond cluster lifetime.
 
-Dataproc offers three deployment modes. Dataproc on Compute Engine is the traditional model with dedicated VMs. Dataproc on GKE runs Spark workloads on Google Kubernetes Engine, providing resource sharing with other containerized workloads and fine-grained autoscaling. Dataproc Serverless (later Google Cloud Serverless for Apache Spark, now part of Managed Service for Apache Spark) eliminates cluster management entirely -- you submit a Spark batch job or run a Spark interactive session via Jupyter notebooks, and Dataproc provisions and scales the infrastructure automatically. Serverless mode is ideal for ad hoc analytics and exploratory data science where teams want Spark's processing power without managing clusters.
+Dataproc offers three deployment modes. Dataproc on Compute Engine is the traditional model with dedicated VMs. Dataproc on GKE runs Spark workloads on Google Kubernetes Engine, providing resource sharing with other containerized workloads and fine-grained autoscaling. Dataproc Serverless (later Google Cloud Serverless for Apache Spark, now part of Managed Service for Apache Spark) eliminates cluster management entirely: you submit a Spark batch job or run a Spark interactive session via Jupyter notebooks, and Dataproc provisions and scales the infrastructure automatically. Serverless mode is ideal for ad hoc analytics and exploratory data science where teams want Spark's processing power without managing clusters.
 
 ## Key Capabilities
 

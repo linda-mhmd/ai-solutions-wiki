@@ -1,5 +1,5 @@
 ---
-title: "Cloud Natural Language API - Text Analysis and NLP"
+title: "Cloud Natural Language API: Text Analysis and NLP"
 description: "Google Cloud Natural Language API provides pre-trained models for sentiment analysis, entity recognition, syntax analysis, and content classification of text."
 date: 2026-03-28
 categories: [Tools]

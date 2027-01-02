@@ -1,5 +1,5 @@
 ---
-title: "Nvidia Backstops $105B of OpenAI's Ohio Data Centre - $145B Less Than Reported"
+title: "Nvidia Backstops $105B of OpenAI's Ohio Data Centre, $145B Less Than Reported"
 description: "Nvidia disclosed a capped $105 billion aggregate payment obligation supporting an 8 GW OpenAI campus in Pike County, Ohio. The structure is a guarantee, not a purchase, and the final number came in far below July's reported $250 billion."
 date: 2026-08-18
 lastmod: 2026-09-02

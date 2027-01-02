@@ -1,5 +1,5 @@
 ---
-title: "Supabase - Open-Source Firebase Alternative"
+title: "Supabase: Open-Source Firebase Alternative"
 description: "Supabase is an open-source backend-as-a-service platform providing a PostgreSQL database, authentication, real-time subscriptions, storage, and edge functions."
 date: 2026-03-28
 categories: [Tools]

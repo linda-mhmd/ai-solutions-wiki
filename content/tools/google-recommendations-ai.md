@@ -1,5 +1,5 @@
 ---
-title: "Recommendations AI - Personalized Recommendation Engine"
+title: "Recommendations AI: Personalized Recommendation Engine"
 description: "Google Recommendations AI delivers personalized product recommendations for retail and media using Google's deep learning models trained on user behavior data."
 date: 2026-03-28
 categories: [Tools]

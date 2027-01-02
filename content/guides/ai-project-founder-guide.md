@@ -123,7 +123,7 @@ A few rules that hold in almost every case:
 - Move to Claude Sonnet 5 or GPT-6 Sol when the task requires reasoning, long context, or nuanced generation.
 - Use Amazon Bedrock if you are already on AWS and need data residency controls, auditability, or enterprise procurement.
 
-See [OpenAI API](/tools/openai-api/) and [Claude by Anthropic](/tools/claude-anthropic/) for each provider's full current lineup and pricing -- both move fast enough that a table like this ages quickly.
+See [OpenAI API](/tools/openai-api/) and [Claude by Anthropic](/tools/claude-anthropic/) for each provider's full current lineup and pricing: both move fast enough that a table like this ages quickly.
 
 See the [LLM landscape comparison](/comparisons/llm-landscape-2026/) for a full breakdown of models by capability, context window, and pricing.
 
@@ -232,7 +232,7 @@ At current pricing (September 2026), Anthropic's first-party rates are:
 | Claude Sonnet 5 | $2.00 per million tokens | $10.00 per million tokens | Best value for most enterprise tasks |
 | Claude Opus 5.5 | $4.00 per million tokens | $20.00 per million tokens | Flagship, complex reasoning (released 22 September 2026) |
 
-OpenAI's current GPT-6 family lists at $0.10 / $0.50 per million input/output tokens for GPT-6 Luna and $2 / $10 for GPT-6 Sol (22 September 2026), with GPT-6 Astra above them and the GPT-5.6 family (Luna, Terra, Sol) still available -- see [OpenAI API](/tools/openai-api/) for current per-token rates before budgeting. These numbers change. Always check the provider pricing page before committing. But the ratio holds directionally: a provider's cheapest tier runs roughly 5 to 10 times less than its flagship tier (see [Claude by Anthropic](/tools/claude-anthropic/) for the full current pricing table).
+OpenAI's current GPT-6 family lists at $0.10 / $0.50 per million input/output tokens for GPT-6 Luna and $2 / $10 for GPT-6 Sol (22 September 2026), with GPT-6 Astra above them and the GPT-5.6 family (Luna, Terra, Sol) still available: see [OpenAI API](/tools/openai-api/) for current per-token rates before budgeting. These numbers change. Always check the provider pricing page before committing. But the ratio holds directionally: a provider's cheapest tier runs roughly 5 to 10 times less than its flagship tier (see [Claude by Anthropic](/tools/claude-anthropic/) for the full current pricing table).
 
 ### Three cost traps to avoid
 

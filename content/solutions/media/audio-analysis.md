@@ -1,5 +1,5 @@
 ---
-title: "AI Audio Analysis - Multi-Track Selection and Quality Enhancement"
+title: "AI Audio Analysis: Multi-Track Selection and Quality Enhancement"
 description: "Automated best-mic selection from multi-track recordings, noise reduction, speaker isolation, and quality scoring for film and broadcast."
 date: 2026-03-24
 categories: [Solutions]

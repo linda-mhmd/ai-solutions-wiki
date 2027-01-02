@@ -1,5 +1,5 @@
 ---
-title: "RPA - Robotic Process Automation"
+title: "RPA: Robotic Process Automation"
 description: "Software robots that automate repetitive, rule-based tasks by mimicking human interactions with digital systems."
 date: 2026-03-28
 categories: [Glossary]

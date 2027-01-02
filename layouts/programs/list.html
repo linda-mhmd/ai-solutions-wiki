@@ -1,0 +1,97 @@
+{{ define "main" }}
+{{- /* Community programs worldwide (/community-programs/).
+       Data: data/programs/programs.yaml, facts from each program's own pages with the page they came
+       from, checked by ci/check_programs.py. The same data goes to /community-programs/programs.json
+       (list.programsjson.json) for AI agents. Ended programs are hidden in the browser by
+       static/js/programs.js; without JavaScript every entry shows with its status. */ -}}
+{{ $d := hugo.Data.programs.programs }}
+{{ $items := partial "programs-items.html" $d }}
+{{ $kindOrder := slice "expert" "ambassador" "group-leader" "student" "mentorship" "contributor" }}
+{{ $by := dict }}
+{{ range $items }}{{ $by = merge $by (dict .kind ((index $by .kind | default slice) | append .)) }}{{ end }}
+{{ $n := dict }}
+{{ range $items }}{{ $n = merge $n (dict .status (add (index $n .status | default 0) 1)) }}{{ end }}
+{{ $topics := slice }}{{ range $items }}{{ range .topics }}{{ if not (in $topics .) }}{{ $topics = $topics | append . }}{{ end }}{{ end }}{{ end }}
+{{ $topicOpts := slice }}{{ range $topics }}{{ $topicOpts = $topicOpts | append (dict "code" . "name" (index $d.topics . | default .)) }}{{ end }}
+{{ $topicOpts = sort $topicOpts "name" }}
+<section class="sl-hero">
+  <div class="bz-container">
+    <nav class="sl-breadcrumb" aria-label="breadcrumb">
+      <a href="{{ "/" | relURL }}" class="sl-breadcrumb-home">AI Solutions Wiki</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <span aria-current="page">{{ .Title }}</span>
+    </nav>
+    <div class="sl-hero-grid">
+      <div class="sl-hero-inner">
+        <h1 class="sl-h1">{{ .Title }}</h1>
+        {{ with .Description }}<p class="sl-desc">{{ . }}</p>{{ end }}
+        {{- /* The counts are filters: programs.js shows only that status (a second click shows everything).
+               Without JavaScript they jump to the list. */}}
+        <div class="tg-stats ev-stats" role="group" aria-label="Show only">
+          <a class="tg-stat" href="?status=open#pg-app" data-pg-status="open"><b>{{ index $n "open" | default 0 }}</b> Open to apply now</a>
+          <a class="tg-stat" href="?status=periodic#pg-app" data-pg-status="periodic"><b>{{ index $n "periodic" | default 0 }}</b> Opens in windows</a>
+          <a class="tg-stat" href="?status=invitation#pg-app" data-pg-status="invitation"><b>{{ index $n "invitation" | default 0 }}</b> By invitation or nomination</a>
+          <a class="tg-stat" href="#pg-app"><b>{{ len $items }}</b> Programs in all</a>
+        </div>
+        <p class="ev-hero-note">Every entry was checked against the program's own pages and shows the day it was checked. Built {{ now.Format "2 January 2006" }}. <a href="#how-this-list-is-made">How this list is made</a> · <a href="{{ "community-programs/programs.json" | relURL }}">programs.json for AI agents</a></p>
+      </div>
+      <div class="sl-hero-aside">{{ partial "wiki-sections.html" . }}</div>
+    </div>
+  </div>
+</section>
+
+{{- /* The body uses the hero's own grid (main column + 270px aside), so the list lines up with the
+       header's left and right edges like every other page (see --site-max and --site-gutter). */ -}}
+<div class="bz-container ev-page" id="pg-app" data-pagefind-body>
+ <div class="ev-layout">
+ <div class="ev-main-col">
+  <form class="ev-filters" hidden data-pagefind-ignore role="search" aria-label="Filter the list">
+    <label class="ev-f ev-f--q"><span>Search</span><input type="search" name="q" placeholder="Company, program or topic" autocomplete="off"></label>
+    <label class="ev-f"><span>Kind</span>
+      <select name="kind"><option value="">All kinds</option>{{ range $kindOrder }}{{ if index $by . }}<option value="{{ . }}">{{ index $d.kinds . }}</option>{{ end }}{{ end }}</select>
+    </label>
+    <label class="ev-f"><span>Status</span>
+      <select name="status"><option value="">Any status</option>{{ range $d.status_order }}{{ if index $n . }}<option value="{{ . }}">{{ (index $d.statuses .).label }}</option>{{ end }}{{ end }}</select>
+    </label>
+    <label class="ev-f"><span>Topic</span>
+      <select name="topic"><option value="">All topics</option>{{ range $topicOpts }}<option value="{{ .code }}">{{ .name }}</option>{{ end }}</select>
+    </label>
+    <label class="ev-f"><span>For</span>
+      <select name="for"><option value="">Everyone</option>{{ range $k, $v := $d.for }}<option value="{{ $k }}">{{ $v }}</option>{{ end }}</select>
+    </label>
+    <div class="ev-checks">
+      <label class="ev-check"><input type="checkbox" name="free"> Free only</label>
+      <label class="ev-check"><input type="checkbox" name="ended"> Show ended programs</label>
+    </div>
+    <output class="ev-count" aria-live="polite"></output>
+  </form>
+
+  {{ range $kindOrder }}{{ $k := . }}{{ with index $by $k }}
+  <section class="ev-sec" data-pg-sec="{{ $k }}" aria-labelledby="pg-{{ $k }}">
+    <h2 id="pg-{{ $k }}">{{ index $d.kinds $k }}</h2>
+    {{ with index $d.kind_notes $k }}<p class="ev-sec-note">{{ . }}</p>{{ end }}
+    <ol class="ev-list">
+      {{ range sort . "name" }}{{ partial "programs-row.html" (dict "p" . "d" $d) }}{{ end }}
+    </ol>
+    <p class="ev-empty" hidden>No program of this kind matches these filters.</p>
+  </section>
+  {{ end }}{{ end }}
+
+  <div class="article-body ev-about">{{ .Content }}</div>
+ </div>
+ <aside class="toc-sidebar ev-aside" data-pagefind-ignore aria-label="On this page">
+  <div class="toc-inner">
+    <div class="toc-header">
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+      <span>On this page</span>
+    </div>
+    <nav><ul>
+      {{ range $kindOrder }}{{ if index $by . }}<li><a href="#pg-{{ . }}">{{ index $d.kinds . }}</a></li>{{ end }}{{ end }}
+    </ul></nav>
+    {{ .TableOfContents }}
+  </div>
+ </aside>
+ </div>
+</div>
+{{ partial "asset-js.html" "programs.js" }}
+{{ end }}

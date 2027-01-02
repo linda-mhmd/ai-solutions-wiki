@@ -1,5 +1,5 @@
 ---
-title: "Stripe Connect - Payment Infrastructure for Marketplaces and Platforms"
+title: "Stripe Connect: Payment Infrastructure for Marketplaces and Platforms"
 description: "Stripe Connect routes payments between buyers, sellers, and platforms: handling KYC, escrow, fee splitting, tax reporting, and dispute management so you never have to."
 date: 2026-05-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "WSJF - Weighted Shortest Job First"
+title: "WSJF: Weighted Shortest Job First"
 description: "Definition, formula, and how to adapt WSJF for scoring and prioritizing AI use cases and backlog items."
 date: 2026-03-24
 categories: [Glossary]

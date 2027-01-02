@@ -1,5 +1,5 @@
 ---
-title: "Cloud Dataflow - Unified Stream and Batch Data Processing"
+title: "Cloud Dataflow: Unified Stream and Batch Data Processing"
 description: "Google Cloud Dataflow is a fully managed service for executing Apache Beam pipelines for both stream and batch data processing at scale."
 date: 2026-03-28
 categories: [Tools]
@@ -19,7 +19,7 @@ Google Cloud Dataflow is a fully managed service for executing data processing p
 
 Dataflow is central to AI and analytics architectures on GCP. In a typical ML pipeline, Dataflow handles the extract-transform-load (ETL) work: reading raw data from Cloud Storage or Pub/Sub, cleaning and transforming it, computing features, and writing results to BigQuery or Vertex AI Feature Store (Vertex AI was rebranded Gemini Enterprise Agent Platform in April 2026 - see [Google Vertex AI](/tools/google-vertex-ai/) for the full story). For streaming use cases, Dataflow processes events from Pub/Sub in real time, enabling applications like real-time anomaly detection, clickstream analysis, and sensor data processing. Dataflow's windowing and watermark semantics handle out-of-order and late-arriving data gracefully, which is critical for production streaming systems.
 
-The service provides Dataflow Templates -- pre-built and parameterized pipelines for common tasks like streaming data from Pub/Sub to BigQuery, bulk loading from Cloud Storage to BigQuery, and data format conversion. These templates enable deployment without writing any code. For custom pipelines, Dataflow supports the Apache Beam SDKs in Java, Python, and Go. Dataflow Prime, the latest execution engine, introduces vertical autoscaling (right-sizing individual workers), horizontal autoscaling, and intelligent scheduling for improved performance and cost efficiency. Dataflow SQL, which let users write streaming SQL queries that ran as Dataflow pipelines, has been retired: it disappeared from the console on 31 July 2024 and from the gcloud CLI on 31 January 2025. Google recommends Beam SQL instead.
+The service provides Dataflow Templates: pre-built and parameterized pipelines for common tasks like streaming data from Pub/Sub to BigQuery, bulk loading from Cloud Storage to BigQuery, and data format conversion. These templates enable deployment without writing any code. For custom pipelines, Dataflow supports the Apache Beam SDKs in Java, Python, and Go. Dataflow Prime, the latest execution engine, introduces vertical autoscaling (right-sizing individual workers), horizontal autoscaling, and intelligent scheduling for improved performance and cost efficiency. Dataflow SQL, which let users write streaming SQL queries that ran as Dataflow pipelines, has been retired: it disappeared from the console on 31 July 2024 and from the gcloud CLI on 31 January 2025. Google recommends Beam SQL instead.
 
 ## Key Capabilities
 

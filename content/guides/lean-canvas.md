@@ -1,5 +1,5 @@
 ---
-title: "Lean Canvas - One-Page Business Model for New Products"
+title: "Lean Canvas: One-Page Business Model for New Products"
 description: "A complete guide to the Lean Canvas, Ash Maurya's adaptation of the Business Model Canvas for startups and new product initiatives, covering all nine boxes and how to iterate through assumptions systematically."
 date: 2026-05-28
 categories: [Guides]

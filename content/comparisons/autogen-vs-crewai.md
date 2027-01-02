@@ -1,5 +1,5 @@
 ---
-title: "AutoGen vs CrewAI - Multi-Agent Systems Compared"
+title: "AutoGen vs CrewAI: Multi-Agent Systems Compared"
 description: "Comparing Microsoft AutoGen and CrewAI for building multi-agent AI systems, covering conversation patterns, role design, and orchestration."
 date: 2026-03-28
 last_verified: 2026-09-25

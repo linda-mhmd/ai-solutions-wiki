@@ -1,5 +1,5 @@
 ---
-title: "DNS - Domain Name System"
+title: "DNS: Domain Name System"
 description: "The hierarchical, distributed naming system that translates human-readable domain names into IP addresses, serving as the Internet's directory service."
 date: 2026-03-28
 categories: [Glossary]

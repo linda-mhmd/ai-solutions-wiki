@@ -1,5 +1,5 @@
 ---
-title: "MLflow - ML Lifecycle Management"
+title: "MLflow: ML Lifecycle Management"
 description: "A comprehensive reference for MLflow: experiment tracking, model registry, deployment, and lifecycle management for enterprise ML and AI projects."
 date: 2026-03-28
 categories: [Tools]

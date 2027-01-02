@@ -1,5 +1,5 @@
 ---
-title: "DuckDB - Embedded Analytical Database"
+title: "DuckDB: Embedded Analytical Database"
 description: "DuckDB is an in-process analytical database management system designed for fast OLAP queries on local data without requiring a separate server."
 date: 2026-03-28
 categories: [Tools]

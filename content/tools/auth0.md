@@ -1,5 +1,5 @@
 ---
-title: "Auth0 - Identity as a Service"
+title: "Auth0: Identity as a Service"
 description: "What Auth0 does, how it compares with Amazon Cognito, Microsoft Entra External ID and Keycloak, and where it fits when an AI application needs login and token-based authorisation."
 date: 2026-10-19
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Release Management - Cadences, Trains, and Versioning"
+title: "Release Management: Cadences, Trains, and Versioning"
 description: "Release cadences, release trains, and semantic versioning automation for software and AI/ML systems."
 date: 2026-03-28
 categories: [Frameworks]

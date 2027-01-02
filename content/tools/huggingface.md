@@ -1,5 +1,5 @@
 ---
-title: "Hugging Face - Open-Source AI Platform"
+title: "Hugging Face: Open-Source AI Platform"
 description: "A comprehensive reference for Hugging Face: the model hub, Transformers library, datasets, and deployment options for open-source AI models."
 date: 2026-03-28
 categories: [Tools]

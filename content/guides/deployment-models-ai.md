@@ -1,5 +1,5 @@
 ---
-title: "AI Deployment Models - SaaS, PaaS, IaaS, and Serverless"
+title: "AI Deployment Models: SaaS, PaaS, IaaS, and Serverless"
 description: "How the four cloud deployment models apply to AI workloads: when to use managed models, platform endpoints, GPU instances, or serverless patterns, with cost implications."
 date: 2026-03-25
 categories: [Guides]
@@ -156,4 +156,4 @@ Most production AI systems use more than one model. A common pattern: Lambda + B
 - AWS: AWS Lambda pricing. [https://aws.amazon.com/lambda/pricing/](https://aws.amazon.com/lambda/pricing/)
 - AWS Documentation: Bedrock Agents Classic maintenance mode. [https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html)
 - AWS Documentation: Amazon Bedrock AgentCore. [https://docs.aws.amazon.com/bedrock/latest/userguide/agentcore.html](https://docs.aws.amazon.com/bedrock/latest/userguide/agentcore.html)
-- Mohamed, L. (2026). "AI Deployment Models - SaaS, PaaS, IaaS, and Serverless." AI Solutions Wiki. Linda Mohamed, AI & Cloud Consultant.
+- Mohamed, L. (2026). "AI Deployment Models: SaaS, PaaS, IaaS, and Serverless." AI Solutions Wiki. Linda Mohamed, AI & Cloud Consultant.

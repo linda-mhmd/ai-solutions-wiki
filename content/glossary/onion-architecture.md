@@ -15,7 +15,7 @@ Onion Architecture was introduced by Jeffrey Palermo in a series of blog posts i
 
 ## How It Works
 
-The architecture is visualized as concentric rings. The innermost ring contains the **Domain Model** -- entities and value objects representing core business concepts with no external dependencies. The next ring contains **Domain Services** -- business logic that operates on domain entities but does not fit within a single entity. The **Application Services** ring coordinates use cases and workflows, defining interfaces (ports) for external dependencies. The outermost ring contains **Infrastructure** -- implementations of repositories, external service clients, frameworks, and UI. Dependencies always point inward: infrastructure implements interfaces defined by inner layers but inner layers never reference infrastructure directly.
+The architecture is visualized as concentric rings. The innermost ring contains the **Domain Model**: entities and value objects representing core business concepts with no external dependencies. The next ring contains **Domain Services**: business logic that operates on domain entities but does not fit within a single entity. The **Application Services** ring coordinates use cases and workflows, defining interfaces (ports) for external dependencies. The outermost ring contains **Infrastructure**: implementations of repositories, external service clients, frameworks, and UI. Dependencies always point inward: infrastructure implements interfaces defined by inner layers but inner layers never reference infrastructure directly.
 
 ## Practical Applications
 

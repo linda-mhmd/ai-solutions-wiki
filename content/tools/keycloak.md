@@ -1,5 +1,5 @@
 ---
-title: "Keycloak - Open-Source Identity and Access Management"
+title: "Keycloak: Open-Source Identity and Access Management"
 description: "Keycloak is an open-source identity and access management solution providing single sign-on, user federation, and identity brokering for applications."
 date: 2026-03-28
 categories: [Tools]

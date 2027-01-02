@@ -1,5 +1,5 @@
 ---
-title: "Amazon Rekognition - Image and Video Analysis"
+title: "Amazon Rekognition: Image and Video Analysis"
 description: "What Rekognition does, which features work well in enterprise applications, accuracy considerations, pricing, and common integration patterns."
 date: 2026-03-24
 categories: [Tools]

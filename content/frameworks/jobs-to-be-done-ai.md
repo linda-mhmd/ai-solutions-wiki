@@ -1,5 +1,5 @@
 ---
-title: "Jobs to Be Done for AI - Discovering AI Opportunities"
+title: "Jobs to Be Done for AI: Discovering AI Opportunities"
 description: "Applying the Jobs to Be Done framework to identify high-value AI use cases by understanding what users are truly trying to accomplish."
 date: 2026-03-28
 categories: [Frameworks]

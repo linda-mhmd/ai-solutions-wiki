@@ -2,7 +2,7 @@
        1. Rendered MP4      — page `video_file` + site `videoBase` (the CDN/origin serving the
           rendered out/*.mp4). A plain <video> with controls. This is the per-module render.
        2. Live Remotion Player — page `composition` + site `playerAssetBase`.
-       3. YouTube embed     — page `youtube` id or site `courseYoutube`, deep-linked by start.
+       3. YouTube link      — page `youtube` id or site `courseYoutube`, deep-linked by start.
        4. "Coming soon" placeholder.
        Input: a page (.). */ -}}
 {{- $vf := .Params.video_file -}}
@@ -24,8 +24,12 @@
 <script>window.remotion_staticBase = window.remotion_staticBase || "{{ $pbase }}";</script>
 {{ partial "asset-js.html" "remotion-course-player.js" }}
 {{- else if $yt -}}
-<div class="course-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/{{ $yt }}?start={{ $start }}&amp;rel=0" title="{{ .Title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{/* A link, not an embedded player: nothing is requested from YouTube before a click,
+     as the privacy page promises. */}}
+<div class="course-video course-video--soon">
+  <div class="cv-soon">
+    <a class="cv-soon-title" href="https://www.youtube.com/watch?v={{ $yt }}{{ with $start }}&amp;t={{ . }}s{{ end }}" target="_blank" rel="noopener">Watch this module on YouTube</a>
+  </div>
 </div>
 {{- else -}}
 <div class="course-video course-video--soon" role="img" aria-label="Course video coming soon">

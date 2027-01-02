@@ -1,5 +1,5 @@
 ---
-title: "n8n - Workflow Automation for AI Agents"
+title: "n8n: Workflow Automation for AI Agents"
 description: "What n8n is, how its node-based workflows let you orchestrate AI agents and integrations with little or no code, and when a visual automation tool fits versus a code-first agent framework."
 date: 2026-06-14
 lastmod: 2026-06-14

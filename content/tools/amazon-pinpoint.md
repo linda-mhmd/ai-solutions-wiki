@@ -1,5 +1,5 @@
 ---
-title: "Amazon Pinpoint - AI-Driven Customer Engagement"
+title: "Amazon Pinpoint: AI-Driven Customer Engagement"
 description: "Amazon Pinpoint: multi-channel messaging and engagement. Closed to new customers; support ends 30 October 2026. Migrate to Connect, SES, End User Messaging."
 date: 2026-03-28
 categories: [Tools]

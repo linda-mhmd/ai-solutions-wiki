@@ -37,7 +37,7 @@ A reasoning model's response is structurally:
 
 ```
 <thinking>
-... long chain of reasoning, often 1k–30k tokens,
+... long chain of reasoning, often 1k to 30k tokens,
 including dead ends, restarts, self-correction ...
 </thinking>
 <answer>

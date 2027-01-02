@@ -19,7 +19,7 @@ ISO/IEC 42001:2023 is the international standard for AI management systems (AIMS
 
 ISO 42001 follows the Harmonized Structure (Annex SL) common to all ISO management system standards. If your organization has implemented ISO 27001 (information security) or ISO 9001 (quality management), the structure will be familiar. The standard has ten clauses, with clauses 4 through 10 containing the requirements.
 
-The standard requires an AI management system that addresses organizational context, leadership commitment, planning, support resources, operational controls, performance evaluation, and continuous improvement -- all specific to AI systems.
+The standard requires an AI management system that addresses organizational context, leadership commitment, planning, support resources, operational controls, performance evaluation, and continuous improvement, all specific to AI systems.
 
 ## Step 1: Understand Your Context (Clause 4)
 

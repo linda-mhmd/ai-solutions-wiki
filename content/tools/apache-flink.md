@@ -1,5 +1,5 @@
 ---
-title: "Apache Flink - Stateful Stream Processing Framework"
+title: "Apache Flink: Stateful Stream Processing Framework"
 description: "Apache Flink is a distributed stream processing framework for stateful computations over unbounded and bounded data streams."
 date: 2026-03-28
 categories: [Tools]

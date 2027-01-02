@@ -1,5 +1,5 @@
 ---
-title: "Stakeholder Mapping for AI - Managing Influence and Alignment"
+title: "Stakeholder Mapping for AI: Managing Influence and Alignment"
 description: "Systematically identifying, analyzing, and managing stakeholders in AI projects: power-interest grids, engagement strategies, and communication planning."
 date: 2026-03-28
 categories: [Frameworks]

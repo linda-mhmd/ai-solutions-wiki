@@ -35,7 +35,7 @@ Tim Berners-Lee and his team at CERN developed HTTP as part of the World Wide We
 
 ## Sources
 
-1. Berners-Lee, T., Fielding, R., & Frystyk, H. (1996). "Hypertext Transfer Protocol -- HTTP/1.0." RFC 1945. IETF.
-2. Fielding, R. et al. (1999). "Hypertext Transfer Protocol -- HTTP/1.1." RFC 2616. IETF.
+1. Berners-Lee, T., Fielding, R., & Frystyk, H. (1996). "Hypertext Transfer Protocol -\- HTTP/1.0." RFC 1945. IETF.
+2. Fielding, R. et al. (1999). "Hypertext Transfer Protocol -\- HTTP/1.1." RFC 2616. IETF.
 3. Belshe, M., Peon, R., & Thomson, M. (2015). "Hypertext Transfer Protocol Version 2 (HTTP/2)." RFC 7540. IETF.
 4. Bishop, M. (2022). "HTTP/3." RFC 9114. IETF.

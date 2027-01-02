@@ -1,5 +1,5 @@
 ---
-title: "From Mockup to Prototype - The Design-First Workflow for AI-Built Apps"
+title: "From Mockup to Prototype: The Design-First Workflow for AI-Built Apps"
 description: "Learn the design-first workflow that turns one shared mockup into design tokens an AI coding tool can build consistently across iOS, Android, and web."
 date: 2026-06-22
 categories: [Guides]

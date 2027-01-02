@@ -1,5 +1,5 @@
 ---
-title: "LLMOps - LLM Operations"
+title: "LLMOps: LLM Operations"
 description: "The practices, tools, and infrastructure for deploying, monitoring, and managing large language model applications in production environments."
 date: 2026-03-28
 categories: [Glossary]

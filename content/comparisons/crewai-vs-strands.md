@@ -1,5 +1,5 @@
 ---
-title: "CrewAI vs Strands Agents - Multi-Agent Framework Comparison"
+title: "CrewAI vs Strands Agents: Multi-Agent Framework Comparison"
 description: "Architecture differences, AWS integration, and decision criteria for choosing between CrewAI and Strands Agents for multi-agent AI systems."
 date: 2026-03-24
 last_verified: 2026-06-14

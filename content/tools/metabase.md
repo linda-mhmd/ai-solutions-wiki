@@ -1,5 +1,5 @@
 ---
-title: "Metabase - Open-Source Business Intelligence"
+title: "Metabase: Open-Source Business Intelligence"
 description: "Metabase is an open-source business intelligence tool that enables non-technical users to ask questions about data and visualize results without writing SQL."
 date: 2026-03-28
 categories: [Tools]

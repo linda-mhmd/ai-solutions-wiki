@@ -26,8 +26,10 @@
         if (prev) {
           try {
             var d = new Date(prev);
-            var ds = d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
-            var ts = d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+            // The site writes dates as "2 Jan 2027" and times as am/pm, so the
+            // label does too, in the visitor's own time zone.
+            var ds = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+            var ts = d.toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true });
             label = 'Seen before · ' + ds + ', ' + ts;
           } catch (e) {}
         }

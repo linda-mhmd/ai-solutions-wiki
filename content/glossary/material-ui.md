@@ -12,19 +12,19 @@ related:
 last_updated: 2026-05-30
 ---
 
-Material UI (now branded as MUI) is a comprehensive React component library that implements Google's Material Design system. It provides a complete set of pre-built, customizable UI components --- buttons, forms, navigation, data display, dialogs --- that follow consistent design principles and accessibility standards. Material UI is one of the oldest and most widely adopted component libraries in the React ecosystem.
+Material UI (now branded as MUI) is a comprehensive React component library that implements Google's Material Design system. It provides a complete set of pre-built, customizable UI components (buttons, forms, navigation, data display, dialogs) that follow consistent design principles and accessibility standards. Material UI is one of the oldest and most widely adopted component libraries in the React ecosystem.
 
 ## Origins and History
 
-Material UI's origins are inseparable from Google's Material Design system. On June 25, 2014, at the Google I/O developer conference, Google introduced Material Design (internally codenamed "Quantum Paper") as a unified design language for all Google products [1]. Material Design synthesized principles from print-based design --- grids, typography, color, imagery --- with digital interaction patterns, using depth, motion, and physical metaphors (surfaces, edges, shadows) to create a coherent visual system. The foundational paper established concepts like elevation (z-depth to indicate hierarchy), responsive animation for user feedback, and grid-based layouts.
+Material UI's origins are inseparable from Google's Material Design system. On June 25, 2014, at the Google I/O developer conference, Google introduced Material Design (internally codenamed "Quantum Paper") as a unified design language for all Google products [1]. Material Design synthesized principles from print-based design (grids, typography, color, imagery) with digital interaction patterns, using depth, motion, and physical metaphors (surfaces, edges, shadows) to create a coherent visual system. The foundational paper established concepts like elevation (z-depth to indicate hierarchy), responsive animation for user feedback, and grid-based layouts.
 
 Almost immediately after Google published the Material Design specification, the open-source community began implementing it for popular frontend frameworks. Material UI emerged in 2014 as a React implementation of the Material Design guidelines [2]. The project's initial goal was straightforward: give React developers access to Material Design components without building them from scratch.
 
-Early adoption was slow but steady. The community contributed actively --- over 2,200 developers have contributed to the project. Adoption accelerated significantly with the release of Material UI v1 in 2018, which coincided with the frontend community's migration to React. Teams that needed to build production interfaces quickly but lacked the bandwidth to design and implement custom component systems turned to Material UI as a comprehensive starting point.
+Early adoption was slow but steady. The community contributed actively: over 2,200 developers have contributed to the project. Adoption accelerated significantly with the release of Material UI v1 in 2018, which coincided with the frontend community's migration to React. Teams that needed to build production interfaces quickly but lacked the bandwidth to design and implement custom component systems turned to Material UI as a comprehensive starting point.
 
 ## Key Concepts
 
-**Design system implementation.** Material UI translates the abstract principles of Material Design --- elevation, color systems, typography scales, spacing grids --- into concrete React components. Each component encodes design decisions about spacing, sizing, color, and interaction patterns.
+**Design system implementation.** Material UI translates the abstract principles of Material Design (elevation, color systems, typography scales, spacing grids) into concrete React components. Each component encodes design decisions about spacing, sizing, color, and interaction patterns.
 
 **Theming system.** Material UI provides a theme object that controls colors, typography, spacing, breakpoints, and component-level style overrides across an entire application. Teams customize the theme to match their brand while retaining the structural consistency of the design system.
 

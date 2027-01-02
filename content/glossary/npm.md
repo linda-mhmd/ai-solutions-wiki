@@ -19,7 +19,7 @@ Isaac Schlueter became heavily involved with Node.js in mid-2009, shortly after 
 
 In September 2009, Schlueter began building what he described as "basically what I was doing by hand, to use other people's code, but coded in a Node program" [2]. He released npm's first version on January 12, 2010, marking its integration as the default package manager for Node.js. The name originally stood for "Node Packaged Modules."
 
-npm's design drew inspiration from existing package managers --- CPAN for Perl and PEAR for PHP --- but made several deliberate choices that shaped the JavaScript ecosystem. Most critically, npm installed dependencies locally by default (in a project's `node_modules` directory) rather than globally, allowing different projects to use different versions of the same package without conflict. This avoided the "dependency hell" that plagued system-wide package managers.
+npm's design drew inspiration from existing package managers (CPAN for Perl and PEAR for PHP) but made several deliberate choices that shaped the JavaScript ecosystem. Most critically, npm installed dependencies locally by default (in a project's `node_modules` directory) rather than globally, allowing different projects to use different versions of the same package without conflict. This avoided the "dependency hell" that plagued system-wide package managers.
 
 In January 2012, Ryan Dahl stepped down as Node.js project lead and handed stewardship to Schlueter, reflecting npm's centrality to the Node.js ecosystem.
 
@@ -31,7 +31,7 @@ In January 2012, Ryan Dahl stepped down as Node.js project lead and handed stewa
 
 **package.json.** Every npm project is defined by a `package.json` file that declares the project's name, version, dependencies, development dependencies, scripts, and metadata. This file serves as both manifest and build configuration, and its `scripts` field became the standard mechanism for defining project-level commands (test, build, start).
 
-**The dependency tree.** npm resolves transitive dependencies recursively --- if package A depends on B, and B depends on C, npm installs all three. The `package-lock.json` file (introduced in npm 5, 2017) records the exact resolved version of every dependency in the tree, ensuring reproducible installs across machines and time.
+**The dependency tree.** npm resolves transitive dependencies recursively: if package A depends on B, and B depends on C, npm installs all three. The `package-lock.json` file (introduced in npm 5, 2017) records the exact resolved version of every dependency in the tree, ensuring reproducible installs across machines and time.
 
 ## npm, Inc. and GitHub Acquisition
 

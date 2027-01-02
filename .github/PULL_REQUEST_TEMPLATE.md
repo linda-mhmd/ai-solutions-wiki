@@ -10,7 +10,7 @@ Thank you for wanting to contribute. Please read this first.
 
 **Please reach out first instead, so we can talk:**
 
-- Book a free call: https://outlook.office.com/book/Letstalk1@lindamohamed.com/
+- Book a free call: https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/
 - LinkedIn: https://www.linkedin.com/in/linda-mohamed/
 
 **Found a factual error** (a wrong date, broken link, or misattributed source)? Please open an issue rather than a pull request, and include a source if you can.

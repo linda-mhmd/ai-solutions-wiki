@@ -1,5 +1,5 @@
 ---
-title: "Medallion Architecture - Bronze, Silver, Gold Data Quality Layers"
+title: "Medallion Architecture: Bronze, Silver, Gold Data Quality Layers"
 description: "How the medallion architecture organizes data lakehouses into progressive quality layers to support analytics and AI workloads with reliable, governed data."
 date: 2026-03-28
 categories: [Frameworks]

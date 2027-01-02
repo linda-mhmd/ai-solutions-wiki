@@ -1,5 +1,5 @@
 ---
-title: "Azure Data Factory - Cloud Data Integration and ETL"
+title: "Azure Data Factory: Cloud Data Integration and ETL"
 description: "Azure Data Factory is a managed cloud ETL service for building data integration pipelines that move and transform data at scale across cloud and on-premises sources."
 date: 2026-03-28
 categories: [Tools]
@@ -14,7 +14,7 @@ Azure Data Factory (ADF) is Microsoft Azure's cloud-based data integration servi
 
 Data Factory pipelines are composed of activities that define actions to perform on data. Copy activities move data between source and sink data stores. Data flow activities perform code-free data transformations using a visual designer that generates Spark code under the hood. External activities execute processing in other services such as Azure Databricks, Azure Machine Learning, or stored procedures in SQL databases. Pipelines support branching, looping, parameterization, and dependency chaining, enabling complex orchestration scenarios. Triggers start pipeline execution on a schedule, in response to events (such as new files arriving in Blob Storage), or based on tumbling windows for incremental data processing.
 
-The managed integration runtime handles data movement and transformation execution. A self-hosted integration runtime enables connectivity to on-premises data sources behind firewalls without opening inbound ports. ADF also provides built-in data lineage tracking through Microsoft Purview integration, giving teams visibility into where data originates, how it is transformed, and where it is consumed -- critical for regulated AI applications that require data provenance documentation.
+The managed integration runtime handles data movement and transformation execution. A self-hosted integration runtime enables connectivity to on-premises data sources behind firewalls without opening inbound ports. ADF also provides built-in data lineage tracking through Microsoft Purview integration, giving teams visibility into where data originates, how it is transformed, and where it is consumed, critical for regulated AI applications that require data provenance documentation.
 
 Official documentation: https://learn.microsoft.com/en-us/azure/data-factory/
 

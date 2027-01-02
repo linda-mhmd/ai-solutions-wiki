@@ -2,7 +2,8 @@
 title: "Sovereign AI"
 description: "AI infrastructure that runs entirely under one country's or organization's legal and physical control, so data, models, and compute never leave a chosen jurisdiction."
 date: 2026-07-01
-lastmod: 2026-09-25
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 last_verified: 2026-09-25
 categories: [Glossary]
 tags: ["ai-ml", "intermediate", "sovereignty", "compliance", "infrastructure", "on-premise", "eu-ai-act"]
@@ -28,7 +29,7 @@ Sovereign AI is artificial intelligence infrastructure that runs entirely under 
 
 Renting AI from a foreign cloud is like storing your company's confidential files in a warehouse in another country. The service is excellent and you may never have a problem. But the warehouse operates under that country's law, and that country's courts can, in some cases, compel access without asking you. Sovereign AI is choosing to keep the warehouse on your own land, under your own locks, subject to your own courts. You trade some convenience for the certainty that nobody outside your jurisdiction can reach inside.
 
-## The three pillars
+## The four pillars
 
 Sovereignty is not one property. A workload is only as sovereign as its weakest layer.
 
@@ -85,7 +86,7 @@ Sovereign AI stopped being a slide and became infrastructure in 2026.
 - **HPE, BearingPoint, and SAP** each launched sovereign AI stacks combining dedicated hardware, EU-only operation, and compliance tooling mapped to GDPR, ISO, and on request NIS2 and DORA.
 - **On-premise software** matured too. Platforms such as [Xinity](/tools/xinity/) package an open-source, OpenAI-compatible engine that runs entirely on a customer's own hardware with zero data egress, so existing apps can point at a local endpoint instead of a foreign API.
 
-European-origin models such as Mistral, Aleph Alpha, and national efforts like Poland's Bielik and PLLuM are frequently cited as the model layer of a sovereign stack, since open weights can be self-hosted with no foreign dependency.
+European-origin models such as Mistral, and national efforts like Poland's Bielik and PLLuM, are frequently cited as the model layer of a sovereign stack, since open weights can be self-hosted with no foreign dependency. Germany's Aleph Alpha, long cited alongside Mistral, is no longer a separate vendor: on 23 December 2026 [Cohere](/tools/cohere/) said their business combination had completed, and the two now operate as one company under the Cohere brand, with Canada and Germany as its strategic centres. Cohere has not published the deal terms or where the combined company is headquartered. If a sovereignty review names Aleph Alpha as a European supplier, update it to the Cohere entity your contract now names.
 
 ## The spectrum of approaches
 
@@ -125,3 +126,4 @@ Sovereignty has real costs: you take on operations, capacity planning, and the s
 - SAP News (2026). Sovereign Data and AI Infrastructure in Europe. https://news.sap.com/2026/06/sovereign-data-ai-infrastructure-europe/
 - HPE. AI Factory sovereign AI. https://www.hpe.com/emea_europe/en/ai-factory/sovereign-ai.html
 - Xinity. Sovereign AI Infrastructure Software for European Enterprises. https://xinity.ai/
+- Cohere (23 December 2026). Cohere and Aleph Alpha complete business combination. https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination

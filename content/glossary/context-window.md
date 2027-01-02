@@ -1,5 +1,5 @@
 ---
-title: "Context Window - The Token Budget of a Language Model"
+title: "Context Window: The Token Budget of a Language Model"
 description: "What a context window is, why it is a finite resource, how large windows have become, and why filling it up can still hurt accuracy."
 date: 2026-06-23
 categories: [Glossary]

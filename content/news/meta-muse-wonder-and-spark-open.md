@@ -187,7 +187,7 @@ Meta's other safety claims are as follows. The model "refused 99.2% of jailbreak
 13. OpenRouter, models and endpoints API (fetched 25 October 2026), for Muse Wonder and Muse Spark Open listings and prices: https://openrouter.ai/api/v1/models/meta/muse-spark-open/endpoints and https://openrouter.ai/api/v1/models/meta/muse-wonder/endpoints
 14. Reflection, "Introducing Beam: Reflection's 501B open-weight model" (5 October 2026, results updated 8 October 2026), for Beam's self-reported scores and licence plan: https://reflection.ai/blog/introducing-beam
 15. Open Source Initiative, "The Open Source Definition" (fetched 25 October 2026), criterion 6: https://opensource.org/osd
-16. Internet Archive, capture of the Muse Wonder model card as first published (12 October 2026, 17:03 UTC), for the original ExploitGym figure and note: https://web.archive.org/web/20261012170358/https://research.meta.ai/static/muse-wonder-model-card
+16. Internet Archive, capture of the Muse Wonder model card as first published (12 October 2026, 5:03 pm UTC), for the original ExploitGym figure and note: https://web.archive.org/web/20261012170358/https://research.meta.ai/static/muse-wonder-model-card
 17. Meta for Developers, "Muse Spark Open" model page (fetched 25 October 2026), for "derived from the Muse Spark model we released in August": https://dev.meta.ai/models/muse-spark-open
 18. Reflection, "Beam is now available" (16 October 2026), for the Apache 2.0 weight release: https://reflection.ai/blog/beam-is-available
 19. Hugging Face, `reflection/Beam-1.0-501B-A23B` model card (fetched 25 October 2026), for Beam's final benchmark figures: https://huggingface.co/reflection/Beam-1.0-501B-A23B

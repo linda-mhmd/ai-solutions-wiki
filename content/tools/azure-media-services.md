@@ -1,5 +1,5 @@
 ---
-title: "Azure Media Services - Cloud Media Processing and Streaming"
+title: "Azure Media Services: Cloud Media Processing and Streaming"
 description: "Azure Media Services was a cloud-based platform for encoding, packaging, protecting, and streaming video and audio content. It was retired on 30 June 2024."
 date: 2026-03-28
 categories: [Tools]
@@ -18,7 +18,7 @@ Azure Media Services was Microsoft Azure's cloud-based media processing platform
 
 The encoding engine transforms source video into adaptive bitrate streaming formats (HLS and MPEG-DASH) with multiple quality levels, enabling smooth playback across devices and network conditions. Encoding supports H.264/AVC and H.265/HEVC codecs with content-aware encoding that automatically optimizes bitrate ladders based on the complexity of each video. Live events provide real-time encoding and packaging of live streams with pass-through and live encoding modes. Content protection supports Microsoft PlayReady, Google Widevine, and Apple FairPlay DRM systems, with Azure Media Services handling license delivery and key management.
 
-The Video Indexer feature (now part of Azure AI Video Indexer, a separate but closely related service) extracts rich AI insights from video content including speech-to-text transcription, translation, face identification, scene and shot detection, key frame extraction, visual text recognition (OCR), topic extraction, and content moderation. These AI capabilities make video content searchable, accessible, and actionable -- enabling use cases such as automated subtitle generation, compliance monitoring, media asset cataloging, and knowledge mining from video libraries. The media processing outputs integrate with Azure Blob Storage, Azure CDN, and Azure Front Door for global content delivery.
+The Video Indexer feature (now part of Azure AI Video Indexer, a separate but closely related service) extracts rich AI insights from video content including speech-to-text transcription, translation, face identification, scene and shot detection, key frame extraction, visual text recognition (OCR), topic extraction, and content moderation. These AI capabilities make video content searchable, accessible, and actionable, enabling use cases such as automated subtitle generation, compliance monitoring, media asset cataloging, and knowledge mining from video libraries. The media processing outputs integrate with Azure Blob Storage, Azure CDN, and Azure Front Door for global content delivery.
 
 Official documentation: https://learn.microsoft.com/en-us/azure/media-services/
 

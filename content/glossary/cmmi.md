@@ -1,5 +1,5 @@
 ---
-title: "CMMI - Capability Maturity Model Integration"
+title: "CMMI: Capability Maturity Model Integration"
 description: "A process improvement framework that helps organizations improve performance across projects, divisions, and the enterprise."
 date: 2026-03-28
 categories: [Glossary]

@@ -1,5 +1,5 @@
 ---
-title: "spaCy - Industrial-Strength NLP Library"
+title: "spaCy: Industrial-Strength NLP Library"
 description: "spaCy is an open-source library for advanced natural language processing in Python, designed for production use with fast, accurate NLP pipelines."
 date: 2026-03-28
 categories: [Tools]

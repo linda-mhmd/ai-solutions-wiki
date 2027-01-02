@@ -1,5 +1,5 @@
 ---
-title: "Responsible AI - A Practical Implementation Guide"
+title: "Responsible AI: A Practical Implementation Guide"
 description: "How to implement responsible AI practices including fairness, transparency, accountability, and privacy in enterprise AI systems."
 date: 2026-03-28
 categories: [Guides]

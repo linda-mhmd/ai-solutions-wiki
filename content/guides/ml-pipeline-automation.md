@@ -1,5 +1,5 @@
 ---
-title: "ML Pipeline Automation - From Manual to Continuous"
+title: "ML Pipeline Automation: From Manual to Continuous"
 description: "How to automate machine learning pipelines for training, evaluation, and deployment, moving from manual notebook workflows to production CI/CD for ML."
 date: 2026-03-28
 categories: [Guides]

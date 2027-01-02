@@ -1,5 +1,5 @@
 ---
-title: "Apache Airflow - Workflow Orchestration Platform"
+title: "Apache Airflow: Workflow Orchestration Platform"
 description: "Apache Airflow is an open-source platform for programmatically authoring, scheduling, and monitoring data workflows and ETL pipelines."
 date: 2026-03-28
 categories: [Tools]

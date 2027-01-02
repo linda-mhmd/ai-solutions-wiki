@@ -1,5 +1,5 @@
 ---
-title: "NIST AI Risk Management Framework - Govern, Map, Measure, Manage"
+title: "NIST AI Risk Management Framework: Govern, Map, Measure, Manage"
 description: "An overview of the NIST AI RMF 1.0 framework, its four core functions, and how organizations use it to identify and mitigate risks in AI systems."
 date: 2026-03-28
 categories: [Frameworks]

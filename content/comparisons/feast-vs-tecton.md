@@ -1,5 +1,5 @@
 ---
-title: "Feast vs Tecton - Feature Store Comparison"
+title: "Feast vs Tecton: Feature Store Comparison"
 description: "Comparing Feast and Tecton for ML feature stores, covering architecture, real-time serving, data sources, and operational complexity."
 date: 2026-03-28
 last_verified: 2026-06-14

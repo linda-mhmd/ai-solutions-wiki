@@ -1,5 +1,5 @@
 ---
-title: "Reflection Pattern - Self-Critique and Iterative Refinement for LLMs"
+title: "Reflection Pattern: Self-Critique and Iterative Refinement for LLMs"
 description: "Using self-reflection loops where an LLM evaluates and improves its own output, catching errors and improving quality without human intervention."
 date: 2026-03-28
 categories: [Patterns]

@@ -1,5 +1,5 @@
 ---
-title: "SAFe for AI - Scaling Agile in AI Programs"
+title: "SAFe for AI: Scaling Agile in AI Programs"
 description: "Applying the Scaled Agile Framework to AI programs: portfolio alignment, PI planning for ML workloads, and coordinating AI delivery across multiple teams."
 date: 2026-03-28
 categories: [Frameworks]

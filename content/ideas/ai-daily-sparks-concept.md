@@ -1,5 +1,5 @@
 ---
-title: "Daily AI Sparks - One Automation Idea Per Day"
+title: "Daily AI Sparks: One Automation Idea Per Day"
 description: "How the Daily AI Sparks series works and how to use short automation ideas to find your first AI quick win."
 date: 2026-03-24
 categories: [Ideas]

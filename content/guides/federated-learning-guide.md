@@ -1,5 +1,5 @@
 ---
-title: "Federated Learning - Training Without Centralizing Data"
+title: "Federated Learning: Training Without Centralizing Data"
 description: "A practical guide to federated learning, covering how it works, when to use it, implementation approaches, and challenges for enterprise deployment."
 date: 2026-03-28
 categories: [Guides]

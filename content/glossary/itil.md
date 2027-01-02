@@ -1,5 +1,5 @@
 ---
-title: "ITIL - Information Technology Infrastructure Library"
+title: "ITIL: Information Technology Infrastructure Library"
 description: "A framework of best practices for IT service management, originally developed by the UK government."
 date: 2026-03-28
 categories: [Glossary]

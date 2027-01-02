@@ -1,5 +1,5 @@
 ---
-title: "Sprint Planning for AI Projects - Getting It Right"
+title: "Sprint Planning for AI Projects: Getting It Right"
 description: "How to run effective sprint planning sessions for AI and ML teams, covering estimation techniques, capacity planning, and handling research uncertainty."
 date: 2026-03-28
 categories: [Guides]

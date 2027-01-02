@@ -11,8 +11,8 @@ related:
   - tools/deepseek
   - tools/mistral-ai
   - comparisons/llm-landscape-2026
-last_updated: 2026-10-25
-lastmod: 2026-10-25
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 ---
 
 <figure class="bz-figure">
@@ -48,6 +48,8 @@ The problem Qwen solves is access. Frontier-quality [foundation models](/glossar
   <div class="bz-arch-layer">
     <span class="bz-arch-layer-label">Model family</span>
     <div class="bz-arch-layer-content">
+      <span class="bz-arch-chip">Qwen4-Max (API)</span>
+      <span class="bz-arch-chip">Qwen4-35B-A3B</span>
       <span class="bz-arch-chip">Qwen3.8-Max (API)</span>
       <span class="bz-arch-chip">Qwen3.8-2.4T-A95B</span>
       <span class="bz-arch-chip">Qwen3.8-27B</span>
@@ -69,21 +71,29 @@ The problem Qwen solves is access. Frontier-quality [foundation models](/glossar
 
 ## The model family
 
-Qwen ships fast. The base text line ran through Qwen, Qwen2, Qwen2.5 and Qwen3 (April 2025), then through Qwen3.5 in February 2026, Qwen3.6 in April 2026, Qwen3.7 in May 2026 and Qwen3.8 in August 2026. The current generation is Qwen3.8, and it is structured differently from the family the wiki described a year ago: the separate `-VL` vision line and `-Coder` line have been folded in, because the Qwen3.8 base models are natively multimodal.
+Qwen ships fast. The base text line ran through Qwen, Qwen2, Qwen2.5 and Qwen3 (April 2025), then through Qwen3.5 in February 2026, Qwen3.6 in April 2026, Qwen3.7 in May 2026, Qwen3.8 in August 2026 and **Qwen4 from 16 November 2026**. Qwen4 so far has two members: the API-only **Qwen4-Max** and one open-weight model, **Qwen4-35B-A3B** (see below). Most of the catalogue is still Qwen3.8, which is structured differently from the family the wiki described a year ago: the separate `-VL` vision line and `-Coder` line have been folded in, because the Qwen3.8 base models are natively multimodal.
 
-The current language-model releases, as of 25 September 2026:
+The current language-model releases, as of 25 September 2026, with the Qwen4 rows added on 31 December 2026:
 
 | Model | Released | Shape | Context | Licence |
 |---|---|---|---|---|
+| **Qwen4-Max** (API only, `qwen4-max`) | Announced 2026-11-16 | 2.4T total, 71B active MoE; text, image and video in | 1,000,000 tokens | Proprietary, hosted; no weights |
+| **Qwen4-35B-A3B** | Hugging Face repository created 2026-12-03 | 35B with 3B activated, plus a 20B n-gram embedding and a 2B MTP module; text, image and video in | 1,048,576 native | Apache 2.0 |
 | **Qwen3.8-Max** (API only; current snapshot `qwen3.8-max-0902`) | Announced 2026-08-03; snapshot 0902 released 2 September 2026 | 2.4T total, ~95B active MoE; text, image and video in | 1,000,000 tokens | Proprietary, hosted |
 | **Qwen3.8-Flash** (API only, `qwen3.8-flash`) | 26 August 2026 | Production Flash tier; multimodal | 1,000,000 tokens | Proprietary, hosted |
 | **Qwen3.8-2.4T-A95B** | 2026-08-12 | Open-weight checkpoint of the Max tier; text only | 262,144 native, extensible to ~1M | Qwen3.8-Max License |
 | **Qwen3.8-27B** | 2026-08-14 | ~27B dense, natively vision-language | 262,144 native, extensible to ~1M via YaRN | Apache 2.0 |
 | **Qwen3.8-Flash-Next** | 2026-08-26 | 125B backbone plus a 51B n-gram embedding table and a 4B multi-token-prediction module, ~6B active; multimodal | 262,144 native, extensible to ~1M | Qwen Community License 1.0 |
 
-Qwen3.8-Max is Alibaba's top tier and superseded Qwen3.7-Max (May 2026), which no longer appears in Model Studio's supported-models list. Note that the hosted endpoint moves under you. **`qwen3.8-max-0902`** (alias `qwen3.8-max-2026-09-02`), released on 2 September 2026, is an upgraded Max snapshot that Alibaba says improves long-horizon coding, multi-tool agent work and vision (charts, documents); it keeps the 1M context window, thinking mode and tools, and is API-only. The undated `qwen3.8-max` was automatically transitioned to that snapshot on 5 September 2026 (UTC+8), with billing unchanged.
+Qwen3.8-Max was Alibaba's top tier until Qwen4-Max, and superseded Qwen3.7-Max (May 2026), which no longer appears in Model Studio's supported-models list. On 31 December 2026 that list names `qwen4-max`, `qwen3.7-plus` and `qwen3.8-flash` as its flagship text models. Note that the hosted endpoint moves under you. **`qwen3.8-max-0902`** (alias `qwen3.8-max-2026-09-02`), released on 2 September 2026, is an upgraded Max snapshot that Alibaba says improves long-horizon coding, multi-tool agent work and vision (charts, documents); it keeps the 1M context window, thinking mode and tools, and is API-only. The undated `qwen3.8-max` was automatically transitioned to that snapshot on 5 September 2026 (UTC+8), with billing unchanged.
 
 Keep the two Flash models apart. **`qwen3.8-flash`** is the production, API-only Flash tier (26 August 2026, multimodal, 1M context). **Qwen3.8-Flash-Next** is a separate open-weight release that the Qwen team describes as an experimental architecture preview of Qwen4 rather than a production model. They share a name stem, not weights or limits.
+
+### Qwen4 (November and December 2026)
+
+**Qwen4-Max.** Alibaba's press release of **16 November 2026** describes "an MoE model with 2.4 trillion total parameters" that "activates only 71 billion per token", with a one-million-token context. That keeps Qwen3.8-Max's total and cuts its roughly 95B active count. The release says it is "available now on QwenCloud via the Token Plan and API", and through QwenWork and QwenStudio. Model Studio added `qwen4-max` on 16 November (International) and 7 December 2026 (Global). Its model page (updated 11 December 2026) lists a 1,000,000-token context, a maximum output of 131,072 tokens (262,144 in thinking mode), and text, image and video input. Prices per 1M tokens on that page: US$1.5 input and US$4.5 output in Singapore with International scope (and in US Virginia with Virginia scope); US$1.413 and US$4.24 with Global scope and in the other listed regions. The page shows no cache price, only a link; the press release gives US$0.075 per 1M tokens for an implicit cache hit on QwenCloud. Alibaba promises open weights only for smaller models: "Open-weight, smaller-scale models from the Qwen4 series will soon be released to developers worldwide." So unlike Qwen3.8, the Max tier has no open checkpoint. The press release's benchmark claims are Alibaba's own and not reproduced: sixth place on Code Arena, and a win over Qwen3.8-Max on Work360, Alibaba's own benchmark. A `qwen4-max-preview` listed on 11 November (Token Plan) "was retired on November 25, 2026"; the old id is "automatically routed to qwen4-max" and billed at the standard qwen4-max rate.
+
+**Qwen4-35B-A3B.** The first Qwen4 open weights. The Hugging Face repository was created on 3 December 2026 (Hub API), with an FP8 build alongside, and is tagged Apache 2.0. The card gives "35B with 3B activated, plus 20B n-gram embedding and 2B MTP" and "Context Length: 1,048,576 natively", with text, image and video input in its usage examples. Hugging Face's own welcome post (4 December) gives "~3.8B active parameters per token" instead, so the active figure depends on what is counted. A card note dated 7 December says the multi-token-prediction module was updated "to improve generation speed" and the main weights did not change. Model Studio added `qwen4-35b-a3b` on 4 December (International). QwenCloud lists it at US$0.06 input, US$0.36 output and US$0.003 for an implicit cache hit per 1M tokens, with up to 991K input and 128K output (983K and 256K in thinking mode).
 
 ### Omni, speech and realtime models (API)
 
@@ -107,13 +117,13 @@ Superseded lines you may still see referenced: Qwen 2.5 and Qwen 2.5 72B, Qwen2.
 
 ### Licensing
 
-Qwen's licensing is now the part most likely to trip up a procurement review. Of the current generation, only **Qwen3.8-27B is Apache 2.0**. The other two open releases carry bespoke licences with conditions that switch on above a revenue or user-count threshold:
+Qwen's licensing is now the part most likely to trip up a procurement review. Of the current open LLM releases, **Qwen4-35B-A3B and Qwen3.8-27B are Apache 2.0**. Qwen4-Max has no weights, so no licence applies to it. The other two Qwen3.8 open releases carry bespoke licences with conditions that switch on above a revenue or user-count threshold:
 
 - **Qwen3.8-Max License** (Qwen3.8-2.4T-A95B): the model name must be displayed prominently once you pass 100 million monthly active users or US$20 million in monthly revenue, and a separate licence is required for Model-as-a-Service or AI-assistant businesses above US$50 million in revenue over any consecutive twelve months. Purely internal use with no third-party exposure is exempt.
 - **Qwen Community License 1.0** (Qwen3.8-Flash-Next): equivalent attribution and Model-as-a-Service triggers.
 - **Qwen Research License Agreement** (Qwen-Image-2.1 and Qwen-Image-2.1-Turbo): non-commercial use only. Qwen-Drive-1.0-4B, by contrast, is Apache 2.0.
 
-The old advice to check the licence on each model card still holds. What has changed is the default assumption behind it: for the current flagship generation, permissive is the exception rather than the rule. This is an ecosystem-wide shift, not a Qwen quirk - Kimi K3, GLM-5.3 and MiniMax-M3 all landed under bespoke licences in the same window, and DeepSeek's V4 line (MIT), Qwen3.8-27B (Apache 2.0) and GLM-5.3-Flash (MIT) are the current permissive exceptions.
+The old advice to check the licence on each model card still holds. What has changed is the default assumption behind it: for the current flagship generation, permissive is the exception rather than the rule. This is an ecosystem-wide shift, not a Qwen quirk - Kimi K3, GLM-5.3 and MiniMax-M3 all landed under bespoke licences in the same window, and DeepSeek's V4 line (MIT), Qwen4-35B-A3B and Qwen3.8-27B (Apache 2.0) and GLM-5.3-Flash (MIT) are the current permissive exceptions.
 
 ### October 2026: no new LLM weights
 
@@ -124,23 +134,23 @@ Between 9 and 25 October 2026 Qwen published no new LLM weights on Hugging Face;
 You can use Qwen in four ways, depending on how much control you need.
 
 1. **Download the open weights.** Open-weight Qwen models are published on Hugging Face and ModelScope. You pull the weights and run them on hardware you control. This keeps your prompts and data in your own environment.
-2. **Run it locally or self-host.** Qwen open-weight models run through common runtimes such as llama.cpp, Ollama, and LM Studio for local use, or through serving stacks like vLLM for production. You can also [fine-tune](/glossary/fine-tuning/) the open weights on your own data. Realistically, Qwen3.8-27B is the largest current-generation model a normal team can self-host; the 2.4T Max checkpoint is not.
-3. **Call Alibaba Cloud Model Studio.** [Model Studio](/tools/alibaba-model-studio/) exposes the Qwen API tiers - currently `qwen3.8-max` (snapshot `qwen3.8-max-0902`), `qwen3.7-plus`, `qwen3.8-flash` and the omni and realtime models above - alongside third-party models, with fine-tuning, RAG and agent tooling around them.
+2. **Run it locally or self-host.** Qwen open-weight models run through common runtimes such as llama.cpp, Ollama, and LM Studio for local use, or through serving stacks like vLLM for production. You can also [fine-tune](/glossary/fine-tuning/) the open weights on your own data. Realistically, Qwen4-35B-A3B and Qwen3.8-27B are the current models a normal team can self-host; the 2.4T Qwen3.8 Max checkpoint is not, and Qwen4-Max has no weights at all.
+3. **Call Alibaba Cloud Model Studio.** [Model Studio](/tools/alibaba-model-studio/) exposes the Qwen API tiers - currently `qwen4-max`, `qwen3.7-plus`, `qwen3.8-flash` and the omni and realtime models above - alongside third-party models, with fine-tuning, RAG and agent tooling around them.
 4. **Call QwenCloud.** Alibaba launched a second Qwen-branded API front end, QwenCloud, on 2026-05-26 out of Singapore. It is compatible with both the OpenAI and Anthropic protocols and is aimed at agent workloads (Skills, a CLI). It is not a separate account: API keys still come from Model Studio, and its "Token Plan" subscription (from US$6 per month for the Lite tier) is documented and purchased as a Model Studio service in the Singapore region. QwenCloud publishes per-token rates as well, and is where Qwen quotes the production Qwen3.8-Flash at $0.15 per 1M input, $0.47 per 1M output and $0.016 per 1M on cache hits - figures from the Qwen team's own social post rather than a price table.
 
-Alibaba does not publish per-token Model Studio prices in a form that survives automated retrieval; the tables live behind the console and marketplace. Secondary sources put Qwen3.8-Max at roughly $2.00 per 1M input and $6.00 per 1M output, flat across the full 1M context, with a prompt-cache discount around 90% and a 50% batch discount. Check the console before you build a cost model on those numbers.
+For Qwen4-Max, Model Studio's model page now publishes per-token prices (see the Qwen4 section above). For earlier models Alibaba did not publish per-token Model Studio prices in a form that survived automated retrieval; the tables lived behind the console and marketplace. Secondary sources put Qwen3.8-Max at roughly $2.00 per 1M input and $6.00 per 1M output, flat across the full 1M context, with a prompt-cache discount around 90% and a 50% batch discount. Check the console before you build a cost model on those numbers.
 
 <div class="bz-flow">
   <div class="bz-flow-step">
     <span class="bz-flow-step-tag">Step 1</span>
     <span class="bz-flow-step-name">Pick a model</span>
-    <span class="bz-flow-step-desc">Qwen3.8-27B for self-hosting, Qwen3.8-Max on the API for the hardest tasks.</span>
+    <span class="bz-flow-step-desc">Qwen4-35B-A3B or Qwen3.8-27B for self-hosting, Qwen4-Max on the API for the hardest tasks.</span>
   </div>
   <div class="bz-flow-arrow">&rarr;</div>
   <div class="bz-flow-step">
     <span class="bz-flow-step-tag">Step 2</span>
     <span class="bz-flow-step-name">Check the license</span>
-    <span class="bz-flow-step-desc">Only Qwen3.8-27B is Apache 2.0. Read the model card for revenue and MAU triggers.</span>
+    <span class="bz-flow-step-desc">Qwen4-35B-A3B and Qwen3.8-27B are Apache 2.0. Read the model card for revenue and MAU triggers.</span>
   </div>
   <div class="bz-flow-arrow">&rarr;</div>
   <div class="bz-flow-step">
@@ -164,7 +174,7 @@ Qwen competes most directly with other open-weight model families. The table com
 |---|---|---|---|---|
 | **Maker** | Alibaba Cloud | Meta | Mistral AI (France) | DeepSeek (China) |
 | **Open weights** | Yes, most releases | Yes | Yes, several models | Yes |
-| **Common license** | Bespoke Qwen licences at the flagship tier; Apache 2.0 on Qwen3.8-27B | Llama community license | Apache 2.0 (varies) | MIT across the V4 and V4.1 lines |
+| **Common license** | Bespoke Qwen licences at the flagship tier; Apache 2.0 on Qwen4-35B-A3B and Qwen3.8-27B | Llama community license | Mistral's own Ecosystem Open-Weight licences on Large 4 and Mistral 5; Apache 2.0 on Small 4 and Ministral 3; Modified MIT on Medium 3.5 | MIT across the V4 and V4.1 lines |
 | **Architectures** | Dense and MoE | Dense and MoE | Dense and MoE | Dense and MoE |
 | **Multimodal** | Native text, image and video in the current generation; audio in Omni models | Varies by release | Varies by release | Image input on V4.1-Flash |
 | **Best for** | Multilingual, wide size range | Large community, tooling | European hosting, efficiency | Reasoning, cost efficiency |
@@ -175,9 +185,9 @@ For a broader view of where these families sit, see the [2026 LLM landscape comp
 
 - **You need a fully managed frontier product with enterprise support baked in.** A proprietary hosted API from a single vendor may fit your procurement and support needs better than self-hosting open weights.
 - **You have strict data-residency or vendor-governance rules that exclude the provider.** Some organizations restrict models developed by specific companies or countries. Confirm your policy before adopting Qwen through either hosted API.
-- **You cannot run the model you want.** The largest MoE models need serious GPU capacity, and Qwen3.8-2.4T-A95B is far beyond a single node. If you lack that hardware and do not want to pay for a hosted API, Qwen3.8-27B or a different provider may suit you.
+- **You cannot run the model you want.** The largest MoE models need serious GPU capacity, and Qwen3.8-2.4T-A95B is far beyond a single node. If you lack that hardware and do not want to pay for a hosted API, Qwen4-35B-A3B, Qwen3.8-27B or a different provider may suit you.
 - **The license does not permit your use.** Not every Qwen release is Apache 2.0, and the current flagship weights are not. If your business is Model-as-a-Service, or you expect to cross 100 million MAU or the revenue thresholds above, you need a separate agreement with Alibaba, not just a download.
-- **You need a stable pinned checkpoint on the API.** Undated ids like `qwen3.8-max` are transitioned to new snapshots automatically. Pin a dated snapshot if reproducibility matters.
+- **You need a stable pinned checkpoint on the API.** Undated ids like `qwen3.8-max` are transitioned to new snapshots automatically, and retired preview ids are rerouted: `qwen4-max-preview` now goes to `qwen4-max` at the standard rate. Pin a dated snapshot if reproducibility matters.
 
 ## Further reading
 
@@ -198,7 +208,7 @@ For a broader view of where these families sit, see the [2026 LLM landscape comp
 - Qwen3.8-27B model card (Apache 2.0, ~27B dense, native vision): https://huggingface.co/Qwen/Qwen3.8-27B
 - Qwen3.8-Flash-Next model card (Qwen Community License 1.0, architecture, thinking mode): https://huggingface.co/Qwen/Qwen3.8-Flash-Next
 - Alibaba Cloud press room, Qwen3.8-Max announcement (2026-08-03, 2.4T/95B, 1M context, multimodal): https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-8-max
-- Model Studio supported models (current API tiers: qwen3.8-max, qwen3.7-plus, qwen3.8-flash): https://www.alibabacloud.com/help/en/model-studio/models
+- Model Studio supported models (flagship text models on 31 December 2026: qwen4-max, qwen3.7-plus, qwen3.8-flash; page updated 31 December 2026): https://www.alibabacloud.com/help/en/model-studio/models
 - Model Studio, "Model lifecycle and updates" (newly released models: qwen3.8-max-0902 on 2 September, qwen3.8-omni-flash on 17 September, qwen-audio-3.1-realtime-plus on 20 September, qwen3.8-omni-flash-realtime on 21 September 2026; updated 24 September 2026): https://www.alibabacloud.com/help/en/model-studio/newly-released-models
 - Qwen-Image-2.1 model card and LICENSE (14 September 2026; 7B DiT, RGBA, 10 reference images, Qwen Research License, non-commercial): https://huggingface.co/Qwen/Qwen-Image-2.1
 - Qwen blog, Qwen-Image-2.1: https://qwen.ai/blog?id=qwen-image-2.1
@@ -212,3 +222,10 @@ For a broader view of where these families sit, see the [2026 LLM landscape comp
 - Qwen-Image-2.1-Turbo model card (9 October 2026; 8 denoising steps, Qwen Research License): https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo
 - Alibaba Cloud Model Studio, newly released models (updated 22 October 2026; US (Virginia) entries for qwen3.8-flash, qwen3.8-max and qwen3.7-flash, qwen-image-2.1-pro and -turbo): https://www.alibabacloud.com/help/en/model-studio/newly-released-models
 - Qwen Code releases (v0.26.0, 21 October 2026; v0.26.1, 24 October 2026): https://github.com/QwenLM/qwen-code/releases
+- Alibaba Cloud press room, "Alibaba Unveils Qwen4-Max" (16 November 2026; 2.4T total, 71B active, 1M context, QwenCloud availability, US$0.075 implicit cache hit, open weights for smaller Qwen4 models only; fetched 31 December 2026): https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max
+- Model Studio, qwen4-max model page (updated 11 December 2026; context, output limits, prices by region, qwen4-max-preview retired and routed to qwen4-max; fetched 31 December 2026): https://www.alibabacloud.com/help/en/model-studio/qwen4-max
+- Model Studio, newly released models (updated 31 December 2026; qwen4-max-preview 11 November and retired 25 November, qwen4-max 16 November International and 7 December Global, qwen4-35b-a3b 4 December): https://www.alibabacloud.com/help/en/model-studio/newly-released-models
+- Qwen4-35B-A3B model card (repository created 3 December 2026 per the Hub API; Apache 2.0; 35B with 3B activated plus 20B n-gram embedding and 2B MTP; 1,048,576 native context; MTP update 7 December 2026): https://huggingface.co/Qwen/Qwen4-35B-A3B
+- QwenCloud, Qwen4-35B-A3B model page (US$0.06 input, US$0.36 output, US$0.003 implicit cache; input and output limits; fetched 31 December 2026): https://www.qwencloud.com/models/qwen4-35b-a3b
+- Hugging Face blog, Qwen4 (4 December 2026; "~3.8B active parameters per token"; secondary source): https://huggingface.co/blog/qwen4
+- Mistral licence files on Hugging Face, for the comparison table (fetched 1 January 2027): Mistral Ecosystem Open-Weight License on [Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B), the Mistral 5 Ecosystem Open-Weight License on [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview), Apache 2.0 on [Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) and [Ministral-3-14B-Instruct-2512](https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512), and the Modified MIT License on [Mistral-Medium-3.5-128B](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)

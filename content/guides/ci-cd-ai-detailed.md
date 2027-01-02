@@ -1,5 +1,5 @@
 ---
-title: "CI/CD for AI Projects - A Complete Pipeline Guide"
+title: "CI/CD for AI Projects: A Complete Pipeline Guide"
 description: "A detailed walkthrough of a CI/CD pipeline for AI: source control, Docker builds, model evaluation, staged deployment, and drift monitoring with GitHub Actions and Terraform."
 date: 2026-03-25
 categories: [Guides]
@@ -229,4 +229,4 @@ resource "aws_s3_bucket_versioning" "model_artifacts" {
 - AWS Documentation: Amazon SageMaker Model Registry. [https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html](https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html)
 - AWS Documentation: SageMaker Model Monitor. [https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html)
 - Humble, J. and Farley, D. (2010). *Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation*. Addison-Wesley.
-- Mohamed, L. (2026). "CI/CD for AI Projects - A Complete Pipeline Guide." AI Solutions Wiki. Linda Mohamed, AI & Cloud Consultant.
+- Mohamed, L. (2026). "CI/CD for AI Projects: A Complete Pipeline Guide." AI Solutions Wiki. Linda Mohamed, AI & Cloud Consultant.

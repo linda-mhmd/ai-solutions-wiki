@@ -1,5 +1,5 @@
 ---
-title: "Google Vertex AI - Unified ML Platform"
+title: "Google Vertex AI: Unified ML Platform"
 description: "Vertex AI is now the Gemini Enterprise Agent Platform. A reference for what changed, what stayed the same, and how the Gemini models, Model Garden, training tools, and pipelines work today."
 date: 2026-03-28
 categories: [Tools]

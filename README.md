@@ -2,7 +2,7 @@
 
 > Built and maintained by **[Linda Mohamed](https://www.lindamohamed.com)** - AWS Community Hero · AI Solutions Architect · Speaker
 >
-> [📅 Book a free call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/) · [🎓 Workshops](https://www.lindamohamed.com/workshops) · [LinkedIn](https://www.linkedin.com/in/linda-mohamed/) · [YouTube](https://youtube.com/@mrs_lee_g) · [GitHub](https://github.com/linda-mhmd)
+> [📅 Book a free call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/) · [🎓 Workshops](https://www.lindamohamed.com/workshops) · [LinkedIn](https://www.linkedin.com/in/linda-mohamed/) · [YouTube](https://youtube.com/@mrs_lee_g) · [GitHub](https://github.com/linda-mhmd)
 
 ---
 
@@ -77,7 +77,7 @@ Articles cross-link to related articles. Follow the links to discover the full s
 
 This wiki is maintained by **Linda Mohamed**, AWS Community Hero and AI Solutions Architect based in Austria. If you are building AI systems and want expert guidance:
 
-- **[Free 30-min discovery call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/)** - discuss your AI use case, architecture questions, or team challenges
+- **[Free 30-min idea call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/)** - discuss your AI use case, architecture questions, or team challenges
 - **[AI Workshops](https://www.lindamohamed.com/workshops)** - hands-on sessions for teams getting started with production AI on AWS
 - **[AI Workshops Online](https://ai-workshops.online)** - self-paced and live online workshops
 - **[lindamohamed.com](https://www.lindamohamed.com)** - consulting, speaking, and advisory
@@ -120,7 +120,7 @@ This is a personal hobby project, and for now I maintain it on my own. That shap
 
 **I would love to hear from you.** Reach out, ask questions, tell me what is wrong, suggest a topic, or just talk about the ideas here. That is the way I most enjoy people getting involved:
 
-- **[Book a free call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/)** - the easiest way to talk to me directly
+- **[Book a free call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/)** - the easiest way to talk to me directly
 - **[LinkedIn](https://www.linkedin.com/in/linda-mohamed/)** - send me a message
 - **[lindamohamed.com](https://www.lindamohamed.com)** - consulting, speaking, and advisory
 

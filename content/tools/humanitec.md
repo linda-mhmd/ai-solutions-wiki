@@ -1,5 +1,5 @@
 ---
-title: "Humanitec - Score Specification and Platform Orchestrator"
+title: "Humanitec: Score Specification and Platform Orchestrator"
 description: "Humanitec builds the Platform Orchestrator, a SaaS engine that turns Score workload declarations into environment-specific infrastructure on every deployment, and created Score, the CNCF Sandbox workload specification other platforms also implement."
 date: 2026-09-03
 categories: [Tools]

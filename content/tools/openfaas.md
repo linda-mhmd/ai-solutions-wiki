@@ -1,5 +1,5 @@
 ---
-title: "OpenFaaS - Serverless Functions Made Simple"
+title: "OpenFaaS: Serverless Functions Made Simple"
 description: "OpenFaaS is a framework for building and deploying serverless functions and microservices on Kubernetes or a single host with faasd."
 date: 2026-03-28
 categories: [Tools]

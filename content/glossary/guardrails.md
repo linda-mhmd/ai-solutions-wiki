@@ -1,5 +1,5 @@
 ---
-title: "AI Guardrails - Safety and Compliance Controls"
+title: "AI Guardrails: Safety and Compliance Controls"
 description: "What AI guardrails are, the types of controls they enforce, how to implement them in enterprise applications, and Amazon Bedrock Guardrails specifically."
 date: 2026-03-24
 categories: [Glossary]

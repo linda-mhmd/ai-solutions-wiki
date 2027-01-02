@@ -1,5 +1,5 @@
 ---
-title: "AI Maturity Model - Assessing Organizational AI Readiness"
+title: "AI Maturity Model: Assessing Organizational AI Readiness"
 description: "A five-level maturity model for assessing an organization's AI capabilities across technology, data, people, process, and governance dimensions."
 date: 2026-03-28
 categories: [Frameworks]

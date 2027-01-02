@@ -17,7 +17,7 @@ An AI ethics board is an organizational body responsible for reviewing AI use ca
 
 ## Why You Need One
 
-As AI systems are deployed in more consequential decisions -- hiring, lending, healthcare, criminal justice -- the ethical implications grow. Individual development teams may not have the breadth of perspective needed to identify all potential harms. An ethics board provides a structured mechanism for surfacing concerns, debating tradeoffs, and establishing organization-wide standards before AI systems reach production.
+As AI systems are deployed in more consequential decisions (hiring, lending, healthcare, criminal justice), the ethical implications grow. Individual development teams may not have the breadth of perspective needed to identify all potential harms. An ethics board provides a structured mechanism for surfacing concerns, debating tradeoffs, and establishing organization-wide standards before AI systems reach production.
 
 Regulatory pressure is also a factor. The EU AI Act requires conformity assessments for high-risk AI systems. Having an established ethics review process demonstrates organizational commitment to responsible AI and provides a governance structure for meeting regulatory obligations.
 

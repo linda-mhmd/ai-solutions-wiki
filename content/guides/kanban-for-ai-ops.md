@@ -1,5 +1,5 @@
 ---
-title: "Kanban for AI Operations - Flow-Based Management"
+title: "Kanban for AI Operations: Flow-Based Management"
 description: "Implementing Kanban for AI operations teams managing model deployments, monitoring, retraining, and incident response in production ML systems."
 date: 2026-03-28
 categories: [Guides]

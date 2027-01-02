@@ -1,5 +1,5 @@
 ---
-title: "AI for Public Defenders - Case Intake and Summary Generation"
+title: "AI for Public Defenders: Case Intake and Summary Generation"
 description: "Automated case intake, document summarization, precedent research, and timeline generation for public defender offices handling high caseloads."
 date: 2026-03-24
 categories: [Solutions]

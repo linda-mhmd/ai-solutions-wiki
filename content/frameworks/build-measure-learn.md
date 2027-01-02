@@ -1,5 +1,5 @@
 ---
-title: "Build-Measure-Learn for AI - Rapid Experimentation Cycles"
+title: "Build-Measure-Learn for AI: Rapid Experimentation Cycles"
 description: "Structuring AI development as rapid Build-Measure-Learn cycles: defining experiments, measuring the right outcomes, and making evidence-based decisions."
 date: 2026-03-28
 categories: [Frameworks]

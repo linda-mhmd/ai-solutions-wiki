@@ -1,5 +1,5 @@
 ---
-title: "Real-Time vs Batch AI Processing - Choosing the Right Pattern"
+title: "Real-Time vs Batch AI Processing: Choosing the Right Pattern"
 description: "Decision framework for choosing between real-time and batch AI processing. Latency requirements, cost tradeoffs, hybrid architectures, and migration paths."
 date: 2026-03-28
 categories: [Patterns]

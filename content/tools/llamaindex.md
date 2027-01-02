@@ -1,5 +1,5 @@
 ---
-title: "LlamaIndex - RAG and Agent Framework"
+title: "LlamaIndex: RAG and Agent Framework"
 description: "Using LlamaIndex for retrieval-augmented generation, data connectors, and agent workflows, with Bedrock and OpenSearch integration."
 date: 2026-03-24
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Power BI - Business Intelligence and Data Visualization"
+title: "Power BI: Business Intelligence and Data Visualization"
 description: "Power BI is Microsoft's business intelligence platform that transforms data into interactive visualizations and reports, integrating with Azure AI services for intelligent analytics."
 date: 2026-03-28
 categories: [Tools]

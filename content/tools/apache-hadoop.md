@@ -1,5 +1,5 @@
 ---
-title: "Apache Hadoop - Distributed Big Data Framework"
+title: "Apache Hadoop: Distributed Big Data Framework"
 description: "Apache Hadoop is an open-source framework for distributed storage and processing of large data sets across clusters of commodity hardware."
 date: 2026-03-28
 categories: [Tools]

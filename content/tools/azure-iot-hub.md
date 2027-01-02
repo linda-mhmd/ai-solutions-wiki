@@ -1,5 +1,5 @@
 ---
-title: "Azure IoT Hub - Managed IoT Device Communication"
+title: "Azure IoT Hub: Managed IoT Device Communication"
 description: "Azure IoT Hub is a managed service that enables reliable, secure bidirectional communication between IoT devices and cloud-based AI and analytics backends."
 date: 2026-03-28
 categories: [Tools]

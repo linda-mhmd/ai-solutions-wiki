@@ -1,5 +1,5 @@
 ---
-title: "Cloud IoT Core - IoT Device Management (Deprecated)"
+title: "Cloud IoT Core: IoT Device Management (Deprecated)"
 description: "Google Cloud IoT Core was a managed service for connecting, managing, and ingesting data from IoT devices, deprecated in August 2023."
 date: 2026-03-28
 categories: [Tools]

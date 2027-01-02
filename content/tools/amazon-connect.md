@@ -1,5 +1,5 @@
 ---
-title: "Amazon Connect - AI-Powered Contact Center"
+title: "Amazon Connect: AI-Powered Contact Center"
 description: "Reference for Amazon Connect (now Amazon Connect Customer): cloud contact center with Lex and Bedrock AI, Contact Lens analytics, and automation patterns."
 date: 2026-03-28
 categories: [Tools]

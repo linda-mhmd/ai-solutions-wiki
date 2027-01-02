@@ -1,5 +1,5 @@
 ---
-title: "Amazon Managed Grafana - Operational Dashboards"
+title: "Amazon Managed Grafana: Operational Dashboards"
 description: "A comprehensive reference for Amazon Managed Grafana: managed visualization service, data source integration, and dashboard patterns for AI/ML monitoring."
 date: 2026-03-28
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "NIS2 - Network and Information Security Directive"
+title: "NIS2: Network and Information Security Directive"
 description: "The EU's updated cybersecurity directive requiring essential and important entities to implement risk management measures, with direct implications for AI system security."
 date: 2026-03-28
 categories: [Glossary]

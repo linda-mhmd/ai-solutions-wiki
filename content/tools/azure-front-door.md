@@ -1,5 +1,5 @@
 ---
-title: "Azure Front Door - Edge Delivery, Load Balancing and WAF"
+title: "Azure Front Door: Edge Delivery, Load Balancing and WAF"
 description: "What Azure Front Door does, how its caching and routing rules work, and where it fits when an AI application on Azure has to be delivered and protected at the edge."
 date: 2026-10-19
 categories: [Tools]

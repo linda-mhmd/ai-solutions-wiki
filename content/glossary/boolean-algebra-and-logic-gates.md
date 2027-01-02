@@ -15,7 +15,7 @@ George Boole, an English mathematician, published *An Investigation of the Laws 
 
 ## Core Concepts
 
-The three fundamental Boolean operations are **AND** (output is 1 only when all inputs are 1), **OR** (output is 1 when at least one input is 1), and **NOT** (inverts the input). From these, all other operations can be derived: **NAND** (NOT-AND), **NOR** (NOT-OR), **XOR** (exclusive OR, output is 1 when inputs differ), and **XNOR** (output is 1 when inputs are the same). NAND and NOR are each independently **functionally complete** -- any Boolean function can be built using only NAND gates or only NOR gates. Boolean identities (De Morgan's laws, distributive law, absorption law) are used to simplify expressions and minimize circuit complexity.
+The three fundamental Boolean operations are **AND** (output is 1 only when all inputs are 1), **OR** (output is 1 when at least one input is 1), and **NOT** (inverts the input). From these, all other operations can be derived: **NAND** (NOT-AND), **NOR** (NOT-OR), **XOR** (exclusive OR, output is 1 when inputs differ), and **XNOR** (output is 1 when inputs are the same). NAND and NOR are each independently **functionally complete**: any Boolean function can be built using only NAND gates or only NOR gates. Boolean identities (De Morgan's laws, distributive law, absorption law) are used to simplify expressions and minimize circuit complexity.
 
 ## Practical Applications
 

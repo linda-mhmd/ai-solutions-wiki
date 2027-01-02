@@ -195,7 +195,7 @@ An alert arrives, or the dashboard shows a number that makes no sense. Work the 
 
 1. **Pull the kill switch.** Stop the spending before you diagnose it. Disable or delete the API key in the provider console; a dead key stops token spend instantly. Pause the deployment on your hosting platform. Losing an hour of uptime costs less than the loop.
 2. **Rotate your keys.** If you cannot explain the usage, assume the key leaked. Create a new key, update your app, delete the old one. A key committed to a public repository gets found by scanners within minutes. [Protect your accounts](/guides/protect-your-accounts/) walks through rotation.
-3. **Read the usage logs.** Every provider has a usage page: the Claude Console Usage page, the OpenAI usage dashboard, AWS Cost Explorer. Find which key, which model, which day, and which hour. A spike from one key at 03:00 is a bug or a leak; a broad rise across a week is real traffic.
+3. **Read the usage logs.** Every provider has a usage page: the Claude Console Usage page, the OpenAI usage dashboard, AWS Cost Explorer. Find which key, which model, which day, and which hour. A spike from one key at 3 am is a bug or a leak; a broad rise across a week is real traffic.
 4. **Fix the cause.** Runaway loops usually come from retries without a delay or an agent stuck repeating itself. Add exponential backoff, cap retry counts, and set per-request token limits. The error message usually names the problem; [learn to read it](/guides/how-to-read-an-error-message/).
 5. **Talk to support.** Explain what happened and what you fixed. Some providers reduce a first accidental bill. None promise it, so do not plan around forgiveness; plan around the caps in this guide.
 

@@ -17,7 +17,7 @@ A single-page application (SPA) is a web application that loads a single HTML do
 
 ## Origins and History
 
-The concept of dynamically updating a web page without full page reloads predates the term "single-page application." As early as 2002, Stuart Morris, a programming student at Cardiff University, built a self-contained website at slashdotslash.com that loaded all content within a single page [1]. That same year, engineers at Tibco Software --- Lucas Birdeau, Kevin Hakman, Michael Peachey, and Clifford Yeh --- described a single-page application implementation in what would become US patent 8,136,109.
+The concept of dynamically updating a web page without full page reloads predates the term "single-page application." As early as 2002, Stuart Morris, a programming student at Cardiff University, built a self-contained website at slashdotslash.com that loaded all content within a single page [1]. That same year, engineers at Tibco Software (Lucas Birdeau, Kevin Hakman, Michael Peachey, and Clifford Yeh) described a single-page application implementation in what would become US patent 8,136,109.
 
 The concept entered mainstream visibility with Google's launch of Gmail on April 1, 2004. Gmail loaded a single HTML page, then used XMLHttpRequest (XHR) to fetch email data asynchronously and render it client-side. The result was an email client that felt dramatically more responsive than any previous web application. Google Maps, launched in February 2005, used the same technique to load map tiles dynamically without page reloads.
 
@@ -27,7 +27,7 @@ In February 2005, Jesse James Garrett published the essay "Ajax: A New Approach 
 
 AJAX techniques proliferated through libraries like Prototype (2005) and jQuery (2006), which simplified XHR calls and DOM manipulation. However, these tools addressed individual interactions, not full application architecture.
 
-The SPA framework era began with Backbone.js (Jeremy Ashkenas, 2010), which provided a minimal MVC structure --- models, views, collections, and a router --- for organizing client-side applications. AngularJS (Google, 2010) offered a more comprehensive framework with two-way data binding, dependency injection, and a directive system. Ember.js (Yehuda Katz, 2011) provided an opinionated, convention-over-configuration approach with a sophisticated router.
+The SPA framework era began with Backbone.js (Jeremy Ashkenas, 2010), which provided a minimal MVC structure (models, views, collections, and a router) for organizing client-side applications. AngularJS (Google, 2010) offered a more comprehensive framework with two-way data binding, dependency injection, and a directive system. Ember.js (Yehuda Katz, 2011) provided an opinionated, convention-over-configuration approach with a sophisticated router.
 
 React (Facebook, 2013) shifted the paradigm by introducing a component model and virtual DOM that made SPAs easier to build and maintain at scale. React Router (2014) added declarative client-side routing. Vue.js (Evan You, 2014) offered a progressive framework that could scale from enhancing static pages to powering full SPAs.
 

@@ -1,5 +1,5 @@
 ---
-title: "Backstage vs Red Hat Developer Hub - Build It or Buy the Support Contract"
+title: "Backstage vs Red Hat Developer Hub: Build It or Buy the Support Contract"
 description: "Backstage and Red Hat Developer Hub are the same software underneath - RHDH is a curated, commercially supported distribution of upstream Backstage. The decision is whether you have, or want to build, the in-house platform engineering capacity to run and upgrade Backstage yourself, or would rather pay a subscription for a vendor to do it with an SLA behind it."
 date: 2026-09-03
 last_verified: 2026-09-25

@@ -12,7 +12,7 @@ The AI Solutions Wiki is built and maintained by **[Linda Mohamed](https://www.l
 
 If you want to work together:
 
-- **[Book a free 30-minute call](https://outlook.office.com/book/Letstalk1@lindamohamed.com/)** - architecture review, use-case scoping, or team questions
+- **[Book a free 30-minute call](https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/)** - architecture review, use-case scoping, or team questions
 - **[AI Workshops](https://www.lindamohamed.com/ai-workshops?utm_source=ai-solutions.wiki&utm_medium=about&utm_campaign=workshops)** - hands-on workshops for teams building with AI on AWS
 - **[LinkedIn](https://www.linkedin.com/in/linda-mohamed/)** · **[YouTube](https://youtube.com/@mrs_lee_g)** · **[GitHub](https://github.com/linda-mhmd)**
 

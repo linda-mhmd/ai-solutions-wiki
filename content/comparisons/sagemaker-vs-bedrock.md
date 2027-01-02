@@ -1,5 +1,5 @@
 ---
-title: "Amazon SageMaker vs Bedrock - Build vs Buy"
+title: "Amazon SageMaker vs Bedrock: Build vs Buy"
 description: "When to use SageMaker for custom ML versus Bedrock for managed foundation models - a practical comparison for enterprise AI teams."
 date: 2026-03-24
 last_verified: 2026-09-25

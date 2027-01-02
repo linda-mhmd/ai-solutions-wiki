@@ -1,5 +1,5 @@
 ---
-title: "Multi-Modal AI - Working with Text, Images, and Beyond"
+title: "Multi-Modal AI: Working with Text, Images, and Beyond"
 description: "A practical guide to building multi-modal AI applications that process text, images, audio, and video, covering architectures, use cases, and implementation."
 date: 2026-03-28
 categories: [Guides]

@@ -19,7 +19,7 @@ As a rough rule of thumb for English text: 1 token is approximately 4 characters
 
 **Cost** - AI API pricing is per token. Both input tokens (your prompt and context) and output tokens (the model's response) are charged. A call with a 10,000-token input prompt costs 10x more than one with a 1,000-token input prompt, assuming the same model. Understanding token counts is essential for cost estimation and optimization.
 
-**Context window limits** - Models have a maximum context size measured in tokens. Claude Sonnet 5 supports up to 1 million tokens (Haiku 4.5 tops out at 200,000) -- see [Claude by Anthropic](/tools/claude-anthropic/) for the current lineup and context windows. Documents, conversation histories, and retrieved context must all fit within this limit. Exceeding it requires truncation, summarization, or retrieval-based context management.
+**Context window limits** - Models have a maximum context size measured in tokens. Claude Sonnet 5 supports up to 1 million tokens (Haiku 4.5 tops out at 200,000): see [Claude by Anthropic](/tools/claude-anthropic/) for the current lineup and context windows. Documents, conversation histories, and retrieved context must all fit within this limit. Exceeding it requires truncation, summarization, or retrieval-based context management.
 
 **Latency** - Generating more output tokens takes more time. A request for a 2,000-token response takes roughly twice as long to complete as one for a 1,000-token response.
 

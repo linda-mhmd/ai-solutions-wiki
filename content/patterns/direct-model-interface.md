@@ -1,5 +1,5 @@
 ---
-title: "Direct Model Interface - The Simplest AI Integration Pattern"
+title: "Direct Model Interface: The Simplest AI Integration Pattern"
 description: "The foundational pattern: user input goes to a model API, model response comes back. When this is enough and when you need something more."
 date: 2026-03-28
 categories: [Patterns]

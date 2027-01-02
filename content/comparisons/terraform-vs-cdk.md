@@ -1,5 +1,5 @@
 ---
-title: "Terraform vs AWS CDK - Which IaC Tool to Choose"
+title: "Terraform vs AWS CDK: Which IaC Tool to Choose"
 description: "When to use Terraform vs AWS CDK for AI project infrastructure: pros, cons, and decision criteria for each tool."
 date: 2026-03-24
 last_verified: 2026-05-30

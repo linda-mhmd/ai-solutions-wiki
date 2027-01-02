@@ -1,5 +1,5 @@
 ---
-title: "Team Topologies for AI - Organizing AI Teams"
+title: "Team Topologies for AI: Organizing AI Teams"
 description: "Applying Team Topologies to AI organizations: stream-aligned, platform, enabling, and complicated-subsystem teams for effective AI delivery."
 date: 2026-03-28
 categories: [Frameworks]

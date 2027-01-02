@@ -375,7 +375,7 @@ Actual: Error message appears but never disappears
 Relevant code:
 [paste the validation logic]
 
-I've tried: Adding onChange handler to clear errors—didn't work
+I've tried: Adding onChange handler to clear errors, didn't work
 ```
 
 ### Ask for explanations

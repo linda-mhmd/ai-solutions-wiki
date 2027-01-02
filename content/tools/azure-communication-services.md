@@ -1,5 +1,5 @@
 ---
-title: "Azure Communication Services - Cloud Communication APIs"
+title: "Azure Communication Services: Cloud Communication APIs"
 description: "Azure Communication Services provides APIs and SDKs for adding voice calling, video calling, SMS, email, and chat capabilities to applications."
 date: 2026-03-28
 categories: [Tools]
@@ -12,7 +12,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Azure Communication Services (ACS) is a fully managed cloud communication platform that provides APIs and SDKs for embedding voice calling, video calling, SMS messaging, email, and real-time chat into custom applications. It uses the same reliable and secure infrastructure that powers Microsoft Teams, enabling developers to build communication experiences at enterprise scale. In AI solution architectures, ACS provides the communication channels through which AI-powered interactions reach end users -- delivering AI-generated notifications via SMS or email, enabling voice-based AI assistants through calling APIs, and supporting real-time chat interfaces for conversational AI applications.
+Azure Communication Services (ACS) is a fully managed cloud communication platform that provides APIs and SDKs for embedding voice calling, video calling, SMS messaging, email, and real-time chat into custom applications. It uses the same reliable and secure infrastructure that powers Microsoft Teams, enabling developers to build communication experiences at enterprise scale. In AI solution architectures, ACS provides the communication channels through which AI-powered interactions reach end users, delivering AI-generated notifications via SMS or email, enabling voice-based AI assistants through calling APIs, and supporting real-time chat interfaces for conversational AI applications.
 
 The platform provides several communication primitives. Voice and video calling APIs enable PSTN (public telephone network) calling, VoIP calling between application users, and group calls with up to hundreds of participants. The calling SDK supports browser-based (WebRTC), native mobile (iOS, Android), and desktop applications. SMS APIs provide one-to-one and broadcast messaging with delivery reporting and opt-out management. Email APIs deliver transactional and bulk email with custom domain support, DKIM authentication, and engagement tracking. Chat APIs provide persistent, threaded messaging with typing indicators, read receipts, and participant management for in-app communication scenarios.
 

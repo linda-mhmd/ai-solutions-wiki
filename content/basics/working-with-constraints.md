@@ -213,7 +213,7 @@ Response:
 1. Accept the constraints
 2. Design within them
 3. Document why alternatives would be better (for future)
-4. Don't complain—build
+4. Don't complain, build
 ```
 
 Fighting approved stacks wastes energy. Work with what you have.

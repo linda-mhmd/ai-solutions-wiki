@@ -13,8 +13,8 @@ related:
   - glossary/rag
   - glossary/fine-tuning
   - guides/multi-cloud-ai-strategy
-last_updated: 2026-10-25
-lastmod: 2026-10-25
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 ---
 
 <figure class="bz-figure">
@@ -56,7 +56,7 @@ The problem it solves is the gap between a strong open model and a working produ
   <div class="bz-arch-layer">
     <span class="bz-arch-layer-label">Models</span>
     <div class="bz-arch-layer-content">
-      <span class="bz-arch-chip">qwen3.8-max</span>
+      <span class="bz-arch-chip">qwen4-max</span>
       <span class="bz-arch-chip">qwen3.7-plus</span>
       <span class="bz-arch-chip">qwen3.8-flash</span>
       <span class="bz-arch-chip">qwen3.8-omni-flash</span>
@@ -70,13 +70,13 @@ The problem it solves is the gap between a strong open model and a working produ
 
 Model Studio sits between your code and the models. You do not install a runtime. You create an account on Alibaba Cloud, get an API key, and call the platform over HTTPS. Two API styles are available: the OpenAI-compatible API, which lets you point an existing OpenAI client at Model Studio by changing the API key, base URL, and model name, and the DashScope API, Alibaba's own interface for the Qwen models.
 
-The catalog centres on three flagship Qwen text tiers, which Alibaba positions as a cost and capability ladder. As of 25 September 2026 the supported-models page lists them as:
+The catalog centres on three flagship Qwen text tiers, which Alibaba positions as a cost and capability ladder. As of 31 December 2026 the supported-models page lists them as:
 
-- **`qwen3.8-max`**: the highest-performing tier, suited to complex, multi-step tasks. The alias currently points at the `qwen3.8-max-0902` snapshot (alias `qwen3.8-max-2026-09-02`, released 2 September 2026), which Alibaba says improves long-horizon coding, multi-tool agent work and vision. Announced 2026-08-03, roughly 2.4T total parameters with about 95B active, a 1,000,000-token context window, and native image and video input. It replaced `qwen3.7-max`, which is simply absent from the current model list rather than formally sunset.
-- **`qwen3.7-plus`**: a balance of performance, speed, and cost, recommended as the default for most scenarios. Note the version skew - the Plus tier is still on 3.7 while Max and Flash have moved to 3.8, so "Plus" and "Max" are not two rungs of the same generation.
+- **`qwen4-max`**: the highest-performing tier, described as for "Complex reasoning and coding". Qwen4-Max was announced on 16 November 2026: 2.4T total parameters with 71B active per token, a 1,000,000-token context window, a maximum output of 131,072 tokens (262,144 in thinking mode), and text, image and video input. Model Studio added it on 16 November (International) and 7 December 2026 (Global). It has no open weights. Before it, the Max tier was `qwen3.8-max` (announced 2026-08-03, about 95B active, last moved to the `qwen3.8-max-0902` snapshot), which in turn replaced `qwen3.7-max`; neither is in the flagship list now.
+- **`qwen3.7-plus`**: a balance of performance, speed, and cost, recommended as the default for most scenarios. Note the version skew - the Plus tier is still on 3.7, Flash is on 3.8 and Max has moved to Qwen4, so the three tiers are not rungs of the same generation.
 - **`qwen3.8-flash`**: low cost and low latency for simpler, high-volume tasks. Released 26 August 2026, multimodal, 1M context. This is an API model and is not the same thing as the open-weight Qwen3.8-Flash-Next preview.
 
-Alibaba does not publish these per-token prices in a form an automated reader can retrieve; the tables sit behind the Model Studio console and marketplace. Secondary sources put `qwen3.8-max` at roughly $2.00 per 1M input tokens and $6.00 per 1M output, flat across the full context, with a prompt-cache discount around 90% and a 50% batch discount. Confirm in the console before you build a budget on it.
+For `qwen4-max`, the model page (updated 11 December 2026) publishes per-token prices: US$1.5 per 1M input tokens and US$4.5 per 1M output in Singapore with International scope (and in US Virginia with Virginia scope), and US$1.413 and US$4.24 with Global scope and in China (Beijing), Hong Kong, Frankfurt and Tokyo. Batch file calls in Beijing are listed at US$0.707 and US$2.12. The page shows no cache price, only a link to the cache documentation. For the other tiers Alibaba did not publish per-token prices in a form an automated reader could retrieve; the tables sat behind the Model Studio console and marketplace. Secondary sources put `qwen3.8-max` at roughly $2.00 per 1M input tokens and $6.00 per 1M output, flat across the full context, with a prompt-cache discount around 90% and a 50% batch discount. Confirm in the console before you build a budget on it.
 
 Beyond Qwen, the platform also serves selected third-party models, including DeepSeek, Kimi, and GLM, so you can compare or route across providers without leaving the account.
 
@@ -98,6 +98,21 @@ Alibaba's "Model lifecycle and updates" page (International / Singapore service 
 
 The same list includes Vidu video and image models (14 September), HappyOyster world models (17 September) and a structured `decision-model-preview` for classification and scoring (24 September). Availability differs by region, so check the entry for your deployment region; the Model Studio id for DeepSeek's model is `deepseek-v4.1-flash`, not DeepSeek's own `deepseek-flash`, and Model Studio sets its own price for it. The catalog spans several modalities: text generation, visual understanding, image generation, video generation, speech recognition and synthesis, and embeddings. Embedding and reranking models exist specifically to support retrieval, which feeds the RAG features below.
 
+### Recent additions (November and December 2026)
+
+The same page, updated 31 December 2026, adds these language models (International scope unless the row says otherwise):
+
+| Date | Model ID | What it is |
+|---|---|---|
+| 4 November 2026 | `kimi-k3.1-pro` | Moonshot's [Kimi K3.1 Pro](/tools/moonshot-kimi/): 1M context, text and image in, text out. Global scope followed on 8 December |
+| 11 November 2026 | `qwen4-max-preview` | Preview of Qwen4-Max on the Token Plan. "This model was retired on November 25, 2026"; the id now routes to `qwen4-max` at the standard rate |
+| 16 November 2026 | `qwen4-max` | Qwen4-Max, the new flagship (see above). Global scope followed on 7 December |
+| 4 December 2026 | `qwen4-35b-a3b` | The open-weight Qwen4-35B-A3B (Apache 2.0): 35B total, about 3B active, 1M context, text, thinking and vision |
+| 4 December 2026 | `glm-5.4` | Z.ai's GLM-5.4: text and image in, 1M context, 128K max output. Model Studio's entry gives about 750B parameters, while Z.ai's own GitHub lists 744B total and 40B active |
+| 15 December 2026 | `deepseek-v4.1-flash-1214` | [DeepSeek](/tools/deepseek/)-V4.1-Flash-1214, released by DeepSeek on 14 December: improved agent tasks and parallel tool calling, 1M context, 384K max output |
+
+On 7 and 8 December the Global scope also gained `qwen3.8-flash`, `qwen3.8-omni-flash`, `qwen3.7-plus` and `deepseek-v4.1-flash-1017`, among others. On 30 December 2026 the list added the Qwen-Audio-4 family (`qwen-audio-4-asr`, `qwen-audio-4-asr-streaming`, `qwen-audio-4-tts` and `qwen-audio-4-live`) and `qwen-image-3.5`.
+
 Three building blocks turn model access into an application:
 
 - **Prompt tuning and fine-tuning**: refine a model's behaviour, from adjusting system prompts to fine-tuning Qwen models over the HTTP API. Alibaba documents supervised fine-tuning and LoRA among the supported techniques. See [fine-tuning](/glossary/fine-tuning/) for what this means and when it pays off.
@@ -110,7 +125,7 @@ A typical build follows this sequence.
   <div class="bz-flow-step">
     <span class="bz-flow-step-tag">Step 1</span>
     <span class="bz-flow-step-name">Pick a model</span>
-    <span class="bz-flow-step-desc">Start with qwen3.7-plus for most cases; move to qwen3.8-max for hard tasks or qwen3.8-flash for volume.</span>
+    <span class="bz-flow-step-desc">Start with qwen3.7-plus for most cases; move to qwen4-max for hard tasks or qwen3.8-flash for volume.</span>
   </div>
   <div class="bz-flow-arrow">→</div>
   <div class="bz-flow-step">
@@ -138,11 +153,11 @@ A typical build follows this sequence.
   </div>
 </div>
 
-Model Studio is available in several regions, including Singapore, US (Virginia), Japan (Tokyo), Germany (Frankfurt), and mainland China and Hong Kong regions. In October 2026 the **US (Virginia)** region gained Qwen's current hosted text models with the "US" deployment scope: `qwen3.8-flash` (3 October) and `qwen3.8-max` and `qwen3.7-flash` (8 October), each with deep thinking, visual understanding, function calling, structured output and context caching; Alibaba lists `qwen3.8-max` there "with a native 1M token context window". `deepseek-v4.1-flash-1017` is listed in Virginia with Global scope from 17 October. Region choice matters for latency and for where your data is processed.
+Model Studio is available in several regions, including Singapore, US (Virginia), Japan (Tokyo), Germany (Frankfurt), and mainland China and Hong Kong regions. In October 2026 the **US (Virginia)** region gained the Qwen hosted text models that were current at the time, with the "US" deployment scope: `qwen3.8-flash` (3 October) and `qwen3.8-max` and `qwen3.7-flash` (8 October), each with deep thinking, visual understanding, function calling, structured output and context caching; Alibaba lists `qwen3.8-max` there "with a native 1M token context window". `deepseek-v4.1-flash-1017` is listed in Virginia with Global scope from 17 October. `qwen3.8-max` has since been replaced as the Max tier by `qwen4-max`, whose model page (updated 11 December 2026) lists a US (Virginia) price. Region choice matters for latency and for where your data is processed.
 
 ### Snapshots and decommissioning
 
-Pin deliberately. An undated id like `qwen3.8-max` is an alias that Alibaba moves: on 2026-09-05 (UTC+8) it was automatically transitioned to the `qwen3.8-max-0902` snapshot, with billing unchanged but the underlying checkpoint different. If you need reproducible behaviour, call a dated snapshot id and upgrade on your own schedule. Alibaba's model-decommissioning policy gives snapshot models 30 days of sunset notice and mainline models three months, so a pinned snapshot buys you a shorter runway than a mainline id - which is the tradeoff to weigh.
+Pin deliberately. An undated id like `qwen3.8-max` is an alias that Alibaba moves: on 2026-09-05 (UTC+8) it was automatically transitioned to the `qwen3.8-max-0902` snapshot, with billing unchanged but the underlying checkpoint different. If you need reproducible behaviour, call a dated snapshot id and upgrade on your own schedule. Alibaba's model-decommissioning policy gives snapshot models 30 days of sunset notice and mainline models three months, so a pinned snapshot buys you a shorter runway than a mainline id - which is the tradeoff to weigh. Preview ids move too: `qwen4-max-preview` was retired on 25 November 2026, and calls to it are "automatically routed to qwen4-max" and billed at the standard qwen4-max rate. The model page adds that "the preview limited-time discount no longer applies" but does not say how large that discount was, so anyone still on the preview id now pays the standard rate without a code change.
 
 ## How it compares
 
@@ -151,7 +166,7 @@ Model Studio plays the same role as the managed model platforms from the other h
 | | Alibaba Model Studio | [Amazon Bedrock](/tools/amazon-bedrock/) | [Azure OpenAI](/tools/azure-openai/) | Google Vertex AI |
 |---|---|---|---|---|
 | **Cloud** | Alibaba Cloud | AWS | Microsoft Azure | Google Cloud |
-| **Flagship models** | Qwen3.8 family (qwen3.8-max, qwen3.7-plus, qwen3.8-flash, qwen3.8-omni-flash) | Multiple third-party plus Nova | OpenAI GPT family | Gemini family |
+| **Flagship models** | Qwen4 and Qwen3.8 families (qwen4-max, qwen3.7-plus, qwen3.8-flash, qwen3.8-omni-flash) | Multiple third-party plus Nova | OpenAI GPT family | Gemini family |
 | **Third-party models** | DeepSeek, Kimi, GLM | Anthropic, Meta, Mistral, others | Focused on OpenAI | Some third-party via Model Garden |
 | **API style** | OpenAI-compatible, DashScope | Bedrock API | OpenAI-compatible, Azure API | Vertex API |
 | **Fine-tuning, RAG, agents** | Yes | Yes | Yes | Yes |
@@ -198,3 +213,9 @@ Model Studio is a strong fit when Qwen suits your workload or you already run on
 - [Alibaba Cloud launches QwenCloud for global markets, Alibaba Cloud blog](https://www.alibabacloud.com/blog/alibaba-cloud-launches-qwen-cloud-for-global-markets_603191)
 - [Token Plan overview, Alibaba Cloud docs (a Model Studio subscription, Singapore region only, Lite from US$6/month)](https://www.alibabacloud.com/help/en/model-studio/token-plan-overview)
 - [Qwen3.8-Max pricing overview, DataCamp (secondary source for per-token rates)](https://www.datacamp.com/blog/qwen3-8-max)
+- [Supported models and capabilities, Alibaba Cloud docs (updated 31 December 2026; flagship text models qwen4-max, qwen3.7-plus, qwen3.8-flash)](https://www.alibabacloud.com/help/en/model-studio/models)
+- [Model Studio, qwen4-max model page (updated 11 December 2026; limits, prices by region and scope, qwen4-max-preview retirement and the end of its limited-time discount; fetched 31 December 2026 and 1 January 2027)](https://www.alibabacloud.com/help/en/model-studio/qwen4-max)
+- [Model Studio, newly released models, updated 31 December 2026](https://www.alibabacloud.com/help/en/model-studio/newly-released-models): the November and December entries above.
+- [Alibaba unveils Qwen4-Max, Alibaba Cloud press room, 16 November 2026](https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max)
+- [zai-org/GLM-5 on GitHub, Z.ai (GLM-5.4 listed as 744B-A40B; fetched 31 December 2026)](https://github.com/zai-org/GLM-5)
+- [DeepSeek API changelog, DeepSeek-V4.1-Flash-1214 update (14 December 2026)](https://api-docs.deepseek.com/updates)

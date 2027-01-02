@@ -1,5 +1,5 @@
 ---
-title: "Mem0 vs Zep vs Letta - Choosing an AI Agent Memory Framework"
+title: "Mem0 vs Zep vs Letta: Choosing an AI Agent Memory Framework"
 description: "A practical comparison of the three leading AI agent memory tools: Mem0's drop-in vector memory, Zep's temporal knowledge graph, and Letta's memory-native runtime, and when to pick each."
 date: 2026-06-14
 lastmod: 2026-09-25

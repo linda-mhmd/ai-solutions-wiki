@@ -1,5 +1,5 @@
 ---
-title: "Azure AI Document Intelligence - Intelligent Document Processing"
+title: "Azure AI Document Intelligence: Intelligent Document Processing"
 description: "Azure AI Document Intelligence (formerly Form Recognizer) extracts text, key-value pairs, tables, and structured data from documents using pre-built and custom AI models."
 date: 2026-03-28
 categories: [Tools]
@@ -12,7 +12,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Azure AI Document Intelligence (now documented as Azure Document Intelligence in Foundry Tools), formerly known as Azure Form Recognizer, is a cloud-based AI service that extracts text, key-value pairs, tables, and structured data from documents using machine learning models. It processes PDFs, images, Office documents, and HTML files, returning structured JSON output that downstream applications can consume directly. For AI pipelines that ingest unstructured documents -- invoices, receipts, contracts, medical records, insurance forms, or identification documents -- Document Intelligence automates the data extraction step that traditionally required manual data entry or brittle rule-based parsing.
+Azure AI Document Intelligence (now documented as Azure Document Intelligence in Foundry Tools), formerly known as Azure Form Recognizer, is a cloud-based AI service that extracts text, key-value pairs, tables, and structured data from documents using machine learning models. It processes PDFs, images, Office documents, and HTML files, returning structured JSON output that downstream applications can consume directly. For AI pipelines that ingest unstructured documents (invoices, receipts, contracts, medical records, insurance forms, or identification documents), Document Intelligence automates the data extraction step that traditionally required manual data entry or brittle rule-based parsing.
 
 The service offers three categories of models. Pre-built models handle common document types out of the box: invoices, receipts, identity documents, tax forms (W-2, 1098, 1099), health insurance cards, and bank statements. These models extract specific fields (vendor name, total amount, line items, dates) without any training. The general document model extracts key-value pairs and entities from any document type. The layout model extracts text, tables, selection marks, and document structure (headings, paragraphs, sections) while preserving reading order. Custom models can be trained on domain-specific document types using a small set of labeled examples (as few as five documents), enabling extraction of fields unique to an organization's forms and documents.
 

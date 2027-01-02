@@ -1,5 +1,5 @@
 ---
-title: "AI for Government Procurement - Vendor Comparison and Policy Compliance"
+title: "AI for Government Procurement: Vendor Comparison and Policy Compliance"
 description: "Automated vendor proposal comparison against policy requirements, compliance checking, and procurement intake processing for government agencies."
 date: 2026-03-24
 categories: [Solutions]

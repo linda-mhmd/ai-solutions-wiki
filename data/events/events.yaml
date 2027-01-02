@@ -1,0 +1,6875 @@
+# AI events worldwide: facts and a link only.
+#
+# Rendered at /events/ and /events/events.json. How the list is made is
+# explained on the page itself (content/events/_index.md).
+#
+# Rules, checked by ci/check_events.py on every pull request:
+#   - Facts only: name, kind, dates, place, cost, organiser type, topics, link.
+#     No descriptions, no images, no names of people.
+#   - Every fact is read on the event's own page, or given by the organiser.
+#     A discovery source (discovered_via) is where we first saw the event;
+#     nothing is copied from it.
+#   - opened_by says who read the event's own page:
+#       agent      Claude Code, an AI agent, opened the event's own page
+#       linda      Linda Mohamed opened it in her own browser
+#       organiser  the organiser sent or gave the facts (a submission, or one of Linda's groups)
+#     We do not open Meetup, Eventbrite or LinkedIn pages with an AI agent (checked below).
+#   - linda: true marks a group Linda Mohamed is involved in running, or an
+#     event of such a group.
+#   - cfp.closes is the date the call closes, as its own page states it.
+#     cfp.open_all_year: true marks a group whose organiser keeps the call open all
+#     year; closes is then the date the current call on its page runs to, and is
+#     left out when the organiser's page gives no date.
+#   - cost: mixed means free and paid tickets that anyone can choose from; a free
+#     pass given only on application does not make it mixed.
+#   - Times are local to the event, 24 hours here, shown as am and pm on the page.
+schema_version: 1
+
+items:
+  # Linda's groups
+  - id: platform-engineering-vienna
+    name: "Platform Engineering Vienna"
+    kind: group
+    topics: [platform-engineering, cloud-native, devops]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/platform-engineering-vienna/
+    cfp:
+      url: https://sessionize.com/platform-engineering-vienna/
+      closes: 2027-12-16
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-user-group-vienna
+    name: "AWS User Group Vienna"
+    kind: group
+    topics: [cloud, ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/amazon-web-services-aws-vienna/
+    cfp:
+      url: https://sessionize.com/aws-community-austria/
+      closes: 2027-12-21
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-womens-user-group-vienna
+    name: "AWS Women's User Group Vienna"
+    kind: group
+    topics: [cloud, ai, women-in-tech]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/aws-womens-user-group-vienna/
+    cfp:
+      url: https://sessionize.com/aws-community-austria/
+      closes: 2027-12-21
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: aws-user-group-linz
+    name: "AWS User Group Linz"
+    kind: group
+    topics: [cloud, ai]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.meetup.com/aws-user-group-linz/
+    checked_on: 2026-12-23
+    opened_by: organiser
+    discovered_via: linda
+    linda: true
+
+  - id: claude-community-vienna
+    name: "Claude Community Vienna"
+    kind: group
+    topics: [ai, llm, agents]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://claudecommunity.at/
+    cfp:
+      url: https://sessionize.com/claude-community-vienna/
+      closes: 2027-10-20
+      open_all_year: true
+    languages: [en, de]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: linda
+    linda: true
+
+  - id: claude-meetup-vienna-2027-01
+    name: "Claude Code Meetup Vienna"
+    kind: event
+    topics: [ai, llm, agents]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-01-21
+    end: 2027-01-21
+    time: "17:00"
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://claudecommunity.at/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: linda
+    linda: true
+
+  # Conferences and community days, by start date
+  - id: power-platform-agent-bootcamp-copenhagen-2027
+    name: "Copenhagen Power Platform Bootcamp 2027"
+    kind: event
+    topics: [ai, agents, low-code]
+    city: "Kongens Lyngby (Copenhagen)"
+    country: DK
+    attendance: in-person
+    start: 2027-02-19
+    end: 2027-02-19
+    time: "08:30"
+    timezone: Europe/Copenhagen
+    cost: free
+    organiser_type: community
+    url: https://www.powerplatformbootcamp.com/2027/location-detail/?id=fe7be890-a9b8-f111-aad2-000d3ae9a84f&city=Copenhagen
+    cfp:
+      url: https://sessionize.com/GPPB-2027-Copenhagen-Denmark
+      closes: 2027-01-15
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: pydata-venice-day-2027
+    name: "PyData Venice Day"
+    kind: conference
+    topics: [ai, data, python]
+    city: "Venice (Mestre)"
+    country: IT
+    attendance: in-person
+    start: 2027-02-27
+    end: 2027-02-27
+    timezone: Europe/Rome
+    cost: free
+    organiser_type: community
+    url: https://venice.pydata.org/pydata-venice-day-27/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: global-ai-bootcamp-valencia-2027
+    name: "Global AI Bootcamp - Valencia"
+    kind: event
+    topics: [ai]
+    city: "Valencia"
+    country: ES
+    attendance: in-person
+    start: 2027-03-06
+    end: 2027-03-06
+    time: "09:00"
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/4gqz0wm2
+    cfp:
+      url: https://sessionize.com/global-ai-bootcamp-2027-valencia/
+      closes: 2027-01-31
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: cloud-native-ai-inference-day-europe-2027
+    name: "Cloud Native AI + Inference Day"
+    kind: event
+    topics: [ai, cloud-native]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-03-15
+    end: 2027-03-15
+    timezone: Europe/Madrid
+    cost: paid
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: dutch-ai-conference-2027
+    name: "Dutch AI Conference 2027"
+    kind: conference
+    topics: [ai]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-03-16
+    end: 2027-03-18
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://aiconference.nl
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: salon-data-ia-lyon-2027
+    name: "Salon de la Data et de l'IA, édition Lyonnaise"
+    kind: conference
+    topics: [ai, data]
+    city: "Lyon"
+    country: FR
+    attendance: hybrid
+    start: 2027-04-01
+    end: 2027-04-01
+    timezone: Europe/Paris
+    cost: free
+    organiser_type: community
+    url: https://salondata.fr
+    cfp:
+      url: https://sessionize.com/salon-data-lyon-2027/
+      closes: 2027-01-10
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  # 1 January 2027: a second entry for this event (Fribourg only) was removed; the page gives one event over two days, Fribourg on 6 April and Zurich on 7 April 2027.
+  - id: open-source-ai-workshops-2027
+    name: "Open Source AI Workshops 2027"
+    kind: event
+    topics: [ai, open-source]
+    city: "Fribourg and Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-04-06
+    end: 2027-04-07
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: community
+    url: https://pretalx.com/open-source-ai-workshops-2027/
+    cfp:
+      url: https://pretalx.com/open-source-ai-workshops-2027/cfp
+      closes: 2027-01-14
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: pytorch-conference-europe-2027
+    name: "PyTorch Conference Europe 2027"
+    kind: conference
+    topics: [ai, pytorch, open-source]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-04-08
+    end: 2027-04-09
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/pytorch-conference-europe/
+    cfp:
+      url: https://events.linuxfoundation.org/pytorch-conference-europe/program/cfp/
+      closes: 2027-01-10
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: cityai-london-2027
+    name: "CityAI London 2027"
+    kind: conference
+    topics: [ai, coding]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-04-21
+    end: 2027-04-23
+    timezone: Europe/London
+    cost: paid
+    organiser_type: community
+    url: https://london.cityaiconf.org
+    cfp:
+      url: https://sessionize.com/cityai2027
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-coding-summit-amsterdam-2027
+    name: "AI Coding Summit Amsterdam"
+    kind: conference
+    topics: [ai, coding]
+    city: "Amsterdam"
+    country: NL
+    attendance: hybrid
+    start: 2027-05-20
+    end: 2027-05-24
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://aicodingsummit.com/amsterdam/
+    cfp:
+      url: https://aicodingsummit.com/amsterdam/
+      closes: 2027-03-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: makeit-ai-2027
+    name: "MakeIT AI 2027"
+    kind: conference
+    topics: [ai, coding, open-source]
+    city: "Portorož"
+    country: SI
+    attendance: in-person
+    start: 2027-05-24
+    end: 2027-05-26
+    timezone: Europe/Ljubljana
+    cost: unknown
+    organiser_type: community
+    url: https://makeit.si/
+    cfp:
+      url: https://sessionize.com/makeit-ai-jcon-2027/
+      closes: 2027-01-22
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-native-devcon-london-2027
+    name: "AI Native DevCon London"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-06-07
+    end: 2027-06-09
+    timezone: Europe/London
+    cost: mixed
+    organiser_type: company
+    url: https://tessl.io/devcon
+    cfp:
+      url: https://sessionize.com/ai-native-devcon-ldn-2027/
+      closes: 2027-04-30
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: techready-nantes-2027
+    name: "TechReady 2027"
+    kind: conference
+    topics: [ai, cloud, agents, llm]
+    city: "Nantes"
+    country: FR
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: company
+    url: https://techready.live/
+    languages: [fr, en]
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-in-production-newcastle-2027
+    name: "AI in Production 2027"
+    kind: conference
+    topics: [ai, mlops, llm, python]
+    city: "Newcastle upon Tyne"
+    country: GB
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-11
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://ai-in-production.jumpingrivers.com/
+    cfp:
+      url: https://ai-in-production.jumpingrivers.com/
+      closes: 2027-01-29
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: couts-caches-ia-paris-2027
+    name: "Les coûts cachés de l'IA et le prix de la dépendance"
+    kind: event
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    time: "16:00"
+    timezone: Europe/Paris
+    cost: free
+    organiser_type: company
+    url: https://groupement-numerique.fr/road-to-geneva
+    cfp:
+      url: https://groupement-numerique.fr/road-to-geneva
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: containerdays-ai-context-warsaw-2027
+    name: "ContainerDays & AI Context Warsaw 2027"
+    kind: conference
+    topics: [ai, llm, cloud-native]
+    city: "Warsaw"
+    country: PL
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: Europe/Warsaw
+    cost: unknown
+    organiser_type: company
+    url: https://www.containerdays.co/e/warsaw
+    cfp:
+      url: https://sessionize.com/containerdays-ai-context-warsaw-2027
+      closes: 2027-02-15
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-conf-milano-2027
+    name: "AI Conf 2027"
+    kind: conference
+    topics: [ai]
+    city: "Milan"
+    country: IT
+    attendance: in-person
+    start: 2027-06-24
+    end: 2027-06-24
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: company
+    url: https://www.aiconf.it/
+    cfp:
+      url: https://sessionize.com/ai-conf-2027/
+      closes: 2027-01-31
+    languages: [it, en]
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: normandie-ai-rouen-2027
+    name: "Normandie.ai 2027"
+    kind: conference
+    topics: [ai]
+    city: "Rouen"
+    country: FR
+    attendance: hybrid
+    start: 2027-07-02
+    end: 2027-07-02
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: community
+    url: https://normandie.ai/
+    cfp:
+      url: https://conference-hall.io/normandie-ai-2026
+      closes: 2027-05-13
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: devbcn-barcelona-2027
+    name: "DevBcn 2027 - Barcelona Developers Conference"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-07-06
+    end: 2027-07-07
+    timezone: Europe/Madrid
+    cost: paid
+    organiser_type: company
+    url: https://www.devbcn.com/
+    cfp:
+      url: https://www.devbcn.com/2027/cfp
+      closes: 2027-02-28
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: agentic-life-sciences-day-basel-2027
+    name: "Agentic Life Sciences Day"
+    kind: conference
+    topics: [ai, agents]
+    city: "Basel"
+    country: CH
+    attendance: in-person
+    start: 2027-09-09
+    end: 2027-09-09
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: company
+    url: https://www.agenticlifesciencesday.com/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: dotai-paris-2027
+    name: "dotAI 2027"
+    kind: conference
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-10-21
+    end: 2027-10-21
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: company
+    url: https://www.dotai.io/
+    cfp:
+      url: https://www.dotai.io/cfp2027
+      closes: 2027-05-03
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: agentic-engineering-days-zurich-2027
+    name: "Agentic Engineering Days Zurich 2027"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-11-17
+    end: 2027-11-18
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: company
+    url: https://www.agenticdays.com/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  # Local groups, by city. Listed only where the group's own page shows an
+  # event in the last twelve months or an upcoming one.
+  - id: aaif-community-amsterdam
+    name: "AAIF Community Amsterdam"
+    kind: group
+    topics: [ai, agents]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    timezone: Europe/Amsterdam
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-amsterdam
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-amsterdam
+    name: "AI Tinkerers Amsterdam"
+    kind: group
+    topics: [ai]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    timezone: Europe/Amsterdam
+    cost: unknown
+    organiser_type: community
+    url: https://amsterdam.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-berlin
+    name: "AI Tinkerers Berlin"
+    kind: group
+    topics: [ai]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://berlin.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-gothenburg
+    name: "AI Tinkerers Gothenburg"
+    kind: group
+    topics: [ai]
+    city: "Gothenburg"
+    country: SE
+    attendance: in-person
+    timezone: Europe/Stockholm
+    cost: unknown
+    organiser_type: community
+    url: https://gothenburg.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-karlsruhe
+    name: "AI Tinkerers Karlsruhe"
+    kind: group
+    topics: [ai]
+    city: "Karlsruhe"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://karlsruhe.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aaif-community-london
+    name: "AAIF Community London"
+    kind: group
+    topics: [ai, agents]
+    city: "London"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-london
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-london
+    name: "AI Tinkerers London"
+    kind: group
+    topics: [ai]
+    city: "London"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://london.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aaif-community-munich
+    name: "AAIF Community Munich"
+    kind: group
+    topics: [ai, agents]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-munich
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: aitinkerers-munich
+    name: "AI Tinkerers Munich"
+    kind: group
+    topics: [ai]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://munich.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-paris
+    name: "AI Tinkerers Paris"
+    kind: group
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: community
+    url: https://paris.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-vienna
+    name: "AI Tinkerers Vienna"
+    kind: group
+    topics: [ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://vienna.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  - id: aitinkerers-zurich
+    name: "AI Tinkerers Zürich"
+    kind: group
+    topics: [ai]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: community
+    url: https://zurich.aitinkerers.org/
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: ai-tinkerers
+
+  # Found by the worldwide research of 24 December 2026, each read on the organiser's own page
+  - id: ai-engineer-europe-2027
+    name: "AI Engineer Europe 2027"
+    kind: conference
+    topics: [ai]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-02-17
+    end: 2027-02-19
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://www.ai.engineer/europe/2027
+    cfp:
+      url: https://www.ai.engineer/europe/2027/cfp
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-devworld-new-york-2027
+    name: "AI DevWorld New York 2027"
+    kind: conference
+    topics: [ai, coding]
+    city: "Secaucus"
+    country: US
+    attendance: in-person
+    start: 2027-06-15
+    end: 2027-06-17
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://aidevworld.com/newyork/
+    cfp:
+      url: https://sessionize.com/ai-devworld-new-york-2027/
+      closes: 2027-01-21
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agntsummit-sydney-2027
+    name: "AGNTSummit Sydney 2027"
+    kind: conference
+    topics: [agents, ai, open-source]
+    city: "Sydney"
+    country: AU
+    attendance: in-person
+    start: 2027-06-16
+    end: 2027-06-17
+    timezone: Australia/Sydney
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/agntsummit-sydney/
+    cfp:
+      url: https://sessionize.com/agntsummit-sydney-2027
+      closes: 2027-03-03
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-seattle
+    name: "Global AI Seattle"
+    kind: group
+    topics: [ai, agents, mlops]
+    city: "Seattle"
+    country: US
+    attendance: in-person
+    timezone: America/Los_Angeles
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/chapters/seattle
+    cfp:
+      url: https://sessionize.com/global-ai-community-seattle/
+      closes: 2027-06-30
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: ai-coding-summit-asia-2027
+    name: "AI Coding Summit Asia 2027"
+    kind: conference
+    topics: [ai, coding, agents]
+    city: "Singapore"
+    country: SG
+    attendance: hybrid
+    start: 2027-04-16
+    end: 2027-04-20
+    timezone: Asia/Singapore
+    cost: paid
+    organiser_type: company
+    url: https://aicodingsummit.com/asia
+    cfp:
+      url: https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp
+      closes: 2027-02-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: ignite-localhost-bangkok-2027
+    name: "Ignite //localhost - Bangkok"
+    kind: event
+    topics: [ai]
+    city: "Bangkok"
+    country: TH
+    attendance: in-person
+    start: 2027-01-23
+    end: 2027-01-23
+    time: "13:00"
+    timezone: Asia/Bangkok
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/pbze8brc
+    cfp:
+      url: https://sessionize.com/microsoft-ignite-localhost-bangkok-2026
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: infinite-ai-conference-2027
+    name: "Infinite AI Conference 2027"
+    kind: conference
+    topics: [ai, agents, coding, security]
+    city: "Mannheim"
+    country: DE
+    attendance: in-person
+    start: 2027-06-28
+    end: 2027-06-30
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: company
+    url: https://developer-world.de/infinite-ai
+    cfp:
+      url: https://sessionize.com/iaic-2027/
+      closes: 2027-01-10
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: developerweek-new-york-2027
+    name: "DeveloperWeek New York 2027"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Secaucus"
+    country: US
+    attendance: in-person
+    start: 2027-06-15
+    end: 2027-06-17
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://www.developerweek.com/newyork/
+    cfp:
+      url: https://sessionize.com/developerweek-new-york-2027/
+      closes: 2027-01-22
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-engineer-melbourne-2027
+    name: "AI Engineer Melbourne 2027"
+    kind: conference
+    topics: [ai]
+    city: "Melbourne"
+    country: AU
+    attendance: hybrid
+    start: 2027-06-09
+    end: 2027-06-11
+    timezone: Australia/Melbourne
+    cost: paid
+    organiser_type: company
+    url: https://webdirections.org/ai-engineer-melbourne/
+    cfp:
+      url: https://www.webdirections.org/ai-engineer/cfp
+      closes: 2027-03-12
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-kansas-city
+    name: "Global AI Kansas City"
+    kind: group
+    topics: [ai]
+    city: "Kansas City"
+    country: US
+    attendance: in-person
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/chapters/kansas-city
+    cfp:
+      url: https://sessionize.com/global-ai-community-kansas-city/
+      closes: 2027-11-19
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: global-power-platform-agent-bootcamp-polish-edition-2027
+    name: "Global Power Platform & Agent Bootcamp Polish Edition 2027"
+    kind: event
+    topics: [low-code, agents]
+    attendance: online
+    start: 2027-02-19
+    end: 2027-02-19
+    time: "08:30"
+    timezone: Europe/Warsaw
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/gppb2027pl/
+    cfp:
+      url: https://sessionize.com/gppb2027pl/
+      closes: 2027-01-03
+    languages: [pl, en]
+    checked_on: 2027-01-01
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: optimized-ai-conference-2027
+    name: "Optimized AI Conference 2027"
+    kind: conference
+    topics: [ai, llm, agents, mlops]
+    city: "Atlanta"
+    country: US
+    attendance: in-person
+    start: 2027-03-31
+    end: 2027-04-01
+    timezone: America/New_York
+    cost: paid
+    organiser_type: unknown
+    url: https://www.oaiconference.com/
+    cfp:
+      url: https://sessionize.com/oaiconference-2027/
+      closes: 2027-02-28
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-milwaukee
+    name: "Global AI Milwaukee"
+    kind: group
+    topics: [ai, agents, llm]
+    city: "Milwaukee"
+    country: US
+    attendance: in-person
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/chapters/milwaukee
+    cfp:
+      url: https://sessionize.com/global-ai-milwaukee-chapter
+      closes: 2027-05-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: agenticcon-berlin-2027
+    name: "AgenticCon Berlin 2027"
+    kind: conference
+    topics: [agents, ai, platform-engineering]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-06-02
+    end: 2027-06-02
+    time: "08:00"
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://agenticcon.com/berlin
+    cfp:
+      url: https://sessionize.com/agenticcon-berlin-2027/
+      closes: 2027-02-07
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aaif-community-seattle
+    name: "AAIF Community Seattle"
+    kind: group
+    topics: [agents, ai, open-source]
+    city: "Seattle"
+    country: US
+    attendance: in-person
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/aaif-seattle
+    cfp:
+      url: https://sessionize.com/aaif-seattle-talks/
+      closes: 2027-11-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: accelerate-tomorrow-ai-summit-2027
+    name: "Accelerate Tomorrow AI Summit 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-06-15
+    end: 2027-06-16
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: company
+    url: https://www.acceleratetomorrow.com
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: nashville-microsoft-ai-community-day-2027
+    name: "Nashville Microsoft AI Community Day 2027"
+    kind: event
+    topics: [ai, agents, cloud]
+    city: "Nashville"
+    country: US
+    attendance: in-person
+    start: 2027-04-02
+    end: 2027-04-02
+    timezone: America/Chicago
+    cost: mixed
+    organiser_type: community
+    url: https://www.communitydays.org/event/2027-04-02/nashville-microsoft-ai-community-day
+    cfp:
+      url: https://sessionize.com/nashville2027
+      closes: 2027-01-08
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: atlanta-cloud-ai-conference-2027
+    name: "Atlanta Cloud + AI Conference 2027"
+    kind: conference
+    topics: [ai, cloud, cloud-native, mlops]
+    city: "Marietta"
+    country: US
+    attendance: in-person
+    start: 2027-04-24
+    end: 2027-04-24
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: community
+    url: https://atlcloudconf.com/
+    cfp:
+      url: https://sessionize.com/atlanta-cloudai-conference-2027
+      closes: 2027-03-24
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-in-tertiary-education-anz-symposium-2027
+    name: "AI in Tertiary Education ANZ Symposium 2027"
+    kind: event
+    topics: [ai]
+    city: "Melbourne"
+    country: AU
+    attendance: hybrid
+    start: 2027-02-09
+    end: 2027-02-09
+    timezone: Australia/Melbourne
+    cost: free
+    organiser_type: academic
+    url: https://www.rmit.edu.au/about/educational-ai/ai-symposium-2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pods-and-prompts-2027
+    name: "Pods & Prompts"
+    kind: event
+    topics: [agents, cloud-native, ai]
+    city: "Kolkata"
+    country: IN
+    attendance: in-person
+    start: 2027-01-23
+    end: 2027-01-23
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/aaifkolkata/
+    cfp:
+      url: https://sessionize.com/aaifkolkata/
+      closes: 2027-01-16
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: aaif
+
+  - id: ai-conf-asia-2027
+    name: "AI Conf Asia 2027"
+    kind: conference
+    topics: [ai]
+    city: "Kathmandu"
+    country: NP
+    attendance: in-person
+    start: 2027-01-08
+    end: 2027-01-10
+    timezone: Asia/Kathmandu
+    cost: paid
+    organiser_type: community
+    url: https://aiconf.asia/2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: open-nexus-china-2027
+    name: "Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference + vLLM Conference"
+    kind: conference
+    topics: [agents, pytorch, llm, cloud-native]
+    city: "Shanghai"
+    country: CN
+    attendance: in-person
+    start: 2027-05-12
+    end: 2027-05-13
+    timezone: Asia/Shanghai
+    cost: paid
+    organiser_type: foundation
+    url: https://www.lfopensource.cn/open-nexus-china/
+    cfp:
+      url: https://sessionize.com/open-nexus-china-2027/
+      closes: 2027-01-10
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: charlotte-data-and-ai-monthly-usergroup-meetings
+    name: "Charlotte Data and AI Monthly Usergroup Meetings"
+    kind: group
+    topics: [data, ai]
+    city: "Concord"
+    country: US
+    attendance: hybrid
+    timezone: America/New_York
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/clt-data/
+    cfp:
+      url: https://sessionize.com/clt-data/
+      closes: 2027-09-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: daytona-compute-2027
+    name: "Daytona Compute"
+    kind: conference
+    topics: [ai, agents, cloud]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-02-03
+    end: 2027-02-04
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://www.daytona.com/compute
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: dxday-2027
+    name: "dxday"
+    kind: conference
+    topics: [ai, coding]
+    city: "Bologna"
+    country: IT
+    attendance: in-person
+    start: 2027-04-12
+    end: 2027-04-12
+    timezone: Europe/Rome
+    cost: unknown
+    organiser_type: community
+    url: https://dxday.it
+    cfp:
+      url: https://sessionize.com/dxday-2027-AI-edition/
+      closes: 2027-01-10
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: techmang27-2027
+    name: "TechMang27"
+    kind: event
+    topics: [ai]
+    city: "Mangaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-01-23
+    end: 2027-01-23
+    timezone: Asia/Kolkata
+    cost: free
+    organiser_type: community
+    url: https://hackersmang.org/techmang27
+    cfp:
+      url: https://sessionize.com/techmang27-professional-edition
+      closes: 2027-01-17
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: san-diego-data-and-ai-user-group
+    name: "San Diego Data and AI User Group"
+    kind: group
+    topics: [data, ai]
+    attendance: online
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/san-diego-data-and-ai-user-group
+    cfp:
+      url: https://sessionize.com/san-diego-data-and-ai-user-group
+      closes: 2027-11-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: 2027-applied-machine-learning-conference-2027
+    name: "2027 Applied Machine Learning Conference"
+    kind: conference
+    topics: [ai, agents, data]
+    city: "Charlottesville"
+    country: US
+    attendance: in-person
+    start: 2027-04-15
+    end: 2027-04-17
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: unknown
+    url: https://appliedml.us
+    cfp:
+      url: https://appliedml.us/2027/cfp
+      closes: 2027-01-17
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: agntcon-mcpcon-north-america-2027
+    name: "AGNTCon + MCPCon North America"
+    kind: conference
+    topics: [agents, ai, open-source]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-04-28
+    end: 2027-04-29
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/
+    cfp:
+      url: https://sessionize.com/agntcon-mcpcon-north-america-2027/
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: gitex-ai-latam-2027
+    name: "GITEX AI LATAM"
+    kind: conference
+    topics: [ai, agents]
+    city: "São Paulo"
+    country: BR
+    attendance: in-person
+    start: 2027-03-16
+    end: 2027-03-17
+    time: "09:00"
+    timezone: America/Sao_Paulo
+    cost: unknown
+    organiser_type: company
+    url: https://www.gitexlatam.com
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: women-in-data-science-puget-sound-2027
+    name: "Women in Data Science Puget Sound 2027 Conference"
+    kind: conference
+    topics: [data, ai, mlops, women-in-tech]
+    city: "Mercer Island"
+    country: US
+    attendance: in-person
+    start: 2027-05-05
+    end: 2027-05-05
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: community
+    url: https://widspugetsound.org/
+    cfp:
+      url: https://pretalx.com/widsps2027/cfp
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: technexus-community-bengaluru
+    name: "TechNexus Community"
+    kind: group
+    topics: [ai, llm, agents]
+    city: "Bengaluru"
+    country: IN
+    attendance: hybrid
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/technexus-community-blr
+    cfp:
+      url: https://sessionize.com/technexus-community-blr
+      closes: 2027-12-11
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: azure-ai-connect-2027
+    name: "Azure AI Connect 2027"
+    kind: conference
+    topics: [ai, agents, cloud]
+    attendance: online
+    start: 2027-03-02
+    end: 2027-03-05
+    timezone: Europe/Athens
+    cost: unknown
+    organiser_type: community
+    url: https://www.ai-athens.gr
+    cfp:
+      url: https://sessionize.com/azure-ai-connect-2027/
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-engineer-india-2027
+    name: "AI Engineer India"
+    kind: conference
+    topics: [ai]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-08-13
+    end: 2027-08-15
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: company
+    url: https://www.ai.engineer/india/2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-healthcare-cloud-ai-community-boston
+    name: "Global Healthcare Cloud & AI Community - Boston"
+    kind: group
+    topics: [ai, cloud]
+    city: "Boston"
+    country: US
+    attendance: hybrid
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/boston-healthcare-cloud-and-ai-community-cfs
+    cfp:
+      url: https://sessionize.com/boston-healthcare-cloud-and-ai-community-cfs
+      closes: 2027-11-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: llmday-nyc-2027-q1
+    name: "LLMday NYC 2027 Q1"
+    kind: conference
+    topics: [llm, agents, ai]
+    city: "New York"
+    country: US
+    attendance: in-person
+    start: 2027-03-02
+    end: 2027-03-02
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://llmday.com/2027-nyc-q1/
+    cfp:
+      url: https://cfp.ninja/e/llmday-2027-nyc-q1
+      closes: 2027-02-02
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: data-conference-switzerland-2027
+    name: "Data Conference Switzerland 2027"
+    kind: conference
+    topics: [data, ai, cloud]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-05-21
+    end: 2027-05-21
+    time: "08:00"
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: community
+    url: https://data-conference.ch
+    cfp:
+      url: https://sessionize.com/data-conference-switzerland-2027/
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: data-ai-summit-2027
+    name: "Data + AI Summit 2027"
+    kind: conference
+    topics: [ai, data, agents]
+    city: "San Francisco"
+    country: US
+    attendance: hybrid
+    start: 2027-06-21
+    end: 2027-06-24
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://www.databricks.com/dataaisummit
+    cfp:
+      url: https://www.databricks.com/dataaisummit/call-for-presentations
+      closes: 2027-01-29
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ksug-ai-australia
+    name: "KSUG.AI Australia"
+    kind: group
+    topics: [cloud-native, ai]
+    city: "Melbourne"
+    country: AU
+    attendance: in-person
+    timezone: Australia/Melbourne
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/ksug-au
+    cfp:
+      url: https://sessionize.com/ksug-au
+      closes: 2027-11-26
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: techorama-2027
+    name: "Techorama 2027"
+    kind: conference
+    topics: [ai, agents, coding, cloud]
+    city: "Antwerp"
+    country: BE
+    attendance: in-person
+    start: 2027-05-03
+    end: 2027-05-05
+    timezone: Europe/Brussels
+    cost: paid
+    organiser_type: unknown
+    url: https://techorama.be
+    cfp:
+      url: https://sessionize.com/techorama-2027-belgium/
+      closes: 2027-01-29
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: knowledge-graph-conference-2027
+    name: "Knowledge Graph Conference 2027"
+    kind: conference
+    topics: [ai, data, llm]
+    city: "New York"
+    country: US
+    attendance: hybrid
+    start: 2027-05-03
+    end: 2027-05-07
+    timezone: America/New_York
+    cost: paid
+    organiser_type: unknown
+    url: https://www.knowledgegraph.tech/
+    cfp:
+      url: https://www.knowledgegraph.tech/submit/call-for-speakers-kgc-2027
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-generative-agentic-ai-summit-genaix-2027
+    name: "Global Generative & Agentic AI Summit: GENAIX 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Singapore"
+    country: SG
+    attendance: in-person
+    start: 2027-04-15
+    end: 2027-04-16
+    timezone: Asia/Singapore
+    cost: paid
+    organiser_type: company
+    url: https://genaixworld.com
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: global-power-platform-agent-bootcamp-buenos-aires-2027
+    name: "Global Power Platform & Agent Bootcamp 2027 - Ciudad Autónoma de Buenos Aires"
+    kind: event
+    topics: [low-code, agents, ai]
+    attendance: online
+    start: 2027-02-19
+    end: 2027-02-20
+    timezone: America/Argentina/Buenos_Aires
+    cost: free
+    organiser_type: community
+    url: https://luma.com/hv0armcm
+    cfp:
+      url: https://sessionize.com/gppb-2027-caba/
+      closes: 2027-02-12
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: wearedevelopers-world-congress-berlin-2027
+    name: "WeAreDevelopers World Congress 2027 - Europe"
+    kind: conference
+    topics: [ai, coding, agents, llm]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-07-14
+    end: 2027-07-16
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://www.wearedevelopers.com/world-congress
+    cfp:
+      url: https://sessionize.com/wearedevelopers-world-congress-2027-eu/
+      closes: 2027-02-28
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: cloud-native-toronto
+    name: "Cloud Native Toronto"
+    kind: group
+    topics: [cloud-native, ai]
+    city: "Toronto"
+    country: CA
+    attendance: in-person
+    timezone: America/Toronto
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/s9pq6mz
+    cfp:
+      url: https://sessionize.com/cncf-toronto
+      closes: 2027-11-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: all-things-ai-2027
+    name: "All Things AI 2027"
+    kind: conference
+    topics: [ai, agents, open-source]
+    city: "Raleigh"
+    country: US
+    attendance: in-person
+    start: 2027-04-18
+    end: 2027-04-20
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: unknown
+    url: https://allthingsai.org/conference
+    cfp:
+      url: https://allthingsai.org/speak
+      closes: 2027-01-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: cloud-native-mexico-city
+    name: "Cloud Native Mexico City"
+    kind: group
+    topics: [cloud-native, ai, llm]
+    city: "Mexico City"
+    country: MX
+    attendance: hybrid
+    timezone: America/Mexico_City
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/e5vgp72
+    cfp:
+      url: https://sessionize.com/cloud-native-mexico-city
+      closes: 2027-01-31
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: gitex-ai-mediterranean-italy-2027
+    name: "GITEX AI MEDITERRANEAN / ITALY"
+    kind: conference
+    topics: [ai, cloud, security]
+    city: "Rome"
+    country: IT
+    attendance: in-person
+    start: 2027-04-21
+    end: 2027-04-22
+    time: "09:30"
+    timezone: Europe/Rome
+    cost: unknown
+    organiser_type: public
+    url: https://www.gitexitaly.com
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: global-ai-bootcamp-castellon-2027
+    name: "Global AI Bootcamp 2027 - Castellón"
+    kind: event
+    topics: [ai, agents, llm]
+    city: "Castellón de la Plana"
+    country: ES
+    attendance: in-person
+    start: 2027-02-20
+    end: 2027-02-20
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/global-ai-bootcamp-castellon-2027/
+    cfp:
+      url: https://sessionize.com/global-ai-bootcamp-castellon-2027/
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: odsc-ai-east-2027
+    name: "ODSC AI East 2027"
+    kind: conference
+    topics: [ai, agents, llm, data]
+    city: "Boston"
+    country: US
+    attendance: hybrid
+    start: 2027-05-10
+    end: 2027-05-12
+    timezone: America/New_York
+    cost: mixed
+    organiser_type: company
+    url: https://odsc.ai/east/
+    cfp:
+      url: https://odsc.ai/east/call-for-speakers/
+      closes: 2027-01-08
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: superai-singapore-2027
+    name: "SuperAI Singapore 2027"
+    kind: conference
+    topics: [ai]
+    city: "Singapore"
+    country: SG
+    attendance: in-person
+    start: 2027-09-08
+    end: 2027-09-09
+    timezone: Asia/Singapore
+    cost: paid
+    organiser_type: company
+    url: https://www.superai.com/singapore
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: cloud-native-melbourne
+    name: "Cloud Native Melbourne"
+    kind: group
+    topics: [cloud-native, ai, agents]
+    city: "Melbourne"
+    country: AU
+    attendance: in-person
+    timezone: Australia/Melbourne
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/vnxnee4
+    cfp:
+      url: https://sessionize.com/cloud-native-melbourne
+      closes: 2027-11-09
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: enterprise-ai-summit-portland-2027
+    name: "Enterprise AI Summit"
+    kind: conference
+    topics: [ai, coding]
+    city: "Portland"
+    country: US
+    attendance: in-person
+    start: 2027-05-05
+    end: 2027-05-06
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://events.itrevolution.com/2027-portland/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: ai-world-conference-america-digital-miami-2027
+    name: "AI World Conference America Digital 2027"
+    kind: conference
+    topics: [ai, agents, data, cloud]
+    city: "Miami"
+    country: US
+    attendance: in-person
+    start: 2027-05-11
+    end: 2027-05-12
+    timezone: America/New_York
+    cost: paid
+    organiser_type: unknown
+    url: https://us.america-digital.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # Call removed on 1 January 2027: its Sessionize call ran to 31 December 2026 and no next call is open yet.
+  - id: cloud-native-peru
+    name: "Cloud Native Perú"
+    kind: group
+    topics: [cloud-native, ai, open-source]
+    city: "Lima"
+    country: PE
+    attendance: in-person
+    timezone: America/Lima
+    cost: unknown
+    organiser_type: community
+    url: https://cloud-native.pe
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: agentic-ateliers-2027
+    name: "Agentic Ateliers"
+    kind: event
+    topics: [ai]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-05-13
+    end: 2027-05-14
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://ateliers.design/agentic
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: acm-austin
+    name: "ACM Austin"
+    kind: group
+    topics: [ai, agents, data, cloud]
+    city: "Austin"
+    country: US
+    attendance: in-person
+    timezone: America/Chicago
+    cost: free
+    organiser_type: community
+    url: https://local.acm.org/acm-austin/
+    cfp:
+      url: https://sessionize.com/austin-acm-meetup
+      closes: 2027-12-19
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gitex-ai-belgrade-2027
+    name: "GITEX AI Belgrade"
+    kind: conference
+    topics: [ai, cloud, security]
+    city: "Belgrade"
+    country: RS
+    attendance: in-person
+    start: 2027-05-25
+    end: 2027-05-27
+    timezone: Europe/Belgrade
+    cost: unknown
+    organiser_type: public
+    url: https://www.gitexbelgrade.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: devtalks-romania-2027
+    name: "DevTalks Romania 2027"
+    kind: conference
+    topics: [ai, data, coding]
+    city: "Bucharest"
+    country: RO
+    attendance: in-person
+    start: 2027-06-09
+    end: 2027-06-10
+    timezone: Europe/Bucharest
+    cost: mixed
+    organiser_type: company
+    url: https://www.devtalks.ro/
+    cfp:
+      url: https://sessionize.com/devtalks-romania-2027
+      closes: 2027-05-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai4-2027
+    name: "Ai4 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Las Vegas"
+    country: US
+    attendance: in-person
+    start: 2027-08-02
+    end: 2027-08-05
+    timezone: America/Los_Angeles
+    cost: mixed
+    organiser_type: company
+    url: https://ai4.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aws-user-group-santo-domingo
+    name: "AWS User Group Santo Domingo"
+    kind: group
+    topics: [cloud, ai]
+    city: "Santo Domingo"
+    country: DO
+    attendance: online
+    timezone: America/Santo_Domingo
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/awsusergroupsdq/
+    cfp:
+      url: https://sessionize.com/awsusergroupsdq/
+      closes: 2027-10-09
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: aws-community
+
+  - id: ai-con-usa-2027
+    name: "AI Con USA"
+    kind: conference
+    topics: [ai]
+    city: "Seattle"
+    country: US
+    attendance: hybrid
+    start: 2027-06-06
+    end: 2027-06-11
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://aiconusa.ai/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: conf42-agent-dlc-2027
+    name: "Conf42 Agent DLC 2027"
+    kind: conference
+    topics: [agents]
+    attendance: online
+    start: 2027-05-13
+    end: 2027-05-13
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.conf42.com/agentdlc2027
+    cfp:
+      url: https://cfp.ninja/e/conf42-agentdlc-2027
+      closes: 2027-04-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: atecon-barcelona-2027
+    name: "ATECon 2027: Barcelona"
+    kind: event
+    topics: [agents, cloud-native]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-03-15
+    end: 2027-03-15
+    timezone: Europe/Madrid
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/ldycq5ml
+    cfp:
+      url: https://sessionize.com/agent-substrate-day-barcelona/
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aixenergy-2027
+    name: "AixEnergy 2027"
+    kind: conference
+    topics: [ai]
+    city: "Houston"
+    country: US
+    attendance: in-person
+    start: 2027-09-14
+    end: 2027-09-17
+    time: "09:00"
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: company
+    url: https://www.aixenergy.com/
+    cfp:
+      url: https://www.aixenergy.com/why-attend-the-conference/
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: triangle-aws-user-group
+    name: "Triangle AWS User Group"
+    kind: group
+    topics: [cloud, ai, agents]
+    city: "Raleigh"
+    country: US
+    attendance: in-person
+    timezone: America/New_York
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/aws-raleigh/
+    cfp:
+      url: https://sessionize.com/aws-raleigh/
+      closes: 2027-11-13
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: aws-community
+
+  - id: llmday-nyc-2027-q2
+    name: "LLMday NYC 2027 Q2"
+    kind: conference
+    topics: [llm, agents, security]
+    city: "New York"
+    country: US
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://llmday.com/2027-nyc-q2/
+    cfp:
+      url: https://cfp.ninja/e/llmday-2027-nyc-q2
+      closes: 2027-05-13
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: conf42-ai-governance-2027
+    name: "Conf42 AI Governance 2027"
+    kind: conference
+    topics: [ai]
+    attendance: online
+    start: 2027-06-10
+    end: 2027-06-10
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.conf42.com/aigovernance2027
+    cfp:
+      url: https://cfp.ninja/e/conf42-aigovernance-2027
+      closes: 2027-05-13
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: heyai-2027
+    name: "HeyAI 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-06-14
+    end: 2027-06-17
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: unknown
+    url: https://heyai.dev/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: conf42-ai-evals-2027
+    name: "Conf42 AI Evals 2027"
+    kind: conference
+    topics: [ai]
+    attendance: online
+    start: 2027-09-09
+    end: 2027-09-09
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.conf42.com/aievals2027
+    cfp:
+      url: https://cfp.ninja/e/conf42-aievals-2027
+      closes: 2027-08-12
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-and-games-conference-montreal-2027
+    name: "AI and Games Conference 2027 in Montreal"
+    kind: conference
+    topics: [ai]
+    city: "Montreal"
+    country: CA
+    attendance: in-person
+    start: 2027-06-22
+    end: 2027-06-23
+    timezone: America/Toronto
+    cost: unknown
+    organiser_type: company
+    url: https://www.aiandgamesconference.com/montreal-2027/
+    cfp:
+      url: https://www.aiandgamesconference.com/talk-submission-montreal-2027/
+      closes: 2027-02-28
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: vibekode-munich-2027
+    name: "VibeKode Munich 2027"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Munich"
+    country: DE
+    attendance: hybrid
+    start: 2027-06-21
+    end: 2027-06-25
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://vibekode.it/munich
+    cfp:
+      url: https://vibekode.it/call-for-papers/
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: conf42-ai-agents-2027
+    name: "Conf42 AI Agents 2027"
+    kind: conference
+    topics: [agents, ai]
+    attendance: online
+    start: 2027-09-23
+    end: 2027-09-23
+    time: "18:00"
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.conf42.com/agents2027
+    cfp:
+      url: https://cfp.ninja/e/conf42-agents-2027
+      closes: 2027-08-26
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: conf42-context-engineering-2027
+    name: "Conf42 Context Engineering 2027"
+    kind: conference
+    topics: [llm, ai]
+    attendance: online
+    start: 2027-10-14
+    end: 2027-10-14
+    time: "18:00"
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.conf42.com/context2027
+    cfp:
+      url: https://cfp.ninja/e/conf42-context-2027
+      closes: 2027-09-16
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: ai-product-fwdays-2027
+    name: "AI Product fwdays'27"
+    kind: conference
+    topics: [ai, agents]
+    attendance: online
+    start: 2027-03-13
+    end: 2027-03-13
+    cost: paid
+    organiser_type: company
+    url: https://fwdays.com/en/event/product-fwdays-2027
+    cfp:
+      url: https://fwdays.com/en/event/product-fwdays-2027
+      closes: 2027-02-25
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: tlvcommunity
+    name: "TLVCommunity"
+    kind: group
+    topics: [devops, cloud-native, ai, open-source]
+    city: "Tel Aviv"
+    country: IL
+    attendance: in-person
+    timezone: Asia/Jerusalem
+    cost: unknown
+    organiser_type: community
+    url: https://tlvcommunity.dev
+    cfp:
+      url: https://sessionize.com/tlvcommunity-meetups
+      closes: 2026-12-31
+    languages: [he, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+
+  # Found by rounds 2 to 4 of the worldwide research of 24 December 2026, each read on the organiser's own page
+  - id: dill-2027
+    name: "DiLL 2027"
+    kind: event
+    topics: [ai, research]
+    city: "Hagen"
+    country: DE
+    attendance: in-person
+    start: 2027-02-24
+    end: 2027-02-25
+    timezone: Europe/Berlin
+    cost: free
+    organiser_type: academic
+    url: https://indico.fernuni-hagen.de/event/1/
+    cfp:
+      url: https://www.fernuni-hagen.de/ks/docs/dill_cfp.pdf
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: data-engineers-in-toronto
+    name: "Data Engineers in Toronto"
+    kind: group
+    topics: [data, ai]
+    attendance: online
+    timezone: America/Toronto
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/data-engineers-in-toronto
+    cfp:
+      url: https://sessionize.com/data-engineers-in-toronto
+      closes: 2027-12-22
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-power-platform-agent-bootcamp-lima-2027
+    name: "Global Power Platform & Agent Bootcamp Lima 2027"
+    kind: event
+    topics: [agents, ai, low-code]
+    attendance: online
+    start: 2027-02-19
+    end: 2027-02-19
+    time: "17:00"
+    timezone: America/Lima
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/global-power-platform-lima-2027/
+    cfp:
+      url: https://sessionize.com/global-power-platform-lima-2027/
+      closes: 2027-01-15
+    languages: [es]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-engineering-summit-casablanca-2027
+    name: "Agentic Engineering Summit Casablanca 2027"
+    kind: conference
+    topics: [agents, ai, llm, coding]
+    city: "Casablanca"
+    country: MA
+    attendance: in-person
+    start: 2027-01-23
+    end: 2027-01-23
+    timezone: Africa/Casablanca
+    cost: paid
+    organiser_type: community
+    url: https://aierasummit.com
+    cfp:
+      url: https://sessionize.com/ai-engineering-summit-2027
+      closes: 2026-12-30
+    checked_on: 2027-01-02
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: copilotverse-global-user-group
+    name: "Copilotverse Global User Group"
+    kind: group
+    topics: [ai, agents, low-code]
+    attendance: online
+    cost: unknown
+    organiser_type: community
+    url: https://community.powerplatform.com/usergroups/details/?groupid=36e9c4e1-fa6b-f011-bec2-6045bdda2e78
+    cfp:
+      url: https://sessionize.com/copilotverse-global-user-group/
+      closes: 2027-04-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: world-summit-ai-2027
+    name: "World Summit AI"
+    kind: conference
+    topics: [ai, agents]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-10-06
+    end: 2027-10-07
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://worldsummit.ai
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-power-platform-agent-bootcamp-cali-2027
+    name: "Global Power Platform & Agent Bootcamp 2027 - Cali"
+    kind: event
+    topics: [agents, ai, low-code, data]
+    city: "Cali"
+    country: CO
+    attendance: in-person
+    start: 2027-02-19
+    end: 2027-02-19
+    time: "08:00"
+    timezone: America/Bogota
+    cost: unknown
+    organiser_type: unknown
+    url: https://sessionize.com/global-power-platform-agent-bootcamp-2/
+    cfp:
+      url: https://sessionize.com/global-power-platform-agent-bootcamp-2/
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: generationai-london-2027
+    name: "GenerationAI London"
+    kind: conference
+    topics: [ai, llm]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-09-29
+    end: 2027-09-30
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: company
+    url: https://www.generationaiconf.com/events/london
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pura-vida-data-summit-2027
+    name: "Pura Vida Data Summit 2027"
+    kind: conference
+    topics: [data, ai, agents]
+    attendance: online
+    start: 2027-02-19
+    end: 2027-02-20
+    timezone: America/Costa_Rica
+    cost: unknown
+    organiser_type: unknown
+    url: https://sessionize.com/pura-vida-data-summit-2027/
+    cfp:
+      url: https://sessionize.com/pura-vida-data-summit-2027/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: london-ai
+    name: "London AI"
+    kind: group
+    topics: [ai, llm, agents]
+    city: "London"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://www.ukaiusers.co.uk/groups/londonai/index.html
+    cfp:
+      url: https://sessionize.com/london-ai-usergroup/
+      closes: 2027-09-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: data-ai-costa-rica
+    name: "Data & AI Costa Rica"
+    kind: group
+    topics: [data, ai, agents]
+    city: "San José"
+    country: CR
+    attendance: in-person
+    timezone: America/Costa_Rica
+    cost: unknown
+    organiser_type: community
+    url: https://techcommunity.microsoft.com/group/data-ai-costa-rica
+    cfp:
+      url: https://sessionize.com/data_Ai_CostaRica/
+      closes: 2027-01-25
+    languages: [es]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ghana-ai-summit-awards-2027
+    name: "Ghana AI Summit & Awards"
+    kind: conference
+    topics: [ai]
+    city: "Accra"
+    country: GH
+    attendance: in-person
+    start: 2027-04-27
+    end: 2027-04-28
+    timezone: Africa/Accra
+    cost: paid
+    organiser_type: company
+    url: https://ghanaaisummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: basta-spring-frankfurt-2027
+    name: "BASTA! Spring 2027"
+    kind: conference
+    topics: [ai, coding, agents]
+    city: "Frankfurt"
+    country: DE
+    attendance: hybrid
+    start: 2027-03-01
+    end: 2027-03-05
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://basta.net/frankfurt/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: ia-gov-summit-2027
+    name: "IA.GOV SUMMIT 2027"
+    kind: conference
+    topics: [ai]
+    city: "Brasília"
+    country: BR
+    attendance: in-person
+    start: 2027-04-26
+    end: 2027-04-27
+    timezone: America/Sao_Paulo
+    cost: unknown
+    organiser_type: company
+    url: https://iagovsummit.com.br/en/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: data-point-prague-2027
+    name: "Data Point Prague 2027"
+    kind: conference
+    topics: [data, ai, agents]
+    city: "Prague"
+    country: CZ
+    attendance: in-person
+    start: 2027-05-19
+    end: 2027-05-20
+    timezone: Europe/Prague
+    cost: paid
+    organiser_type: company
+    url: https://datapointprague.cz/
+    cfp:
+      url: https://sessionize.com/data-point-prague-2027/
+      closes: 2027-01-31
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: mountain-camp-2027
+    name: "Mountain Camp 2027"
+    kind: conference
+    topics: [ai, open-source]
+    city: "Davos"
+    country: CH
+    attendance: in-person
+    start: 2027-03-02
+    end: 2027-03-04
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: community
+    url: https://drupalmountaincamp.ch
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: confs.tech
+
+  - id: databricks-skane-meetup-february-2027
+    name: "Databricks Skåne Meetup, February 2027"
+    kind: event
+    topics: [data, ai]
+    city: "Malmö"
+    country: SE
+    attendance: in-person
+    start: 2027-02-25
+    end: 2027-02-25
+    time: "17:00"
+    timezone: Europe/Stockholm
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/databricks-skane-meetup-feb-2027/
+    cfp:
+      url: https://sessionize.com/databricks-skane-meetup-feb-2027/
+      closes: 2027-02-07
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: berlin-buzzwords-2027
+    name: "Berlin Buzzwords 2027"
+    kind: conference
+    topics: [data, ai, mlops, open-source]
+    city: "Berlin"
+    country: DE
+    attendance: hybrid
+    start: 2027-06-13
+    end: 2027-06-15
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://2027.berlinbuzzwords.de/
+    cfp:
+      url: https://program.berlinbuzzwords.de/bbuzz27/cfp
+      closes: 2027-02-21
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: pydata-venice
+    name: "PyData Venice"
+    kind: group
+    topics: [data, python, ai, mlops]
+    city: "Venice"
+    country: IT
+    attendance: hybrid
+    timezone: Europe/Rome
+    cost: unknown
+    organiser_type: community
+    url: https://venice.pydata.org/
+    cfp:
+      url: https://sessionize.com/pydata-venice
+      closes: 2027-11-01
+    languages: [it, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: techlead-conf-amsterdam-2027
+    name: "TechLead Conf Amsterdam 2027: Adopting AI in Orgs Edition"
+    kind: conference
+    topics: [ai]
+    city: "Amsterdam"
+    country: NL
+    attendance: hybrid
+    start: 2027-05-20
+    end: 2027-05-24
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://techleadconf.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: developers.events
+
+  - id: builders-foundry
+    name: "Builders Foundry"
+    kind: group
+    topics: [ai, mlops, cloud]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/builders-foundry
+    cfp:
+      url: https://sessionize.com/builders-foundry
+      closes: 2027-02-28
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # Call removed on 1 January 2027: its Sessionize call ran to 31 December 2026 and no next call is open yet.
+  - id: azure-poland
+    name: "Azure Poland | Meetups and Workshops"
+    kind: group
+    topics: [cloud, ai, llm, devops]
+    city: "Wrocław"
+    country: PL
+    attendance: hybrid
+    timezone: Europe/Warsaw
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/AzurePoland
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-azure-insights-2027
+    name: "Agentic Azure Insights"
+    kind: event
+    topics: [agents, ai, cloud]
+    attendance: online
+    start: 2027-03-01
+    end: 2027-03-07
+    timezone: Europe/London
+    cost: free
+    organiser_type: community
+    url: https://agenticazureinsights.com/
+    cfp:
+      url: https://sessionize.com/agentic-azure-insights/
+      closes: 2027-02-20
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ai-product-day-2027
+    name: "AI Product Day 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-03-22
+    end: 2027-03-22
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: company
+    url: https://www.ai-product-day.com/
+    cfp:
+      url: https://www.ai-product-day.com/call-for-proposals
+      closes: 2027-01-03
+    languages: [fr, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: the-ai-summit-london-2027
+    name: "The AI Summit London"
+    kind: conference
+    topics: [ai]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-06-09
+    end: 2027-06-10
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: company
+    url: https://london.theaisummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-for-the-rest-of-us-2027
+    name: "AI for the rest of us"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-02-25
+    end: 2027-02-26
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://aifortherestofus.live/london-2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-summit-munich-2027
+    name: "Agentic AI Summit 2027"
+    kind: conference
+    topics: [agents, coding, ai]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    start: 2027-06-01
+    end: 2027-06-02
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://agenticai-summit.bettercode.eu/
+    cfp:
+      url: https://agenticai-summit.bettercode.eu/cfp.php
+      closes: 2027-01-05
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: budapest-data-ai-forum-2027
+    name: "Budapest Data+AI Forum 2027"
+    kind: conference
+    topics: [data, ai, mlops]
+    city: "Budapest"
+    country: HU
+    attendance: hybrid
+    start: 2027-05-10
+    end: 2027-05-12
+    timezone: Europe/Budapest
+    cost: unknown
+    organiser_type: company
+    url: https://budapestdata.hu/en/
+    cfp:
+      url: https://sessionize.com/budapestdai27/
+      closes: 2026-12-28
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: data-days-lille-2027
+    name: "Data Days Lille 2027"
+    kind: conference
+    topics: [data, ai, agents]
+    city: "Lille"
+    country: FR
+    attendance: in-person
+    start: 2027-03-26
+    end: 2027-03-26
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: community
+    url: https://days.data-lille.fr/2027/fr/
+    cfp:
+      url: https://conference-hall.io/data-days-lille-2027
+      closes: 2027-02-01
+    languages: [fr]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: the-ai-summit-australia-2027
+    name: "The AI Summit Australia"
+    kind: conference
+    topics: [ai]
+    city: "Melbourne"
+    country: AU
+    attendance: in-person
+    start: 2027-08-23
+    end: 2027-08-25
+    timezone: Australia/Melbourne
+    cost: unknown
+    organiser_type: company
+    url: https://australia.theaisummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gottdigital-ai-inspiration-day-2027
+    name: "GOTTDIGITAL AI Inspiration Day 2027"
+    kind: event
+    topics: [ai, agents, llm]
+    attendance: online
+    start: 2027-03-02
+    end: 2027-03-02
+    time: "19:00"
+    timezone: Europe/Berlin
+    cost: free
+    organiser_type: community
+    url: https://gott.digital/ki-events-2027/
+    cfp:
+      url: https://sessionize.com/gottdigital-ai-inspiration-day-2027/
+      closes: 2027-01-31
+    languages: [de]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ai-codecon-the-messy-middle-2027
+    name: "AI Codecon: The Messy Middle"
+    kind: conference
+    topics: [ai, coding]
+    attendance: online
+    start: 2027-03-16
+    end: 2027-03-16
+    cost: unknown
+    organiser_type: company
+    url: https://www.oreilly.com/AI-Codecon/
+    cfp:
+      url: https://www.oreilly.com/AI-Codecon/cfp.html
+      closes: 2027-01-22
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: flutter-community-ai-circle-live-stream
+    name: "Flutter Community AI Circle Live Stream"
+    kind: group
+    topics: [ai, agents, coding]
+    attendance: online
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: community
+    url: https://ai.fluttercommunity.dev/
+    cfp:
+      url: https://sessionize.com/fcaic
+      closes: 2027-01-09
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ai-fokus-2027
+    name: "AI-fokus 2027"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "Stockholm"
+    country: SE
+    attendance: in-person
+    start: 2027-05-17
+    end: 2027-05-18
+    timezone: Europe/Stockholm
+    cost: unknown
+    organiser_type: unknown
+    url: https://www.ai-fokus.se
+    cfp:
+      url: https://sessionize.com/ai-fokus-2027/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: saastr-ai-annual-2027
+    name: "SaaStr AI Annual 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "San Mateo"
+    country: US
+    attendance: in-person
+    start: 2027-05-11
+    end: 2027-05-12
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://www.saastrannual.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aimed-global-forum-2027
+    name: "AIMed Global Forum 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Kraków"
+    country: PL
+    attendance: hybrid
+    start: 2027-05-06
+    end: 2027-05-08
+    timezone: Europe/Warsaw
+    cost: paid
+    organiser_type: academic
+    url: https://aimedicine.one/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: generative-ai-summit-silicon-valley-2027
+    name: "Generative AI Summit Silicon Valley"
+    kind: conference
+    topics: [ai, llm, agents, mlops]
+    city: "San Jose"
+    country: US
+    attendance: in-person
+    start: 2027-04-15
+    end: 2027-04-15
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/siliconvalley/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: dallas-f50-physical-ai-summit-2027
+    name: "Dallas F50 Physical AI Summit"
+    kind: conference
+    topics: [ai]
+    city: "Richardson"
+    country: US
+    attendance: in-person
+    start: 2027-04-15
+    end: 2027-04-15
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: company
+    url: https://physical.f50.ai/dallas
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: business-intelligence-and-analytics-summit-2027
+    name: "Business Intelligence and Analytics Summit 2027"
+    kind: conference
+    topics: [data, ai, agents]
+    city: "Amsterdam"
+    country: NL
+    attendance: in-person
+    start: 2027-03-23
+    end: 2027-03-24
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: company
+    url: https://confx-analytics.com/
+    cfp:
+      url: https://confx-analytics.com/apply-to-speak/
+      closes: 2027-01-15
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: acm-ieee-wie-twin-cities
+    name: "ACM-IEEE WIE Twin Cities"
+    kind: group
+    topics: [ai, platform-engineering, data]
+    attendance: online
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: community
+    url: https://twincities-techhub.lovable.app/about
+    cfp:
+      url: https://sessionize.com/acm-ieee-wie-twin-cities
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: global-power-platform-bootcamp-germany-2027
+    name: "Global Power Platform Bootcamp Germany"
+    kind: event
+    topics: [low-code, ai, agents]
+    attendance: online
+    start: 2027-02-20
+    end: 2027-02-20
+    timezone: Europe/Berlin
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/global-power-platform-bootcamp-germany-2027/
+    cfp:
+      url: https://sessionize.com/global-power-platform-bootcamp-germany-2027/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: iacap-2027
+    name: "IACAP 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Noto"
+    country: IT
+    attendance: in-person
+    start: 2027-07-14
+    end: 2027-07-16
+    timezone: Europe/Rome
+    cost: unknown
+    organiser_type: academic
+    url: https://iacapconf.org/
+    cfp:
+      url: https://pretalx.com/iacap-2027/cfp
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: pretalx
+
+  - id: agentic-ai-summit-new-york-2027
+    name: "Agentic AI Summit | New York"
+    kind: conference
+    topics: [agents, ai]
+    city: "New York"
+    country: US
+    attendance: hybrid
+    start: 2027-06-03
+    end: 2027-06-03
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://agenticai.aiacceleratorinstitute.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: sqlbits-2027
+    name: "SQLBits 2027"
+    kind: conference
+    topics: [data, ai, agents]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-06-30
+    end: 2027-07-03
+    timezone: Europe/London
+    cost: mixed
+    organiser_type: unknown
+    url: https://sqlbits.com/
+    cfp:
+      url: https://sqlbits.com/speak
+      closes: 2027-01-17
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: copilot-user-groups-en-espanol
+    name: "Copilot User Groups en español"
+    kind: group
+    topics: [ai]
+    attendance: online
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/copilot-user-groups-en-espanol
+    cfp:
+      url: https://sessionize.com/copilot-user-groups-en-espanol
+      closes: 2027-06-30
+    languages: [es]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: agentic-ai-gigantic-aims-2027
+    name: "AGENTIC AI, GIGANTIC AIMS"
+    kind: event
+    topics: [agents, ai, research]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-04-05
+    end: 2027-04-07
+    time: "09:00"
+    timezone: Europe/Madrid
+    cost: paid
+    organiser_type: academic
+    url: https://indico.cern.ch/event/1735622/
+    cfp:
+      url: https://indico.cern.ch/event/1735622/abstracts/
+      closes: 2027-01-08
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-expo-africa-2027
+    name: "AI Expo Africa 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Johannesburg"
+    country: ZA
+    attendance: in-person
+    start: 2027-10-27
+    end: 2027-10-28
+    timezone: Africa/Johannesburg
+    cost: paid
+    organiser_type: company
+    url: https://aiexpoafrica.com/
+    cfp:
+      url: https://aiexpoafrica.com/speakers/
+      closes: 2027-09-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: code-europe-ai-2027
+    name: "Code Europe AI 2027"
+    kind: conference
+    topics: [ai, agents, data, coding]
+    city: "Warsaw"
+    country: PL
+    attendance: hybrid
+    start: 2027-04-21
+    end: 2027-04-22
+    timezone: Europe/Warsaw
+    cost: unknown
+    organiser_type: unknown
+    url: https://www.codeeurope.pl/
+    cfp:
+      url: https://www.codeeurope.pl/cfp
+      closes: 2027-03-14
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-power-platform-bootcamp-castellon-2027
+    name: "Global Power Platform Bootcamp 2027 - Castellón"
+    kind: event
+    topics: [low-code, ai, agents]
+    city: "Castellón de la Plana"
+    country: ES
+    attendance: in-person
+    start: 2027-02-20
+    end: 2027-02-20
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/global-power-platform-bootcamp-castellon-2027/
+    cfp:
+      url: https://sessionize.com/global-power-platform-bootcamp-castellon-2027/
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ai-for-fcc-2027
+    name: "AI for FCC"
+    kind: event
+    topics: [ai, research]
+    city: "Meyrin"
+    country: CH
+    attendance: in-person
+    start: 2027-02-22
+    end: 2027-02-25
+    time: "08:00"
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: academic
+    url: https://indico.cern.ch/event/1755884/
+    cfp:
+      url: https://indico.cern.ch/event/1755884/
+      closes: 2027-01-08
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: big-data-ai-world-london-2027
+    name: "Big Data & AI World London 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-03-10
+    end: 2027-03-11
+    time: "09:00"
+    timezone: Europe/London
+    cost: free
+    organiser_type: company
+    url: https://www.techshowlondon.co.uk/big-data-ai-world
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-transformace-2027
+    name: "AI transformace 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Prague"
+    country: CZ
+    attendance: in-person
+    start: 2027-04-29
+    end: 2027-04-29
+    timezone: Europe/Prague
+    cost: paid
+    organiser_type: company
+    url: https://www.aievent.cz/
+    cfp:
+      url: https://www.aievent.cz/#call_for_papers
+      closes: 2027-01-15
+    languages: [cs, sk, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-augmented-engineers
+    name: "AI Augmented Engineers"
+    kind: group
+    topics: [ai, coding]
+    city: "Cincinnati"
+    country: US
+    attendance: in-person
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: community
+    url: https://cincy.dev/groups/ai-augmented-engineers
+    cfp:
+      url: https://sessionize.com/augmented-engineers/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: big-data-conference-europe-2027
+    name: "Big Data Conference Europe 2027"
+    kind: conference
+    topics: [data, ai, mlops, cloud]
+    city: "Antwerp"
+    country: BE
+    attendance: in-person
+    start: 2027-11-23
+    end: 2027-11-26
+    timezone: Europe/Brussels
+    cost: paid
+    organiser_type: company
+    url: https://bigdataconference.eu/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: tdwi-muenchen-2027
+    name: "TDWI München 2027"
+    kind: conference
+    topics: [data, ai]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    start: 2027-06-16
+    end: 2027-06-18
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://www.tdwi-konferenz.de/
+    cfp:
+      url: https://www.tdwi-konferenz.de/de/call-for-papers/einreichungsdetails
+      closes: 2027-01-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # Call removed on 1 January 2027: its Sessionize call ran to 31 December 2026 and no next call is open yet.
+  - id: copilot-collective-oc
+    name: "Copilot Collective OC"
+    kind: group
+    topics: [agents, low-code, ai]
+    city: "Irvine"
+    country: US
+    attendance: in-person
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/copilot-collective-oc/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: wids-tlv-2027
+    name: "WiDS TLV 2027"
+    kind: conference
+    topics: [data, ai, women-in-tech]
+    city: "Tel Aviv"
+    country: IL
+    attendance: in-person
+    start: 2027-05-16
+    end: 2027-05-16
+    time: "09:00"
+    timezone: Asia/Jerusalem
+    cost: unknown
+    organiser_type: company
+    url: https://widstlv.com/
+    cfp:
+      url: https://sessionize.com/wids-tlv-2027/
+      closes: 2027-01-30
+    languages: [he, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ai-week-2027
+    name: "AI WEEK 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "Milan"
+    country: IT
+    attendance: in-person
+    start: 2027-05-25
+    end: 2027-05-26
+    time: "09:00"
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: company
+    url: https://attend.aiweek.it/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: sds-swiss-conference-on-data-science-and-ai-2027
+    name: "SDS2027 Swiss Conference on Data Science and AI"
+    kind: conference
+    topics: [data, ai]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-05-31
+    end: 2027-06-01
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: unknown
+    url: https://sds2027.ch/
+    cfp:
+      url: https://sds2027.ch/submissions
+      closes: 2027-02-01
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: costa-rica-global-power-platform-agent-bootcamp-2027
+    name: "Costa Rica - Global Power Platform & Agent Bootcamp 2027"
+    kind: event
+    topics: [low-code, agents, data]
+    city: "San José"
+    country: CR
+    attendance: in-person
+    start: 2027-02-19
+    end: 2027-02-20
+    timezone: America/Costa_Rica
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/costa-rica-global-power-platform-bootc2783/
+    cfp:
+      url: https://sessionize.com/costa-rica-global-power-platform-bootc2783/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: ctrl-alt-defend-2027
+    name: "Ctrl+Alt+Defend"
+    kind: conference
+    topics: [security, ai]
+    city: "Manchester"
+    country: GB
+    attendance: in-person
+    start: 2027-03-25
+    end: 2027-03-25
+    time: "09:00"
+    timezone: Europe/London
+    cost: free
+    organiser_type: community
+    url: https://ctrlaltdefend.co.uk/
+    cfp:
+      url: https://ctrlaltdefend.co.uk/#speak
+      closes: 2027-01-16
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: big-data-ai-paris-2027
+    name: "Big Data & AI Paris"
+    kind: conference
+    topics: [data, ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-09-29
+    end: 2027-09-30
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: company
+    url: https://www.bigdataparis.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aimst-2027
+    name: "AIMST 2027"
+    kind: conference
+    topics: [ai]
+    city: "Atlanta"
+    country: US
+    attendance: in-person
+    start: 2027-08-30
+    end: 2027-09-01
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://www.aimanufacturingconference.com/
+    cfp:
+      url: https://www.aimanufacturingconference.com/call-for-speakers/
+      closes: 2027-03-19
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: qcon-ai-boston-2027
+    name: "QCon AI Boston 2027"
+    kind: conference
+    topics: [ai, mlops]
+    city: "Boston"
+    country: US
+    attendance: in-person
+    start: 2027-07-08
+    end: 2027-07-09
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://boston.qcon.ai/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aaif-agentic-ai-day-pune-2027
+    name: "AAIF Agentic AI Day"
+    kind: event
+    topics: [agents, ai]
+    city: "Pune"
+    country: IN
+    attendance: in-person
+    start: 2027-01-30
+    end: 2027-01-30
+    time: "10:00"
+    timezone: Asia/Kolkata
+    cost: free
+    organiser_type: community
+    url: https://luma.com/s7y5ldij
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wearedevelopers-world-congress-north-america-2027
+    name: "WeAreDevelopers World Congress North America"
+    kind: conference
+    topics: [ai, agents, coding]
+    city: "San Jose"
+    country: US
+    attendance: in-person
+    start: 2027-09-28
+    end: 2027-09-30
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://www.wearedevelopers.com/world-congress-us
+    cfp:
+      url: https://sessionize.com/wearedevelopers-world-congress-2027-no/
+      closes: 2027-04-30
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: rise-of-ai-conference-2027
+    name: "Rise of AI Conference 2027"
+    kind: conference
+    topics: [ai]
+    city: "Berlin"
+    country: DE
+    attendance: hybrid
+    start: 2027-05-12
+    end: 2027-05-12
+    timezone: Europe/Berlin
+    cost: mixed
+    organiser_type: company
+    url: https://riseof.ai/conference-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: claude-community-event-hannover-2027
+    name: "Claude Community Event - Hannover, Germany"
+    kind: event
+    topics: [ai, llm]
+    city: "Hannover"
+    country: DE
+    attendance: in-person
+    start: 2027-01-21
+    end: 2027-01-21
+    time: "18:00"
+    timezone: Europe/Berlin
+    cost: free
+    organiser_type: community
+    url: https://luma.com/xp6vpn82
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai4x-2027
+    name: "AI4X 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Bremen"
+    country: DE
+    attendance: in-person
+    start: 2027-06-12
+    end: 2027-06-17
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: academic
+    url: https://constructor.university/events/ai4x-conference-2027
+    cfp:
+      url: https://ai4x.cc/2027/call-for-papers/
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: singapore-microsoft-azure-m365-power-platform
+    name: "Singapore Microsoft Azure, M365 & Power Platform"
+    kind: group
+    topics: [ai, agents, cloud]
+    attendance: online
+    timezone: Asia/Singapore
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/azuresingapore2026
+    cfp:
+      url: https://sessionize.com/azuresingapore2026
+      closes: 2026-12-31
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: sharpcoding-conf-2027
+    name: "SharpCoding Conf"
+    kind: conference
+    topics: [ai, cloud, devops, coding]
+    city: "Rome"
+    country: IT
+    attendance: in-person
+    start: 2027-03-05
+    end: 2027-03-05
+    timezone: Europe/Rome
+    cost: free
+    organiser_type: community
+    url: https://conf.sharpcoding.it
+    cfp:
+      url: https://sessionize.com/sharpcoding-2027-roma/
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: data-innovation-summit-stockholm-2027
+    name: "Data Innovation Summit 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "Stockholm"
+    country: SE
+    attendance: hybrid
+    start: 2027-05-18
+    end: 2027-05-20
+    timezone: Europe/Stockholm
+    cost: paid
+    organiser_type: company
+    url: https://datainnovationsummit.com/region/nordics/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aicd-ai-app-makers-apps-by-conversation-2027
+    name: "AICD AI App Makers: Apps by Conversation"
+    kind: event
+    topics: [ai, low-code]
+    attendance: online
+    start: 2027-01-14
+    end: 2027-01-14
+    time: "20:00"
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: community
+    url: https://www.aicommunitydays.ai/events/aicd-app-makers-02
+    cfp:
+      url: https://www.aicommunitydays.ai/cfp/aicd-app-makers-02
+      closes: 2027-01-03
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: global-ai-conference-new-york-2027
+    name: "Global AI Conference - New York"
+    kind: conference
+    topics: [ai, agents]
+    city: "New York"
+    country: US
+    attendance: in-person
+    start: 2027-04-01
+    end: 2027-04-01
+    time: "09:00"
+    timezone: America/New_York
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/ajm4z45l
+    cfp:
+      url: https://globalai.community/e/ajm4z45l/call-for-speakers
+      closes: 2027-02-11
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: genai-summit-eu-2027
+    name: "GenAI Summit EU 2027"
+    kind: conference
+    topics: [ai, agents, llm]
+    city: "Valencia"
+    country: ES
+    attendance: hybrid
+    start: 2027-04-13
+    end: 2027-04-14
+    timezone: Europe/Madrid
+    cost: paid
+    organiser_type: company
+    url: https://genaisummit.eu/
+    cfp:
+      url: https://genaisummit.eu/cfp/
+      closes: 2027-01-31
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: trustworthy-edge-ai-conference-2027
+    name: "Trustworthy Edge AI (TEA) Conference 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    start: 2027-03-31
+    end: 2027-04-01
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: academic
+    url: https://tea-conference.org/
+    cfp:
+      url: https://tea-conference.org/
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-conference-silicon-valley-2027
+    name: "Global AI Conference - Silicon Valley"
+    kind: conference
+    topics: [ai, agents]
+    city: "Mountain View"
+    country: US
+    attendance: in-person
+    start: 2027-04-05
+    end: 2027-04-05
+    time: "09:30"
+    timezone: America/Los_Angeles
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/ldoq32fc
+    cfp:
+      url: https://globalai.community/e/ldoq32fc/call-for-speakers
+      closes: 2027-02-15
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: ai-summit-laramie-2027
+    name: "2027 AI Summit"
+    kind: conference
+    topics: [ai]
+    city: "Laramie"
+    country: US
+    attendance: in-person
+    start: 2027-06-04
+    end: 2027-06-04
+    timezone: America/Denver
+    cost: unknown
+    organiser_type: academic
+    url: https://library.wyo.gov/2027-ai-summit-call-for-proposals/
+    cfp:
+      url: https://library.wyo.gov/2027-ai-summit-call-for-proposals/
+      closes: 2027-01-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aims-ai-music-summit-2027
+    name: "AIMS: AI Music Summit"
+    kind: conference
+    topics: [ai]
+    city: "Boston"
+    country: US
+    attendance: in-person
+    start: 2027-04-23
+    end: 2027-04-24
+    timezone: America/New_York
+    cost: paid
+    organiser_type: academic
+    url: https://www.berklee.edu/academics/institutes-and-focus-areas/beatl/aims-ai-music-summit
+    cfp:
+      url: https://docs.google.com/forms/d/e/1FAIpQLScnudmE90Z8tWr_X2ovkjh89ryPP4M_0SurF6B_2grCeZOhFQ/viewform
+      closes: 2027-01-25
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: machine-learning-prague-2027
+    name: "Machine Learning Prague 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "Prague"
+    country: CZ
+    attendance: hybrid
+    start: 2027-05-03
+    end: 2027-05-05
+    timezone: Europe/Prague
+    cost: paid
+    organiser_type: unknown
+    url: https://www.mlprague.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: devsecops-round-table-online-meetups-and-presentations
+    name: "DevSecOps Round Table Online Meetups and Presentations"
+    kind: group
+    topics: [security, ai, mlops, cloud]
+    attendance: online
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: community
+    url: https://dsort.net/
+    cfp:
+      url: https://sessionize.com/dsort
+      closes: 2027-03-25
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: mlcon-london-2027
+    name: "MLcon London 2027"
+    kind: conference
+    topics: [ai, llm, mlops]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-06-07
+    end: 2027-06-11
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://mlconference.ai/london/
+    cfp:
+      url: https://mlconference.ai/call-for-papers/
+      closes: 2027-01-11
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-engineer-miami-2027
+    name: "AI Engineer Miami"
+    kind: conference
+    topics: [ai, agents, llm]
+    city: "Miami"
+    country: US
+    attendance: in-person
+    start: 2027-04-26
+    end: 2027-04-27
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://ai.engineer/miami/2027
+    cfp:
+      url: https://forms.gle/pYRc3WQi5ixfc1X68
+      closes: 2027-02-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-devcon-2027
+    name: "AI DevCon"
+    kind: conference
+    topics: [ai, llm, agents, coding]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-03-04
+    end: 2027-03-05
+    timezone: Asia/Kolkata
+    cost: paid
+    organiser_type: company
+    url: https://www.aidevcon.in/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: mlds-bengaluru-2027
+    name: "MLDS 2027"
+    kind: conference
+    topics: [ai, agents, llm, mlops]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-03-16
+    end: 2027-03-17
+    timezone: Asia/Kolkata
+    cost: paid
+    organiser_type: company
+    url: https://mlds.analyticsindiamag.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-engineering-summit-singapore-2027
+    name: "AI Engineering Summit Singapore"
+    kind: conference
+    topics: [ai, coding, data]
+    city: "Singapore"
+    country: SG
+    attendance: in-person
+    start: 2027-03-03
+    end: 2027-03-03
+    time: "08:00"
+    timezone: Asia/Singapore
+    cost: paid
+    organiser_type: company
+    url: https://www.testingmind.com/event/aiengineeringsummit-singapore/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agent-conference-2027
+    name: "Agent Conference"
+    kind: conference
+    topics: [agents, ai]
+    city: "New York"
+    country: US
+    attendance: in-person
+    start: 2027-05-17
+    end: 2027-05-18
+    timezone: America/New_York
+    cost: paid
+    organiser_type: unknown
+    url: https://agentconference.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: big-data-ai-world-frankfurt-2027
+    name: "Big Data & AI World Frankfurt 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "Frankfurt"
+    country: DE
+    attendance: in-person
+    start: 2027-05-19
+    end: 2027-05-20
+    time: "09:00"
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: company
+    url: https://www.techshowfrankfurt.de/big-data-ai-world-frankfurt-2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: austin-ai-conference-2027
+    name: "Austin AI Conference 2027"
+    kind: conference
+    topics: [ai]
+    city: "Bastrop"
+    country: US
+    attendance: in-person
+    start: 2027-05-04
+    end: 2027-05-04
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: unknown
+    url: https://austinaiconference.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-conference-2027
+    name: "Agentic AI Conference 2027"
+    kind: conference
+    topics: [agents, ai, security]
+    attendance: online
+    start: 2027-03-30
+    end: 2027-03-31
+    time: "09:00"
+    timezone: America/Los_Angeles
+    cost: free
+    organiser_type: company
+    url: https://datasciencedojo.com/agentic-ai-conference/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: tampa-ai-week-2027
+    name: "Tampa AI Week 2027"
+    kind: conference
+    topics: [ai, security]
+    city: "Tampa"
+    country: US
+    attendance: in-person
+    start: 2027-10-19
+    end: 2027-10-21
+    timezone: America/New_York
+    cost: mixed
+    organiser_type: unknown
+    url: https://tampaaiweek.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-coding-days-2027
+    name: "AI Coding Days"
+    kind: conference
+    topics: [agents, coding, ai]
+    city: "Cologne"
+    country: DE
+    attendance: hybrid
+    start: 2027-12-09
+    end: 2027-12-09
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://aicodingdays.de/
+    languages: [de]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: world-summit-ai-americas-2027
+    name: "World Summit AI Americas"
+    kind: conference
+    topics: [ai]
+    city: "Montreal"
+    country: CA
+    attendance: in-person
+    start: 2027-04-07
+    end: 2027-04-08
+    timezone: America/Toronto
+    cost: paid
+    organiser_type: company
+    url: https://americas.worldsummit.ai/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gaicc-ai-governance-summit-melbourne-2027
+    name: "GAICC AI Governance Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Melbourne"
+    country: AU
+    attendance: hybrid
+    start: 2027-03-16
+    end: 2027-03-16
+    time: "08:30"
+    timezone: Australia/Melbourne
+    cost: paid
+    organiser_type: unknown
+    url: https://aigovsummit.gaicc.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: commerce-ai-festival-2027
+    name: "Commerce AI Festival 2027"
+    kind: conference
+    topics: [ai]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-05-12
+    end: 2027-05-12
+    timezone: Europe/London
+    cost: mixed
+    organiser_type: company
+    url: https://retailx.events/commerce-ai-festival/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: my-coding-zone
+    name: "My Coding Zone"
+    kind: group
+    topics: [ai, coding]
+    attendance: online
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://my-coding-zone.de/
+    cfp:
+      url: https://sessionize.com/my-coding-zone-2026
+      closes: 2026-12-31
+    languages: [de]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: genai-berlin-2027
+    name: "GenAI Berlin 2027"
+    kind: conference
+    topics: [ai, llm]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-09-17
+    end: 2027-09-17
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://www.genaiberlin.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: christchurch-ai
+    name: "Christchurch AI"
+    kind: group
+    topics: [ai]
+    city: "Christchurch"
+    country: NZ
+    attendance: in-person
+    timezone: Pacific/Auckland
+    cost: free
+    organiser_type: community
+    url: https://christchurch-ai.com/
+    cfp:
+      url: https://christchurch-ai.com/blog/ai-speaker-christchurch
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: genai-zurich-2027
+    name: "GenAI Zürich 2027"
+    kind: conference
+    topics: [ai, llm]
+    city: "Zurich"
+    country: CH
+    attendance: in-person
+    start: 2027-02-24
+    end: 2027-02-25
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: company
+    url: https://www.genaizurich.ch/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: health-ai-summit-2027
+    name: "Health AI Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Anaheim"
+    country: US
+    attendance: in-person
+    start: 2027-03-15
+    end: 2027-03-16
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://www.health-ai-summit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: databricks-nottingham-meetup
+    name: "Databricks Nottingham Meetup"
+    kind: group
+    topics: [data, ai]
+    city: "Nottingham"
+    country: GB
+    attendance: in-person
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: unknown
+    url: https://sessionize.com/databricks-nottingham-meetup
+    cfp:
+      url: https://sessionize.com/databricks-nottingham-meetup
+      closes: 2027-01-08
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: the-ai-conference-2027
+    name: "The AI Conference 2027"
+    kind: conference
+    topics: [ai, agents, llm]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-10-12
+    end: 2027-10-14
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://aiconference.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: llm-mastery-bangkok-2027
+    name: "LLM Mastery 2027"
+    kind: conference
+    topics: [llm, ai]
+    city: "Bangkok"
+    country: TH
+    attendance: in-person
+    start: 2027-11-05
+    end: 2027-11-06
+    timezone: Asia/Bangkok
+    cost: paid
+    organiser_type: unknown
+    url: https://www.llmmastery.co/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: acdl-2027
+    name: "10th Advanced Course on Data Science & Machine Learning (ACDL 2027)"
+    kind: event
+    topics: [ai, data, research]
+    city: "Castiglione della Pescaia"
+    country: IT
+    attendance: in-person
+    start: 2027-06-07
+    end: 2027-06-11
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: unknown
+    url: https://acdl2027.icas.events/
+    cfp:
+      url: https://acdl2027.icas.events/call-for-posters-talks/
+      closes: 2027-02-23
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-engineer-worlds-fair-2027
+    name: "AI Engineer World's Fair 2027"
+    kind: conference
+    topics: [ai]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-06-29
+    end: 2027-07-01
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://ai.engineer/worldsfair/2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aicon-shanghai-2027
+    name: "AICon 全球人工智能开发与应用大会 2027·上海站"
+    kind: conference
+    topics: [ai, llm, agents]
+    city: "Shanghai"
+    country: CN
+    attendance: in-person
+    start: 2027-07-09
+    end: 2027-07-10
+    timezone: Asia/Shanghai
+    cost: paid
+    organiser_type: company
+    url: https://aicon.infoq.cn/2027/shanghai/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aidd-shanghai-2027
+    name: "AiDD研发数字峰会2027-上海站"
+    kind: conference
+    topics: [ai, llm, coding]
+    city: "Shanghai"
+    country: CN
+    attendance: in-person
+    start: 2027-05-28
+    end: 2027-05-29
+    timezone: Asia/Shanghai
+    cost: paid
+    organiser_type: company
+    url: https://www.aidd.vip/2027sh
+    cfp:
+      url: https://www.aidd.vip/2027-shanghai-topic
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aicd-geneve-2027
+    name: "AICD Genève 2027 · AI, Data, Agents & Cybersecurity"
+    kind: event
+    topics: [ai, agents, data, security]
+    city: "Geneva"
+    country: CH
+    attendance: in-person
+    start: 2027-03-02
+    end: 2027-03-02
+    time: "08:30"
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: community
+    url: https://www.aicommunitydays.ai/events/geneva-2027
+    languages: [en, fr]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-product-innovation-summit-shenzhen-2027
+    name: "2027 AI+产品创新峰会·深圳站"
+    kind: conference
+    topics: [ai, agents]
+    city: "Shenzhen"
+    country: CN
+    attendance: in-person
+    start: 2027-04-09
+    end: 2027-04-10
+    timezone: Asia/Shanghai
+    cost: paid
+    organiser_type: company
+    url: https://www.aidd.vip/2027pm-sz
+    cfp:
+      url: https://www.aidd.vip/2027pm-shenzhen-topic
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-community-conference-dallas-2027
+    name: "AI Community Conference - Dallas 2027"
+    kind: event
+    topics: [ai, agents, low-code]
+    city: "Irving"
+    country: US
+    attendance: in-person
+    start: 2027-03-05
+    end: 2027-03-05
+    time: "08:30"
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: community
+    url: https://www.communitydays.org/event/2027-03-05/ai-community-conference-dallas-2027
+    cfp:
+      url: https://sessionize.com/ai-community-conference-dallas-2027
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: warsaw-ai-summit-2027
+    name: "Warsaw AI Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Warsaw"
+    country: PL
+    attendance: in-person
+    start: 2027-04-06
+    end: 2027-04-06
+    time: "09:00"
+    timezone: Europe/Warsaw
+    cost: paid
+    organiser_type: company
+    url: https://warsawaisummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: node-conference-by-sharegate-2027
+    name: "Node Conference by ShareGate"
+    kind: conference
+    topics: [ai, agents]
+    city: "Nashville"
+    country: US
+    attendance: in-person
+    start: 2027-03-10
+    end: 2027-03-10
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: company
+    url: https://sharegate.com/node
+    cfp:
+      url: https://sessionize.com/node-by-sharegate/
+      closes: 2027-01-22
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: tdc-summit-ia-sao-paulo-2027
+    name: "TDC Summit IA São Paulo"
+    kind: conference
+    topics: [ai, coding]
+    city: "São Paulo"
+    country: BR
+    attendance: hybrid
+    start: 2027-04-08
+    end: 2027-04-09
+    timezone: America/Sao_Paulo
+    cost: paid
+    organiser_type: company
+    url: https://www.thedevconf.com/tdc/2027/summit-sao-paulo/
+    cfp:
+      url: https://www.thedevconf.com/call4papers
+      closes: 2027-02-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: nlp-2027
+    name: "言語処理学会第33回年次大会(NLP2027)"
+    kind: conference
+    topics: [llm, ai, research]
+    city: "Fukuoka"
+    country: JP
+    attendance: hybrid
+    start: 2027-03-15
+    end: 2027-03-19
+    timezone: Asia/Tokyo
+    cost: paid
+    organiser_type: academic
+    url: https://www.anlp.jp/nlp2027/
+    cfp:
+      url: https://www.anlp.jp/nlp2027/submit.html
+      closes: 2027-01-15
+    languages: [ja, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: deep-learning-indaba-2027
+    name: "Deep Learning Indaba 2027"
+    kind: conference
+    topics: [ai, research, data]
+    city: "Johannesburg"
+    country: ZA
+    attendance: hybrid
+    start: 2027-07-11
+    end: 2027-07-16
+    timezone: Africa/Johannesburg
+    cost: paid
+    organiser_type: community
+    url: https://deeplearningindaba.com/2027/
+    cfp:
+      url: https://deeplearningindaba.com/2027/workshops/
+      closes: 2027-01-27
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-and-copilot-innovations-summit-2027
+    name: "AI and Copilot Innovations Summit"
+    kind: event
+    topics: [ai, agents]
+    city: "Dubai"
+    country: AE
+    attendance: in-person
+    start: 2027-01-23
+    end: 2027-01-23
+    time: "09:00"
+    timezone: Asia/Dubai
+    cost: unknown
+    organiser_type: community
+    url: https://aicommunitydays.ai/events/dubai-ai-copilot-summit-2027
+    cfp:
+      url: https://aicommunitydays.ai/cfp/dubai-ai-copilot-summit-2027
+      closes: 2026-12-31
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-wellington-2027
+    name: "Ignite //localhost - Wellington"
+    kind: event
+    topics: [ai, agents, cloud]
+    city: "Wellington"
+    country: NZ
+    attendance: in-person
+    start: 2027-02-13
+    end: 2027-02-13
+    time: "10:00"
+    timezone: Pacific/Auckland
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/ignite-localhost-wellington-2027
+    cfp:
+      url: https://globalai.community/e/li0itgv0/call-for-speakers
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-engineering-summit-london-2027
+    name: "AI Engineering Summit London 2027"
+    kind: conference
+    topics: [ai, agents, coding, security]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-06-07
+    end: 2027-06-11
+    timezone: Europe/London
+    cost: paid
+    organiser_type: company
+    url: https://ai-engineering-summit.com/london/
+    cfp:
+      url: https://ai-engineering-summit.com/call-for-papers/
+      closes: 2027-01-11
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wmf-we-make-future-2027
+    name: "WMF - We Make Future 2027"
+    kind: conference
+    topics: [ai]
+    city: "Bologna"
+    country: IT
+    attendance: in-person
+    start: 2027-06-10
+    end: 2027-06-12
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: company
+    url: https://www.wemakefuture.it/
+    cfp:
+      url: https://www.wemakefuture.it/call/speaker/
+      closes: 2027-03-18
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-festival-2027
+    name: "AI Festival 2027"
+    kind: conference
+    topics: [ai]
+    city: "Milan"
+    country: IT
+    attendance: in-person
+    start: 2027-02-11
+    end: 2027-02-12
+    timezone: Europe/Rome
+    cost: paid
+    organiser_type: company
+    url: https://www.aifestival.it/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-everything-abu-dhabi-2027
+    name: "Ai Everything Abu Dhabi 2027"
+    kind: conference
+    topics: [ai]
+    city: "Abu Dhabi"
+    country: AE
+    attendance: in-person
+    start: 2027-05-11
+    end: 2027-05-12
+    timezone: Asia/Dubai
+    cost: unknown
+    organiser_type: company
+    url: https://aieverythingabudhabi.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pytorch-conference-2027
+    name: "PyTorch Conference 2027"
+    kind: conference
+    topics: [pytorch, ai, open-source]
+    city: "San Jose"
+    country: US
+    attendance: in-person
+    start: 2027-10-06
+    end: 2027-10-07
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/pytorch-conference-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-in-higher-education-summit-2027
+    name: "AI in Higher Education Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-03-16
+    end: 2027-03-17
+    timezone: Europe/Paris
+    cost: unknown
+    organiser_type: academic
+    url: https://escp.eu/ai-higher-education-summit-2027
+    cfp:
+      url: https://escp.eu/ai-higher-education-summit-2027
+      closes: 2027-01-15
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agntsummit-new-york-city-2027
+    name: "AGNTSummit New York City"
+    kind: conference
+    topics: [agents, ai, open-source]
+    city: "New York"
+    country: US
+    attendance: in-person
+    start: 2027-11-01
+    end: 2027-11-02
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/agntsummit-new-york-city/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-summit-chicago-2027
+    name: "Agentic AI Summit | Chicago"
+    kind: conference
+    topics: [ai, agents]
+    city: "Chicago"
+    country: US
+    attendance: in-person
+    start: 2027-05-13
+    end: 2027-05-13
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/agenticaichicago
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: swisstext-2027
+    name: "SwissText 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Basel"
+    country: CH
+    attendance: in-person
+    start: 2027-06-16
+    end: 2027-06-17
+    timezone: Europe/Zurich
+    cost: unknown
+    organiser_type: academic
+    url: https://www.swisstext.org/current/
+    cfp:
+      url: https://www.swisstext.org/call-for-papers-2027/
+      closes: 2027-03-01
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-devops-fwdays-2027
+    name: "AI DevOps fwdays'27"
+    kind: conference
+    topics: [ai, devops]
+    attendance: online
+    start: 2027-02-27
+    end: 2027-02-27
+    cost: paid
+    organiser_type: company
+    url: https://fwdays.com/en/event/devops-fwdays-2027
+    cfp:
+      url: https://forms.gle/7d26cPKtzN3zNgPb9
+      closes: 2027-01-20
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-summit-washington-dc-2027
+    name: "Agentic AI Summit | Washington D.C."
+    kind: conference
+    topics: [ai, agents]
+    city: "Washington D.C."
+    country: US
+    attendance: in-person
+    start: 2027-01-28
+    end: 2027-01-28
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/washington
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: data-engineering-summit-2027
+    name: "Data Engineering Summit 2027"
+    kind: conference
+    topics: [data, agents, ai]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-05-13
+    end: 2027-05-14
+    timezone: Asia/Kolkata
+    cost: paid
+    organiser_type: company
+    url: https://des.analyticsindiamag.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-summit-austin-2027
+    name: "Agentic AI Summit | Austin"
+    kind: conference
+    topics: [ai, agents]
+    city: "Austin"
+    country: US
+    attendance: in-person
+    start: 2027-02-24
+    end: 2027-02-24
+    timezone: America/Chicago
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/agenticaiaustin
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentic-ai-summit-berlin-2027
+    name: "Agentic AI Summit | Berlin"
+    kind: conference
+    topics: [ai, agents]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-09-14
+    end: 2027-09-14
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/agenticaiberlin
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: cypher-2027
+    name: "Cypher 2027"
+    kind: conference
+    topics: [ai, agents, llm, data]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-09-15
+    end: 2027-09-17
+    timezone: Asia/Kolkata
+    cost: paid
+    organiser_type: company
+    url: https://events.aim.media/discover-events/cypher-2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: generative-ai-summit-los-angeles-2027
+    name: "Generative AI Summit Los Angeles"
+    kind: conference
+    topics: [ai, llm, agents]
+    city: "Los Angeles"
+    country: US
+    attendance: in-person
+    start: 2027-08-25
+    end: 2027-08-25
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/losangeles
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: the-engineering-of-ai-inference-pune-2027
+    name: "The engineering of AI inference"
+    kind: event
+    topics: [ai, llm, mlops]
+    city: "Pune"
+    country: IN
+    attendance: in-person
+    start: 2027-02-12
+    end: 2027-02-13
+    time: "09:30"
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: community
+    url: https://hasgeek.com/rootconf/inference-pune-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: generative-ai-summit-toronto-2027
+    name: "Generative AI Summit Toronto"
+    kind: conference
+    topics: [ai, llm, agents]
+    city: "Toronto"
+    country: CA
+    attendance: in-person
+    start: 2027-11-11
+    end: 2027-11-11
+    timezone: America/Toronto
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/toronto
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-horizons-prague-2027
+    name: "AI Horizons Prague 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "Prague"
+    country: CZ
+    attendance: in-person
+    start: 2027-10-11
+    end: 2027-10-12
+    timezone: Europe/Prague
+    cost: paid
+    organiser_type: company
+    url: https://aihorizonsprague.cz/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-middleware-users-group
+    name: "AI Middleware Users Group (AIMUG)"
+    kind: group
+    topics: [ai, agents, llm]
+    city: "Austin"
+    country: US
+    attendance: hybrid
+    timezone: America/Chicago
+    cost: free
+    organiser_type: community
+    url: https://aimug.org/
+    cfp:
+      url: https://aimug.org/speak/
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agent-engineering-london-2027
+    name: "Agent Engineering London 2027"
+    kind: conference
+    topics: [agents, ai, llm]
+    city: "London"
+    country: GB
+    attendance: in-person
+    start: 2027-02-24
+    end: 2027-02-24
+    time: "09:00"
+    timezone: Europe/London
+    cost: paid
+    organiser_type: community
+    url: https://agentengineering.world/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: dou-ai-day-2027
+    name: "DOU AI Day 2027"
+    kind: conference
+    topics: [ai]
+    city: "Kyiv"
+    country: UA
+    attendance: in-person
+    start: 2027-03-27
+    end: 2027-03-27
+    timezone: Europe/Kyiv
+    cost: unknown
+    organiser_type: company
+    url: https://dou.ua/calendar/58976/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: dou
+
+  - id: applied-ai
+    name: "Applied AI"
+    kind: group
+    topics: [ai]
+    city: "Saint Paul"
+    country: US
+    attendance: in-person
+    timezone: America/Chicago
+    cost: unknown
+    organiser_type: community
+    url: https://appliedai.mn/
+    cfp:
+      url: https://docs.google.com/forms/d/e/1FAIpQLScUqFcoW4kY1-eiMQ6gmgRyEsplrESBfLgoUHMKyzTwYtM6rw/viewform
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-for-good-global-summit-2027
+    name: "AI for Good Global Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Geneva"
+    country: CH
+    attendance: in-person
+    start: 2027-06-21
+    end: 2027-06-24
+    timezone: Europe/Zurich
+    cost: mixed
+    organiser_type: public
+    url: https://2027summit.aiforgood.itu.int/summit27
+    cfp:
+      url: https://2027summit.aiforgood.itu.int/summit27/speaker-submissions
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-madrid-2027
+    name: "Global AI Bootcamp - Madrid"
+    kind: event
+    topics: [ai]
+    city: "Madrid"
+    country: ES
+    attendance: in-person
+    start: 2027-04-03
+    end: 2027-04-03
+    time: "08:30"
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/7vtm4xwt
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: open-nexus-india-2027
+    name: "Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + ONE Summit + Open Source Summit + PyTorch Conference"
+    kind: conference
+    topics: [ai, agents, pytorch, cloud-native]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-09-09
+    end: 2027-09-10
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/open-nexus-india/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-barcelona-2027
+    name: "Global AI Bootcamp - Barcelona"
+    kind: event
+    topics: [ai]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-04-17
+    end: 2027-04-17
+    time: "08:00"
+    timezone: Europe/Madrid
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/0fu5bf7s
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: agntsummit-tokyo-2027
+    name: "AGNTSummit Tokyo"
+    kind: conference
+    topics: [ai, agents, open-source]
+    city: "Tokyo"
+    country: JP
+    attendance: in-person
+    start: 2027-12-09
+    end: 2027-12-10
+    timezone: Asia/Tokyo
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/agntsummit-tokyo/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-zaragoza-2027
+    name: "Global AI Bootcamp - Zaragoza"
+    kind: event
+    topics: [ai]
+    city: "Zaragoza"
+    country: ES
+    attendance: in-person
+    start: 2027-02-20
+    end: 2027-02-20
+    time: "09:00"
+    timezone: Europe/Madrid
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/e/tb9yk2jq
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: big-data-ai-world-asia-2027
+    name: "Big Data & AI World Asia"
+    kind: conference
+    topics: [ai, data]
+    city: "Singapore"
+    country: SG
+    attendance: in-person
+    start: 2027-10-13
+    end: 2027-10-14
+    timezone: Asia/Singapore
+    cost: unknown
+    organiser_type: company
+    url: https://www.singaporetechnologyweek.com/big-data-ai-world
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-bogota-2027
+    name: "Global AI Bootcamp - Bogota"
+    kind: event
+    topics: [ai]
+    city: "Bogotá"
+    country: CO
+    attendance: in-person
+    start: 2027-03-12
+    end: 2027-03-12
+    time: "14:30"
+    timezone: America/Bogota
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/8rm0drah
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-orizaba-2027
+    name: "Global AI Bootcamp - ORIZABA"
+    kind: event
+    topics: [ai]
+    attendance: online
+    start: 2027-02-01
+    end: 2027-02-01
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/y5bok69p
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-monterrey-2027
+    name: "Ignite //localhost - Monterrey"
+    kind: event
+    topics: [ai]
+    city: "Monterrey"
+    country: MX
+    attendance: in-person
+    start: 2027-02-11
+    end: 2027-02-11
+    time: "09:00"
+    timezone: America/Monterrey
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/fpi4ormy
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: munich-datageeks
+    name: "Munich Datageeks e.V."
+    kind: group
+    topics: [ai, data]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://www.munich-datageeks.de/
+    cfp:
+      url: https://www.munich-datageeks.de/for-speakers/
+      open_all_year: true
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-sao-paulo-2027
+    name: "Ignite //localhost - São Paulo"
+    kind: event
+    topics: [ai]
+    city: "São Paulo"
+    country: BR
+    attendance: in-person
+    start: 2027-01-27
+    end: 2027-01-27
+    time: "18:00"
+    timezone: America/Sao_Paulo
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/ng8i4bc7
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-quito-2027
+    name: "Ignite //localhost - Quito"
+    kind: event
+    topics: [ai]
+    city: "Quito"
+    country: EC
+    attendance: in-person
+    start: 2027-02-15
+    end: 2027-02-15
+    time: "09:00"
+    timezone: America/Guayaquil
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/hcdqv0p4
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-la-paz-2027
+    name: "Ignite //localhost - La Paz"
+    kind: event
+    topics: [ai]
+    city: "La Paz"
+    country: BO
+    attendance: in-person
+    start: 2027-01-11
+    end: 2027-01-11
+    time: "09:00"
+    timezone: America/La_Paz
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/h684d5yd
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: amld-intelligence-summit-2027
+    name: "AMLD Intelligence Summit 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Lausanne"
+    country: CH
+    attendance: in-person
+    start: 2027-03-09
+    end: 2027-03-11
+    timezone: Europe/Zurich
+    cost: paid
+    organiser_type: academic
+    url: https://appliedmldays.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-karachi-2027
+    name: "Global AI Bootcamp - Karachi"
+    kind: event
+    topics: [ai]
+    attendance: online
+    start: 2027-03-12
+    end: 2027-03-12
+    time: "19:00"
+    timezone: Asia/Karachi
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/akrb32c8
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ignite-localhost-panama-2027
+    name: "Ignite //localhost - Panama"
+    kind: event
+    topics: [ai]
+    city: "Panama City"
+    country: PA
+    attendance: in-person
+    start: 2027-01-21
+    end: 2027-01-21
+    time: "18:00"
+    timezone: America/Panama
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/15c48e5t
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: the-aaif-community-presents-rio-de-janeiro-2027
+    name: "The AAIF Community Presents Rio de Janeiro"
+    kind: event
+    topics: [agents, ai]
+    city: "Rio de Janeiro"
+    country: BR
+    attendance: hybrid
+    start: 2027-01-30
+    end: 2027-01-30
+    time: "09:00"
+    timezone: America/Sao_Paulo
+    cost: unknown
+    organiser_type: community
+    url: https://luma.com/goqaphpx
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: driving-ai-2027
+    name: "Driving AI 2027"
+    kind: conference
+    topics: [ai]
+    city: "Copenhagen"
+    country: DK
+    attendance: in-person
+    start: 2027-05-21
+    end: 2027-05-21
+    time: "08:30"
+    timezone: Europe/Copenhagen
+    cost: mixed
+    organiser_type: community
+    url: https://ida.dk/driving-ai
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: upper-bound-2027
+    name: "Upper Bound 2027"
+    kind: conference
+    topics: [ai, research]
+    city: "Edmonton"
+    country: CA
+    attendance: in-person
+    start: 2027-05-18
+    end: 2027-05-21
+    timezone: America/Edmonton
+    cost: paid
+    organiser_type: academic
+    url: https://www.upperbound.ai/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-conference-copenhagen-2027
+    name: "Global AI Conference - Copenhagen"
+    kind: conference
+    topics: [agents, ai]
+    city: "Copenhagen"
+    country: DK
+    attendance: in-person
+    start: 2027-01-26
+    end: 2027-01-26
+    time: "09:30"
+    timezone: Europe/Copenhagen
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/e/6zkdqgv0
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: humanx-las-vegas-2027
+    name: "HumanX"
+    kind: conference
+    topics: [ai]
+    city: "Las Vegas"
+    country: US
+    attendance: in-person
+    start: 2027-03-08
+    end: 2027-03-10
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://www.humanx.co/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: raise-summit-2027
+    name: "RAISE Summit"
+    kind: conference
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-07-06
+    end: 2027-07-08
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: company
+    url: https://www.raisesummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: the-ai-summit-at-black-hat-usa-2027
+    name: "The AI Summit at Black Hat USA"
+    kind: event
+    topics: [ai, security]
+    city: "Las Vegas"
+    country: US
+    attendance: in-person
+    start: 2027-08-03
+    end: 2027-08-03
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: company
+    url: https://blackhat.theaisummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: machina-2027
+    name: "MACHINA"
+    kind: conference
+    topics: [ai]
+    city: "Paris"
+    country: FR
+    attendance: in-person
+    start: 2027-07-08
+    end: 2027-07-09
+    timezone: Europe/Paris
+    cost: paid
+    organiser_type: company
+    url: https://machinasummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: mastering-ai-2027
+    name: "Mastering AI 2027"
+    kind: conference
+    topics: [ai, agents, llm]
+    city: "Karlsruhe"
+    country: DE
+    attendance: in-person
+    start: 2027-04-28
+    end: 2027-04-29
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: company
+    url: https://mastering-ai.eu/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: synapse-ai-summit-2027
+    name: "Synapse AI Summit 2027"
+    kind: conference
+    topics: [ai]
+    city: "Helsinki"
+    country: FI
+    attendance: in-person
+    start: 2027-05-17
+    end: 2027-05-18
+    timezone: Europe/Helsinki
+    cost: paid
+    organiser_type: company
+    url: https://synapsesummit.ai/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-big-data-expo-north-america-2027
+    name: "AI & Big Data Expo North America"
+    kind: conference
+    topics: [ai, data]
+    city: "San Jose"
+    country: US
+    attendance: in-person
+    start: 2027-06-16
+    end: 2027-06-17
+    timezone: America/Los_Angeles
+    cost: mixed
+    organiser_type: company
+    url: https://www.ai-expo.net/northamerica/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ai-devsummit-2027
+    name: "AI DevSummit"
+    kind: conference
+    topics: [ai, coding]
+    city: "Santa Clara"
+    country: US
+    attendance: in-person
+    start: 2027-09-08
+    end: 2027-09-10
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://aidevsummit.co/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: odsc-ai-west-2027
+    name: "ODSC AI West 2027"
+    kind: conference
+    topics: [ai, data]
+    city: "Burlingame"
+    country: US
+    attendance: hybrid
+    start: 2027-10-26
+    end: 2027-10-28
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://odsc.ai/west/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pycon-de-2027
+    name: "PyCon DE 2027"
+    kind: conference
+    topics: [ai, python, open-source, data]
+    city: "Heidelberg"
+    country: DE
+    attendance: hybrid
+    start: 2027-04-20
+    end: 2027-04-22
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: community
+    url: https://pycon.de/
+    cfp:
+      url: https://pretalx.com/pyconde-2027/cfp
+      closes: 2027-01-04
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: openshellcon-2027
+    name: "OpenShellCon"
+    kind: event
+    topics: [agents, security, cloud-native, ai]
+    city: "Barcelona"
+    country: ES
+    attendance: in-person
+    start: 2027-03-15
+    end: 2027-03-15
+    timezone: Europe/Madrid
+    cost: paid
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/
+    cfp:
+      url: https://sessionize.com/cncf-hosted-co-located-events-europe-2027/
+      closes: 2027-01-04
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  # Call removed on 1 January 2027: its call page is on a site whose robots.txt closes it to automated readers.
+  - id: devfest-heraklion-2027
+    name: "DevFest Heraklion - For Code's Sake!"
+    kind: event
+    topics: [ai, coding, cloud]
+    city: "Heraklion"
+    country: GR
+    attendance: in-person
+    start: 2027-02-13
+    end: 2027-02-13
+    time: "10:00"
+    timezone: Europe/Athens
+    cost: unknown
+    organiser_type: community
+    url: https://gdg.community.dev/events/details/google-gdg-heraklion-presents-devfest-heraklion-for-codes-sake/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: opensearchcon-europe-2027
+    name: "OpenSearchCon Europe"
+    kind: conference
+    topics: [ai, agents, open-source]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    start: 2027-04-07
+    end: 2027-04-08
+    timezone: Europe/Berlin
+    cost: paid
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/opensearchcon-europe/
+    cfp:
+      url: https://sessionize.com/opensearchcon-europe-2027/
+      closes: 2027-01-04
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pycon-italia-2027
+    name: "PyCon Italia 2027"
+    kind: conference
+    topics: [ai, python, agents]
+    city: "Bologna"
+    country: IT
+    attendance: in-person
+    start: 2027-06-02
+    end: 2027-06-05
+    timezone: Europe/Rome
+    cost: mixed
+    organiser_type: community
+    url: https://2027.pycon.it/en
+    languages: [it, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # Call removed on 1 January 2027: its call page is on a site whose robots.txt closes it to automated readers.
+  - id: devfest-riga-2027
+    name: "DevFest Rīga 2027"
+    kind: event
+    topics: [ai, agents, cloud]
+    city: "Riga"
+    country: LV
+    attendance: in-person
+    start: 2027-02-06
+    end: 2027-02-06
+    time: "08:00"
+    timezone: Europe/Riga
+    cost: unknown
+    organiser_type: community
+    url: https://gdg.community.dev/events/details/google-gdg-riga-presents-devfest-riga-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: confidential-computing-summit-2027
+    name: "Confidential Computing Summit"
+    kind: conference
+    topics: [security, ai, agents]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-04-19
+    end: 2027-04-20
+    time: "09:00"
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: foundation
+    url: https://events.linuxfoundation.org/confidential-computing-summit/
+    cfp:
+      url: https://sessionize.com/confidential-computing-summit-2027/
+      closes: 2027-01-25
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: iapp-privacy-security-risk-ai-governance-global-vancouver-2027
+    name: "IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancouver"
+    kind: conference
+    topics: [ai, security]
+    city: "Vancouver"
+    country: CA
+    attendance: in-person
+    start: 2027-09-14
+    end: 2027-09-17
+    timezone: America/Vancouver
+    cost: unknown
+    organiser_type: unknown
+    url: https://iapp.org/conference/iapp-psr
+    cfp:
+      url: https://iapp.org/conference/iapp-psr
+      closes: 2027-02-14
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: detroit-black-history-month-innovation-summit-2027
+    name: "Detroit Black History Month Innovation Summit 2027"
+    kind: event
+    topics: [ai, open-source]
+    city: "Detroit"
+    country: US
+    attendance: in-person
+    start: 2027-02-27
+    end: 2027-02-27
+    time: "08:00"
+    timezone: America/Detroit
+    cost: mixed
+    organiser_type: community
+    url: https://gdg.community.dev/events/details/google-gdg-detroit-presents-detroit-black-history-month-innovation-summit-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: gdg-brescia
+    name: "GDG Brescia"
+    kind: group
+    topics: [ai, agents, cloud, data]
+    city: "Brescia"
+    country: IT
+    attendance: in-person
+    timezone: Europe/Rome
+    cost: free
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-brescia/
+    cfp:
+      url: https://sessionize.com/gdg-brescia-meetup/
+      closes: 2027-06-30
+    languages: [it, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: aigrunn-2027
+    name: "aiGrunn 2027"
+    kind: conference
+    topics: [ai]
+    city: "Groningen"
+    country: NL
+    attendance: in-person
+    start: 2027-05-28
+    end: 2027-05-28
+    timezone: Europe/Amsterdam
+    cost: paid
+    organiser_type: community
+    url: https://www.aigrunn.org/2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: llmday-san-francisco-2027-q2
+    name: "LLMday San Francisco 2027 Q2"
+    kind: conference
+    topics: [llm, agents, ai]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-04-21
+    end: 2027-04-21
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://llmday.com/2027-san-francisco-q2/
+    cfp:
+      url: https://cfp.ninja/e/llmday-2027-san-francisco-q2
+      closes: 2027-03-24
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: agentcon-mukono-2027
+    name: "AgentCon - Mukono"
+    kind: conference
+    topics: [agents, ai]
+    city: "Mukono"
+    country: UG
+    attendance: in-person
+    start: 2027-05-07
+    end: 2027-05-07
+    timezone: Africa/Kampala
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/e/ub24qrio
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: generative-ai-summit-new-york-2027
+    name: "Generative AI Summit New York"
+    kind: conference
+    topics: [ai, llm]
+    city: "New York"
+    country: US
+    attendance: hybrid
+    start: 2027-06-03
+    end: 2027-06-03
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/newyork
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-luzern-2027
+    name: "Global AI Bootcamp - Luzern"
+    kind: event
+    topics: [ai]
+    city: "Lucerne"
+    country: CH
+    attendance: hybrid
+    start: 2027-02-18
+    end: 2027-02-18
+    time: "15:00"
+    timezone: Europe/Zurich
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/ir6zeiby
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: replay-2027
+    name: "Replay 2027"
+    kind: conference
+    topics: [ai, agents]
+    city: "San Francisco"
+    country: US
+    attendance: in-person
+    start: 2027-05-17
+    end: 2027-05-19
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://replay.temporal.io
+    cfp:
+      url: https://sessionize.com/replay-2027/
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: generative-ai-summit-boston-2027
+    name: "Generative AI Summit Boston"
+    kind: conference
+    topics: [ai, agents]
+    city: "Boston"
+    country: US
+    attendance: hybrid
+    start: 2027-10-28
+    end: 2027-10-28
+    timezone: America/New_York
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/boston
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-tulsa-2027
+    name: "Global AI Bootcamp - Tulsa"
+    kind: event
+    topics: [ai]
+    city: "Tulsa"
+    country: US
+    attendance: hybrid
+    start: 2027-02-26
+    end: 2027-02-26
+    time: "18:00"
+    timezone: America/Chicago
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/mqidyco1
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: agentic-ai-summit-silicon-valley-2027
+    name: "Agentic AI Summit Silicon Valley"
+    kind: conference
+    topics: [agents, ai]
+    city: "San Jose"
+    country: US
+    attendance: hybrid
+    start: 2027-04-15
+    end: 2027-04-15
+    timezone: America/Los_Angeles
+    cost: paid
+    organiser_type: company
+    url: https://world.aiacceleratorinstitute.com/location/agenticaisiliconvalley
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: global-ai-bootcamp-charlotte-2027
+    name: "Global AI Bootcamp - Charlotte"
+    kind: event
+    topics: [ai]
+    attendance: online
+    start: 2027-02-26
+    end: 2027-02-26
+    time: "14:00"
+    timezone: America/New_York
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/1f99tpob
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: applied-ai-summit-2027
+    name: "Applied AI Summit"
+    kind: conference
+    topics: [ai, llm]
+    attendance: online
+    start: 2027-10-05
+    end: 2027-10-07
+    cost: free
+    organiser_type: company
+    url: https://appliedaisummit.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: azure-user-group-vadodara
+    name: "Azure User Group Vadodara"
+    kind: group
+    topics: [cloud, ai]
+    city: "Vadodara"
+    country: IN
+    attendance: in-person
+    timezone: Asia/Kolkata
+    cost: free
+    organiser_type: community
+    url: https://www.azureugvadodara.com/
+    cfp:
+      url: https://sessionize.com/azure-user-group-vadodara/
+      closes: 2027-09-11
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: global-ai-bootcamp-ouaga-2027
+    name: "Global AI Bootcamp - Ouaga"
+    kind: event
+    topics: [ai]
+    city: "Ouagadougou"
+    country: BF
+    attendance: in-person
+    start: 2027-03-27
+    end: 2027-03-27
+    timezone: Africa/Ouagadougou
+    cost: free
+    organiser_type: community
+    url: https://globalai.community/e/2vtumq9k
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: global-ai
+
+  - id: pydata-seattle
+    name: "PyData Seattle"
+    kind: group
+    topics: [data, python, ai, agents]
+    city: "Seattle"
+    country: US
+    attendance: hybrid
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: community
+    url: https://seattle.pydata.org/
+    cfp:
+      url: https://seattle.pydata.org/
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+
+  # Found by the Austria and women's groups research of 24 December 2026, each read on the organiser's own page
+  - id: vienna-data-science-group
+    name: "Vienna Data Science Group"
+    kind: group
+    topics: [data, ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://viennadatasciencegroup.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: viennajs
+    name: "ViennaJS"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://viennajs.org/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: grazer-linuxtage-2027
+    name: "Grazer Linuxtage 2027"
+    kind: conference
+    topics: [open-source]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    start: 2027-04-02
+    end: 2027-04-03
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://www.linuxtage.at/en/
+    cfp:
+      url: https://pretalx.linuxtage.at/glt27/cfp
+      closes: 2027-01-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: owasp-global-appsec-eu-2027
+    name: "OWASP Global AppSec EU 2027"
+    kind: conference
+    topics: [security, ai, devops]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-06-24
+    end: 2027-06-25
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: foundation
+    url: https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/
+    cfp:
+      url: https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/
+      closes: 2027-01-29
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: dataconnect-conference-2027
+    name: "DataConnect Conference 2027"
+    kind: conference
+    topics: [data, ai, agents, women-in-tech]
+    city: "Columbus"
+    country: US
+    attendance: in-person
+    start: 2027-08-12
+    end: 2027-08-13
+    timezone: America/New_York
+    cost: paid
+    organiser_type: unknown
+    url: https://www.dataconnectconf.com/
+    cfp:
+      url: https://www.dataconnectconf.com/dataconnect/call-for-speakers
+      closes: 2027-06-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-in-tech-malaga-conference-2027
+    name: "Women in Tech Málaga Conference 2027"
+    kind: conference
+    topics: [women-in-tech, ai, data, security]
+    city: "Málaga"
+    country: ES
+    attendance: in-person
+    start: 2027-04-22
+    end: 2027-04-22
+    timezone: Europe/Madrid
+    cost: unknown
+    organiser_type: unknown
+    url: https://sessionize.com/women-in-tech-malaga-conference-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: cloud-native-vienna
+    name: "Cloud Native Vienna"
+    kind: group
+    topics: [cloud-native, devops]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/cloud-native-vienna
+    cfp:
+      url: https://sessionize.com/cloud-native-austria-meetups
+      closes: 2026-12-31
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: cloud-native-graz
+    name: "Cloud Native Graz"
+    kind: group
+    topics: [cloud-native, devops]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/cloud-native-graz
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: pycon-austria-2027
+    name: "PyCon Austria 2027"
+    kind: conference
+    topics: [python]
+    city: "Eisenstadt"
+    country: AT
+    attendance: in-person
+    start: 2027-04-11
+    end: 2027-04-12
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://2027.pycon.at
+    cfp:
+      url: https://sessionize.com/pycon-austria-2027/
+      closes: 2027-02-16
+    languages: [en, de]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: data-platform-wit-virtual-group
+    name: "Data Platform WIT Virtual Group"
+    kind: group
+    topics: [data, women-in-tech]
+    attendance: online
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: community
+    url: https://dataplatformwit.com
+    cfp:
+      url: https://sessionize.com/datawit-2027/
+      closes: 2027-09-01
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: cloud-native-linz
+    name: "Cloud Native Linz"
+    kind: group
+    topics: [cloud-native, platform-engineering, devops]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://cloudnativelinz.at/
+    cfp:
+      url: https://cloudnativelinz.at/speaker-info
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: data-community-day-austria-2027
+    name: "Data Community Day Austria 2027"
+    kind: conference
+    topics: [data]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-01-18
+    end: 2027-01-18
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/data-community-day-austria-2027
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: global-ai-vienna
+    name: "Global AI Vienna"
+    kind: group
+    topics: [ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://globalai.community/chapters/vienna/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: cloud-native-innsbruck
+    name: "Cloud Native Innsbruck"
+    kind: group
+    topics: [cloud-native, devops, platform-engineering]
+    city: "Innsbruck"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/a7gg8sg
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: wordcamp-vienna-2027
+    name: "WordCamp Vienna 2027"
+    kind: conference
+    topics: [open-source, coding, ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-04-02
+    end: 2027-04-03
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: community
+    url: https://vienna.wordcamp.org/2027/
+    cfp:
+      url: https://vienna.wordcamp.org/2027/speakers/call-for-speakers/
+      closes: 2027-01-15
+    languages: [de, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: womens-ai-summit-2027
+    name: "Women's AI Summit 2027"
+    kind: conference
+    topics: [ai, women-in-tech]
+    attendance: online
+    start: 2027-09-14
+    end: 2027-09-30
+    time: "08:00"
+    timezone: America/Los_Angeles
+    cost: unknown
+    organiser_type: unknown
+    url: https://gatherverse.org/women-ai-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: bsides-tirol-2027
+    name: "BSides Tirol 2027"
+    kind: conference
+    topics: [security]
+    city: "Innsbruck"
+    country: AT
+    attendance: in-person
+    start: 2027-02-25
+    end: 2027-02-25
+    time: "08:00"
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://www.bsides.tirol/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-techmakers-vienna
+    name: "Women Techmakers Vienna"
+    kind: group
+    topics: [women-in-tech]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://womentechmakers.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: rust-vienna
+    name: "Rust Vienna"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://sessionize.com/rust-vienna
+    cfp:
+      url: https://sessionize.com/rust-vienna
+      closes: 2027-06-30
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-techmakers-salzburg
+    name: "Women Techmakers Salzburg"
+    kind: group
+    topics: [women-in-tech]
+    city: "Salzburg"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-salzburg/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: gdg-salzburg
+    name: "GDG Salzburg"
+    kind: group
+    topics: [ai, agents, coding]
+    city: "Salzburg"
+    country: AT
+    attendance: hybrid
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-salzburg/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: zephyr-project-community-austria
+    name: "Zephyr Project Community - Austria"
+    kind: group
+    topics: [open-source]
+    city: "Hagenberg"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://ocgroups.dev/zephyr/group/zephyr-project-community-austria
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: cncf
+
+  - id: microsoft-fabric-power-bi-user-group-austria
+    name: "Microsoft Fabric & Power BI User Group Austria"
+    kind: group
+    topics: [data, ai, cloud]
+    city: "Graz"
+    country: AT
+    attendance: hybrid
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://sessionize.com/microsoft-fabric-usergroup-austria/
+    cfp:
+      url: https://sessionize.com/microsoft-fabric-usergroup-austria/
+      closes: 2026-12-31
+    languages: [de, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gdg-cloud-vienna
+    name: "GDG Cloud Vienna"
+    kind: group
+    topics: [cloud, devops]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-cloud-vienna/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: security-forum-hagenberg-2027
+    name: "Security Forum 2027"
+    kind: conference
+    topics: [security]
+    city: "Hagenberg"
+    country: AT
+    attendance: in-person
+    start: 2027-05-19
+    end: 2027-05-20
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: community
+    url: https://www.securityforum.at/
+    cfp:
+      url: https://www.securityforum.at/call-for-participation/
+      closes: 2027-01-15
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gdg-linz
+    name: "GDG Linz"
+    kind: group
+    topics: [ai, agents, cloud]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-linz/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: experts-live-austria-2027
+    name: "Experts Live Austria Conference 2027"
+    kind: conference
+    topics: [cloud, devops, security]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    start: 2027-07-07
+    end: 2027-07-07
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: community
+    url: https://www.expertslive.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # No call shown: the talk form has no deadline, and the page does not say it runs all year.
+  - id: vienna-rb
+    name: "Vienna.rb"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://luma.com/vienna.rb
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: it-secx-st-poelten-2027
+    name: "IT-SECX 2027"
+    kind: conference
+    topics: [security]
+    city: "St. Pölten"
+    country: AT
+    attendance: in-person
+    start: 2027-10-15
+    end: 2027-10-15
+    time: "14:00"
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: academic
+    url: https://itsecx.ustp.at/en
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: rladies-vienna
+    name: "RLadies+ Vienna"
+    kind: group
+    topics: [women-in-tech, data, coding]
+    city: "Vienna"
+    country: AT
+    attendance: hybrid
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://rladies-vienna.github.io/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: kaerntner-linuxtag-villach-2027
+    name: "Kärntner Linuxtåg 2027"
+    kind: conference
+    topics: [open-source]
+    city: "Villach"
+    country: AT
+    attendance: in-person
+    start: 2027-10-29
+    end: 2027-10-29
+    time: "10:00"
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://carinthianlinuxday.at/Veranstaltungen/CLD27/
+    cfp:
+      url: https://pretalx.carinthianlinuxday.at/cld27/cfp
+      closes: 2027-09-30
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: gdg-vienna
+    name: "GDG Vienna"
+    kind: group
+    topics: [ai, cloud, coding]
+    city: "Vienna"
+    country: AT
+    attendance: hybrid
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://gdg.community.dev/gdg-vienna/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: gdg
+
+  - id: she-loves-data-singapore
+    name: "She Loves Data"
+    kind: group
+    topics: [ai, data, women-in-tech]
+    city: "Singapore"
+    country: SG
+    attendance: hybrid
+    timezone: Asia/Singapore
+    cost: free
+    organiser_type: community
+    url: https://www.shelovesdata.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: grace-hopper-celebration-india-2027
+    name: "Grace Hopper Celebration India 2027"
+    kind: conference
+    topics: [ai, women-in-tech]
+    city: "Bengaluru"
+    country: IN
+    attendance: in-person
+    start: 2027-01-20
+    end: 2027-01-22
+    time: "09:00"
+    timezone: Asia/Kolkata
+    cost: unknown
+    organiser_type: foundation
+    url: https://ghci.anitabindia.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: security-native-europe-linz
+    name: "Security Native Europe"
+    kind: group
+    topics: [security, cloud-native]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://ocgroups.dev/cncf/group/zmwvveq
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wicys-denver-2027
+    name: "WiCyS 2027"
+    kind: conference
+    topics: [security, ai, women-in-tech]
+    city: "Denver"
+    country: US
+    attendance: in-person
+    start: 2027-03-17
+    end: 2027-03-19
+    timezone: America/Denver
+    cost: unknown
+    organiser_type: community
+    url: https://www.wicys.org/events/wicys-2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: openshift-anwendertreffen-marchtrenk-2027
+    name: "OpenShift Anwendertreffen"
+    kind: event
+    topics: [cloud-native, platform-engineering]
+    city: "Marchtrenk"
+    country: AT
+    attendance: in-person
+    start: 2027-04-08
+    end: 2027-04-08
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: company
+    url: https://www.openshift-anwender.de/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: technologieplauscherl-linz
+    name: "Technologieplauscherl"
+    kind: group
+    topics: [coding]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://technologieplauscherl.at/
+    cfp:
+      url: https://technologieplauscherl.at/
+      open_all_year: true
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-in-ai-global-summit-london-2027
+    name: "Women in AI Global Summit 2027"
+    kind: conference
+    topics: [ai, women-in-tech]
+    city: "London"
+    country: GB
+    attendance: hybrid
+    start: 2027-11-11
+    end: 2027-11-12
+    timezone: Europe/London
+    cost: unknown
+    organiser_type: company
+    url: https://womeninaiglobalsummit.com/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: dev-lol-linz
+    name: "/dev/lol"
+    kind: group
+    topics: [coding]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://devlol.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: female-coders-linz
+    name: "female coders"
+    kind: group
+    topics: [women-in-tech, coding, ai]
+    city: "Linz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://female-coders.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wids-cambridge-2027
+    name: "WiDS Cambridge 2027"
+    kind: conference
+    topics: [ai, data, women-in-tech]
+    city: "Cambridge (Massachusetts)"
+    country: US
+    attendance: in-person
+    start: 2027-03-05
+    end: 2027-03-05
+    timezone: America/New_York
+    cost: unknown
+    organiser_type: academic
+    url: https://www.widscambridge.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: joomla-user-group-wien
+    name: "Joomla! User Group Wien"
+    kind: group
+    topics: [open-source, coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.jugwien.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wids-villach-2027
+    name: "WiDS Villach 2027"
+    kind: conference
+    topics: [data, women-in-tech]
+    city: "Villach"
+    country: AT
+    attendance: hybrid
+    start: 2027-04-29
+    end: 2027-04-29
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://www.widsvillach.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: 3-ai-coding-graz-stammtisch-2027
+    name: "#3 AI Coding Graz Stammtisch"
+    kind: event
+    topics: [ai, agents, coding]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    start: 2027-01-14
+    end: 2027-01-14
+    time: "19:00"
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://kommunity.com/ai-coding-graz/events/3-ai-coding-graz-stammtisch-e5e04a84
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: engineering-kiosk-alps-innsbruck
+    name: "Engineering Kiosk Alps"
+    kind: group
+    topics: [coding, open-source]
+    city: "Innsbruck"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://engineeringkiosk.dev/meetup/alps/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: python-user-group-graz
+    name: "Python User Group Graz"
+    kind: group
+    topics: [python]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://pygraz.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: software-quality-experience-days-2027
+    name: "Software Quality Experience Days"
+    kind: conference
+    topics: [ai, coding]
+    city: "Zell am See"
+    country: AT
+    attendance: in-person
+    start: 2027-06-23
+    end: 2027-06-24
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: company
+    url: https://www.software-quality-days.com
+    languages: [de, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: comocamp-vienna-2027
+    name: "ComoCamp 2027"
+    kind: conference
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-05-03
+    end: 2027-05-06
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: community
+    url: https://comocamp.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: flock-to-fedora-vienna-2027
+    name: "Flock to Fedora 2027"
+    kind: conference
+    topics: [open-source]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-08-29
+    end: 2027-08-31
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://fedoraproject.org/flock/2027/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: pycarinthia-klagenfurt
+    name: "PyCarinthia"
+    kind: group
+    topics: [python, ai, llm]
+    city: "Klagenfurt"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://pycarinthia.com/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: osm-stammtisch-wien
+    name: "OSM Stammtisch Wien"
+    kind: group
+    topics: [open-source, data]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://www.openstreetmap.at/categories/community-treffen/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: dotnetdevs-at-vienna
+    name: "DotNetDevs.at"
+    kind: group
+    topics: [coding, ai]
+    city: "Vienna"
+    country: AT
+    attendance: hybrid
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://dotnetdevs.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  # Removed on 1 January 2027: Safe & Ethical AI Vienna, which has no page of its own to link to.
+
+  - id: austrian-platform-engineering-community-vienna-2027
+    name: "5. Austrian Platform Engineering Community"
+    kind: event
+    topics: [platform-engineering, devops, security]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-05-13
+    end: 2027-05-13
+    time: "09:00"
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: public
+    url: https://www.brz.gv.at/wie-wir-arbeiten/Kontakt-aufnehmen/veranstaltungen/20270513-austrian-plattform-engineering-community.html
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: sessionize
+
+  - id: responsible-ai-talks-vienna
+    name: "Responsible AI Talks"
+    kind: group
+    topics: [ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://luma.com/qlpdje60
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: mobileheads-austria-vienna
+    name: "MobileHeads Austria"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://www.mobileheads.at/
+    languages: [en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: unsolved-global-ai-conference-vienna-2027
+    name: "UNSOLVED 2027 Global AI Conference"
+    kind: conference
+    topics: [ai, research]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    start: 2027-09-29
+    end: 2027-10-01
+    timezone: Europe/Vienna
+    cost: paid
+    organiser_type: company
+    url: https://unsolved.how/events/2027conference
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: wibd-berlin
+    name: "WiBD Berlin"
+    kind: group
+    topics: [data, ai, women-in-tech]
+    city: "Berlin"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: foundation
+    url: https://www.womeninbigdata.org/navigating-intelligence-wibd-berlin-explores-the-future-of-ai-automation-and-human-decision-making/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: unreal-user-group-vienna
+    name: "Unreal User Group Vienna"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://communities.unrealengine.com/vienna/
+    languages: [de, en]
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-in-engineering-wie-tu-graz
+    name: "Women in Engineering (WiE)"
+    kind: group
+    topics: [women-in-tech]
+    city: "Graz"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: academic
+    url: https://www.tugraz.at/events/wie/home
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: women-in-big-data-munich
+    name: "Women in Big Data Munich"
+    kind: group
+    topics: [data, ai, women-in-tech]
+    city: "Munich"
+    country: DE
+    attendance: in-person
+    timezone: Europe/Berlin
+    cost: unknown
+    organiser_type: community
+    url: https://www.womeninbigdata.org/category/wibd-munich-chapter/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: vienna-haskell-meetup
+    name: "Vienna Haskell Meetup"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: free
+    organiser_type: community
+    url: https://discourse.haskell.org/t/vienna-haskell-meetup/11179
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: ux-vienna
+    name: "UX Vienna"
+    kind: group
+    topics: [ai]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://uxvienna.at/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+  - id: vienna-pm
+    name: "Vienna.pm"
+    kind: group
+    topics: [coding]
+    city: "Vienna"
+    country: AT
+    attendance: in-person
+    timezone: Europe/Vienna
+    cost: unknown
+    organiser_type: community
+    url: https://vienna.pm.org/
+    checked_on: 2026-12-24
+    opened_by: agent
+    discovered_via: web-search
+
+# Where to look for more: directories run by others. Name and link only.
+directories:
+  - id: aws-user-groups
+    name: "AWS User Groups"
+    url: https://builder.aws.com/community/user-groups
+    checked_on: 2026-12-23
+  - id: google-developer-groups
+    name: "Google Developer Groups"
+    url: https://gdg.community.dev/
+    checked_on: 2026-12-23
+  - id: ai-tinkerers
+    name: "AI Tinkerers"
+    url: https://aitinkerers.org/
+    checked_on: 2026-12-23
+  - id: aaif
+    name: "Agentic AI Foundation events and chapters"
+    url: https://aaif.io/events
+    checked_on: 2026-12-23
+  - id: cncf-community-groups
+    name: "CNCF community groups"
+    url: https://ocgroups.dev/cncf
+    checked_on: 2026-12-23
+  - id: kubernetes-community-days
+    name: "Kubernetes Community Days"
+    url: https://www.cncf.io/kcds/
+    checked_on: 2026-12-23
+  - id: claude-community
+    name: "Claude Community"
+    url: https://claude.com/community
+    checked_on: 2026-12-23
+  - id: pydata
+    name: "PyData"
+    url: https://pydata.org/
+    checked_on: 2026-12-23
+  - id: confs-tech
+    name: "Confs.tech"
+    url: https://confs.tech/
+    checked_on: 2026-12-23
+  - id: developers-events
+    name: "Developers.events"
+    url: https://developers.events/
+    checked_on: 2026-12-23
+  - id: women-in-data-uk
+    name: "Women in Data (UK)"
+    url: https://www.womenindata.co.uk/
+    checked_on: 2026-12-24
+  - id: women-in-ai-ethics
+    name: "Women in AI Ethics"
+    url: https://womeninaiethics.org/
+    checked_on: 2026-12-24
+  - id: women-in-big-data
+    name: "Women in Big Data"
+    url: https://www.womeninbigdata.org/
+    checked_on: 2026-12-24
+  - id: women-in-ai
+    name: "Women in AI"
+    url: https://www.womeninai.co/
+    checked_on: 2026-12-24
+  - id: wiml
+    name: "Women in Machine Learning (WiML)"
+    url: https://www.wiml.org/
+    checked_on: 2026-12-24
+  - id: queer-in-ai
+    name: "Queer in AI"
+    url: https://www.queerinai.com/
+    checked_on: 2026-12-24

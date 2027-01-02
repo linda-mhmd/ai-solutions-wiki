@@ -1,5 +1,5 @@
 ---
-title: "Red Hat Developer Hub - Supported Backstage Distribution"
+title: "Red Hat Developer Hub: Supported Backstage Distribution"
 description: "Red Hat Developer Hub is Red Hat's commercially supported, enterprise distribution of the open-source Backstage developer portal, adding curated plugins, RBAC, and Red Hat product integrations."
 date: 2026-09-03
 categories: [Tools]

@@ -1,5 +1,5 @@
 ---
-title: "Building RAG Systems - A Step-by-Step Guide"
+title: "Building RAG Systems: A Step-by-Step Guide"
 description: "Document ingestion, chunking strategies, embedding models, vector stores, retrieval tuning, and generation with context for production RAG implementations."
 date: 2026-03-24
 categories: [Guides]

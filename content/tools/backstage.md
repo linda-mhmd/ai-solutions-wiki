@@ -1,5 +1,5 @@
 ---
-title: "Backstage - Open-Source Developer Portal Framework"
+title: "Backstage: Open-Source Developer Portal Framework"
 description: "Backstage is a CNCF-hosted, open-source framework for building internal developer portals, originally built at Spotify, that organizations assemble a portal on top of rather than run as a turnkey product."
 date: 2026-09-03
 categories: [Tools]

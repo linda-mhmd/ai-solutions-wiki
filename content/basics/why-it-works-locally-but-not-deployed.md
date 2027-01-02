@@ -154,7 +154,7 @@ Test the build locally:
 ```bash
 npm run build
 npm run start
-# Now test—is it still broken?
+# Now test: is it still broken?
 ```
 
 Fix build errors before deploying.

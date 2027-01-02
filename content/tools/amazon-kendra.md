@@ -1,5 +1,5 @@
 ---
-title: "Amazon Kendra - Intelligent Enterprise Search"
+title: "Amazon Kendra: Intelligent Enterprise Search"
 description: "A comprehensive reference for Amazon Kendra: ML-powered enterprise search, document indexing, natural language queries, and integration patterns for AI projects."
 date: 2026-03-28
 categories: [Tools]

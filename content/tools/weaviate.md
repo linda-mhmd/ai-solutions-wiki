@@ -1,5 +1,5 @@
 ---
-title: "Weaviate - Open-Source Vector Database"
+title: "Weaviate: Open-Source Vector Database"
 description: "A comprehensive reference for Weaviate: open-source vector search, hybrid retrieval, generative search modules, and self-hosted deployment patterns."
 date: 2026-03-28
 categories: [Tools]

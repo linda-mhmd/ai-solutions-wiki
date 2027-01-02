@@ -1,5 +1,5 @@
 ---
-title: "NLP Pipeline Design - From Raw Text to Actionable Insights"
+title: "NLP Pipeline Design: From Raw Text to Actionable Insights"
 description: "How to design and build NLP pipelines for enterprise applications, covering text processing, entity extraction, classification, and summarization."
 date: 2026-03-28
 categories: [Guides]

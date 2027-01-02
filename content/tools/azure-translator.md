@@ -1,5 +1,5 @@
 ---
-title: "Azure Translator - Neural Machine Translation"
+title: "Azure Translator: Neural Machine Translation"
 description: "Azure Translator is a cloud-based neural machine translation service that translates text and documents across more than 100 languages in real time."
 date: 2026-03-28
 categories: [Tools]
@@ -14,7 +14,7 @@ last_verified: 2026-09-25
 
 Azure Translator is a neural machine translation service within Azure AI Services that provides real-time text translation, document translation, and custom model training across more than 100 languages and dialects. The service uses deep neural network models trained on Microsoft's extensive multilingual datasets, delivering translation quality that approaches human fluency for many language pairs. In AI solution architectures, Translator enables multilingual content processing pipelines, cross-language search and retrieval, real-time communication translation, and localization workflows that make AI-powered applications accessible to global audiences.
 
-The Text Translation API translates plain text and HTML content with automatic source language detection. It supports transliteration (converting text between scripts, such as Japanese Romaji to Kanji), dictionary lookup for alternative translations, and sentence length detection for formatting purposes. The Document Translation API processes entire documents (PDF, DOCX, PPTX, XLSX, HTML, and other formats) while preserving the original formatting, layout, and structure -- critical for enterprise document workflows where translated outputs must match the source document appearance. Batch document translation can process thousands of documents asynchronously against Azure Blob Storage.
+The Text Translation API translates plain text and HTML content with automatic source language detection. It supports transliteration (converting text between scripts, such as Japanese Romaji to Kanji), dictionary lookup for alternative translations, and sentence length detection for formatting purposes. The Document Translation API processes entire documents (PDF, DOCX, PPTX, XLSX, HTML, and other formats) while preserving the original formatting, layout, and structure, critical for enterprise document workflows where translated outputs must match the source document appearance. Batch document translation can process thousands of documents asynchronously against Azure Blob Storage.
 
 Custom Translator enables training of domain-specific translation models using parallel corpora (aligned source and target language sentence pairs). By training on terminology and phrasing specific to an industry or organization, custom models significantly improve translation accuracy for specialized content such as legal contracts, medical literature, technical documentation, or product descriptions. The training process requires as few as 10,000 parallel sentences and produces a custom model that is deployed to a dedicated category ID within the standard Translator API, requiring no infrastructure management. The service also supports a dynamic dictionary feature for enforcing specific term translations at inference time without model retraining.
 

@@ -21,7 +21,7 @@
   .gs-hero-inner {
     max-width: var(--site-max);
     margin: 0 auto;
-    padding: 0 32px;
+    padding: 0 var(--site-gutter);
   }
 
   .gs-hero-badge {
@@ -55,7 +55,7 @@
 
   /* ---- Paths section ---- */
   .gs-paths {
-    padding: 64px 24px;
+    padding: 64px 0;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
   }
@@ -63,6 +63,7 @@
   .gs-paths-inner {
     max-width: var(--site-max);
     margin: 0 auto;
+    padding: 0 var(--site-gutter);
   }
 
   .gs-section-label {
@@ -212,13 +213,14 @@
 
   /* ---- Start Here section ---- */
   .gs-start-here {
-    padding: 64px 24px;
+    padding: 64px 0;
     border-bottom: 1px solid var(--border);
   }
 
   .gs-start-here-inner {
     max-width: var(--site-max);
     margin: 0 auto;
+    padding: 0 var(--site-gutter);
   }
 
   .start-here-grid {
@@ -278,13 +280,14 @@
 
   /* ---- Quick reference strip ---- */
   .gs-quick-ref {
-    padding: 48px 24px;
+    padding: 48px 0;
     background: var(--surface);
   }
 
   .gs-quick-ref-inner {
     max-width: var(--site-max);
     margin: 0 auto;
+    padding: 0 var(--site-gutter);
   }
 
   .quick-ref-strip {
@@ -324,9 +327,9 @@
   @media (max-width: 768px) {
     .start-here-grid { grid-template-columns: 1fr; }
     .quick-ref-strip { grid-template-columns: 1fr; }
-    .gs-paths { padding: 40px 16px; }
-    .gs-start-here { padding: 40px 16px; }
-    .gs-quick-ref { padding: 32px 16px; }
+    .gs-paths { padding: 40px 0; }
+    .gs-start-here { padding: 40px 0; }
+    .gs-quick-ref { padding: 32px 0; }
   }
 </style>
 

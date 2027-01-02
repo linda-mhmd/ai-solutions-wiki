@@ -1,5 +1,5 @@
 ---
-title: "Using Notion as an AI Backend - Databases, APIs, and Automation"
+title: "Using Notion as an AI Backend: Databases, APIs, and Automation"
 description: "Notion API for structured data, MCP integration, and using Notion databases as knowledge stores for AI agents. When it works and when to outgrow it."
 date: 2026-03-24
 categories: [Tools]

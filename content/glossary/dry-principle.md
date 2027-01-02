@@ -1,5 +1,5 @@
 ---
-title: "DRY Principle - Don't Repeat Yourself"
+title: "DRY Principle: Don't Repeat Yourself"
 description: "A software development principle stating that every piece of knowledge must have a single, unambiguous, authoritative representation within a system."
 date: 2026-03-28
 categories: [Glossary]

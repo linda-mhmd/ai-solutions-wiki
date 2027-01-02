@@ -1,5 +1,5 @@
 ---
-title: "AWS Well-Architected AI/ML Lens - Applying Best Practices to Machine Learning"
+title: "AWS Well-Architected AI/ML Lens: Applying Best Practices to Machine Learning"
 description: "The AWS ML Lens extends the Well-Architected Framework to cover ML lifecycle phases, ML pipeline automation, model security, inference reliability, and AI-specific cost and sustainability patterns."
 date: 2026-03-26
 categories: [Frameworks]

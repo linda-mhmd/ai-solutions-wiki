@@ -1,5 +1,5 @@
 ---
-title: "TOGAF - The Open Group Architecture Framework"
+title: "TOGAF: The Open Group Architecture Framework"
 description: "A comprehensive framework for enterprise architecture development, providing methods and tools for designing, planning, and governing IT architecture."
 date: 2026-03-28
 categories: [Glossary]

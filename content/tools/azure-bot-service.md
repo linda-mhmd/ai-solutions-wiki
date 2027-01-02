@@ -1,5 +1,5 @@
 ---
-title: "Azure Bot Service - Managed Bot Development Platform"
+title: "Azure Bot Service: Managed Bot Development Platform"
 description: "Azure Bot Service provides a managed environment for building, deploying, and managing intelligent conversational bots across multiple channels."
 date: 2026-03-28
 categories: [Tools]

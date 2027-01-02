@@ -1,5 +1,5 @@
 ---
-title: "Qdrant - High-Performance Vector Search Engine"
+title: "Qdrant: High-Performance Vector Search Engine"
 description: "A comprehensive reference for Qdrant: vector similarity search, payload filtering, collection management, and deployment patterns for production AI applications."
 date: 2026-03-28
 categories: [Tools]

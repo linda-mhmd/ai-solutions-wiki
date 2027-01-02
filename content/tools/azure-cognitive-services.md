@@ -1,5 +1,5 @@
 ---
-title: "Azure AI Services - Pre-Built AI APIs for Vision, Language, and Speech"
+title: "Azure AI Services: Pre-Built AI APIs for Vision, Language, and Speech"
 description: "Azure AI Services (formerly Cognitive Services) provides pre-built AI models accessible via REST APIs for vision, language, speech, and decision-making tasks."
 date: 2026-03-28
 categories: [Tools]
@@ -34,7 +34,7 @@ Official documentation: https://learn.microsoft.com/en-us/azure/ai-services/
 
 ## AWS Equivalent
 
-Azure AI Services is Azure's counterpart to a combination of AWS services: Amazon Comprehend (language), Amazon Rekognition (vision), Amazon Textract (document extraction), Amazon Translate, Amazon Polly (text-to-speech), and Amazon Transcribe (speech-to-text). The key difference is consolidation -- Azure bundles these capabilities under a single service umbrella with unified billing and resource management, while AWS offers them as separate services with independent endpoints and pricing.
+Azure AI Services is Azure's counterpart to a combination of AWS services: Amazon Comprehend (language), Amazon Rekognition (vision), Amazon Textract (document extraction), Amazon Translate, Amazon Polly (text-to-speech), and Amazon Transcribe (speech-to-text). The key difference is consolidation: Azure bundles these capabilities under a single service umbrella with unified billing and resource management, while AWS offers them as separate services with independent endpoints and pricing.
 
 ## Origins and History
 

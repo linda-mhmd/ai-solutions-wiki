@@ -1,5 +1,5 @@
 ---
-title: "Handling Imbalanced Data - A Practical Guide"
+title: "Handling Imbalanced Data: A Practical Guide"
 description: "Strategies for building effective classifiers on skewed datasets, from sampling techniques to algorithm-level adjustments and evaluation best practices."
 date: 2026-03-28
 categories: [Guides]

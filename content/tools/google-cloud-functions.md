@@ -1,5 +1,5 @@
 ---
-title: "Google Cloud Functions - Serverless Event-Driven Compute"
+title: "Google Cloud Functions: Serverless Event-Driven Compute"
 description: "Google Cloud Functions is a lightweight serverless compute platform for building event-driven microservices and AI pipeline glue logic on GCP."
 date: 2026-03-28
 categories: [Tools]
@@ -14,7 +14,7 @@ lastmod: 2026-09-25
 last_verified: 2026-09-25
 ---
 
-Google Cloud Functions is Google Cloud's serverless, event-driven compute platform. Google has since folded it into Cloud Run: the current product is called **Cloud Run functions**, and the original first-generation service is now "Cloud Run functions (1st gen)". It allows developers to write single-purpose functions that automatically execute in response to cloud events -- such as a file upload to Cloud Storage, a message on Pub/Sub, or an HTTP request -- without provisioning or managing servers. In AI pipelines, Cloud Functions serves the same role as AWS Lambda: it is the glue code that connects data sources to AI services and routes results downstream.
+Google Cloud Functions is Google Cloud's serverless, event-driven compute platform. Google has since folded it into Cloud Run: the current product is called **Cloud Run functions**, and the original first-generation service is now "Cloud Run functions (1st gen)". It allows developers to write single-purpose functions that automatically execute in response to cloud events (such as a file upload to Cloud Storage, a message on Pub/Sub, or an HTTP request) without provisioning or managing servers. In AI pipelines, Cloud Functions serves the same role as AWS Lambda: it is the glue code that connects data sources to AI services and routes results downstream.
 
 Cloud Functions supports Node.js, Python, Go, Java, .NET, Ruby, and PHP runtimes. The second generation of the service (Cloud Functions 2nd gen), launched in 2022, is built on Cloud Run and Eventarc, bringing longer timeouts (up to 60 minutes), larger instance sizes (up to 16 GiB memory and 4 vCPUs), concurrency within a single instance, and traffic splitting for gradual rollouts. This makes 2nd gen functions suitable for AI workloads that involve calling Vertex AI (rebranded Gemini Enterprise Agent Platform in April 2026 - see [Google Vertex AI](/tools/google-vertex-ai/) for the full story) endpoints or processing large documents, where execution times can exceed the 1st gen limit of 9 minutes.
 

@@ -1,5 +1,5 @@
 ---
-title: "Google Document AI - Intelligent Document Processing"
+title: "Google Document AI: Intelligent Document Processing"
 description: "Google Document AI extracts structured data from documents using pre-trained and custom ML models for forms, invoices, receipts, and other document types."
 date: 2026-03-28
 categories: [Tools]
@@ -15,7 +15,7 @@ last_verified: 2026-09-25
 
 Google Document AI is a document understanding platform that uses machine learning to automatically classify documents and extract structured data from unstructured and semi-structured content. It goes beyond basic OCR by understanding document layout, tables, forms, and the semantic relationships between fields. Document AI processes PDFs, scanned images, and digital documents, returning structured data that can be fed directly into business workflows, databases, or downstream AI pipelines.
 
-The platform offers a library of pre-trained processors (called "parsers") for common document types. These include specialized models for invoices, receipts, bank statements, pay stubs, tax forms (W-2, 1099), procurement documents, identity documents (passports, driver's licenses), and lending documents (mortgage applications, income statements). Each parser extracts document-type-specific fields -- for example, the invoice parser extracts vendor name, invoice number, line items, totals, and payment terms without any configuration. This pre-trained approach dramatically reduces the time to production compared to building custom extraction rules.
+The platform offers a library of pre-trained processors (called "parsers") for common document types. These include specialized models for invoices, receipts, bank statements, pay stubs, tax forms (W-2, 1099), procurement documents, identity documents (passports, driver's licenses), and lending documents (mortgage applications, income statements). Each parser extracts document-type-specific fields: for example, the invoice parser extracts vendor name, invoice number, line items, totals, and payment terms without any configuration. This pre-trained approach dramatically reduces the time to production compared to building custom extraction rules.
 
 For documents not covered by pre-trained parsers, Document AI offers Custom Document Extractor, which allows teams to train extraction models on their own labeled data. The Document AI Workbench provides a labeling interface for annotating documents and training custom models. Document AI Warehouse, a managed layer for storing, searching, and governing extracted documents, has been discontinued: Google deprecated it and it has not been available since 16 January 2025, with Cloud Storage suggested as the migration target. Newer Custom Extractor versions are powered by Gemini models. The entire platform integrates with Cloud Storage for input, BigQuery for structured output, and Cloud Workflows for orchestration.
 

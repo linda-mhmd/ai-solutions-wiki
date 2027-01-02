@@ -1,5 +1,5 @@
 ---
-title: "Open Practice Library for AI Projects - Discovery to Delivery"
+title: "Open Practice Library for AI Projects: Discovery to Delivery"
 description: "Applying Open Practice Library practices to AI: Event Storming for AI use case discovery, Impact Mapping for AI value, User Story Mapping for AI features, and Mob Programming for AI development."
 date: 2026-03-25
 categories: [Guides]

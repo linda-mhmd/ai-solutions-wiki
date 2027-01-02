@@ -7,7 +7,7 @@ tags: [monolithic-architecture, architecture-patterns, deployment, software-desi
 last_updated: 2026-05-30
 ---
 
-A monolithic architecture structures an application as a single deployable unit where all components -- user interface, business logic, and data access -- are tightly integrated and run within a single process. It is the traditional and most straightforward approach to building applications.
+A monolithic architecture structures an application as a single deployable unit where all components (user interface, business logic, and data access) are tightly integrated and run within a single process. It is the traditional and most straightforward approach to building applications.
 
 ## Origins and History
 

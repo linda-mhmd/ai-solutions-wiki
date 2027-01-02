@@ -1,6 +1,6 @@
 ---
-title: "GitHub Copilot - AI Pair Programmer"
-description: "GitHub Copilot is Microsoft's multi-model AI coding assistant for VS Code, JetBrains, Vim and GitHub.com: completions, chat, agents and PR review. Covers the October 2026 model lineup and deprecation waves, agentic autofix, billing, Plugin4Shell and Doe v. GitHub."
+title: "GitHub Copilot: AI Pair Programmer"
+description: "GitHub Copilot is Microsoft's multi-model AI coding assistant for VS Code, JetBrains, Vim and GitHub.com: completions, chat, agents and PR review. Covers the model lineup and deprecation waves to December 2026, MAI Code 2, agentic autofix, billing, the Local harness, CVE-2026-132567 and Doe v. GitHub."
 date: 2026-06-22
 categories: [Tools]
 tags: ["github-copilot", "ai-coding", "microsoft", "openai", "developer-tools", "ide", "code-completion", "pair-programming"]
@@ -11,12 +11,14 @@ related:
   - basics/what-is-github
   - basics/what-is-version-control
   - basics/what-is-vibe-coding
-last_updated: 2026-10-25
-lastmod: 2026-10-25
-last_verified: 2026-09-25
+  - news/microsoft-mai-models
+  - news/cursor-becomes-grok-build
+last_updated: 2027-01-01
+lastmod: 2027-01-01
+last_verified: 2026-12-31
 ---
 
-GitHub Copilot is Microsoft's AI coding assistant, released publicly in 2022 and now the most widely deployed AI tool in enterprise software development. It is now a multi-model product. The model picker spans OpenAI (GPT-6 Astra, Sol and Luna; GPT-5.6), Anthropic (Claude Opus 5.5, Fable 5.1, Sonnet 5), Google (Gemini 4 Argon, Gemini 3.8 Flash), xAI (Grok 4.7) and Microsoft's own MAI-Code-1.1-Flash, with an Auto mode that picks per prompt. See [Models and policy changes, October 2026](#models-and-policy-changes-october-2026) below. It is integrated directly into the editors and platforms developers already use: VS Code, JetBrains IDEs, Vim, Neovim, and GitHub.com. It generates inline code completions as you type, answers questions about your codebase in a chat sidebar, reviews pull requests, and in its Enterprise tier, understands the full context of your GitHub repositories.
+GitHub Copilot is Microsoft's AI coding assistant, released publicly in 2022 and now the most widely deployed AI tool in enterprise software development. It is now a multi-model product. The model picker spans OpenAI (GPT-5.3-Codex, GPT-5.6 Luna and Sol, GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra), Anthropic (Claude Haiku 5.5, Sonnet 5, 5.5 and 5.6, Opus 5.5 and 5.6, Fable 5.1 and 5.2), Google (Gemini 4 Carbon, Hydrogen and Neon, Gemini Helium), SpaceXSI, formerly xAI (Grok 4.7), Moonshot AI (Kimi K3.1 Pro) and Microsoft's own MAI Code 2 and MAI Code 2 Flash, with an Auto mode that picks per prompt. GPT-Ada is in private preview for a select group of Business and Enterprise customers. The list follows GitHub's changelog and the model table in GitHub's plan documentation, both checked 31 December 2026. That table also still lists Claude Opus 4.8 and Claude Haiku 4.5, which GitHub keeps only for individual subscribers on annual plans, Claude Sonnet 4.6 on Pro and Pro+, and Grok 4.5, which GitHub deprecated on 19 October. See [Models and policy changes, November and December 2026](#models-and-policy-changes-november-and-december-2026) below. It is integrated directly into the editors and platforms developers already use: VS Code, JetBrains IDEs, Vim, Neovim, and GitHub.com. It generates inline code completions as you type, answers questions about your codebase in a chat sidebar, reviews pull requests, and in its Enterprise tier, understands the full context of your GitHub repositories.
 
 The problem Copilot solves is friction at the implementation layer. A developer who knows what to build still spends significant time on boilerplate, remembering API signatures, writing tests for obvious cases, and translating intent into working syntax. Copilot compresses that gap by making the next line of code available before you have finished thinking about it.
 
@@ -51,11 +53,12 @@ The problem Copilot solves is friction at the implementation layer. A developer 
   <div class="bz-arch-layer">
     <span class="bz-arch-layer-label">AI Backend</span>
     <div class="bz-arch-layer-content">
-      <span class="bz-arch-chip">GPT-6 Astra / Sol / Luna</span>
-      <span class="bz-arch-chip">Claude Opus 5.5 / Fable 5.1 / Sonnet 5</span>
-      <span class="bz-arch-chip">Gemini 4 Argon / 3.8 Flash</span>
+      <span class="bz-arch-chip">GPT-6 / 6.1 / 6.2 / 6.3</span>
+      <span class="bz-arch-chip">Claude Opus 5.6 / Sonnet 5.6 / Fable 5.2</span>
+      <span class="bz-arch-chip">Gemini 4 Carbon / Hydrogen / Neon, Gemini Helium</span>
       <span class="bz-arch-chip">Grok 4.7</span>
-      <span class="bz-arch-chip">MAI-Code-1.1-Flash</span>
+      <span class="bz-arch-chip">Kimi K3.1 Pro</span>
+      <span class="bz-arch-chip">MAI Code 2 / Code 2 Flash</span>
       <span class="bz-arch-chip-note">Users pick per session (plan-dependent); Business and Enterprise admins control availability through model policies</span>
     </div>
   </div>
@@ -233,11 +236,59 @@ Copilot Workspace, the GitHub Next technical preview that planned multi-file cha
 
 ---
 
+## Models and policy changes, November and December 2026
+
+This section covers what GitHub's changelog announced between 9 November and 21 December 2026, read on 31 December 2026.
+
+**New models.** Each was announced as generally available unless marked otherwise; GitHub's MAI Code 2 post does not use either label, though GitHub's supported-models table, checked 1 January 2027, lists both MAI models as GA. GitHub bills them under usage-based billing, the third-party models at the provider's list price.
+
+| Model | Date | Plans | Notes |
+|---|---|---|---|
+| Claude Fable 5.2 | 9 Nov 2026 | Pro+, Max, Business, Enterprise | Off by default; requires data retention by default |
+| Gemini 4 Carbon | 10 Nov 2026 | Pro+, Max, Business, Enterprise | Suggested alternative to Gemini 4 Argon |
+| Gemini 4 Hydrogen | 13 Nov 2026 | Pro, Pro+, Max, Business, Enterprise | Suggested alternative to Gemini 3.8 Flash |
+| GPT-6.2 Astra, GPT-6.2 Sol | 17 Nov 2026 | Pro+, Max, Business, Enterprise | |
+| MAI Code 2 | 17 Nov 2026 | Pro, Pro+, Max, Business, Enterprise | Microsoft's own coding model; the changelog gives no GA or preview label, GitHub's supported-models table lists it as GA; see [Microsoft's MAI models](/news/microsoft-mai-models/) |
+| MAI Code 2 Flash | 17 Nov 2026 | Pro, Pro+, Max, Business, Enterprise; the changelog adds Free and Student, where GitHub's documentation gives model access through Auto model selection only | Listed as GA in GitHub's supported-models table; suggested alternative to the MAI-Code-1.1-Flash cloud model |
+| Gemini 4 Neon | 18 Nov 2026 | Pro+, Max, Business, Enterprise | |
+| GPT-6.3 Astra | 11 Dec 2026 | Pro+, Max, Business, Enterprise | GitHub says it "caught nearly twice as many real issues as GPT-6.1 Sol" in code review, with no counts or method published |
+| Kimi K3.1 Pro | 15 Dec 2026 | Pro, Pro+, Max, Business, Enterprise | Open-weight, hosted by GitHub on Fireworks AI; metered in AI Credits at Moonshot AI's per-token list rates; off by default on Business and Enterprise; not on annual subscriptions that still use premium requests |
+| Gemini Helium | 18 Dec 2026 | Pro, Pro+, Max, Business, Enterprise | Not on annual subscriptions that still use premium requests |
+| Claude Opus 5.6 | 21 Dec 2026 | Pro+, Max, Business, Enterprise | Requires data retention by default; off by default except in enterprises enrolled in zero data retention |
+| Claude Sonnet 5.6 | 21 Dec 2026 | Pro, Pro+, Max, Business, Enterprise | Normal default model enablement |
+| GPT-Ada | 21 Dec 2026 | Private preview, a select group of Business and Enterprise customers | Access through the GitHub account team |
+
+**Three deprecation waves are done, plus one single-model retirement.** The 16 November and 14 December waves applied "across most GitHub Copilot experiences", the 30 November retirement and the 18 December wave "across all GitHub Copilot experiences". GitHub posted the 14 December wave on 15 December.
+
+| Model | Deprecated | Suggested alternative |
+|---|---|---|
+| Claude Opus 4.8 | 16 Nov 2026 | Claude Opus 5.5 |
+| Claude Opus 5 | 16 Nov 2026 | Claude Opus 5.5 |
+| GPT-5.6 Terra | 16 Nov 2026 | GPT-6.1 Sol or GPT-6 Luna |
+| Claude Opus 4.8 (fast) | 30 Nov 2026 | Latest Claude Opus model |
+| Claude Fable 5 | 14 Dec 2026 | Claude Fable 5.2 |
+| Claude Haiku 4.5 | 14 Dec 2026 | Claude Haiku 5.5 |
+| Gemini 3.8 Flash | 14 Dec 2026 | Gemini 4 Hydrogen |
+| Gemini 4 Argon | 14 Dec 2026 | Gemini 4 Carbon |
+| Grok 4.6 | 14 Dec 2026 | Grok 4.7 |
+| Kimi K3 | 18 Dec 2026 | Kimi K3.1 Pro |
+| MAI-Code-1.1-Flash (cloud model) | 18 Dec 2026 | MAI Code 2 Flash |
+
+Exceptions, in GitHub's words: Claude Opus 4.8 "is still available to individual GitHub Copilot subscribers on annual plans", and "Claude Haiku 4.5 remains available to individual GitHub Copilot subscribers on annual plans." Claude Opus 5 left the model picker but "remains available for runtime refusal fallback through existing authorized access." Kimi K3 was first listed for 14 December and moved to 18 December. GitHub retired Claude Opus 4.8 (fast) after "Anthropic's decision to end access to the model". The MAI-Code-1.1-Flash retirement covers the cloud model only: GitHub says the local model stays available to Windows users with an NVIDIA GPU, installed from the Copilot app or Copilot CLI. On Business and Enterprise, GitHub says the suggested alternatives for the November and 14 December retirements are switched on under default model enablement unless an administrator has turned that default off. For the 18 December wave it says administrators "may need to enable access", and Kimi K3.1 Pro is off by default on those plans. Any workflow, policy or eval pinned to a model in the table has lost it on most Copilot surfaces.
+
+**VS Code retires the Local harness in February 2027 (announced 16 November 2026).** VS Code 1.146 deprecates the Local harness for Copilot agent sessions, and "The Local harness will be removed in February 2027." The replacement, the Microsoft Copilot harness, is built into VS Code and has been the default for new sessions since VS Code 1.143. The enterprise-managed setting `vscode.temporaryDefaultToLocalHarness` goes away with the Local harness, so keeping it set will not keep Local. Before February, administrators should check their workflows, permission controls and sandbox configuration on the Copilot harness. GitHub notes that selecting the Copilot harness does not turn on sandboxing by itself, and that customizations may not all convert automatically.
+
+**GitHub Enterprise Server accounts in the Copilot app (13 November 2026).** GHES support in the GitHub Copilot app "was previously an opt-in preview, and is now generally available", from app version 1.2.0. You sign in with a GitHub.com or GHE.com account first, then add the GHES account under Settings. "Cloud sessions aren't available for GHES."
+
+**CVE-2026-132567: Copilot CLI on Windows (8 December 2026).** Microsoft published CVE-2026-132567, "GitHub Copilot Remote Code Execution Vulnerability", for GitHub Copilot CLI for Windows. It is an uncontrolled search path element (CWE-427) that, in Microsoft's words, "allows an unauthorized attacker to execute code locally." Microsoft rates it Important, CVSS 3.1 7.8, says customer action is required, and names Copilot CLI 1.0.60 as the fixed build. That release, published on 5 June 2026, includes the line "On Windows, executables are no longer discovered in the working directory when invoking by bare name". Microsoft does not say which line of the release notes is the fix; this one matches the weakness class. By our arithmetic the CVE came out 186 days after the fixed release. If you run Copilot CLI on Windows, make sure it is 1.0.60 or later.
+
+**Decision models in the Copilot SDK and Copilot CLI (12 December 2026, public preview).** GitHub's changelog says agents and automation often need fast classification or routing calls, such as whether an issue needs escalation, which tool or workflow to pick, or how to score an output, "without spending a full chat turn". Decision models "answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass". In the Copilot SDK, the `decisions.ask` RPC asks up to 32 structured questions over shared context in one request, and `models.list` shows the available decision models, "including gpt-6-luna-decisions and microsoft-decision-1-1". In the noninteractive Copilot CLI, `copilot -p` takes a `--decision` option (boolean or multiple-choice), uses piped standard input as the shared context, and returns concise text or JSONL for scripts, skills and workflows. The preview is open on all Copilot plans, but only in the SDK and the noninteractive CLI: decision models "are not available in interactive clients or model pickers", which is why they are not in the model table above. The post gives no price, no AI Credit or premium-request rate and no minimum CLI or SDK version (read 1 January 2027). Microsoft announced a routing model called Decision-1.1 at Ignite on 17 November ([Microsoft Ignite 2026](/news/microsoft-ignite-2026/)); GitHub's post says nothing more about `microsoft-decision-1-1`. For the pattern, see [model tier routing](/patterns/model-tier-routing/).
+
 ## Models and policy changes, October 2026
 
 This section covers what GitHub announced between 13 and 19 October 2026. Earlier waves (1 September and 2 October) are in the changelog posts listed under Sources.
 
-**Gemini 4 Argon is generally available (13 October 2026).** GitHub's changelog: "Gemini 4 Argon, Google's newest frontier model, is now generally available in GitHub Copilot." It is available to Copilot Pro+, Max, Business and Enterprise users, in VS Code, Visual Studio, Copilot CLI, JetBrains IDEs, Xcode and Eclipse, with a gradual rollout, and "is billed at provider list pricing under usage-based billing." GitHub's claim that it "solved more tasks than previous Gemini models on every coding benchmark" is GitHub's, with no figures published. Google's own list price is $2 / $10 per MTok until 30 November 2026 and $4 / $20 from 1 December; see [Gemini 4 Argon](/news/gemini-4-argon/).
+**Gemini 4 Argon is generally available (13 October 2026).** GitHub's changelog: "Gemini 4 Argon, Google's newest frontier model, is now generally available in GitHub Copilot." It is available to Copilot Pro+, Max, Business and Enterprise users, in VS Code, Visual Studio, Copilot CLI, JetBrains IDEs, Xcode and Eclipse, with a gradual rollout, and "is billed at provider list pricing under usage-based billing." GitHub's claim that it "solved more tasks than previous Gemini models on every coding benchmark" is GitHub's, with no figures published. Google's own list price is $2 / $10 per MTok until 30 November 2026 and $4 / $20 from 1 December; see [Gemini 4 Argon](/news/gemini-4-argon/). **Update, 31 December 2026:** GitHub deprecated Gemini 4 Argon on 14 December 2026, with Gemini 4 Carbon as the suggested alternative.
 
 **The 19 October wave is done.** On 19 October 2026 GitHub deprecated these models "across most GitHub Copilot experiences", as announced on 18 September:
 
@@ -250,7 +301,7 @@ This section covers what GitHub announced between 13 and 19 October 2026. Earlie
 | GPT-5 mini | 19 Oct 2026 | GPT-6 Luna |
 | Grok 4.5 | 19 Oct 2026 | Grok 4.7 |
 
-**Next wave: 16 November 2026.** Announced on 15 October, across all Copilot experiences:
+**The 16 November 2026 wave is done.** Announced on 15 October and carried out on 16 November "across most GitHub Copilot experiences" (see the section above):
 
 | Model | Deprecation date | Suggested alternative |
 |---|---|---|
@@ -269,9 +320,9 @@ One exception, in GitHub's words: "Claude Opus 4.8 will remain available to indi
 **Copilot Enterprise** is the tier aimed at large organisations on GitHub Enterprise Cloud. Key additions over the Business tier:
 
 - **Repository indexing:** Copilot builds a semantic index of your entire GitHub organisation. Chat questions can draw on code from repos you do not have open locally.
-- **Model policies:** Admins control which models users can pick. Under "default model enablement", new models are switched on automatically unless an admin has turned off the global default or disabled that model. Claude Fable 5.1 is the exception: it is off by default because it requires data retention. Options span GPT-6, Claude, Gemini, Grok and MAI models, depending on your organisation's preference or data residency requirements. See [OpenAI API](/tools/openai-api/), [Claude Anthropic](/tools/claude-anthropic/), and [Google Gemini](/tools/google-gemini/) for the current lineups.
+- **Model policies:** Admins control which models users can pick. Under "default model enablement", new generally available models are switched on automatically unless an admin has turned off the global default or disabled that model. GitHub's documentation lists the models outside that default, which are disabled by default whatever the policy setting: pre-GA models; open-weight models such as Kimi K3.1 Pro (15 December 2026), which GitHub asks administrators to review against their security, compliance and data governance requirements first; Claude Fable 5.1 and Claude Fable 5.2 (9 November 2026), which GitHub's data retention agreement does not cover (GitHub says Anthropic retains prompts and outputs from these models by default); Claude Opus 5.6 (21 December 2026), which follows the default only in enterprises approved for zero data retention; and, in enterprises that restrict models to data-resident or FedRAMP-compliant ones, any model outside those policies. Options span GPT-6, Claude, Gemini, Grok, Kimi and MAI models, depending on your organisation's preference or data residency requirements. See [OpenAI API](/tools/openai-api/), [Claude Anthropic](/tools/claude-anthropic/), and [Google Gemini](/tools/google-gemini/) for the current lineups.
 - **Copilot cloud agent:** Background, multi-file task completion starting from an issue or the agents panel (described above); on Business and Enterprise an admin enables it by policy.
-- **Custom completion models (unconfirmed):** GitHub previously previewed completion models fine-tuned on an organisation's private code. The feature does not appear in GitHub's current plan documentation (checked 25 September 2026), so confirm availability with GitHub before planning around it.
+- **Custom completion models (unconfirmed):** GitHub previously previewed completion models fine-tuned on an organisation's private code. The feature does not appear in GitHub's current plan documentation (checked 25 September and again 31 December 2026), so confirm availability with GitHub before planning around it.
 - **Admin controls:** Usage dashboards show which developers are using Copilot, how frequently, and how many suggestions they accept. Seat assignment and policy management are centralised.
 - **Content exclusions:** Exclude specific files or directories from Copilot's context, for example secrets files, generated code, or licensed third-party source.
 - **IP indemnity:** Microsoft provides legal indemnification if Copilot-generated code is found to infringe a copyright claim (Business and Enterprise tiers).
@@ -289,25 +340,26 @@ One exception, in GitHub's words: "Claude Opus 4.8 will remain available to indi
 | **Max** | $100/month | High-volume individuals: priority access to premium models, 10,000 base + 10,000 flex AI credits per month |
 | **Business** | $19/seat/month | Organisations: 1,900 AI credits per user per month, admin controls, policy management, IP indemnity |
 | **Enterprise** | $39/seat/month | GitHub Enterprise Cloud customers: 3,900 AI credits per user per month, priority access to premium models, enterprise-grade controls |
+| **Copilot access** | $0 with a GitHub Enterprise Cloud licence; $10/user/month standalone | For eligible enterprises, with the same feature and model eligibility as Enterprise. No included AI credits, metered usage billed separately, priority access to premium models. GitHub's plan documentation does not say when this option launched |
 
-Prices in USD from GitHub's plan documentation, checked 25 September 2026. Copilot is not available for GitHub Enterprise Server. Usage beyond a plan's GitHub AI Credits is billed under usage-based billing, so treat the seat price as a floor, not a total. The September billing changes are listed below.
+Prices in USD from GitHub's plan documentation, checked 31 December 2026; the plan prices are unchanged since our 25 September check. The documentation still says "Copilot is not currently available for GitHub Enterprise Server." Since 13 November 2026, though, the GitHub Copilot app (1.2.0 and later) can add GHES accounts, without cloud sessions; see above. Usage beyond a plan's GitHub AI Credits is billed under usage-based billing, so treat the seat price as a floor, not a total. The September billing changes are listed below.
 
 **Doe v. GitHub: Ninth Circuit affirms dismissal of the DMCA claims (16 September 2026).** In the long-running suit by anonymous open-source developers against GitHub and OpenAI, a unanimous Ninth Circuit panel upheld the dismissal of claims under DMCA §1202. The court held that Copilot and Codex create new works rather than copies from which copyright management information was stripped. Judge Eric Miller wrote that the court declined "to transform run-of-the-mill copyright infringement claims into DMCA claims." The ruling does not settle whether Copilot output can infringe copyright. The panel expressly left ordinary infringement claims open and found the plaintiffs had standing. For buyers, the practical takeaway is unchanged: keep Copilot's duplicate-detection filter on and rely on the IP indemnity terms in Business and Enterprise contracts, since ordinary copyright risk still exists. Full writeup: [Doe v. GitHub at the Ninth Circuit](/news/doe-v-github-ninth-circuit/).
 
 ## Copilot vs alternatives
 
-| | GitHub Copilot | Cursor | Devin Desktop (formerly Windsurf/Codeium) | Amazon Q Developer (formerly CodeWhisperer) |
+| | GitHub Copilot | Cursor (now Grok Build) | Devin Desktop (formerly Windsurf/Codeium) | Amazon Q Developer (formerly CodeWhisperer) |
 |---|---|---|---|---|
 | **IDE support** | VS Code, JetBrains, Vim, GitHub.com | VS Code fork (Cursor IDE only) | VS Code fork | VS Code, JetBrains, Visual Studio, CLI |
 | **Multi-file editing** | Agent mode (IDE), cloud agent (GitHub.com) | Composer and Agent (local, all tiers) | Cascade agent | Agentic coding in IDE and CLI |
 | **Codebase context** | Repo index (Enterprise), open tabs (all) | Full local codebase index (all tiers) | "Fast context" (per Devin plans page) | Workspace context |
 | **PR review** | Yes, native GitHub integration | Yes (Bugbot) | Not documented | Not documented |
 | **Enterprise admin controls** | Yes, usage dashboards, seat management | Yes (Teams, Enterprise) | Yes (Teams, Enterprise) | Yes, IAM Identity Center integration (Pro) |
-| **Model choice** | GPT-6, Claude, Gemini, Grok, MAI (plan-dependent) | GPT-5.6, Claude, Gemini, Grok (all paid tiers) | OpenAI, Claude, Gemini, SpaceXAI, open models, SWE-2 | Claude models |
-| **Price per seat (USD/month)** | Free / $10 / $39 / $100 / $19 / $39 | Free / $20 / $60 / $200; Teams $40 | Free / $20 / $200; Teams $80 + $40 per seat | Free / $19 (Pro) |
+| **Model choice** | GPT-6, Claude, Gemini, Grok, Kimi, MAI (plan-dependent) | Grok and Composer models; third-party models (Claude, GPT-6, Gemini, Meta Muse) on Premium and above only, billed at API list price, none on Free or Plus; legacy Pro, Pro+, Ultra and Teams plans include them through the Other Models pool | Frontier models from "OpenAI, Claude, Gemini, and SpaceXAI" (Devin's wording), open models, SWE-2 | Claude models |
+| **Price per seat (USD/month)** | Free / $10 / $39 / $100 / $19 / $39 | Grok plans: Free / $8 / $30 / $100 / $200; Cursor's old plans continue as legacy plans for existing customers | Free / $20 / $200; Teams $80 flat | Free / $19 (Pro) |
 | **Best for** | GitHub-native teams, PR-centric workflows | Multi-file refactors in local IDE | Teams also using Cognition's Devin agents | AWS-native teams |
 
-Amazon CodeWhisperer was folded into **Amazon Q Developer**; AWS also sells a separate agentic IDE, **Kiro** (Free, then $20 to $200 per user per month). Codeium renamed itself Windsurf, and windsurf.com now redirects to Cognition's Devin Desktop.
+Amazon CodeWhisperer was folded into **Amazon Q Developer**; AWS also sells a separate agentic IDE, **Kiro** (Free, then $20 to $200 per user per month). Codeium renamed itself Windsurf, and windsurf.com now redirects to Cognition's Devin Desktop. Devin's Teams plan is now a flat $80 a month with shared on-demand credits for up to 100 members, where this table earlier showed $80 plus $40 per seat; Devin's pricing page does not say when that changed. Cursor became the Grok Build desktop app on 30 November 2026, after SpaceX completed its acquisition of Cursor in August, and cursor.com/pricing now redirects to grok.com/pricing. New seats are Grok plans with one usage pool; Cursor's Hobby, Start, Pro, Pro+, Ultra and Teams Standard and Premium seats continue for existing customers and "keep working as they are, with two monthly usage pools and on-demand usage." See [Cursor is now Grok Build](/news/cursor-becomes-grok-build/).
 
 ---
 
@@ -319,7 +371,7 @@ Amazon CodeWhisperer was folded into **Amazon Q Developer**; AWS also sells a se
 
 **You need to avoid GitHub vendor lock-in.** Copilot's strongest features, PR review, repository indexing and the cloud agent, are GitHub-specific. If your organisation uses GitLab, Bitbucket, or Azure DevOps as its primary SCM, Copilot's GitHub-native advantages do not apply.
 
-**Model choice flexibility matters more than ecosystem depth.** Copilot now has a model picker on individual plans too, but access is tiered: GPT-6 Astra, GPT-6 Sol, Claude Opus 5.5 and Claude Fable 5.1 need Pro+ or higher, while Pro gets GPT-6 Luna, Grok 4.7 and Gemini 3.8 Flash. Gemini 4 Argon is Pro+, Max, Business and Enterprise only. Premium models bill under usage-based billing. If you want the widest menu on the cheapest paid tier, compare Cursor's model list and usage pools before committing.
+**Model choice flexibility matters more than ecosystem depth.** Copilot now has a model picker on individual plans too, but access is tiered: GPT-6 Astra, GPT-6 Sol, Claude Opus 5.5 and Claude Fable 5.1 need Pro+ or higher, and so do GPT-6.2 Astra and Sol, GPT-6.3 Astra, Claude Opus 5.6, Claude Fable 5.2, Gemini 4 Carbon and Gemini 4 Neon. Pro gets GPT-6 Luna and Grok 4.7, and since November and December also MAI Code 2, Gemini 4 Hydrogen, Kimi K3.1 Pro, Gemini Helium and Claude Sonnet 5.6. GitHub's changelog puts MAI Code 2 Flash on every plan, Free and Student included, though the plan documentation lists Free and Student as "Auto model selection only". GitHub's supported-models page lists MAI Code 2 Flash among the models Auto can choose from, but does not say whether Auto uses it on Free and Student. Premium models bill under usage-based billing. If model choice decides it, compare Grok Build (formerly Cursor), where third-party models need the $30 Premium plan or above and are billed at API list price.
 
 **You are primarily a solo developer on a tight budget.** The free tier covers light use. Devin Desktop (formerly Windsurf) advertises unlimited Tab completions on its free plan, and Amazon Q Developer's free tier includes 50 agentic requests a month. Compare those before paying for Copilot Pro if cost is the primary constraint.
 
@@ -334,8 +386,10 @@ Amazon CodeWhisperer was folded into **Amazon Q Developer**; AWS also sells a se
 - [Copilot Chat slash commands](https://docs.github.com/en/copilot/using-github-copilot/asking-github-copilot-questions-in-your-ide): full reference for `/explain`, `/fix`, `/tests`, `/doc`, and context variables
 - [GitHub Copilot in the CLI](https://docs.github.com/en/copilot/github-copilot-in-the-cli/about-github-copilot-in-the-cli): `gh copilot suggest` and `gh copilot explain` reference
 - [What is vibe coding](/basics/what-is-vibe-coding/): how AI coding tools change the development workflow and what skills still matter
-- [Cursor AI](/tools/cursor-ai/): the main alternative to Copilot for multi-file, locally-indexed AI editing
-- [OpenAI API](/tools/openai-api/): the current GPT-5.6 lineup that powers Copilot Chat
+- [Cursor AI](/tools/cursor-ai/): the main alternative to Copilot for multi-file, locally-indexed AI editing, now sold as Grok Build
+- [OpenAI API](/tools/openai-api/): the GPT-6 models offered in Copilot
+- [Microsoft's MAI models](/news/microsoft-mai-models/): where MAI Code 2 and MAI Code 2 Flash come from
+- [Plugin4Shell](/news/plugin4shell-coding-agents-rce/): the September 2026 plugin flaw report that covered Copilot alongside Claude Code, Codex and Gemini CLI
 
 ## Sources
 
@@ -363,7 +417,35 @@ Amazon CodeWhisperer was folded into **Amazon Q Developer**; AWS also sells a se
 22. GitHub Changelog, 15 October 2026, "Upcoming deprecation of selected GitHub Copilot models in mid-November" (16 November wave): [https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november](https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november)
 23. GitHub Changelog, 19 October 2026, "GitHub Copilot models deprecated on October 19, 2026": [https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026](https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026)
 24. GitHub Changelog, 15 October 2026, "Agentic autofix for code scanning alerts general availability": [https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability](https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability)
-21. GitHub Docs, "Plans for GitHub Copilot" (plan prices and AI credit allowances), checked 25 September 2026: [https://docs.github.com/en/copilot/get-started/plans](https://docs.github.com/en/copilot/get-started/plans)
-22. GitHub Docs, "About GitHub Copilot cloud agent": [https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)
-23. AWS, Amazon Q Developer pricing (Free, Pro $19/user/month), checked 26 September 2026: [https://aws.amazon.com/q/developer/pricing/](https://aws.amazon.com/q/developer/pricing/); Kiro pricing: [https://kiro.dev/pricing/](https://kiro.dev/pricing/)
-24. Devin plans and pricing (windsurf.com redirects to Devin Desktop), checked 26 September 2026: [https://windsurf.com/pricing](https://windsurf.com/pricing)
+25. GitHub Docs, "Plans for GitHub Copilot" (plan prices, AI credit allowances, Copilot access and the GHES statement), checked 31 December 2026: [https://docs.github.com/en/copilot/get-started/plans](https://docs.github.com/en/copilot/get-started/plans)
+26. GitHub Docs, "About GitHub Copilot cloud agent": [https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)
+27. AWS, Amazon Q Developer pricing (Free, Pro $19/user/month), checked 31 December 2026: [https://aws.amazon.com/q/developer/pricing/](https://aws.amazon.com/q/developer/pricing/); Kiro pricing: [https://kiro.dev/pricing/](https://kiro.dev/pricing/)
+28. Devin plans and pricing (windsurf.com/pricing redirects to devin.ai/pricing), checked 31 December 2026: [https://devin.ai/pricing](https://devin.ai/pricing)
+29. GitHub Changelog index (github.blog/changelog now redirects to blog.github.com/changelog), read 31 December 2026: [https://blog.github.com/changelog/](https://blog.github.com/changelog/)
+30. GitHub Changelog, 9 November 2026, "Claude Fable 5.2 in GitHub Copilot": [https://blog.github.com/changelog/2026-11-09-claude-fable-5-2-in-github-copilot/](https://blog.github.com/changelog/2026-11-09-claude-fable-5-2-in-github-copilot/)
+31. GitHub Changelog, 10 November 2026, "Gemini 4 Carbon in GitHub Copilot": [https://blog.github.com/changelog/2026-11-10-gemini-4-carbon-in-github-copilot/](https://blog.github.com/changelog/2026-11-10-gemini-4-carbon-in-github-copilot/)
+32. GitHub Changelog, 13 November 2026, "Gemini 4 Hydrogen in GitHub Copilot": [https://blog.github.com/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/](https://blog.github.com/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/)
+33. GitHub Changelog, 13 November 2026, "GitHub Enterprise Server support in the GitHub Copilot app": [https://blog.github.com/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/](https://blog.github.com/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/)
+34. GitHub Changelog, 16 November 2026, "GitHub Copilot models deprecated on November 16, 2026": [https://blog.github.com/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/](https://blog.github.com/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/)
+35. GitHub Changelog, 16 November 2026, "VS Code retires the Local harness in February 2027": [https://blog.github.com/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/](https://blog.github.com/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/)
+36. GitHub Changelog, 17 November 2026, "MAI Code 2 and MAI Code 2 Flash in GitHub Copilot": [https://blog.github.com/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/](https://blog.github.com/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/)
+37. GitHub Changelog, 17 November 2026, "OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available": [https://blog.github.com/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/](https://blog.github.com/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/)
+38. GitHub Changelog, 18 November 2026, "Gemini 4 Neon in GitHub Copilot": [https://blog.github.com/changelog/2026-11-18-gemini-4-neon-in-github-copilot/](https://blog.github.com/changelog/2026-11-18-gemini-4-neon-in-github-copilot/)
+39. GitHub Changelog, 11 December 2026, "GPT-6.3 Astra in GitHub Copilot": [https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
+40. GitHub Changelog, 15 December 2026, "GitHub Copilot models deprecated on December 14, 2026": [https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)
+41. GitHub Changelog, 15 December 2026, "Kimi K3.1 Pro is now available in GitHub Copilot": [https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
+42. GitHub Changelog, 18 December 2026, "Gemini Helium in GitHub Copilot": [https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
+43. GitHub Changelog, 18 December 2026, "GitHub Copilot models deprecated on December 18, 2026": [https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)
+44. GitHub Changelog, 21 December 2026, "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot": [https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)
+45. GitHub Changelog, 21 December 2026, "GPT-Ada is now in private preview for GitHub Copilot": [https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
+46. Microsoft Security Response Center, CVE-2026-132567, "GitHub Copilot Remote Code Execution Vulnerability" (8 December 2026; affected product, score and fixed build read from the MSRC update guide API, fetched 31 December 2026): [https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567)
+47. GitHub, Copilot CLI v1.0.60 release notes (5 June 2026), the fixed build MSRC names: [https://github.com/github/copilot-cli/releases/tag/v1.0.60](https://github.com/github/copilot-cli/releases/tag/v1.0.60)
+48. Grok, "Cursor is now Grok Build" (30 November 2026): [https://grok.com/news/cursor-is-now-grok-build](https://grok.com/news/cursor-is-now-grok-build)
+49. Grok pricing (target of the cursor.com/pricing redirect), fetched 31 December 2026 and 1 January 2027: [https://grok.com/pricing](https://grok.com/pricing)
+50. Grok Build docs, models and pricing (target of the cursor.com/docs/models-and-pricing redirect; no date on the page), fetched 31 December 2026 and 1 January 2027: [https://docs.grok.com/build/agents-window/models-and-pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
+51. GitHub Changelog, 17 November 2026, "Upcoming deprecation of MAI-Code-1.1-Flash in December" (cloud model retired, local model kept): [https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/](https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/)
+52. GitHub Changelog, 30 November 2026, "Claude Opus 4.8 (fast) deprecated on November 30, 2026": [https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/](https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)
+53. GitHub Docs, "Supported AI models in GitHub Copilot" (release status, models for Auto model selection, models per plan, the note that Free and Student reach models through Auto only, and the models outside default enablement), checked 1 January 2027: [https://docs.github.com/en/copilot/reference/ai-models/supported-models](https://docs.github.com/en/copilot/reference/ai-models/supported-models)
+54. Grok Build docs, "Legacy Grok Build plans" (which legacy plans include the Other Models pool), fetched 1 January 2027: [https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans)
+55. GitHub Changelog, 12 December 2026, "Decision models in GitHub Copilot" (public preview in the Copilot SDK and noninteractive Copilot CLI), read 1 January 2027: [https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
+56. Copilot SDK repository, the documentation the changelog post links to: [https://github.com/microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk)

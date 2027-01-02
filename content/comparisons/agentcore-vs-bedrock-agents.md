@@ -1,5 +1,5 @@
 ---
-title: "AWS AgentCore vs Bedrock Agents - When to Use Which AWS Agent Runtime"
+title: "AWS AgentCore vs Bedrock Agents: When to Use Which AWS Agent Runtime"
 description: "Architectural and operational differences between Amazon Bedrock AgentCore and Amazon Bedrock Agents, covering runtime model, framework neutrality, identity, memory, and observability."
 date: 2026-05-08
 lastmod: 2026-09-25

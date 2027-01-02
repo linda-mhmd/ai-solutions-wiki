@@ -1,9 +1,9 @@
 ---
 title: "Moonshot AI Announces Kimi K3, a 2.8-Trillion-Parameter Open-Weight Flagship"
-description: "Moonshot AI announced Kimi K3, a 2.8T-parameter mixture-of-experts model with a 1 million token context window and native vision. Open weights are scheduled for 27 July 2026."
+description: "Moonshot AI announced Kimi K3, a 2.8T-parameter mixture-of-experts model with a 1 million token context window and native vision. The open weights, scheduled for 27 July 2026, are now on Hugging Face."
 date: 2026-07-17
-lastmod: 2026-07-17
-last_updated: 2026-07-17
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 categories: [News]
 tags: [moonshot, kimi, open-weights, mixture-of-experts, china, model-release]
 related:
@@ -18,6 +18,8 @@ Moonshot AI announced Kimi K3, its new flagship model, on 16 July 2026. Moonshot
   <img src="/img/ai-machine/filament-sphere-core-notext.png" alt="A glowing orange filament sphere suspended inside a dark concrete chamber, standing in for the core of a large neural network." loading="lazy">
   <figcaption>Kimi K3 is a mixture-of-experts model: 2.8 trillion parameters in total, but only a small fraction light up for any single token.</figcaption>
 </figure>
+
+**Update, 1 January 2027.** The weights are out. On 1 January 2027 the Hugging Face repository `moonshotai/Kimi-K3` is public and not gated, with 119 files and a licence named kimi-k3, and it points to a newer version, Kimi K3.1 Pro. Our [2026 LLM landscape](/comparisons/llm-landscape-2026/) gives 27 July 2026 as the day they were published. The text below is the entry as written on 17 July.
 
 ## What happened
 
@@ -41,7 +43,7 @@ Two cautions keep this honest. First, an announced model is not a shipped one: u
 ## Sources
 
 - Moonshot AI, "Kimi K3" announcement: https://www.kimi.com/blog/kimi-k3
-- Moonshot AI on Hugging Face, Kimi-K3 (upcoming release, weights scheduled 27 July 2026): https://huggingface.co/moonshotai/Kimi-K3
+- Moonshot AI on Hugging Face, Kimi-K3 (an upcoming release with weights scheduled for 27 July 2026 when read on 17 July; public, not gated and with 119 files when read again on 1 January 2027): https://huggingface.co/moonshotai/Kimi-K3
 - Moonshot AI developer platform (API pricing): https://platform.kimi.ai
 
 ## Further reading

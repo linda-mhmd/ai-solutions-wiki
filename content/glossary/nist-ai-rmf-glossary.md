@@ -1,5 +1,5 @@
 ---
-title: "NIST AI RMF - AI Risk Management Framework"
+title: "NIST AI RMF: AI Risk Management Framework"
 description: "The US National Institute of Standards and Technology's voluntary framework for managing risks in AI systems throughout their lifecycle."
 date: 2026-03-28
 categories: [Glossary]

@@ -1,5 +1,5 @@
 ---
-title: "Amazon Lookout for Vision - Visual Anomaly Detection"
+title: "Amazon Lookout for Vision: Visual Anomaly Detection"
 description: "Amazon Lookout for Vision was an AWS visual inspection service. AWS ended support on 31 October 2025. Use SageMaker AI or Amazon Bedrock instead."
 date: 2026-03-28
 categories: [Tools]

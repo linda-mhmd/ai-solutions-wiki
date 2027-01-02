@@ -1,0 +1,41 @@
+{{- /* The community programs with their status worked out for the day the site is built.
+       Input: the data file (hugo.Data.programs.programs). Returns its items.
+
+       A fact changes only when its entry is read again, but the site is rebuilt every day. An
+       entry whose page gives a firm window carries when.opens and when.closes (dates as the page
+       states them), so the shown status does not go stale between two readings:
+         * after when.closes: "Window closed", with a note giving the date; or "opens in windows"
+           when when.repeats is set, because the program's page says the program comes back;
+         * from the day after when.opens until when.closes, an entry that opens in windows shows
+           as open (the page may not say at what time of day it opens);
+         * when.opens with no when.closes: open for 60 days, then "Status unclear" until the entry
+           is read again.
+       Used by the list page, programs.json and the start page, so all three always agree. */ -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $out := slice -}}
+{{- range .items -}}
+  {{- $p := . -}}
+  {{- with .when -}}
+    {{- $o := "" -}}{{- with .opens -}}{{- $o = (time.AsTime .).Format "2006-01-02" -}}{{- end -}}
+    {{- $c := "" -}}{{- with .closes -}}{{- $c = (time.AsTime .).Format "2006-01-02" -}}{{- end -}}
+    {{- if and $c (lt $c $today) (in (slice "open" "periodic" "closed") $p.status) -}}
+      {{- $day := (time.AsTime $c).Format "2 January 2006" -}}
+      {{- if .repeats -}}
+        {{- $note := printf "The window on the program's page closed on %s. The page says the program comes back, but gave no next window when this entry was checked." $day -}}
+        {{- $p = merge $p (dict "status" "periodic" "status_note" $note "window_closed" $c) -}}
+      {{- else -}}
+        {{- $note := printf "The window on the program's page closed on %s; the page does not say whether another opens." $day -}}
+        {{- $p = merge $p (dict "status" "closed" "status_note" $note "window_closed" $c) -}}
+      {{- end -}}
+    {{- else if and $o (lt $o $today) (eq $p.status "periodic") (or (not $c) (ge $c $today)) -}}
+      {{- if or $c (ge (((time.AsTime $o).AddDate 0 0 60).Format "2006-01-02") $today) -}}
+        {{- $p = merge $p (dict "status" "open") -}}
+      {{- else -}}
+        {{- $note := printf "The program's page said applications open on %s and gave no closing date. That was more than 60 days ago, and the entry has not been read again since." ((time.AsTime $o).Format "2 January 2006") -}}
+        {{- $p = merge $p (dict "status" "unclear" "status_note" $note) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = $out | append $p -}}
+{{- end -}}
+{{- return $out -}}

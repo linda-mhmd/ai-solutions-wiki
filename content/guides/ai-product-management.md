@@ -1,5 +1,5 @@
 ---
-title: "AI Product Management - Managing Products with Machine Learning"
+title: "AI Product Management: Managing Products with Machine Learning"
 description: "How product management changes for AI-powered products, covering requirements definition, success metrics, user experience design, and managing uncertainty."
 date: 2026-03-28
 categories: [Guides]

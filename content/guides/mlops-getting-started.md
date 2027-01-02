@@ -1,5 +1,5 @@
 ---
-title: "Getting Started with MLOps - From Notebooks to Production"
+title: "Getting Started with MLOps: From Notebooks to Production"
 description: "A practical guide to adopting MLOps practices, moving ML models from experimental notebooks to reliable, automated production systems."
 date: 2026-03-28
 categories: [Guides]

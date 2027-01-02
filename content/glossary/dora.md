@@ -1,5 +1,5 @@
 ---
-title: "DORA - Digital Operational Resilience Act"
+title: "DORA: Digital Operational Resilience Act"
 description: "EU regulation requiring financial entities to ensure ICT resilience, covering risk management, incident reporting, testing, and third-party provider oversight for AI systems in finance."
 date: 2026-03-28
 categories: [Glossary]

@@ -17,7 +17,7 @@ The NIST AI Risk Management Framework (AI RMF 1.0), published in January 2023, p
 
 ## Framework Structure
 
-The AI RMF is organized around four core functions: Govern, Map, Measure, and Manage. These functions are not sequential -- they operate concurrently and inform each other continuously. The Govern function is foundational and applies across all stages of the AI lifecycle.
+The AI RMF is organized around four core functions: Govern, Map, Measure, and Manage. These functions are not sequential: they operate concurrently and inform each other continuously. The Govern function is foundational and applies across all stages of the AI lifecycle.
 
 ## Govern: Establish the Foundation
 

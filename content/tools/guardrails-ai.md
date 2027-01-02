@@ -1,5 +1,5 @@
 ---
-title: "Guardrails AI - LLM Output Validation"
+title: "Guardrails AI: LLM Output Validation"
 description: "A comprehensive reference for Guardrails AI: validating and structuring LLM outputs, the Guardrails Hub, and integration patterns for reliable AI applications."
 date: 2026-03-28
 categories: [Tools]

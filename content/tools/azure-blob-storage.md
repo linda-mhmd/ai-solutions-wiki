@@ -1,5 +1,5 @@
 ---
-title: "Azure Blob Storage - Scalable Object Storage for AI Workloads"
+title: "Azure Blob Storage: Scalable Object Storage for AI Workloads"
 description: "Azure Blob Storage provides massively scalable object storage for unstructured data, serving as the primary data layer for AI and machine learning pipelines on Microsoft Azure."
 date: 2026-03-28
 categories: [Tools]
@@ -14,7 +14,7 @@ Azure Blob Storage is Microsoft Azure's object storage service designed for stor
 
 Blob Storage organizes data into storage accounts, containers (analogous to S3 buckets), and blobs (individual objects). It supports three blob types: block blobs for text and binary data up to approximately 190 TiB, append blobs optimized for append operations like logging, and page blobs for random read/write operations. For AI workloads, block blobs are the most common type. Azure Data Lake Storage Gen2, built on top of Blob Storage, adds hierarchical namespace support and is the preferred choice for big data analytics scenarios where directory-level operations and fine-grained access control are needed.
 
-The service offers multiple access tiers -- Hot, Cool, Cold, and Archive -- allowing teams to optimize storage costs based on data access frequency. A typical AI pipeline pattern moves raw training data to Cool or Cold storage after initial model training is complete, retains model artifacts in Hot storage for active inference, and archives older model versions. Lifecycle management policies automate these transitions without manual intervention. Blob Storage also integrates tightly with Azure Event Grid, enabling event-driven architectures where a new blob upload triggers downstream processing via Azure Functions or Logic Apps.
+The service offers multiple access tiers (Hot, Cool, Cold, and Archive), allowing teams to optimize storage costs based on data access frequency. A typical AI pipeline pattern moves raw training data to Cool or Cold storage after initial model training is complete, retains model artifacts in Hot storage for active inference, and archives older model versions. Lifecycle management policies automate these transitions without manual intervention. Blob Storage also integrates tightly with Azure Event Grid, enabling event-driven architectures where a new blob upload triggers downstream processing via Azure Functions or Logic Apps.
 
 Official documentation: https://learn.microsoft.com/en-us/azure/storage/blobs/
 

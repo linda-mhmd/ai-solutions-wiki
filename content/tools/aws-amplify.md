@@ -1,5 +1,5 @@
 ---
-title: "AWS Amplify - Full-Stack App Development"
+title: "AWS Amplify: Full-Stack App Development"
 description: "Using AWS Amplify to deploy front-end applications, host static sites, and connect to AWS AI backends."
 date: 2026-03-24
 categories: [Tools]

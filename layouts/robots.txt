@@ -1,10 +1,19 @@
-{{- /* Served at /robots.txt. Hugo renders this because enableRobotsTXT = true. */ -}}
-# AI Solutions Wiki - https://ai-solutions.wiki
+{{- /* Served at /robots.txt. Hugo renders this because enableRobotsTXT = true.
+       Decided on 1 January 2027: open to every search engine and every AI
+       crawler; only /search/ stays closed. */ -}}
+# AI Solutions Wiki, {{ .Site.BaseURL }}
 #
-# Everything is open to crawlers, including AI crawlers. That is deliberate:
-# the site exists to be found and cited. To exclude a specific AI crawler,
-# add a User-agent block for it below (e.g. GPTBot, ClaudeBot, PerplexityBot,
-# Google-Extended, CCBot) with `Disallow: /`.
+# Every crawler is welcome: search engines (Googlebot, Bingbot and all others)
+# and AI crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User,
+# Claude-SearchBot, PerplexityBot, CCBot and all others), and the AI control
+# tokens such as Google-Extended are not restricted either.
+#
+# Only /search/ is closed. Its pages are result lists for typed queries:
+# endless, and without content of their own.
+#
+# For AI agents: {{ .Site.BaseURL }}llms.txt lists the main sections page by page, and
+# {{ .Site.BaseURL }}events/events.json holds the AI events list in one file, and
+# {{ .Site.BaseURL }}community-programs/programs.json the community programs list.
 
 User-agent: *
 Disallow: /search/

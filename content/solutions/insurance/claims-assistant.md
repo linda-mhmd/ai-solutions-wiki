@@ -1,5 +1,5 @@
 ---
-title: "AI Claims Assistant - From Intake to Payout Recommendation"
+title: "AI Claims Assistant: From Intake to Payout Recommendation"
 description: "An AI assistant that guides claims from first notice of loss through evidence gathering, missing information detection, fraud screening, and payout recommendation - with human adjuster sign-off at every decision gate."
 date: 2026-03-24
 categories: [Solutions]

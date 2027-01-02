@@ -1,0 +1,3 @@
+{{- /* One fact of a community program: plain words, an optional exact quote from the program's
+       own page, and the link to that page. Input: dict with text, quote (optional) and url. */ -}}
+<li>{{ .text }}{{ with .quote }} <q class="pg-q">{{ . }}</q>{{ end }}{{ with .url }} <a class="pg-src" href="{{ . }}" rel="noopener external">Source</a>{{ end }}</li>

@@ -1,5 +1,5 @@
 ---
-title: "Railway - Application Hosting Platform"
+title: "Railway: Application Hosting Platform"
 description: "Railway is a platform-as-a-service that auto-detects your framework and deploys it from GitHub in minutes. It removes the AWS/GCP setup complexity for developers who want to ship rather than configure infrastructure."
 date: 2026-05-28
 categories: [Tools]

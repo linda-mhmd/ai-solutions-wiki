@@ -1,5 +1,5 @@
 ---
-title: "Grafana - Open-Source Observability Dashboards"
+title: "Grafana: Open-Source Observability Dashboards"
 description: "Grafana is an open-source analytics and interactive visualization platform for monitoring data from Prometheus, Elasticsearch, InfluxDB, and dozens of other sources."
 date: 2026-03-28
 categories: [Tools]

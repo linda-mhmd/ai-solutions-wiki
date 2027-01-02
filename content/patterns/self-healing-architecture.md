@@ -1,5 +1,5 @@
 ---
-title: "Self-Healing Architecture - AI-Powered Automated Recovery"
+title: "Self-Healing Architecture: AI-Powered Automated Recovery"
 description: "Using AI to detect, diagnose, and automatically remediate infrastructure and application failures without human intervention."
 date: 2026-03-28
 categories: [Patterns]

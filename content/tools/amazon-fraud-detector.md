@@ -1,5 +1,5 @@
 ---
-title: "Amazon Fraud Detector - ML-Based Fraud Prevention"
+title: "Amazon Fraud Detector: ML-Based Fraud Prevention"
 description: "Amazon Fraud Detector: ML fraud scoring with rules. Closed to new customers since November 2025 and in maintenance mode. Plan a migration."
 date: 2026-03-28
 categories: [Tools]

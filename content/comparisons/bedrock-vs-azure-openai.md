@@ -1,5 +1,5 @@
 ---
-title: "Amazon Bedrock vs Azure OpenAI - Which to Choose?"
+title: "Amazon Bedrock vs Azure OpenAI: Which to Choose?"
 description: "A practical comparison of Amazon Bedrock and Azure OpenAI Service for enterprise AI deployments, covering model selection, pricing, compliance, and integration."
 date: 2026-03-24
 last_verified: 2026-09-25

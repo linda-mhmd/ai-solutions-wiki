@@ -13,8 +13,9 @@ related:
   - /glossary/ai-washing
   - /glossary/slopsquatting
   - /glossary/workslop
-last_updated: 2026-10-28
-lastmod: 2026-10-28
+  - /glossary/slopaganda
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 ---
 
 AI slop is digital content of low quality that is produced in quantity by means of generative artificial intelligence. The term carries a pejorative connotation, similar to spam. Merriam-Webster selected "slop" as its 2025 Word of the Year, and the American Dialect Society made the same choice, reflecting how the word entered mainstream vocabulary as AI-generated content flooded social media, search results, and online publishing.
@@ -97,6 +98,7 @@ Using AI as a drafting tool, then reviewing and refining the output, is a workfl
 - [Model collapse](/glossary/model-collapse/): what happens when AI trains on AI-generated content - progressive quality degradation.
 - [Dead internet theory confirmed](/news/dead-internet-theory-confirmed-2026/): bots now generate 57% of web traffic, accelerating the slop problem.
 - [Workslop](/glossary/workslop/): the workplace version, AI output that looks finished and shifts the work to the receiver.
+- [Slopaganda](/glossary/slopaganda/): AI slop made to promote a cause, the Oxford Word of the Year 2026.
 - [AI washing](/glossary/ai-washing/): a related phenomenon where companies overclaim AI capabilities.
 - [Hallucination](/glossary/hallucination/): when AI generates plausible but false information.
 - [Slopsquatting](/glossary/slopsquatting/): when attackers exploit AI-hallucinated package names to distribute malware.

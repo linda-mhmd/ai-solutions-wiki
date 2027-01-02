@@ -1,5 +1,5 @@
 ---
-title: "Azure Event Grid - Serverless Event Routing"
+title: "Azure Event Grid: Serverless Event Routing"
 description: "Azure Event Grid is a fully managed event routing service that enables event-driven architectures with publish-subscribe messaging across Azure services and custom applications."
 date: 2026-03-28
 categories: [Tools]
@@ -13,7 +13,7 @@ last_updated: 2026-05-30
 
 Azure Event Grid is Microsoft Azure's fully managed event routing service designed to build reactive, event-driven applications. It uses a publish-subscribe model where event sources (Azure services, custom applications, or SaaS partners) publish events, and subscribers (Azure Functions, Logic Apps, webhooks, or other services) receive and react to those events. In AI pipeline architectures, Event Grid serves as the nervous system that connects data arrival, processing steps, and notification delivery without polling or custom integration code.
 
-Event Grid handles discrete events -- notifications that something happened -- as opposed to Event Hubs, which handles high-volume data streams. When a new blob is uploaded to Azure Storage, a document is indexed in Azure AI Search, a resource is created or modified, or a custom application emits a domain event, Event Grid delivers that event to all registered subscribers within seconds. The service guarantees at-least-once delivery with 24-hour retry and dead-lettering for events that cannot be delivered. Events conform to the CloudEvents v1.0 specification, an industry standard that ensures interoperability across cloud platforms.
+Event Grid handles discrete events (notifications that something happened) as opposed to Event Hubs, which handles high-volume data streams. When a new blob is uploaded to Azure Storage, a document is indexed in Azure AI Search, a resource is created or modified, or a custom application emits a domain event, Event Grid delivers that event to all registered subscribers within seconds. The service guarantees at-least-once delivery with 24-hour retry and dead-lettering for events that cannot be delivered. Events conform to the CloudEvents v1.0 specification, an industry standard that ensures interoperability across cloud platforms.
 
 For AI workloads, Event Grid commonly triggers processing chains: a file upload triggers document extraction, extraction completion triggers AI analysis, and analysis completion triggers notification delivery or database updates. The namespace topics feature, introduced with Event Grid's MQTT broker capabilities, supports high-throughput publish-subscribe scenarios with pull-based delivery, enabling consumers to process events at their own pace. Event Grid also supports advanced filtering on event properties, allowing subscribers to receive only the specific events they care about without server-side filtering logic.
 

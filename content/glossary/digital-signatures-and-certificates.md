@@ -19,7 +19,7 @@ To create a **digital signature**, the signer hashes the message and encrypts th
 
 ## Practical Applications
 
-Digital signatures and certificates are used for TLS/SSL (HTTPS website authentication), code signing (software distribution integrity), email signing (S/MIME), document signing (PDF, legal documents), and mutual TLS authentication between services. Certificate lifecycle management -- issuance, renewal, revocation, and monitoring -- is a critical operational concern for organizations.
+Digital signatures and certificates are used for TLS/SSL (HTTPS website authentication), code signing (software distribution integrity), email signing (S/MIME), document signing (PDF, legal documents), and mutual TLS authentication between services. Certificate lifecycle management (issuance, renewal, revocation, and monitoring) is a critical operational concern for organizations.
 
 ## Sources
 

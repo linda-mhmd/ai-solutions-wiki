@@ -1,5 +1,5 @@
 ---
-title: "Building AI Assistants That Actually Help - A Practical Guide"
+title: "Building AI Assistants That Actually Help: A Practical Guide"
 description: "How to design AI assistants that are genuinely useful rather than technically impressive but frustrating to use. Intake design, context management, escalation paths, and feedback loops."
 date: 2026-03-24
 categories: [Guides]

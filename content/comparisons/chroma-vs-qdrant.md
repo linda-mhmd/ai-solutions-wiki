@@ -1,5 +1,5 @@
 ---
-title: "Chroma vs Qdrant - Vector Database Comparison"
+title: "Chroma vs Qdrant: Vector Database Comparison"
 description: "Comparing Chroma and Qdrant for vector search applications, covering architecture, performance, ease of use, and production readiness."
 date: 2026-03-28
 last_verified: 2026-05-30

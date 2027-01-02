@@ -1,5 +1,5 @@
 ---
-title: "YAGNI Principle - You Aren't Gonna Need It"
+title: "YAGNI Principle: You Aren't Gonna Need It"
 description: "A software development principle from Extreme Programming stating that functionality should not be added until it is actually needed."
 date: 2026-03-28
 categories: [Glossary]
