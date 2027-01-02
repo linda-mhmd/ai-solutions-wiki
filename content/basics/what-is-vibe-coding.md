@@ -16,9 +16,9 @@ faqs:
   - question: "How do I know if AI-generated code is good or safe?"
     answer: "You cannot fully evaluate code you do not understand. For production software, always have a developer review AI-generated code before it handles real users or real money. For prototypes and internal tools, the risk tolerance is different. Concretely: ask the AI to explain what the code does and why. Ask if there are security considerations. Always use version control so you can revert. Never commit API keys or passwords. Be especially careful with authentication, payment handling, and anything that accesses user data."
   - question: "What is the best vibe coding tool for a complete beginner?"
-    answer: "For a complete beginner with no local setup: start with Claude.ai (claude.ai) for planning and explaining, and v0 (v0.app, formerly v0.dev) for generating UI from descriptions without any code editor required. Once you have a project and want to work in files: Cursor (cursor.com) is the most powerful tool for vibe coding with an existing codebase, it reads your entire project context. Claude Code (the CLI) is for developers comfortable in the terminal. Bolt.new generates full working apps from a single prompt with no setup."
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+    answer: "For a complete beginner with no local setup: start with Claude.ai (claude.ai) for planning and explaining, and v0 (v0.app, formerly v0.dev) for generating UI from descriptions without any code editor required. Once you have a project and want to work in files: Cursor (cursor.com, now the Grok Build desktop app) suits vibe coding in an existing codebase, because its Agent searches your project for the relevant files on its own. Claude Code (the CLI) is for developers comfortable in the terminal. Bolt.new generates full working apps from a single prompt with no setup."
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -134,7 +134,7 @@ Commit before every AI session. Commit after every working addition. [More: What
 | Tool | What it is | Best for | Start here |
 |---|---|---|---|
 | **[Claude.ai](https://claude.ai)** | Chat-based AI assistant | Planning, explaining, designing, drafting | Anyone |
-| **[Cursor](https://cursor.com/)** | AI-powered VS Code fork | Working with existing codebases | When you have a project |
+| **[Cursor](https://cursor.com/)** (now Grok Build) | AI-powered VS Code fork, owned by SpaceX and renamed the Grok Build desktop app on 30 November 2026 | Working with existing codebases | When you have a project |
 | **[v0](https://v0.app/)** (formerly v0.dev) | Generates React UI from descriptions | Frontend components and pages | UI prototyping |
 | **[Bolt.new](https://bolt.new/)** | Full app from a prompt, runs in browser | Very fast first prototypes | Zero-setup start |
 | **[GitHub Copilot](https://github.com/features/copilot)** | AI autocomplete in VS Code / JetBrains | Writing code alongside AI | VS Code users |
@@ -203,7 +203,8 @@ When your project does grow, two short guides help you stay safe and know when t
 ## Further reading
 
 - [Claude Code documentation](https://code.claude.com/docs/en/overview), complete guide to using Claude as a coding tool
-- [Cursor documentation](https://cursor.com/docs), Cursor's full feature set
+- [Grok Build documentation](https://docs.grok.com/build), Cursor's full feature set (on 31 December 2026, cursor.com/docs redirects here)
+- [Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), the 30 November 2026 announcement of the rename and of SpaceX's acquisition of Cursor, completed in August 2026
 - [Prompt engineering guide, Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview), how to write prompts that produce better results
 - [Simon Willison's blog](https://simonwillison.net/), one of the most thoughtful writers on AI tools and their practical use
 - [Andrej Karpathy on vibe coding](https://x.com/karpathy/status/1886192184808149177), the original tweet that named the practice

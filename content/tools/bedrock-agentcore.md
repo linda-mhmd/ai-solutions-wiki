@@ -1,11 +1,11 @@
 ---
-title: "Amazon Bedrock AgentCore - Serverless AI Agent Hosting"
+title: "Amazon Bedrock AgentCore: Serverless AI Agent Hosting"
 description: "How Amazon Bedrock AgentCore provides managed infrastructure for building and running AI agents at scale without managing servers, and why it replaces Bedrock Agents Classic for new builds."
 date: 2026-03-25
 categories: [Tools]
 tags: ["ai-agents", "advanced", "bedrock-agentcore", "aws", "agent-runtime", "tool-use", "memory", "aws-service"]
-last_updated: 2026-10-25
-lastmod: 2026-10-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -36,6 +36,12 @@ The garden way to picture it: an agent crew is a specialist garden team. Each me
 
 **Governance and operations** - Identity (agent authentication against existing IdPs such as Cognito, Okta, or Entra ID), Policy (deterministic rules on what agents may do), Observability, Evaluations, Optimization, Registry (a catalog of agents, MCP servers, and tools), and Payments round out the platform.
 
+**Added around re:Invent 2026** (AWS What's New posts, 29 November and 1 December 2026):
+
+- **AgentCore payments for agentic commerce** (29 November). "Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents", connected to Stripe, PayPal and Amazon Pay, so a buyer can finish an order in the chat. It is available in US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris). The post carries no preview or GA label and no price; it points to the AgentCore pricing page.
+- **Simplified external tool integration for the AgentCore harness** (29 November, public preview). An administrator sets up an external tool once, from an AWS-maintained connector catalog or a compatible public MCP endpoint, and approves the actions agents may take. Developers then attach the tool to a harness without handling credentials or Gateway resources, and AgentCore enforces the approved tool set on every call. Teams that need private VPC targets or direct gateway control keep using AgentCore Gateway. The post names no Regions (it points to the documentation) and no price.
+- **Cost visibility** (1 December, preview). AgentCore Observability shows estimated costs by session, trace and span, split into model inference, compute, memory, gateway and tools, and AWS Agent Registry gives one view of agent cost and usage across AWS accounts for agents on AgentCore Runtime. You can set CloudWatch alarms on cost thresholds. Both are in US East (N. Virginia), US East (Ohio) and US West (Oregon). The same post says AgentCore Evaluations prices fall "by 10x" for built-in evaluators and 3x for custom evaluators, without dollar figures.
+
 ## Supported Frameworks
 
 AgentCore has first-class support for several frameworks:
@@ -55,6 +61,8 @@ AgentCore makes sense when:
 - Your agents run on unpredictable schedules with variable load
 - You want built-in session management without a database
 
+For Claude agents there is now a third option on AWS. **Claude Managed Agents for Amazon Bedrock**, in preview since 1 December 2026, is "a fully managed service that AWS operates": Anthropic's agent harness runs on Bedrock while "your agents' tools and code run in your own AWS account". AWS says "There's no additional charge for Claude Managed Agents" beyond the Claude models and AWS resources used, and it is in 14 Regions. It suits teams that want Anthropic's harness rather than their own loop; AgentCore stays the choice for other models, other frameworks, or a loop you control. See [Amazon Bedrock](/tools/amazon-bedrock/).
+
 Self-hosted (Lambda + DynamoDB, ECS task) makes sense when:
 - You need custom execution environments or specific dependencies
 - You want full control over the execution loop for complex orchestration
@@ -71,6 +79,10 @@ AgentCore connects to Bedrock Knowledge Bases (for retrieval, including through 
 3. AWS. "Amazon Bedrock AgentCore pricing." Accessed 25 September 2026. https://aws.amazon.com/bedrock/agentcore/pricing/
 4. AWS. "Amazon Bedrock Agents Classic maintenance mode." Accessed 25 September 2026. https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html
 5. AWS What's New. "AgentCore Gateway now supports Bedrock InvokeModel APIs and model fallback." 22 October 2026. https://aws.amazon.com/about-aws/whats-new/2026/10/agentcore-gateway-invokemodel-fallback/
+6. AWS What's New. AgentCore payments for agentic commerce. 29 November 2026. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/
+7. AWS What's New. Simplified external tool integration for the AgentCore harness (public preview). 29 November 2026. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/
+8. AWS What's New. AgentCore agent fleet cost visibility (preview) and Evaluations price reductions. 1 December 2026. https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/
+9. AWS What's New. "Claude Managed Agents for Amazon Bedrock" (preview). 1 December 2026. https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
 
 ## Related Articles
 

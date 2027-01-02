@@ -1,5 +1,5 @@
 ---
-title: "Fine-Tuning LLMs - A Practical Guide"
+title: "Fine-Tuning LLMs: A Practical Guide"
 description: "When and how to fine-tune large language models, covering data preparation, training approaches (full fine-tuning, LoRA, QLoRA), evaluation, and cost considerations."
 date: 2026-03-28
 categories: [Guides]
@@ -12,8 +12,8 @@ related:
   - guides/model-registry-guide
   - glossary/transfer-learning
   - glossary/catastrophic-forgetting
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -203,7 +203,7 @@ Evaluate fine-tuned models rigorously:
 
 ## Cost Considerations
 
-**Training cost.** Managed fine-tuning APIs charge per training token, historically in the range of roughly $8-$25 per million training tokens for mid-to-large models; verify current pricing in the provider's documentation before budgeting, as these figures change. Check availability too: OpenAI is winding down self-serve fine-tuning. Since 7 May 2026 organisations that have never fine-tuned cannot create jobs, since 2 July 2026 neither can organisations without fine-tuned-model inference in the past 60 days, and from 6 January 2027 no customer can create new fine-tuning jobs (existing fine-tuned models keep serving until their base model is deprecated). Managed options that remain include Amazon Bedrock model customization, Google Vertex AI tuning and Microsoft Foundry, alongside self-hosted training. Self-hosted fine-tuning costs GPU hours ($1-$5/hour for single-GPU on cloud providers, more for multi-GPU).
+**Training cost.** Managed fine-tuning APIs charge per training token, historically in the range of roughly $8-$25 per million training tokens for mid-to-large models; verify current pricing in the provider's documentation before budgeting, as these figures change. Check availability too: OpenAI has shut down self-serve fine-tuning. From 7 May 2026 organisations that had never fine-tuned could not create jobs, and from 2 July 2026 neither could organisations without fine-tuned-model inference in the past 60 days. On 15 December 2026 the self-serve fine-tuning API shut down for everyone, ahead of the original 6 January 2027 cutoff for new jobs (existing fine-tuned models keep serving until their base model shuts down). Managed options that remain include Amazon Bedrock model customization, Google Vertex AI tuning and Microsoft Foundry, alongside self-hosted training. Self-hosted fine-tuning costs GPU hours ($1-$5/hour for single-GPU on cloud providers, more for multi-GPU).
 
 **Inference cost.** Fine-tuned models are often the same cost to run as base models. The savings come from using a smaller fine-tuned model instead of a larger prompted model.
 
@@ -234,4 +234,5 @@ Fine-tuning is a powerful technique when applied to the right problems. The deci
 - Rafailov, R. et al. "Direct Preference Optimization: Your Language Model is Secretly a Reward Model." *NeurIPS* (2023). https://arxiv.org/abs/2305.18290, The preference-tuning method that replaces reward-model RLHF for many alignment recipes.
 - PyTorch. torchtune README (maintenance notice: "torchtune development wound down in 2025"). https://github.com/pytorch/torchtune
 - InstructLab. `instructlab/instructlab` README, "Community Announcement (Sept 2, 2025)" (repository archived; components moved to sdg_hub and training_hub). https://github.com/instructlab/instructlab
-- OpenAI. "Deprecations" (Update to OpenAI's self-serve fine-tuning: 7 May 2026, 2 July 2026 and 6 January 2027 milestones; fetched 26 September 2026). https://developers.openai.com/api/docs/deprecations
+- OpenAI. "Deprecations" (Update to OpenAI's self-serve fine-tuning: 7 May 2026 and 2 July 2026 milestones, then shutdown on 15 December 2026 "ahead of the original January 6, 2027 cutoff for new jobs"; fetched 31 December 2026). https://developers.openai.com/api/docs/deprecations
+- OpenAI. "API changelog", entry of 15 December 2026 ("The self-serve fine-tuning API shut down."; fetched 31 December 2026). https://developers.openai.com/api/docs/changelog

@@ -1,9 +1,9 @@
 ---
 title: "Gemini 4 Argon Ships to Cyber Defenders First, With the Guardrails Off"
-description: "Google announced Gemini 4 Argon on 30 September 2026 and released it first to vetted cyber defenders without cyber guardrails. Since 13 October 2026 it is generally available as gemini-4-argon on the paid Gemini API, at $2/$10 per MTok until 30 November and $4/$20 from 1 December."
+description: "Google announced Gemini 4 Argon on 30 September 2026 and released it first to vetted cyber defenders without cyber guardrails. It was GA on the paid Gemini API from 13 October, at $2/$10 per MTok and $4/$20 from 1 December. Since 15 December 2026 it is deprecated there and routed to Carbon."
 date: 2026-09-30
-lastmod: 2026-10-28
-last_updated: 2026-10-28
+lastmod: 2026-12-31
+last_updated: 2026-12-31
 last_verified: 2026-10-25
 categories: [News]
 tags: [google, gemini, model-release, cybersecurity, ai-governance, pricing, staged-release]
@@ -14,9 +14,13 @@ related:
   - tools/google-gemini
   - tools/google-vertex-ai
   - tools/github-copilot
+  - news/gemini-4-neon-and-helium
+  - news/model-retirements-november-2026
 ---
 
 Google announced Gemini 4 Argon on 30 September 2026. Two things about it are unusual, and neither is a benchmark.
+
+**Update, 31 December 2026:** Argon lasted about two months as a selectable model on the Gemini API. The introductory price ended on 30 November as planned, and the Standard rate has been $4.00 / $20.00 per million tokens since 1 December. The same day Google announced that "Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio." Since 15 December, the Gemini API deprecations page says requests to `gemini-4-argon` from existing projects route to `gemini-4-carbon` and are billed at Carbon rates, and new projects cannot call `gemini-4-argon` at all. At the Standard tier Argon and Carbon have cost the same since 1 December, so a routed call costs the same there (the 1 December release note gives both the same $4.00 / $20.00), but it gets Carbon's answers, so re-run your evaluations. Pipelines that create new projects get errors, not routing. Google Cloud has not changed Argon's date: its lifecycle table still lists retirement as "October 13, 2027 or later", so the same model ID now behaves differently on the two surfaces. See [Gemini 4 Neon and Gemini Helium](/news/gemini-4-neon-and-helium/).
 
 ## Update, 13 October 2026: generally available on paid tiers
 
@@ -72,7 +76,7 @@ Alongside Argon, Google shipped the Gemini 3.8 series: 3.8 Flash with better rea
 
 Three things.
 
-First, as written on 30 September: do not plan a launch around Argon. It is announced, not generally available, and the access ladder puts vetted defenders ahead of paid API customers ahead of everyone else. (Superseded on 13 October 2026: Argon is now generally available on the paid Gemini API, see the update above. It is still not on the Free tier, and its price doubles on 1 December 2026, which is the thing to plan around now. [Gemini 3.8 Flash](/news/gemini-3-8-flash-cyber/) remains the cheaper production choice.)
+First, as written on 30 September: do not plan a launch around Argon. It is announced, not generally available, and the access ladder puts vetted defenders ahead of paid API customers ahead of everyone else. (Superseded on 13 October 2026: Argon is now generally available on the paid Gemini API, see the update above. It is still not on the Free tier, and its price doubles on 1 December 2026, which is the thing to plan around now. [Gemini 3.8 Flash](/news/gemini-3-8-flash-cyber/) remains the cheaper production choice.) **Update, 31 December 2026:** Argon has been deprecated on the Gemini API since 15 December 2026 and routes to Carbon for existing projects; see the note at the top.
 
 Second, this is now an industry pattern rather than one vendor's choice. OpenAI treated GPT-6 Astra as crossing a [critical cyber capability threshold](/news/openai-astra-critical-cyber-threshold/) and gated it accordingly. Anthropic shipped [Sonnet 5.5](/news/claude-sonnet-5-5/) with cybersecurity safeguards carried over from its Opus tier. Google is gating Argon and running an unguarded build for defenders. Capability-triggered staged release has moved from policy paper to shipping practice at all three frontier labs inside one quarter. If you write AI policy for an organisation, the assumption that the newest model is the one you can buy no longer holds.
 
@@ -90,6 +94,9 @@ Third, the unguarded defender build deserves plain reading. Google is saying the
 - Google AI for Developers, Gemini 4 Argon model page (last updated 14 October 2026, fetched 25 October 2026): https://ai.google.dev/gemini-api/docs/models/gemini-4-argon
 - Google AI for Developers, Gemini Developer API pricing (fetched 25 October 2026): https://ai.google.dev/gemini-api/docs/pricing
 - GitHub Changelog, "Gemini 4 Argon in GitHub Copilot" (13 October 2026): https://github.blog/changelog/2026-10-13-gemini-4-argon-in-github-copilot
+- Google, Gemini API release notes, 1 and 15 December 2026 entries (fetched 31 December 2026), for the price step and the removal from AI Studio: https://aistudio.google.com/docs/changelog
+- Google, Gemini API deprecations (fetched 31 December 2026), for the routing to `gemini-4-carbon` and the block on new projects: https://aistudio.google.com/docs/deprecations
+- Google Cloud, model versions and lifecycle (fetched 31 December 2026), for the unchanged Google Cloud retirement date: https://docs.cloud.google.com/gemini/platform/models/model-versions
 
 ## Further reading
 

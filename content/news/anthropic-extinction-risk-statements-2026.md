@@ -2,8 +2,8 @@
 title: "Two Anthropic Researchers Put Extinction Risk on the Record, and the Coverage Blurred It"
 description: "A researcher resigned from Anthropic on 8 September 2026 warning the industry is 'gambling with our lives'. His colleague, Anthropic's Alignment Science lead, replied that he personally puts the odds of AI killing all humans within a decade above 10 percent. What each actually said, and why the number is a subjective credence rather than a measured statistic."
 date: 2026-09-13
-lastmod: 2026-09-13
-last_updated: 2026-09-13
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 last_verified: 2026-09-13
 categories: [News]
 tags: [anthropic, ai-safety, existential-risk, alignment, superintelligence, ai-governance, media-literacy]
@@ -85,7 +85,7 @@ For the risks that *are* measurable and already relevant to systems in productio
 
 - [What if AI really takes over?](/blog/what-if-ai-really-takes-over/): the argument chain behind estimates like Hubinger's, examined link by link.
 - [AI safety](/glossary/ai-safety/): the field the disagreement sits inside.
-- [Pacing the Frontier letter](/news/pacing-the-frontier-letter/): over 1,100 lab employees asking governments for tools to slow automated AI development.
+- [Pacing the Frontier letter](/news/pacing-the-frontier-letter/): employees of frontier AI companies asking the US government for tools to slow automated AI development.
 - [International AI Safety Report 2026](/news/international-ai-safety-report-2026/): the closest thing to a consensus scientific assessment.
 - [GPT-6 Astra crosses the "Critical" cyber threshold](/news/openai-astra-critical-cyber-threshold/): a measured capability threshold, as a contrast to an estimated risk.
 - [AI risk assessment guide](/guides/ai-risk-assessment-guide/): assessing the risks that are actually quantifiable.

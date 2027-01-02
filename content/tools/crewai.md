@@ -1,5 +1,5 @@
 ---
-title: "CrewAI - Multi-Agent Orchestration Framework"
+title: "CrewAI: Multi-Agent Orchestration Framework"
 description: "What CrewAI is, how it models multi-agent systems as crews with roles and tasks, integration with LLM backends, and when to use it versus alternatives."
 date: 2026-03-24
 categories: [Tools]
@@ -11,8 +11,8 @@ related:
   - comparisons/crewai-vs-strands
   - patterns/agentic-workflows
   - guides/multi-agent-systems-101
-last_updated: 2026-09-25
-lastmod: 2026-09-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-25
 ---
 
@@ -67,7 +67,7 @@ Install with `pip install crewai crewai-tools`. The quickstart pattern - define 
 
 Joao Moura built the initial prototype of CrewAI while experimenting with a small agent to help him write LinkedIn posts more efficiently. That experiment revealed a broader insight: the barrier to building and deploying multi-agent systems was unnecessarily high. Moura finished building the framework in October 2023 and quietly released it as an open-source project on GitHub the following month. The project gained rapid traction, accumulating tens of thousands of GitHub stars within months.
 
-In January 2024, CrewAI incorporated as a company with Moura as CEO and Rob Bailey as COO. The company attracted 150 enterprise customers within its first six months and raised funding from investors who were themselves CrewAI users. In 2025, CrewAI reported powering over 1.4 billion agentic automations across enterprise customers including PwC, IBM, Capgemini, and NVIDIA. The open-source framework reached version 1.x (1.15.22 on PyPI as of 25 September 2026), and the company sells a commercial control plane, CrewAI AMP, for managed deployment, observability and governance.
+In January 2024, CrewAI incorporated as a company with Moura as CEO and Rob Bailey as COO. The company attracted 150 enterprise customers within its first six months and raised funding from investors who were themselves CrewAI users. In 2025, CrewAI reported powering over 1.4 billion agentic automations across enterprise customers including PwC, IBM, Capgemini, and NVIDIA. The open-source framework reached version 1.x (1.15.56, released on 27 December 2026, is the latest on PyPI on 31 December 2026), and the company sells a commercial control plane, CrewAI AMP, for managed deployment, observability and governance.
 
 ## Sources
 
@@ -76,4 +76,5 @@ In January 2024, CrewAI incorporated as a company with Moura as CEO and Rob Bail
 3. Insight Partners (2025). "How CrewAI is orchestrating the next generation of AI Agents." [https://www.insightpartners.com/ideas/crewai-scaleup-ai-story/](https://www.insightpartners.com/ideas/crewai-scaleup-ai-story/)
 4. IBM. "What is CrewAI?" [https://www.ibm.com/think/topics/crew-ai](https://www.ibm.com/think/topics/crew-ai)
 5. CrewAI documentation. "LLMs" (native provider SDKs, `provider/model-id` configuration). https://docs.crewai.com/en/concepts/llms
-6. crewai on PyPI (version 1.15.22, 25 September 2026). https://pypi.org/project/crewai/
+6. crewai on PyPI (version 1.15.22 on 25 September 2026; version 1.15.56, uploaded 27 December 2026, checked 31 December 2026). https://pypi.org/project/crewai/
+7. CrewAI 1.15.56 release on GitHub (27 December 2026). https://github.com/crewAIInc/crewAI/releases/tag/1.15.56

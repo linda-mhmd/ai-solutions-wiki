@@ -2,8 +2,8 @@
 title: "Amazon Nova"
 description: "Amazon's own family of foundation models for text, image, video, speech, and embeddings, delivered through Amazon Bedrock."
 date: 2026-06-29
-last_updated: 2026-10-25
-lastmod: 2026-10-25
+last_updated: 2026-12-31
+lastmod: 2026-12-31
 last_verified: 2026-09-26
 tags: ["aws", "foundation-models", "bedrock", "multimodal"]
 tool_category: "AI"
@@ -13,14 +13,17 @@ related:
   - glossary/foundation-models
   - glossary/inference
   - comparisons/llm-landscape-2026
+  - news/aws-reinvent-2026
 ---
 
 <figure class="bz-figure">
   <img src="/img/shaping-ai/stacked-server-block-red-notext.png" alt="A multi-layer server block with red glowing strips, representing Amazon's own foundation model family." loading="lazy">
-  <figcaption>Amazon Nova was built as a stack of tiers. Nova 2 flattened it: one generally available workhorse, Nova 2 Lite, with the first-generation Micro, Lite and Pro still active, the rest of Nova 1 retired or retiring, and Nova 2 Pro and Omni still in preview.</figcaption>
+  <figcaption>Amazon Nova was built as a stack of tiers. Nova 2 flattened it: one generally available workhorse, Nova 2 Lite, with the first-generation Micro, Lite and Pro still active, the rest of Nova 1 retired in September 2026, and Nova 2 Pro and Omni still in preview.</figcaption>
 </figure>
 
 Amazon Nova is Amazon's own family of [foundation models](/glossary/foundation-models/), announced in December 2024 and now in its second generation. The family covers text, image, video, speech, and embeddings, and every model is delivered through [Amazon Bedrock](/tools/amazon-bedrock/), the managed service that exposes many providers behind a single API. Nova solves a specific procurement problem for AWS customers: it gives them a first-party model line that AWS prices, supports, and integrates directly, rather than depending only on third-party models hosted on the platform.
+
+Since 1 December 2026 Amazon also offers **Amazon Ergo-1.0** on Bedrock, an open-weight model for coding and agent work from a group credited as Amazon Frontier Model Research. AWS presents Ergo as a separate product, not as a Nova model; see [Amazon Ergo, outside Nova](#amazon-ergo-outside-nova) below.
 
 The original idea behind the family was tiering: instead of one model, Amazon shipped several, each set at a different point on the speed, cost, and capability curve. Nova 2, announced at re:Invent 2025, largely collapsed that ladder. As of September 2026 the only generally available Nova 2 understanding model is **Nova 2 Lite**, and AWS's own migration guide routes Nova 1 Lite, Nova 1 Pro, and Nova Premier workloads onto it. Read the tiers as "what is actually callable today" rather than as a menu.
 
@@ -75,7 +78,7 @@ Nova is not a standalone product with its own console. It is a set of models you
     </div>
   </div>
   <div class="bz-arch-layer">
-    <span class="bz-arch-layer-label">Retired or retiring September 2026</span>
+    <span class="bz-arch-layer-label">Retired in September 2026</span>
     <div class="bz-arch-layer-content">
       <span class="bz-arch-chip">Nova Premier</span>
       <span class="bz-arch-chip">Nova Sonic v1</span>
@@ -88,10 +91,10 @@ Nova is not a standalone product with its own console. It is a set of models you
 
 ### The Nova 2 models
 
-AWS's current Nova models page lists only the first three of these. Nova 2 Pro and Nova 2 Omni are announced but unshipped, and are covered here only so you can rule them out.
+AWS's Nova models page, fetched on 31 December 2026, lists Nova 2 Lite, Nova 2.5 Sonic and Nova Multimodal Embeddings. Amazon Ergo appears only in the site's navigation and featured-product areas, as a separate product with its own page. Nova 2 Pro and Nova 2 Omni are announced but unshipped, and are covered here only so you can rule them out.
 
-- **Nova 2 Lite** (`amazon.nova-2-lite-v1:0`, or `global.amazon.nova-2-lite-v1:0` for global routing) is the workhorse and the default choice. Generally available since 2 December 2025, it takes text, image, video, and document input and returns text, with a 1,000,000-token context window and up to 64K output tokens. It adds extended thinking at three budget levels (low, medium, high), off by default; built-in web grounding with citations and a code interpreter; remote MCP tools and client-side tool calling; and both supervised and reinforcement fine-tuning on Bedrock and SageMaker AI. Knowledge cutoff is October 2025. Its Bedrock model card lists it as Active with an "end of life no sooner than" date of 2 December 2026. Note that it has no in-Region endpoint: you reach it through a geo (`us.`, `eu.`, `jp.`) or `global.` cross-region inference profile.
-- **Nova 2.5 Sonic** became generally available on **5 October 2026** and is now the newest Nova speech-to-speech model. AWS says it brings "improved reasoning, instruction following, and tool-calling accuracy" and lower latency, and keeps "expressive voices in seven languages", controllable turn-taking, voice and text in the same session, asynchronous tool calling and "a 256K context window". It is on Bedrock in US East (N. Virginia), US West (Oregon), Europe (Stockholm) and Asia Pacific (Tokyo), "at the same pricing as Nova 2 Sonic". The announcement gives no model ID and no per-token figures of its own, so neither is stated here; check the Bedrock model catalogue before you pin it. Note that the 256K window AWS states for 2.5 Sonic is smaller than the 1M this page lists for Nova 2 Sonic below. Strands Bidi Agents, for building voice agents with it, reached general availability alongside.
+- **Nova 2 Lite** (`amazon.nova-2-lite-v1:0`, or `global.amazon.nova-2-lite-v1:0` for global routing) is the workhorse and the default choice. Generally available since 2 December 2025, it takes text, image, video, and document input and returns text, with a 1,000,000-token context window and up to 64K output tokens. It adds extended thinking at three budget levels (low, medium, high), off by default; built-in web grounding with citations and a code interpreter; remote MCP tools and client-side tool calling; and both supervised and reinforcement fine-tuning on Bedrock and SageMaker AI. Knowledge cutoff is October 2025. Its Bedrock model card lists it as Active with an "end of life no sooner than" date of 2 December 2026; that floor has passed, and on 31 December 2026 the card still showed it Active with no EOL date assigned. Note that it has no in-Region endpoint: you reach it through a geo (`us.`, `eu.`, `jp.`) or `global.` cross-region inference profile.
+- **Nova 2.5 Sonic** became generally available on **5 October 2026** and is now the newest Nova speech-to-speech model. AWS says it brings "improved reasoning, instruction following, and tool-calling accuracy" and lower latency, and keeps "expressive voices in seven languages", controllable turn-taking, voice and text in the same session, asynchronous tool calling and "a 256K context window". It is on Bedrock in US East (N. Virginia), US West (Oregon), Europe (Stockholm) and Asia Pacific (Tokyo), "at the same pricing as Nova 2 Sonic". The announcement gives no model ID and no per-token figures of its own. Its Bedrock model card, fetched on 1 January 2027, gives the model ID `amazon.nova-2-5-sonic`, called In-Region (it lists no geo or global profile), a 256K context window and up to 64K output tokens. Note that the 256K window AWS states for 2.5 Sonic is smaller than the 1M this page lists for Nova 2 Sonic below. Strands Bidi Agents, for building voice agents with it, reached general availability alongside.
 - **Nova 2 Sonic** (`amazon.nova-2-sonic-v1:0`), no longer the newest Sonic, is the speech-to-speech model for real-time voice, generally available since 2 December 2025. It takes speech and text and returns speech and text, over `InvokeModelWithBidirectionalStream` rather than Converse or InvokeModel, with the same 1M-token context. AWS has refreshed it twice in place without any API change: March 2026 brought Amazon Polly-compatible voices, roughly 150 ms off median latency, and better turn-taking on 8 kHz telephony audio, and a deployment between 21 and 28 May 2026 reported 88% fewer speech-generation hallucinations, 52% less speaker drift, and 28% fewer critical errors on Amazon's internal data sets. It covers seven languages and runs in us-east-1, us-west-2, eu-north-1, and ap-northeast-1, plus several more Regions when reached through Amazon Connect.
 - **Nova Multimodal Embeddings**, generally available since 28 October 2025, puts text, documents, images, video, and audio into a single semantic space, with a synchronous API for near-real-time work and an asynchronous one for large files. It reached AWS GovCloud (US-West) on 12 August 2026. AWS counts it as part of the Nova 2 generation.
 - **Nova 2 Pro** and **Nova 2 Omni** were both announced in preview on 2 December 2025 and, as of 25 September 2026, still are not generally available. Neither has a Bedrock model card, neither appears in the Nova 2 user guide's model table, and both are still labelled "(Preview)" on the AWS Bedrock pricing page. Access runs through Amazon Nova Forge customership or an AWS account team request. Nova 2 Pro is positioned as the most capable Nova for multi-document analysis, video reasoning, migrations, and agentic coding; Nova 2 Omni is a unified model that both reasons over and generates media, taking text, image, video, and speech and emitting text and images. Treat both as not production-available and do not design around them.
@@ -104,9 +107,9 @@ Nova Micro, Nova Lite, and Nova Pro remain **Active** in Bedrock and are **not**
 - **Nova Lite** takes text, image, and video and returns text, with a 300,000-token context.
 - **Nova Pro** is the more capable Nova 1 multimodal model, also 300,000 tokens, with function calling and tool use. It does not support structured outputs or Knowledge Bases. AWS's guidance is now to move Nova Pro workloads to Nova 2 Lite, which is cheaper per input token, has a far larger context window, and adds extended thinking.
 
-### The models retired and retiring this month
+### The models retired in September 2026
 
-Five Nova model versions - and only these five - are on the Bedrock legacy list. Two have **already reached end of life (14 September 2026)**; the other three are switched off on **30 September 2026**. After the end-of-life date, the model ID stops serving requests in every Region, and there is no automatic migration. Do not read this as "Nova 1 is retiring": Nova Micro, Lite and Pro are not on the list.
+Five Nova model versions, and only these five, were on the Bedrock legacy list. Two reached end of life on **14 September 2026** and the other three on **30 September 2026**. Since then requests to those model IDs fail, and there was no automatic migration. Do not read this as "Nova 1 is retiring": Nova Micro, Lite and Pro are not on the list.
 
 | Model | Legacy since | End of life | Successor |
 |---|---|---|---|
@@ -114,11 +117,24 @@ Five Nova model versions - and only these five - are on the Bedrock legacy list.
 | **Nova Sonic v1** (`amazon.nova-sonic-v1:0`) | 2026-03-13 | 2026-09-14 | Nova 2 Sonic |
 | **Nova Canvas** (`amazon.nova-canvas-v1:0`) | 2026-03-30 | 2026-09-30 | None from Amazon. There is no Nova 2 image model. |
 | **Nova Reel** (`amazon.nova-reel-v1:0`) | 2026-03-30 | 2026-09-30 | None from Amazon. |
-| **Nova Reel** (`amazon.nova-reel-v1:1`) | 2026-03-30 | 2026-09-30 | None from Amazon. Both Reel versions retire on the same day. |
+| **Nova Reel** (`amazon.nova-reel-v1:1`) | 2026-03-30 | 2026-09-30 | None from Amazon. Both Reel versions retired on the same day. |
 
-Two consequences are worth being blunt about. First, **Nova Premier is not the top of the family any more** - its end-of-life date of 14 September 2026 has passed. Any design that treats it as the model to step up to, or as the teacher model to distil from, needs rewriting. Second, **Amazon will have no first-party creative models after 30 September 2026.** With Canvas and both Reel versions gone and no Nova 2 image or video model shipped, the Bedrock-native replacements are third-party - Stability AI's Stable Image models for images, Luma Ray v2 for video - or Nova 2 Omni's image output, which is still preview-gated. There is no "newer Nova Canvas" or "newer Nova Reel" to migrate to.
+Two consequences are worth being blunt about. First, **Nova Premier is not the top of the family any more** - its end-of-life date of 14 September 2026 has passed. Any design that treats it as the model to step up to, or as the teacher model to distil from, needs rewriting. Second, **no Nova image or video model has been generally available since 30 September 2026.** With Canvas and both Reel versions gone and no Nova 2 image or video model shipped, the Bedrock-native replacements are third-party - Stability AI's Stable Image models for images, Luma Ray v2 for video - or Nova 2 Omni's image output, which is still preview-gated. There is no "newer Nova Canvas" or "newer Nova Reel" to migrate to. The Stability AI route has a deadline of its own: AWS says all 16 Stability AI models on Bedrock entered the Legacy state on 9 November 2026 and reach end of life on 9 May 2027 (Bedrock document history, 9 December 2026).
 
-Press reporting in late July 2026 (Business Insider, relayed by eWeek and others) said Amazon had moved Nova Premier, Nova 2 Omni, Nova Reel, and Nova Canvas to maintenance-only development and shifted staff toward a new frontier-model research group. AWS has published nothing to confirm this, and the secondary accounts disagree on which models are affected, so treat it as reporting rather than fact. The retirement dates above, by contrast, come from the Bedrock model lifecycle documentation (re-checked 25 September 2026). Models launched on Bedrock from 7 September 2026 onwards fall under a newer lifecycle policy with an "EOL no sooner than" date and a 6-month or 45-day Legacy period on every model card; all current Nova models predate it and stay under the older policy.
+Press reporting in late July 2026 (Business Insider, relayed by eWeek and others) said Amazon had moved Nova Premier, Nova 2 Omni, Nova Reel, and Nova Canvas to maintenance-only development and shifted staff toward a new frontier-model research group. Part of that is now visible: on 1 December 2026 a group credited as "Amazon Frontier Model Research (FMR)" released Amazon Ergo (below). Amazon names the group only in the announcement's byline and says nothing about when it was formed or who moved into it. AWS has still published nothing to confirm the maintenance-only claim about the four Nova models, and the secondary accounts disagree on which models are affected, so treat that part as reporting rather than fact. The retirement dates above, by contrast, come from the Bedrock model lifecycle documentation (re-checked 25 September 2026). On 1 January 2027 its table of models that have reached end of life still listed Nova Sonic v1, Canvas and both Reel versions with these dates; Nova Premier no longer appeared on the page. Models launched on Bedrock from 7 September 2026 onwards fall under a newer lifecycle policy with an "EOL no sooner than" date and a 6-month or 45-day Legacy period on every model card. Nova 2.5 Sonic, launched on 5 October 2026, is the one current Nova model under it (EOL no sooner than 5 October 2027, Legacy period at least 6 months, per its model card); the other current Nova models predate it and stay under the older policy.
+
+### Amazon Ergo, outside Nova
+
+On **1 December 2026** Amazon released **Amazon Ergo-1.0** (`amazon.ergo-1.0` on Bedrock). The announcement is bylined "Amazon Frontier Model Research (FMR)", not the Nova team, and the AWS product page presents Ergo as its own product without mentioning Nova. It is listed here because it changes what "Amazon's own model" means on Bedrock.
+
+- **What it is.** In AWS's words, "an open-weight model built for agentic coding and professional work". The Bedrock model card describes a mixture-of-experts transformer with 1.1 trillion total and 55 billion active parameters per token, a 1M-token context window, up to 128K (131,072) output tokens and a June 2026 knowledge cutoff. Input and output are text only.
+- **Price on Bedrock.** Per million tokens, Global cross-Region inference costs $1.00 input, $3.00 output, $0.03 cache read and $1.25 cache write (30-minute TTL); the US geo profile costs $1.10 and $3.30. Flex and Batch run at the same rate. AWS says it runs at "over 400 output tokens per second".
+- **Where it runs.** Only through the US geo profile (`us.amazon.ergo-1.0`) and Global cross-Region inference (`global.amazon.ergo-1.0`). There is no In-Region option and no EU geo profile, so from EU Regions the only route is Global, which AWS describes as routing "anywhere worldwide when there are no residency constraints".
+- **Behaviour to know.** AWS clarified on 14 December 2026 that Ergo "always reasons at a fixed effort level": effort values from low to max are accepted but change nothing. The model card adds that `none` returns a 400 error. AWS says it runs with zero data retention and zero operator access on Bedrock. Knowledge Bases, intelligent prompt routing, count tokens and watermarking are not supported. The model is Active, with "at least 45-day EOL notice".
+- **Open weights.** The weights are on Hugging Face (`Amazon-FMR/Ergo`) under the "Amazon Ergo Open-Weights License" (the AWS product page spells it "Amazon Ergo Open Weight License"). The AWS product page says a Model-as-a-Service provider needs a separate written agreement once its combined gross revenue "exceeds US$20 million in any consecutive 12-month period"; the Hugging Face card text does not show that clause. Read the licence file before you sell Ergo inference.
+- **Benchmarks, as Amazon reports them.** AWS says that "among U.S. open weight models, Ergo ranks first on all seven coding benchmarks", and "among all open weight models we compared, it ranks first on four of those seven". Three of the seven are Amazon's internal benchmarks. On Amazon's own DeepSWE table, Kimi K3.1 Pro scores 77.9 against 74.2 for Ergo. Apart from cells Amazon marks as leaderboard results, these are Amazon's own runs and have not been reproduced independently.
+
+For a Nova buyer, Ergo matters in two places. It is the Amazon-made option for coding and agent loops that this page otherwise sends to Claude, and its weights can be downloaded and run outside AWS, while every Nova model is delivered through Bedrock. It is not a Nova replacement for multimodal or speech work: it takes text only. See [AWS re:Invent 2026](/news/aws-reinvent-2026/) for the launch.
 
 ### The services around the models
 
@@ -206,8 +222,8 @@ Inside Bedrock, the practical choice is often Nova versus Claude. Nova is Amazon
 
 - **You are not on AWS.** Nova is delivered through Bedrock. If your stack lives on Azure or Google Cloud, a first-party family there fits your billing and IAM better.
 - **You want a portable, cloud-neutral contract.** Building on a first-party model ties you more tightly to one cloud. Weigh that lock-in against the integration benefits.
-- **You need first-party image or video generation.** After 30 September 2026 Amazon has none. Plan on Stability AI or Luma inside Bedrock instead, and do not wait on Nova 2 Omni, which has been in preview since December 2025.
-- **The task needs top-end reasoning.** Nova 2 Pro is not generally available, so the ceiling for a GA Nova is Nova 2 Lite with a high thinking budget. For the hardest reasoning or agentic tasks inside Bedrock, evaluate Claude against Nova on your own data before committing.
+- **You need first-party image or video generation.** No Nova image or video model has been generally available since 30 September 2026. Plan on Stability AI or Luma inside Bedrock instead, keeping in mind that the Stability AI models reach end of life on Bedrock on 9 May 2027, and do not wait on Nova 2 Omni, which has been in preview since December 2025.
+- **The task needs top-end reasoning.** Nova 2 Pro is not generally available, so the ceiling for a GA Nova is Nova 2 Lite with a high thinking budget. For the hardest reasoning or agentic tasks inside Bedrock, evaluate Claude and Amazon Ergo against Nova on your own data before committing. Ergo is text-only and has no EU geo profile.
 - **You need a capability Nova does not cover.** Match the specific modality and context needs of your task to a model's documented specs, and confirm current specs and lifecycle status in the AWS docs rather than assuming.
 
 ## Further reading
@@ -217,6 +233,7 @@ Inside Bedrock, the practical choice is often Nova versus Claude. Nova is Amazon
 - [Claude by Anthropic](/tools/claude-anthropic/): the model family most often compared to Nova inside Bedrock.
 - [The LLM landscape in 2026](/comparisons/llm-landscape-2026/): where Nova sits among competing model families.
 - [Amazon Nova models page](https://aws.amazon.com/nova/models/): the official current lineup from AWS.
+- [AWS re:Invent 2026](/news/aws-reinvent-2026/): the Amazon Ergo launch and the rest of the December 2026 announcements.
 - [Migrate from Amazon Nova 1 to Amazon Nova 2 (AWS ML Blog)](https://aws.amazon.com/blogs/machine-learning/migrate-from-amazon-nova-1-to-amazon-nova-2-on-amazon-bedrock/): AWS's own mapping of old models to new ones.
 
 ## Sources
@@ -228,7 +245,7 @@ Inside Bedrock, the practical choice is often Nova versus Claude. Nova is Amazon
 - Amazon Nova 2 Omni (Preview), AWS what's new: https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview
 - Introducing Amazon Nova Forge, AWS News Blog: https://aws.amazon.com/blogs/aws/introducing-amazon-nova-forge-build-your-own-frontier-models-using-nova/
 - Amazon Nova Act now generally available, AWS News Blog: https://aws.amazon.com/blogs/aws/build-reliable-ai-agents-for-ui-workflow-automation-with-amazon-nova-act-now-generally-available/
-- Amazon Bedrock model lifecycle, legacy models table (Premier, Sonic v1, Canvas, Reel v1:0 and v1:1; re-checked 25 September 2026): https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+- Amazon Bedrock model lifecycle, legacy models table (Premier, Sonic v1, Canvas, Reel v1:0 and v1:1; re-checked 25 September 2026; re-fetched 1 January 2027, when Premier no longer appeared): https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
 - Amazon Bedrock model lifecycle policy for models launched on or after 7 September 2026: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html
 - Amazon Bedrock model cards for Nova Micro, Nova Lite and Nova Pro (Active, "EOL no sooner than" 5 December 2025, Legacy period at least 6 months; fetched 25 September 2026): https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-micro.html
 - Amazon Bedrock model cards for Amazon models: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html
@@ -243,3 +260,10 @@ Inside Bedrock, the practical choice is often Nova versus Claude. Nova is Amazon
 - Amazon Nova AI Service Cards (Micro, Lite, Pro, Premier): https://docs.aws.amazon.com/ai/responsible-ai/nova-micro-lite-pro/overview.html
 - Amazon Bedrock Agents Classic maintenance mode, AWS documentation (closed to new customers 30 July 2026; fetched 25 September 2026): https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html
 - AWS What's New, "Announcing Amazon Nova 2.5 Sonic with improved reasoning for voice agents" (5 October 2026): https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-nova-2.5-sonic/
+- Amazon Bedrock model card, Nova 2.5 Sonic (launch 5 October 2026, model ID, In-Region only, 256K context, 64K output, newer lifecycle policy; fetched 1 January 2027): https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html
+- Amazon Ergo announcement, written by Amazon Frontier Model Research (FMR), About Amazon, 1 December 2026: https://www.aboutamazon.com/amazon-ergo
+- Amazon Bedrock model card, Amazon Ergo-1.0 (launch 1 December 2026; architecture, context, prices, inference profiles, fixed reasoning effort; fetched 31 December 2026): https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+- Amazon Bedrock document history (1 December 2026 Ergo launch entry; 9 December 2026 Stability AI Legacy entry; 14 December 2026 correction of US destination Regions and reasoning effort; fetched 31 December 2026): https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
+- Amazon Ergo product page, AWS (price, licence, US$20 million MaaS clause, benchmark claims; fetched 31 December 2026): https://aws.amazon.com/products/ergo/
+- Amazon-FMR/Ergo model card, Hugging Face (release date 1 December 2026, licence name, MXFP4 weights; fetched 31 December 2026): https://huggingface.co/Amazon-FMR/Ergo
+- Amazon Nova models page (lineup and the separate Ergo listing; fetched 31 December 2026 and 1 January 2027): https://aws.amazon.com/nova/models/

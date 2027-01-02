@@ -1,8 +1,9 @@
 ---
-title: "AI Agent Security, September 2026: Agentforce, LiteLLM, Azure AI Foundry, MemTensor, and Meta Muse"
+title: "AI Agent Security, September 2026: Agentforce, LiteLLM, Azure AI Foundry, MemTensor, Meta Muse"
 description: "Five security disclosures from September 2026 that matter to teams running AI agents: zero-click prompt injection in Salesforce Agentforce, exploited LiteLLM flaws in CISA's KEV catalog, a CVSS 10.0 Azure AI Foundry fix, a compromised agent-memory package on npm and PyPI, and a zero-day in Meta's Muse assistant."
 date: 2026-09-25
-lastmod: 2026-09-25
+lastmod: 2027-01-01
+last_updated: 2027-01-01
 categories: [News]
 tags: [ai-security, ai-agents, prompt-injection, mcp, litellm, supply-chain, salesforce, azure, meta, vulnerabilities]
 related:
@@ -30,6 +31,8 @@ The Register attributes the leak path to gaps in Salesforce's **Trusted URLs** c
 On **2 September 2026**, CISA added seven actively exploited vulnerabilities to its **Known Exploited Vulnerabilities (KEV)** catalog. One is **CVE-2026-59822** (CVSS 8.8), an improper-authentication flaw in the **Model Context Protocol (MCP) Streamable HTTP endpoint** of **LiteLLM**, the widely used open-source AI gateway, which could let an unauthenticated attacker open an authenticated MCP session. The Hacker News reports that Wiz saw exploitation attempts against it on its honeypots, and that a separate LiteLLM flaw, CVE-2026-42271, chained with a Starlette request-smuggling bug (CVE-2026-48710, also added), has been exploited in the wild - Wiz links it to operators associated with the Qilin ransomware group, and Microsoft reported attackers using it to deploy cryptocurrency miners on LiteLLM gateways.
 
 A week later, on **10 September**, The Hacker News covered Wiz research showing that of **3,074 internet-facing LiteLLM gateways** found in a February scan, **294 accepted the example admin key `sk-1234`** from LiteLLM's own setup guide - 103 because the example value was left in place, 191 because no master key was set at all. That key is the gateway's administrator credential: it exposes every stored provider API key, every prompt passing through, and any MCP-connected tools. Wiz also demonstrated that an admin could use LiteLLM's pass-through endpoints to reach the host's cloud metadata service; no one has reported this being done against a real deployment, and LiteLLM treats administrators as trusted, so there is no CVE for it.
+
+**Update, 31 December 2026:** CVE-2026-59822 is one of four LiteLLM flaws in CISA's KEV catalog (catalog version 2026.12.31): CVE-2026-42208 (added 8 May 2026), CVE-2026-42271 (added 8 June 2026), CVE-2026-59822 (added 2 September 2026) and CVE-2026-40217, added on 18 November 2026 with a due date of 2 December. CISA describes CVE-2026-40217 as a flaw that "could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI". LiteLLM's own advisory (7 May 2026) rates it Medium, CVSS 4.0 5.9, and says "Reaching the endpoint requires a proxy-admin credential in default configurations." Its text names 1.83.11 as the fix, while its package range says 1.83.10. The NVD record, published on 10 April 2026, shows CVSS 3.1 8.8, a score supplied by MITRE, which assigned the CVE. CISA does not say who exploited it or how. The LiteLLM advisories published from 14 November to 31 December 2026 are covered in the [November and December roundup](/news/ai-agent-security-roundup-november-december-2026/), and the two published between the October roundup and that window in the update to the [October roundup](/news/ai-agent-security-roundup-october-2026/).
 
 ### Azure AI Foundry: a CVSS 10.0 fix, no customer action needed
 
@@ -70,3 +73,6 @@ For the broader defensive posture, see [AI security best practices](/guides/ai-s
 7. The Hacker News, "Compromised MemTensor Packages Deliver sckit Credential Stealer via npm and PyPI" (23 September 2026): [https://thehackernews.com/2026/09/compromised-memtensor-packages-deliver.html](https://thehackernews.com/2026/09/compromised-memtensor-packages-deliver.html)
 8. SC Media, "MemTensor npm, PyPI packages compromised with cross-platform credential stealer" (24 September 2026): [https://www.scworld.com/news/memtensor-npm-pypi-packages-compromised-with-cross-platform-credential-stealer](https://www.scworld.com/news/memtensor-npm-pypi-packages-compromised-with-cross-platform-credential-stealer)
 9. Ars Technica, "Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day" (21 September 2026): [https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/](https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/)
+10. CISA, Known Exploited Vulnerabilities Catalog, LiteLLM entries including CVE-2026-40217 (added 18 November 2026; catalog version 2026.12.31, fetched 31 December 2026): [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+11. BerriAI, LiteLLM advisory GHSA-wxxx-gvqv-xp7p, "Sandbox escape in custom-code guardrail" (7 May 2026; fetched 31 December 2026): [https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p](https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p)
+12. NIST NVD, CVE-2026-40217 (published 10 April 2026, fetched 31 December 2026): [https://nvd.nist.gov/vuln/detail/CVE-2026-40217](https://nvd.nist.gov/vuln/detail/CVE-2026-40217)

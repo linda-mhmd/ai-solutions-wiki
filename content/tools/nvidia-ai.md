@@ -2,8 +2,8 @@
 title: "NVIDIA AI Platform (NIM, NeMo, DGX)"
 description: "How NVIDIA combines GPUs, DGX systems, NVIDIA AI Enterprise, NIM inference microservices, and the NeMo framework into one full-stack AI platform."
 date: 2026-06-29
-last_updated: 2026-11-12
-lastmod: 2026-11-12
+last_updated: 2027-01-01
+lastmod: 2027-01-01
 last_verified: 2026-09-25
 tags: ["nvidia", "gpu", "inference", "infrastructure", "enterprise-ai"]
 tool_category: "Infrastructure"
@@ -15,6 +15,7 @@ related:
   - tools/azure-openai
   - guides/multi-cloud-ai-strategy
   - news/nvidia-ceo-jensen-huang-resigns
+  - news/nvidia-ceo-reinstated
 ---
 
 <figure class="bz-figure">
@@ -24,7 +25,9 @@ related:
 
 NVIDIA supplies the dominant hardware for training and running AI models, plus a layered software stack that turns raw GPUs into a supported enterprise platform. The problem it solves is fragmentation. Teams that buy GPUs still face driver management, inference optimisation, model packaging, and lifecycle tooling. NVIDIA bundles these into named products so you can deploy models in your own data center or cloud with vendor support instead of assembling everything yourself.
 
-**Leadership change, 12 November 2026.** Co-founder Jensen Huang resigned as president, CEO and director with immediate effect; CFO Colette Kress is interim CEO and Harvey C. Jones is the company's first board chair. The products, roadmaps and contracts described on this page are not affected by the announcement itself. See [Jensen Huang resigns as NVIDIA CEO](/news/nvidia-ceo-jensen-huang-resigns/).
+**Leadership, November 2026.** NVIDIA announced on 12 November 2026 that co-founder Jensen Huang had resigned as president, CEO and director with immediate effect, with CFO Colette Kress as interim CEO and Harvey C. Jones as the company's first board chair. On 23 November NVIDIA announced that the board had reinstated Huang as president, CEO and director, effective immediately. Jones remains chair and Kress continues as CFO. The board also formed a National Security and Export Control Committee of independent directors, and NVIDIA said in the 23 November release that it was starting a search to fill a new position, Chief Compliance Officer, and that the independent directors' investigation "will proceed to conclusion". The products, roadmaps and contracts described on this page are not affected by either announcement itself. See [Jensen Huang resigns as NVIDIA CEO](/news/nvidia-ceo-jensen-huang-resigns/) and [NVIDIA reinstates Jensen Huang as CEO](/news/nvidia-ceo-reinstated/).
+
+**Export rules, January 2027.** The Export Controls Modernization Act of 2026 (S. 6088) passed both chambers of Congress in December 2026 and is reported to become law on 1 January 2027 without the President's signature. We could not confirm enactment in an official record on 1 January. Its enrolled text makes a licence mandatory for exports of data-centre AI chips above set performance thresholds to China and other countries of concern, requires denial for the most powerful tier, orders a licence rule for remote and cloud access within 60 days of enactment, and orders Commerce to issue an interim final rule on chip security mechanisms for exported chips, such as location verification, within a year. The Act says it does not require kill switches, geofencing or a location check that needs physical changes to hardware. The text names no NVIDIA product. See [the US chip export bill](/news/us-export-controls-modernization-act/).
 
 This page covers the platform at a high level: GPUs and DGX systems as the hardware, NVIDIA AI Enterprise as the supported software suite, NIM as the [inference](/glossary/inference/) delivery layer, and NeMo as the framework for building and customising models. It also explains when a NVIDIA-based deployment makes sense versus a cloud-managed model API.
 
@@ -118,9 +121,16 @@ NVIDIA is no longer only a hardware and tooling vendor. Nemotron is its family o
 | **Nemotron 3.5 Lightning** | 11 August 2026 | 30B total / 3B active | NVIDIA claims performance near gpt-oss-120b at roughly a quarter of the total parameters |
 | **Nemotron 3.5 Super VL** | 15 October 2026 | 120B total / 12B active | Vision-language (C-RADIO encoder), up to 1M context, OpenMDW-1.1; Mamba-2, MoE and attention layers with multi-token prediction |
 | **Nemotron 3.5 Bolt 74B-A9B** | 15 October 2026 | 74B total / 9B active | Up to 256K context; the "24GB" version uses a native 2-bit quantization to fit in 24GB on RTX or DGX Spark; OpenMDW-1.1 |
+| **Nemotron 3.5 Embed 8B** and **Rerank 8B** | 20 October 2026 | 8.38B each | Multimodal, multilingual retrieval over text, page images or both; 32,768-token maximum context; Embed returns a 4096-dimension vector; OpenMDW-1.1; the cards name Ministral 3 8B models, under Apache 2.0, among their bases |
 | **Nemotron 3.5 Bolt E4B** | 23 October 2026 | 8B (4B effective) | Edge and voice agents; "4GB" version; input and output each up to 64K tokens; OpenMDW-1.1 |
+| **Nemotron 3.5 Transcribe 30B-A4B** | 28 October 2026 | 34B total / 4.3B active, counting the audio encoder | Offline speech and audio: transcription in 40 languages, speech translation, speaker-attributed transcripts and timestamps; recordings up to one hour, 65,536-token context; OpenMDW-1.1 |
+| **Nemotron 3.5 Decision 8B** | 15 December 2026 | 8.49B | In NVIDIA's words "the first decision model in the Nemotron open model family": routing, tool and skill selection, policy checks, and escalation to a larger model or a person; 128K-token maximum input; OpenMDW-1.1 |
 
 **October 2026 brought the first general-purpose Nemotron models since 3.5 Lightning.** On 15 October NVIDIA released **Nemotron 3.5 Super VL** and **Nemotron 3.5 Bolt 74B-A9B**, and said Bolt E4B was "coming Oct. 23"; its Hugging Face card gives 23 October 2026 as the release date. (Until this update this page said there had been no new general-purpose Nemotron LLM since Lightning, which was true when written.) Read NVIDIA's headline claims carefully. The blog's opening line says Super VL "delivers the fastest task completion and highest accuracy for specialized always-on agents", but the body is more measured: its accuracy is "comparable with NVIDIA's largest reasoning model at roughly one-fifth the parameter count", and the speed claim is "5x faster than the next best" in its class, tied to Artificial Analysis throughput. "Highest accuracy" is the headline; "comparable" is the evidence offered. For Bolt 74B-A9B NVIDIA claims "#1 open model in its class on PinchBench" and "#2 open model for BrowseComp". None of these has been reproduced independently here. All three ship under OpenMDW-1.1, ungated, with NVIDIA saying Super VL comes "with open weights, open datasets and training recipes".
+
+Release dates for Embed, Rerank, Transcribe and Decision are the dates on each Hugging Face model card. Hugging Face also lists 1B Embed and Rerank repositories, whose cards this page has not checked.
+
+**December 2026: Nemotron 4 announced, Decision shipped.** At GTC Washington, D.C. on 1 December 2026, NVIDIA announced the Nemotron 4 family of "open, frontier multimodal models built for long-running coding and knowledge work agents". In NVIDIA's words, "NVIDIA Nemotron 4 Super is expected to be available in early 2027", "followed by Ultra and Lightning models". NVIDIA published no parameter count, context window or licence for any Nemotron 4 model. It says Nemotron 4 Super "achieves up to 5x higher throughput across coding, math and multilingual benchmarks", but names no baseline, and the model is not released, so the claim cannot be checked. The same release announced **Nemotron 3.5 Decision**, "a compact 8-billion-parameter model" that makes "fast, accurate choices from a defined set of options" and decides when to escalate. NVIDIA planned it for mid-December; its model card gives 15 December 2026 as the release date.
 
 September 2026 brought specialist releases:
 
@@ -132,7 +142,7 @@ What makes Nemotron unusual is the release scope. NVIDIA publishes under the Lin
 
 Sources vary slightly on the details. Watch the parameter counts in particular: Nemotron 3 Nano and Nemotron 3.5 Lightning are easy to confuse because both are roughly 30B with about 3B active, but they are different models - Nano is 31.6B total with 3.2B active (3.6B counting embeddings), while Lightning's card and repo name it 30B with 3B active. At least one outlet also dates the Nemotron 3 launch to 17 December 2025 against the model's own 15 December date. Artificial Analysis places Nemotron 3 Ultra at 47.7 on its Intelligence Index, ahead of other US open-weight models but behind the Chinese-led open frontier - useful calibration if you are choosing between Nemotron and an open model from Moonshot, Z.ai, or DeepSeek.
 
-Specialised siblings cover retrieval, document parsing, speech, and safety (Nemotron Retriever, Parse, Speech, and Safety). Weights are free to download, hosted NIM endpoints are available on build.nvidia.com, and beyond the 3.5 Lightning refresh there is no Nemotron 4 - the Nemotron Coalition, announced at GTC on 16 March 2026, is positioned as groundwork for a future generation rather than a shipped one. See the [Nemotron 3 news item](/news/nvidia-nemotron-3/) for background on the launch.
+Specialised siblings cover retrieval, document parsing, speech, and safety (Nemotron Retriever, Parse, Speech, and Safety). Weights are free to download and hosted NIM endpoints are available on build.nvidia.com. Nemotron 4 is announced but not released: NVIDIA expects Nemotron 4 Super in early 2027 (see above). The Nemotron Coalition, announced at GTC on 16 March 2026, feeds it: NVIDIA says Nemotron 4 is "developed with datasets, agent traces, training environments and expertise" from coalition partners, among them Baseten, H Company, Mistral, NAVER, Nous Research and Perplexity. See the [Nemotron 3 news item](/news/nvidia-nemotron-3/) for background on the launch.
 
 ## How to access it
 
@@ -171,6 +181,8 @@ Choose the NVIDIA platform when data must stay in your environment, when you cus
 ## Further reading
 
 - [Jensen Huang resigns as NVIDIA CEO](/news/nvidia-ceo-jensen-huang-resigns/): the November 2026 leadership change and what it means for buyers.
+- [NVIDIA reinstates Jensen Huang as CEO](/news/nvidia-ceo-reinstated/): the 23 November 2026 reinstatement and the new oversight committee.
+- [US chip export bill](/news/us-export-controls-modernization-act/): S. 6088, its chip tiers, the cloud access rule and the location checks.
 - [What is inference?](/glossary/inference/): the runtime step NIM is built to optimise.
 - [What are foundation models?](/glossary/foundation-models/): the models NeMo builds and NIM serves.
 - [CoreWeave](/tools/coreweave/): a specialist cloud for renting NVIDIA GPUs.
@@ -199,3 +211,10 @@ Choose the NVIDIA platform when data must stay in your environment, when you cus
 - [Nemotron 3.5 Super VL 120B-A12B BF16 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) (fetched 25 October 2026): 120B / 12B active, up to 1M context, OpenMDW-1.1.
 - [Nemotron 3.5 Bolt 74B-A9B BF16 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16) (fetched 25 October 2026): 74B / 9B active, up to 256K context, the native 2-bit 24GB version, release date 15 October 2026; and the [Bolt E4B 4GB card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB): 8B (4B effective), 64K input and output, release date 23 October 2026.
 - [Artificial Analysis on Nemotron 3 Ultra](https://artificialanalysis.ai/articles/nvidia-nemotron-3-ultra-released): third-party Intelligence Index positioning.
+- [NVIDIA press release, "NVIDIA Open Models Advance Frontier for Enterprises and Industries", 1 December 2026](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) (fetched 31 December 2026): Nemotron 4 Super in early 2027, followed by Ultra and Lightning; the 5x throughput claim; Nemotron 3.5 Decision as an 8B model planned for mid-December; the Nemotron Coalition partners.
+- [NVIDIA blog, "NVIDIA's Kari Briski: Open Models Are Driving a 'Fundamental Shift'", 1 December 2026](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/): Nemotron 4 "for long-running coding and enterprise agents", and Decision "available Tuesday, Dec. 15".
+- [Nemotron 3.5 Decision 8B BF16 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16) (fetched 31 December 2026): release date 15 December 2026, 8.49B parameters, 128K maximum input, OpenMDW-1.1.
+- [Nemotron 3.5 Transcribe 30B-A4B model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) (fetched 31 December 2026): release date 28 October 2026, 34B total and 4.3B active including the audio encoder, 40 languages, recordings up to one hour, OpenMDW-1.1.
+- [Nemotron 3.5 Embed 8B BF16](https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16) and [Rerank 8B BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16) model cards (fetched 31 December 2026): release date 20 October 2026, 8.38B parameters, 32,768-token context, OpenMDW-1.1.
+- [NVIDIA, "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director", 23 November 2026](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director) (fetched 31 December 2026 and 1 January 2027): the reinstatement, the National Security and Export Control Committee and the Chief Compliance Officer search.
+- [U.S. Government Publishing Office, GovInfo, "S. 6088 (ENR), Export Controls Modernization Act of 2026", enrolled bill text, 22 December 2026](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm) (fetched 1 January 2027): the licence requirement, the chip thresholds, the 60-day remote access rule and the chip security section. Enactment on 1 January 2027 is reported by CBS News (updated 31 December 2026) and not confirmed in an official record.

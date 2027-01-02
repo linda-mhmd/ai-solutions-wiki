@@ -570,6 +570,8 @@
   .idx-corr-foot { margin-top: 26px; color: var(--text-muted); font-size: 0.92rem; line-height: 1.6; }
   .idx-corr-foot a { color: var(--accent); font-weight: 600; text-decoration: none; }
   .idx-corr-foot a:hover { text-decoration: underline; }
+  .idx-corr-intro a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .idx-corr-intro a:hover { text-decoration: underline; }
 </style>
 {{ $verified := where .Site.RegularPages "Params.last_verified" "!=" nil }}
 {{ if $corr }}
@@ -578,10 +580,10 @@
     <div class="idx-corr-head">
       <div>
         <p class="bz-section-label">The verification log</p>
-        <h2 class="idx-corr-h2">What the checking found this month</h2>
+        <h2 class="idx-corr-h2">What the checking found most recently</h2>
       </div>
     </div>
-    <p class="idx-corr-intro">Four things below. Two are corrections to pages on this site. Two are things most of the internet still has wrong. All four were found by opening a page, reading the vendor's current documentation next to it, and noticing they no longer agreed.</p>
+    <p class="idx-corr-intro">Four entries from the top of the log, which runs newest first. Each was found by opening a page on this site, reading the primary source next to it, and noticing they no longer agreed. The full log is public in the repository, in <a href="https://github.com/linda-mhmd/ai-solutions-wiki/blob/main/data/corrections.yaml">data/corrections.yaml</a>.</p>
     <div class="idx-corr-list">
       {{ range first 4 $corr }}
       <div class="idx-corr-item">
@@ -594,15 +596,16 @@
       </div>
       {{ end }}
     </div>
-    <p class="idx-corr-foot">{{ len $verified }} of the {{ $cAll }} pages here carry a <code>last_verified</code> date, and it is on the page itself, not in a changelog. If a claim matters to a decision you are making, check when it was last confirmed - and if it is stale, that is visible rather than hidden.</p>
+    <p class="idx-corr-foot">{{ len $verified }} of the {{ $cAll }} pages here carry a <code>last_verified</code> date, and it is on the page itself, not in a changelog. If a claim matters to a decision you are making, check when it was last confirmed. If it is stale, that is visible rather than hidden.</p>
   </div>
 </section>
 {{ end }}
 
 <!-- THE CURRENT FLAGSHIPS: actual content on arrival, not a link to content.
-     Every figure here is lifted from the LLM landscape page and must stay in
-     sync with it. The last column is the point: specs are a commodity, the
-     caveat next to them is the work. -->
+     Every figure here is lifted from the LLM landscape page and the vendor's
+     tool page, and must stay in sync with them. Last brought in line with
+     both on 1 January 2027. The last column is the point: specs are a
+     commodity, the caveat next to them is the work. -->
 <style>
   .idx-flag { padding: 56px 0 8px; }
   .idx-flag-h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary); margin: 6px 0 10px; }
@@ -624,7 +627,7 @@
   <div class="bz-container">
     <p class="bz-section-label">Where things stand</p>
     <h2 class="idx-flag-h2">The current flagships, and what their spec sheets leave out</h2>
-    <p class="idx-flag-sub">Context windows and prices are easy to find anywhere. The last column is the part that takes reading the release notes - and the part that changes what you should actually do.</p>
+    <p class="idx-flag-sub">Context windows and prices are easy to find anywhere. The last column is the part that takes reading the release notes, and the part that changes what you should actually do. Brought up to date on 1 January 2027.</p>
     <div class="idx-flag-scroll">
       <table class="idx-flag-table">
         <thead>
@@ -632,39 +635,46 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="{{ "/tools/openai-api/" | relURL }}">GPT-6 Astra</a></td>
-            <td class="idx-flag-num">3 Sep 2026</td>
+            <td><a href="{{ "/tools/openai-api/" | relURL }}">GPT-6.3 Astra</a></td>
+            <td class="idx-flag-num">11 Dec 2026</td>
             <td class="idx-flag-num">1,050,000</td>
-            <td class="idx-flag-num">$10 / $50</td>
-            <td class="idx-flag-note">The first model a lab has classified as crossing its own <a href="{{ "/news/openai-astra-critical-cyber-threshold/" | relURL }}">"Critical" cyber threshold</a>. Prompts over 272k tokens bill at 2x input, 1.5x output.</td>
+            <td class="idx-flag-num">$8 / $40</td>
+            <td class="idx-flag-note">OpenAI's top API model and the first Astra that takes audio in. OpenAI says it meets the same Preparedness thresholds as GPT-6.2 Astra, Critical for cybersecurity among them. Prompts over 272k tokens bill the whole request at 2x input, 1.5x output. No Ultrafast mode; <a href="{{ "/news/openai-gpt-6-2-gpt-6-3/" | relURL }}">GPT-6.2 Astra</a> has the same token prices and offers Ultrafast, at 3x Standard through 28 February 2027 and 6x from 1 March.</td>
           </tr>
           <tr>
-            <td><a href="{{ "/tools/claude-anthropic/" | relURL }}">Claude Fable 5.1</a></td>
-            <td class="idx-flag-num">1 Sep 2026</td>
+            <td><a href="{{ "/tools/claude-anthropic/" | relURL }}">Claude Fable 5.2</a></td>
+            <td class="idx-flag-num">9 Nov 2026</td>
             <td class="idx-flag-num">1,000,000</td>
-            <td class="idx-flag-num">$10 / $50</td>
-            <td class="idx-flag-note">New tokenizer: roughly 30% more tokens for the same text, so 1M tokens is about 555,000 words, not 750,000. Since 22 September, <a href="{{ "/news/claude-opus-5-5/" | relURL }}">Opus 5.5</a> claims roughly Fable-level results at $4 / $20.</td>
+            <td class="idx-flag-num">$8 / $40</td>
+            <td class="idx-flag-note">Anthropic's most capable widely released model, but not its default: since 21 December Anthropic says to start with <a href="{{ "/news/claude-opus-5-6-sonnet-5-6/" | relURL }}">Opus 5.6</a>, at $4 / $20, for most workloads. Newer tokenizer: roughly 30% more tokens for the same text, so 1M tokens is about 555,000 words, not 750,000.</td>
           </tr>
           <tr>
-            <td><a href="{{ "/tools/meta-llama/" | relURL }}">Muse Spark 1.3</a></td>
-            <td class="idx-flag-num">2 Sep 2026</td>
+            <td><a href="{{ "/tools/google-gemini/" | relURL }}">Gemini 4 Carbon</a></td>
+            <td class="idx-flag-num">10 Nov 2026</td>
+            <td class="idx-flag-num">1M</td>
+            <td class="idx-flag-num">$4 / $20</td>
+            <td class="idx-flag-note">Google calls it its strongest reasoning model, yet Gemini 4 Neon, the tier below at $3 / $15, reports a higher Artificial Analysis score. Paid tier only. The introductory $2 / $10 ended on 30 November.</td>
+          </tr>
+          <tr>
+            <td><a href="{{ "/tools/meta-llama/" | relURL }}">Muse Wonder</a></td>
+            <td class="idx-flag-num">12 Oct 2026</td>
             <td class="idx-flag-num">1,000,000</td>
-            <td class="idx-flag-num">$1.25 / $4.25</td>
-            <td class="idx-flag-note">Meta's flagship, and not a Llama. Closed weights. A separate Contributor endpoint drops to $0.10 / $0.20 if you let Meta train on your prompts.</td>
+            <td class="idx-flag-num">$4 / $20</td>
+            <td class="idx-flag-note">Meta's most capable model, and not a Llama: closed weights, sold through the Meta Model API. Muse Wonder Full comes only with the Muse Code Power Usage and Maximum Usage plans, at $50 and $200 a month. Meta shipped no new Llama model in 2026.</td>
+          </tr>
+          <tr>
+            <td><a href="{{ "/tools/mistral-ai/" | relURL }}">Mistral Large 4</a></td>
+            <td class="idx-flag-num">6 Oct 2026</td>
+            <td class="idx-flag-num">1,000,000</td>
+            <td class="idx-flag-num">$0.70 / $2.10</td>
+            <td class="idx-flag-note">The only model here whose weights you can download, but no longer under Apache 2.0 like Large 3: under Mistral's own licence, a Model as a Service business needs a separate commercial licence. 6 October was the preview; it is generally available now, and Mistral gives no date for that.</td>
           </tr>
           <tr>
             <td><a href="{{ "/tools/amazon-nova/" | relURL }}">Nova 2 Lite</a></td>
             <td class="idx-flag-num">2 Dec 2025</td>
             <td class="idx-flag-num">1,000,000</td>
             <td class="idx-flag-num">$0.30 / $2.50</td>
-            <td class="idx-flag-note">The only generally available model in the Nova 2 family. Pro and Omni are still preview. That price is US East with global cross-region routing; geo routing costs 10% more, and Frankfurt about 30% more.</td>
-          </tr>
-          <tr>
-            <td><a href="{{ "/tools/mistral-ai/" | relURL }}">Mistral Large 3</a></td>
-            <td class="idx-flag-num">2 Dec 2025</td>
-            <td class="idx-flag-num">256,000</td>
-            <td class="idx-flag-num">$0.50 / $1.50</td>
-            <td class="idx-flag-note">The cheapest frontier-class option here, and the only one whose weights you can download - Apache 2.0, including the flagship. Smallest context window of the five.</td>
+            <td class="idx-flag-note">Still the only generally available Nova 2 understanding model. Pro and Omni are still preview. That price is US East with global cross-region routing; geo routing costs 10% more, and Frankfurt about 30% more. Since 1 December Amazon also has Ergo, an open-weight model outside the Nova line.</td>
           </tr>
         </tbody>
       </table>
